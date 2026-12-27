@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ドイツ語 A1 · 第22課：比較と意見の述べ方</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.3; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 9mm 12mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #1e293b; padding-bottom: 4px; margin-bottom: 5px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 16px; font-weight: 700; color: #1e293b; }
+.doc-header h2 { font-size: 10px; font-weight: 500; color: #475569; margin-top: 1px; }
+.doc-header .badge { font-size: 9px; font-weight: 600; background: #e2e8f0; color: #1e293b; padding: 2px 9px; border-radius: 20px; white-space: nowrap; }
+
+.section-title { font-size: 10.5px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: white; padding: 2.5px 8px; border-radius: 4px 4px 0 0; margin-top: 5px; }
+.section-body { border: 1px solid; border-top: none; border-radius: 0 0 6px 6px; padding: 5px 8px; margin-bottom: 2px; }
+
+.c-verben .section-title { background: #2563eb; }
+.c-verben .section-body { border-color: #93c5fd; background: #eff6ff; }
+.c-grammatik .section-title { background: #16a34a; }
+.c-grammatik .section-body { border-color: #86efac; background: #f0fdf4; }
+.c-satzbau .section-title { background: #ca8a04; }
+.c-satzbau .section-body { border-color: #fde68a; background: #fffbeb; }
+.c-woerter .section-title { background: #ea580c; }
+.c-woerter .section-body { border-color: #fed7aa; background: #fff7ed; }
+.c-achtung .section-title { background: #dc2626; }
+.c-achtung .section-body { border-color: #fecaca; background: #fef2f2; }
+.c-beispiele .section-title { background: #7c3aed; }
+.c-beispiele .section-body { border-color: #ddd6fe; background: #faf5ff; }
+
+.meinung-chips { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+.meinung-chip { background: white; border: 1px solid #93c5fd; border-radius: 7px; padding: 4px 10px; font-size: 10px; font-weight: 700; color: #1e3a8a; }
+
+.subbox { border: 1.5px solid #86efac; border-radius: 8px; padding: 5px 8px; margin-bottom: 4px; background: white; }
+.subbox:last-child { margin-bottom: 0; }
+.subbox-titel { font-weight: 800; color: #15803d; font-size: 9.5px; margin-bottom: 3px; }
+
+.steig-col-titel { font-size: 8px; font-weight: 800; color: #15803d; text-transform: uppercase; margin-bottom: 2px; text-align: center; }
+.steig-col { border: 1px solid #86efac; border-radius: 6px; background: #f0fdf4; padding: 3px 5px; }
+.steig-col.umlaut { border-color: #93c5fd; background: #eff6ff; }
+.steig-col.irr { border-color: #fbbf24; background: #fffbeb; }
+.steig-item { font-size: 8.7px; text-align: center; line-height: 1.35; padding: 1px 0; color: #1a1a1a; }
+.steig-item b { color: #14532d; }
+.steig-col.umlaut .steig-item b { color: #1e40af; }
+.steig-col.irr .steig-item b { color: #92400e; }
+.steig-cols-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+
+.gram-rule { border-left: 3px solid #16a34a; background: white; border-radius: 0 6px 6px 0; padding: 3px 7px; margin-bottom: 3px; font-size: 9.5px; }
+.gram-rule strong { color: #15803d; }
+
+.formel-chain { display: flex; align-items: center; justify-content: center; gap: 5px; margin-bottom: 4px; flex-wrap: wrap; }
+.fc-box { padding: 3px 9px; border-radius: 6px; font-weight: 800; font-size: 10px; }
+.fc-box.a { background: #bfdbfe; color: #1e3a8a; }
+.fc-box.b { background: #fecaca; color: #7c2d12; }
+.fc-box.c { background: #bbf7d0; color: #14532d; }
+.fc-plus, .fc-eq { color: #94a3b8; font-weight: 700; }
+
+.als-flow { display: flex; flex-direction: column; align-items: center; gap: 1px; }
+.af-box { padding: 2px 12px; border-radius: 6px; font-size: 9.5px; font-weight: 700; }
+.af-box.subj { background: #bfdbfe; color: #1e3a8a; }
+.af-box.adj { background: #fecaca; color: #7c2d12; }
+.af-box.als { background: #e9d5ff; color: #6b21a8; }
+.af-arrow { color: #94a3b8; font-size: 9px; }
+
+.super-stars { display: flex; flex-direction: column; gap: 3px; }
+.star-line { display: flex; align-items: center; gap: 6px; font-size: 9.5px; }
+.star-line .label { font-weight: 700; color: #15803d; min-width: 90px; }
+.star-line .beispiel { font-weight: 700; color: #1a1a1a; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 5px; padding: 1px 8px; }
+
+.dass-flow { display: flex; flex-direction: column; align-items: center; gap: 2px; margin-bottom: 3px; }
+.df-box { padding: 3px 10px; border-radius: 6px; font-size: 9.5px; font-weight: 700; }
+.df-box.main { background: #bfdbfe; color: #1e3a8a; }
+.df-box.dass { background: #f1f5f9; color: #374151; }
+.df-box.dass .hi { background: #fef08a; color: #854d0e; padding: 0 4px; border-radius: 3px; }
+.df-box.dass .vb { background: #fecaca; color: #7c2d12; padding: 0 4px; border-radius: 3px; }
+.df-arrow { color: #94a3b8; font-size: 10px; }
+
+.satz-legende { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 4px; font-size: 8.5px; }
+.leg-item { display: flex; align-items: center; gap: 3px; }
+.leg-swatch { width: 9px; height: 9px; border-radius: 3px; display: inline-block; }
+.sw-subjekt { background: #60a5fa; }
+.sw-verb { background: #f87171; }
+.sw-erg { background: #4ade80; }
+.sw-konnekt { background: #c084fc; }
+
+.satzbau-box { display: flex; flex-direction: column; gap: 2px; }
+.satz-group-label { font-weight: 700; color: #78350f; font-size: 8.7px; margin-bottom: 1px; background: #fef3c7; display: inline-block; padding: 1px 6px; border-radius: 4px; border: 1px solid #fde68a; }
+.satz-pair { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.satz-row { display: flex; align-items: stretch; gap: 0; font-size: 9.5px; }
+.satz-row .cell { padding: 2px 6px; color: #1a1a1a; font-weight: 600; border: 1px solid rgba(0,0,0,0.08); }
+.cell.subjekt { background: #bfdbfe; }
+.cell.verb { background: #fecaca; }
+.cell.erg { background: #bbf7d0; }
+.cell.konnekt { background: #e9d5ff; }
+
+.wort-pills { display: flex; flex-wrap: wrap; gap: 3px; }
+.pill { background: white; border: 1px solid #fdba74; border-radius: 5px; padding: 1.5px 5px; font-size: 8.7px; }
+
+.achtung-item { border: 0.5px solid #fecaca; border-radius: 6px; padding: 2.5px 7px; margin-bottom: 2px; background: white; font-size: 9.5px; }
+.achtung-item .row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.achtung-item .falsch { color: #b91c1c; }
+.achtung-item .richtig { color: #15803d; }
+
+.beispiele-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+.beispiel-box { border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 3px 7px; font-size: 9.5px; background: white; color: #4c1d95; font-weight: 600; }
+
+.footer { margin-top: 5px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 8px; color: #94a3b8; display: flex; justify-content: space-between; }
+</style>
+<style>
+body {font-family:system-ui,"Yu Gothic","Meiryo",sans-serif;}
+@media screen and (max-width:820px) {
+  .page {width:100%;max-width:100%;min-height:0;margin:0 auto;padding:14px;overflow-wrap:anywhere;}
+  .doc-header,.footer,.satz-row {flex-wrap:wrap;}
+}
+@media screen and (max-width:540px) {
+  .verben-grid,.verben-split,.wort-gruppen,.wort-groups,.wort-row2,.beispiele-grid,
+  .grid2,.grid3,.verben-grid3,.verben-grid2,.satz-pair,.wort-row3,.steig-cols-grid,
+  .denn-weil-grid,.frage-grid,.hs-grid,.sein-haben-grid,.ausnahme-grid {grid-template-columns:minmax(0,1fr);}
+  .partizip-grid,.partizip-grid.tr,.wz-check-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@page {size:A4;margin:0;}
+@media print {
+  body {background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact;}
+  .page {width:auto;min-height:0;margin:0;box-shadow:none;}
+}
+</style>
+<style>@media print{.page{zoom:0.94!important}}</style></head>
+<body>
+
+<div class="page">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Infografik / ドイツ語 A1 図解</h1>
+      <h2>Lektion 22 — Vergleiche &amp; Meinungen / 比較と意見の述べ方</h2>
+    </div>
+    <div class="badge">A1 · Lektion 22</div>
+  </div>
+
+  <div class="c-verben">
+    <div class="section-title">🟦 Meinung äußern / 意見を述べる</div>
+    <div class="section-body">
+      <div class="meinung-chips">
+        <div class="meinung-chip">Ich finde, dass … · ～だと感じます</div>
+        <div class="meinung-chip">Ich glaube, dass … · ～だと思います</div>
+        <div class="meinung-chip">Ich mag … · ～が好きです</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-grammatik">
+    <div class="section-title">🟩 Grammatik / 文法</div>
+    <div class="section-body">
+      <div class="subbox">
+        <div class="subbox-titel">🟩 Grundform → Komparativ → Superlativ / 原級 → 比較級 → 最上級</div>
+        <div class="steig-cols-grid">
+          <div class="steig-col">
+            <div class="steig-col-titel">Regelmäßige Formen / 規則変化</div>
+            <div class="steig-item">klein（小さい）→ <b>kleiner</b> → am kleinsten</div>
+            <div class="steig-item">schnell（速い）→ <b>schneller</b> → am schnellsten</div>
+            <div class="steig-item">billig（安い）→ <b>billiger</b> → am billigsten</div>
+            <div class="steig-item">interessant（面白い）→ <b>interessanter</b> → am interessantesten</div>
+          </div>
+          <div class="steig-col umlaut">
+            <div class="steig-col-titel">Formen mit Umlaut / ウムラウトを伴う形</div>
+            <div class="steig-item">groß（大きい）→ <b>größer</b> → am größten</div>
+            <div class="steig-item">alt（年を取った・古い）→ <b>älter</b> → am ältesten</div>
+            <div class="steig-item">jung（若い）→ <b>jünger</b> → am jüngsten</div>
+            <div class="steig-item">warm（暖かい）→ <b>wärmer</b> → am wärmsten</div>
+          </div>
+          <div class="steig-col irr">
+            <div class="steig-col-titel">Besondere Formen / 特殊な形</div>
+            <div class="steig-item">gut（よい）→ <b>besser</b> → am besten</div>
+            <div class="steig-item">viel（多い）→ <b>mehr</b> → am meisten</div>
+            <div class="steig-item">gern（好んで）→ <b>lieber</b> → am liebsten</div>
+            <div class="steig-item">hoch（高い）→ <b>höher</b> → am höchsten</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="subbox">
+        <div class="subbox-titel">🟩 Vergleich mit als / als で「～より」</div><div style="font-size:10px;line-height:1.4;margin:3px 0">Berlin, Hamburg und Leipzig · ベルリン、ハンブルク、ライプツィヒ</div>
+        <div class="als-flow">
+          <div class="af-box subj">Berlin</div>
+          <span class="af-arrow">↓</span>
+          <div class="af-box subj">ist</div>
+          <span class="af-arrow">↓</span>
+          <div class="af-box adj">größer</div>
+          <span class="af-arrow">↓</span>
+          <div class="af-box als">als Leipzig</div>
+        </div>
+      </div>
+
+      <div class="subbox">
+        <div class="subbox-titel">🟩 Superlativ / 最上級</div>
+        <div class="super-stars">
+          <div class="star-line">🟢 <span class="label">selbst verwenden / 自分で使ってみる</span><span class="beispiel">am größten</span></div>
+          <div class="star-line">⚪ <span class="label">zunächst erkennen / まずは形を見分ける</span><span class="beispiel">die größte Stadt</span></div>
+        </div>
+      </div>
+
+      <div class="subbox">
+        <div class="subbox-titel">🟩 dass-Satz / dass で始まる副文</div>
+        <div style="text-align:center; font-size:10px; line-height:1.7;">
+          <div style="font-weight:700; color:#1e3a8a;">Ich finde,</div>
+          <div style="font-weight:700;">dass Hamburg schöner als Berlin <span style="background:#fecaca; color:#7c2d12; padding:0 5px; border-radius:3px;">ist</span>.</div>
+          <div style="font-size:8.7px; color:#64748b; font-style:italic;">Das finite Verb steht hier am Ende. / この副文では活用した動詞を文末に置きます。</div><div style="font-size:10px;line-height:1.4;margin:3px 0">ハンブルクはベルリンよりきれいだと思います。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-satzbau">
+    <div class="section-title">🟨 Satzbau / 文型</div>
+    <div class="section-body">
+      <div class="satz-legende">
+        <div class="leg-item"><span class="leg-swatch sw-subjekt"></span>Subjekt / 主語</div>
+        <div class="leg-item"><span class="leg-swatch sw-verb"></span>Verb / 動詞</div>
+        <div class="leg-item"><span class="leg-swatch sw-erg"></span>Ergänzung / その他の語句</div>
+        <div class="leg-item"><span class="leg-swatch sw-konnekt"></span>als/dass</div>
+      </div>
+      <div class="satzbau-box">
+        <div>
+          <div class="satz-group-label">Komparativ / 比較級</div>
+          <div class="satz-pair">
+            <div class="satz-row"><div class="cell subjekt">Der Zug</div><div class="cell verb">ist</div><div class="cell erg">schneller</div><div class="cell konnekt">als</div><div class="cell erg">das Auto.</div></div>
+            <div class="satz-row"><div class="cell subjekt">Berlin</div><div class="cell verb">ist</div><div class="cell erg">größer</div><div class="cell konnekt">als</div><div class="cell erg">Leipzig.</div></div><div style="font-size:10px;line-height:1.4;margin:3px 0">ベルリンはライプツィヒより大きいです。</div>
+          </div>
+        </div>
+        <div>
+          <div class="satz-group-label">Superlativ ohne Nomen / 名詞を直接修飾しない最上級</div>
+          <div class="satz-pair">
+            <div class="satz-row"><div class="cell erg">Von den drei Städten</div><div class="cell verb">ist</div><div class="cell subjekt">Berlin</div><div class="cell erg">am größten.</div></div><div style="font-size:10px;line-height:1.4;margin:3px 0">この3都市の中では、ベルリンが一番大きいです。</div>
+            <div class="satz-row"><div class="cell subjekt">Pizza</div><div class="cell verb">schmeckt</div><div class="cell erg">am besten.</div></div>
+          </div>
+        </div>
+        <div>
+          <div class="satz-group-label">⚪ Superlativ vor dem Nomen / 名詞の前の最上級（まずは見分ける）</div>
+          <div class="satz-pair">
+            <div class="satz-row"><div class="cell subjekt">Berlin</div><div class="cell verb">ist</div><div class="cell erg">die größte Stadt.</div></div>
+            <div class="satz-row"><div class="cell subjekt">Das</div><div class="cell verb">ist</div><div class="cell erg">der schnellste Zug.</div></div>
+          </div>
+        </div>
+        <div>
+          <div class="satz-group-label">dass-Satz / dass を使う副文</div>
+          <div class="satz-pair">
+            <div class="satz-row"><div class="cell subjekt">Ich</div><div class="cell verb">finde,</div><div class="cell erg">dass Hamburg schöner als Berlin ist.</div></div>
+            <div class="satz-row"><div class="cell subjekt">Ich</div><div class="cell verb">glaube,</div><div class="cell erg">dass es regnet.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-woerter">
+    <div class="section-title">🟧 Wichtige Wörter / 重要語句</div>
+    <div class="section-body">
+      <div class="wort-pills">
+        <span class="pill">Ich finde, dass … · ～だと感じます</span>
+        <span class="pill">Ich glaube, dass … · ～だと思います</span>
+        <span class="pill">Ich mag … · ～が好きです</span>
+        <span class="pill">als · ～より（比較級と使う）</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-achtung">
+    <div class="section-title">🟥 Achtung / 間違えやすい点</div>
+    <div class="section-body">
+      <div class="achtung-item"><div class="row"><span class="falsch">❌ Der Zug ist mehr schnell als das Auto.</span><span class="richtig">✅ Der Zug ist schneller als das Auto.</span></div></div>
+      <div class="achtung-item"><div class="row"><span class="falsch">❌ Berlin ist größten.</span><span class="richtig">✅ Berlin ist am größten.</span></div></div>
+      <div class="achtung-item"><div class="row"><span class="falsch">❌ Ich finde, dass ist Berlin größer.</span><span class="richtig">✅ Ich finde, dass Berlin größer ist.</span></div></div>
+    </div>
+  </div>
+
+  <div class="c-beispiele">
+    <div class="section-title">🟪 Beispiele / 例文</div>
+    <div class="section-body">
+      <div class="beispiele-grid">
+        <div class="beispiel-box">Ren ist jünger als ich. · 蓮は私より年下です。</div>
+        <div class="beispiel-box">⚪ Das ist das beste Restaurant der Stadt. · ここは町で一番よいレストランです。</div>
+        <div class="beispiel-box">Ich glaube, dass es morgen regnet. · 明日は雨が降ると思います。</div>
+        <div class="beispiel-box">Ich esse am liebsten Pizza. · ピザを食べるのが一番好きです。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 22 · Infografik</span>
+    <span>Seite 1 / 1</span>
+  </div>
+</div>
+
+</body>
+</html>

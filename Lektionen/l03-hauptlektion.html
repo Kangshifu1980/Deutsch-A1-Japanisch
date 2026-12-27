@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch A1 — Lektion 3</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 8mm 13mm 4mm 13mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+table.vocab tr:hover td { background: #eff6ff; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 6px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; white-space: nowrap; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 80px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+table.konj td.weiblich { text-align: left; }
+table.konj tr:nth-child(even) td:not(.pronomen) { background: #f8fafc; }
+table.konj td.irregular { color: #b45309; font-weight: 700; }
+table.konj td.beispiel { text-align: left; font-size: 10px; color: #374151; }
+table.konj td.beispiel span { color: #0f766e; font-size: 9.5px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 6px 10px; margin-bottom: 6px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 4px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 4px 8px; margin: 4px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.tip-box .tip-endungen { color: #92400e; font-weight: 700; margin-top: 2px; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 4px 8px; margin: 4px 0 10px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 2px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.rf-table th { background: #374151; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 7px; border: 0.5px solid #4b5563; }
+.rf-table td { padding: 3px 7px; border: 0.5px solid #e2e8f0; font-size: 10.5px; }
+.rf-table td.center { text-align: center; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 3px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 6px 8px; margin-bottom: 6px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 3px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 6px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 6px 10px; margin-top: 6px; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 8px; padding-top: 4px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.small { font-size: 10.5px; }
+.bold { font-weight: 700; }
+.green { color: #15803d; }
+.blue { color: #1d4ed8; }
+.red { color: #be185d; }
+.gray { color: #64748b; }
+.mt4 { margin-top: 4px; }
+.mt8 { margin-top: 8px; }
+.mb4 { margin-bottom: 4px; }
+.mb8 { margin-bottom: 8px; }
+
+/* ===== .compact: scoped tighter spacing for dense Grammatik+Übung pages ===== */
+.compact { line-height: 1.2; font-size: 11px; }
+.compact .doc-header { padding-bottom: 3px; margin-bottom: 5px; }
+.compact .section-title { margin: 5px 0 3px 0; }
+.compact table { margin-bottom: 3px; }
+.compact table.vocab th, .compact table.vocab td { padding: 2px 5px; }
+.compact table.konj { margin-bottom: 3px; }
+.compact table.konj th, .compact table.konj td { padding: 2px 4px; }
+.compact .gram-box { padding: 4px 8px; margin-bottom: 3px; }
+.compact .tip-box { padding: 3px 7px; margin: 2px 0; }
+.compact .warn-box { padding: 3px 7px; margin: 2px 0 6px 0; }
+.compact .ubung-header { padding: 2px 8px; }
+.compact .ubung-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .ubung-body .instr-vn { margin-bottom: 2px; }
+.compact .fill-line { margin-bottom: 1px; }
+.compact .footer { margin-top: 3px; padding-top: 2px; }
+.compact .phon-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .kultur-box { padding: 4px 9px; margin: 3px 0 6px 0; }
+.compact .dialog-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .lese-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .mc-block { margin-bottom: 3px; }
+.compact .mc-optionen { margin-bottom: 4px; }
+.compact .freie-frage { padding: 3px 8px; margin-top: 3px; }
+.compact .ha-box { padding: 4px 9px; margin-top: 4px; }
+.compact .antworten { padding: 4px 9px; margin-top: 4px; }
+.compact .wiederholung-box { padding: 4px 9px; margin-bottom: 5px; }
+.compact .karten-grid { margin-top: 4px; gap: 6px; }
+.compact .sprech-karte { padding: 5px 7px; }
+.compact .sprech-karte .karte-num { padding: 1px 7px; margin-bottom: 3px; }
+.compact .sprech-karte .wort-pill { font-size: 11.5px; padding: 2px 5px; margin-bottom: 3px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 3px; }
+.compact .sprech-karte .anweisung-de { margin-bottom: 0; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 3px; }
+.compact .sprech-karte .timer-badge { padding: 2px 8px; }
+
+/* ===== .phon-box: Mundstellung-Erklärung (kompakt, direkt bei Anwendung platziert) ===== */
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+/* ===== .wiederholung-box: Warm-up-Block VOR den Lernzielen ===== */
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+/* ===== .karten-grid / .sprech-karte: Spontansprech-Karten ===== */
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 8px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; flex-wrap: wrap; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.pronomen { background: #dcfce7; color: #14532d; }
+.sprech-karte .prompt-tag.verb { background: #fef3c7; color: #92400e; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+/* ===== .kultur-box: Kulturinfo-Block ===== */
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+/* ===== .mc-block: Multiple-Choice-Leseverständnisfragen ===== */
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .mathe-game: kleines Online-Mathespiel direkt nach Zahlen 1–20 ===== */
+.mathe-game{
+  background:linear-gradient(135deg,#fff7ed 0%,#fefce8 100%);
+  border:1.5px dashed #f59e0b;
+  border-radius:8px;
+  padding:6px 9px;
+  margin:4px 0 6px;
+  break-inside:avoid;
+  page-break-inside:avoid;
+}
+.mathe-game-title{
+  font-size:10.5px;
+  font-weight:700;
+  color:#b45309;
+  margin-bottom:2px;
+}
+.mathe-game-de{
+  font-size:10px;
+  color:#713f12;
+  margin-bottom:1px;
+}
+.mathe-game-vn{
+  font-size:9.5px;
+  color:#a16207;
+  font-style:italic;
+  margin-bottom:5px;
+}
+.mathe-card-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:6px;
+}
+.mathe-card{
+  background:#fff;
+  border:1px solid #fbbf24;
+  border-radius:7px;
+  padding:7px 5px;
+  text-align:center;
+  box-shadow:0 1px 2px rgba(146,64,14,.08);
+}
+.mathe-card .rechnung{
+  font-size:15px;
+  line-height:1.15;
+  font-weight:800;
+  color:#92400e;
+  letter-spacing:.2px;
+}
+.compact .mathe-game{padding:5px 8px;margin:3px 0 5px}
+.compact .mathe-card{padding:5px 4px}
+.compact .mathe-card .rechnung{font-size:14px}
+
+</style>
+<style>
+@page { size:A4; margin:0; }
+body { font-family: "Segoe UI", "Yu Gothic", "Noto Sans CJK JP", Arial, sans-serif; }
+.ipa { color:#475569; font: 1.04em "Segoe UI", "DejaVu Sans", sans-serif; white-space:nowrap; }
+.konj th .ipa { color:inherit; }
+.hv-entry { display:inline-block; margin-right:0.8em; }
+.phonetik { white-space:normal; }
+.vocab th { white-space:normal !important; }
+@media screen {
+  .page { max-width:100%; }
+}
+@media print {
+  .page, .page.compact, .page.roomy { height:auto !important; min-height:0 !important; max-height:none !important; overflow:visible !important; }
+  .ubung-header, .section-title { break-after:avoid; }
+  .ubung-body, .hv-entry, .antworten p, .mc-block { break-inside:avoid; }
+}
+</style>
+<style>
+@media screen and (max-width: 800px) {
+  .page, .page.compact, .page.roomy {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 0 !important;
+    margin: 0 auto 12px !important;
+    padding: 14px 12px !important;
+  }
+  .doc-header { flex-wrap: wrap; gap: 4px 8px; }
+  .two-col, .three-col, .wiederholung-grid { grid-template-columns: minmax(0, 1fr); }
+  .karten-grid, .mathe-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fill-line { flex-wrap: wrap; }
+  .page .blank, .page .blank-long, .page .blank-xl {
+    min-width: 0;
+    width: min(100%, 12em);
+    max-width: 100%;
+  }
+  .page table { table-layout: fixed; max-width: 100%; }
+  .page table.konj col, .page table.konj th.pronomen-col { width: auto !important; }
+  .page table.konj th, .page table.konj td,
+  .page table.vocab th, .page table.vocab td {
+    padding: 4px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .page table .ipa, .hv-entry { white-space: normal; }
+  .hv-entry { max-width: 100%; overflow-wrap: anywhere; }
+  .travel-poster-img { max-width: 100%; height: auto; }
+}
+</style>
+<style>
+@media screen and (min-width:801px) {
+  .sprechen-table td:nth-child(-n+2) { white-space:nowrap; }
+  .sprechen-table td:nth-child(2) { text-align:left; }
+  .sprechen-table td:nth-child(2) strong { display:inline-block; min-width:9ch; }
+}
+</style>
+<style>@media print{.page:nth-of-type(4){zoom:.94}}</style></head>
+<body>
+
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Lernziele + Phonetik + Sprachen-Brücke) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 3</h1>
+      <h2>Sprachen, Zahlen &amp; Hobbys</h2>
+      <h2>言語・数字・趣味</h2>
+    </div>
+    <div class="badge">A1 · Lektion 3</div>
+  </div>
+
+  <!-- Wiederholung -->
+  <div class="section-title">⏱️ WIEDERHOLUNG LEKTION 2 / 第2課の復習</div>
+  <div class="wiederholung-box">
+    <div class="wh-title">Grammatik-Warm-up: kommen, Länder &amp; Ja/Nein-Fragen / 文法のウォーミングアップ　kommen、国名と決定疑問文</div>
+    <div class="wiederholung-grid">
+      <div class="wh-item">
+        <div class="wh-laut">kommen</div>
+        <div class="wh-mund">Konjugiere „kommen“.</div>
+        <div class="wh-beispiel">声に出して言いましょう。 kommen の人称ごとの活用。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">Länder-Artikel</div>
+        <div class="wh-mund">Ergänze den Artikel, falls nötig: Ich komme aus ___ Schweiz.<br>Er kommt aus ___ Japan.</div>
+        <div class="wh-beispiel">前置詞 aus に続く冠詞を補いましょう。不要なら横線を引きます。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">Ja/Nein-Fragen</div>
+        <div class="wh-mund">Bilde 3 Ja/Nein-Fragen mit „kommen“.</div>
+        <div class="wh-beispiel"> kommen で決定疑問文を3つ作りましょう。</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lernziele -->
+  <div class="section-title">🎯 Lernziele / 学習目標</div>
+  <div class="lernziele">
+    <p class="de">Nach dieser Stunde kannst du: / <span style="font-weight:400; color:#3b82f6;">この課でできるようになること</span></p>
+    <p class="de">✔ Sagen, welche Sprachen du sprichst — mit dem Verb „sprechen" <span class="vn">—  sprechen で話せる言語を伝える。</span></p>
+    <p class="de">✔ Die Zahlen von 1 bis 20 korrekt aussprechen und benutzen <span class="vn">— 数字を正しく読み、使う（1～20）。</span></p>
+    <p class="de">✔ Nach dem Alter fragen und dein Alter nennen <span class="vn">— 年齢を尋ね、自分の年齢を言う。</span></p>
+    <p class="de">✔ Über Hobbys sprechen — mit „gerne", Musik hören und tanzen <span class="vn">—  gerne、Musik hören、tanzen などで趣味について話す。</span></p>
+  </div>
+
+  <!-- Legende -->
+  <div class="section-title">🎨 Farbkodierung / 冠詞の色分け</div>
+  <div class="legend">
+    <div class="legend-item"><span class="der">der</span> maskulin / 男性</div>
+    <div class="legend-item"><span class="die">die</span> feminin / 女性</div>
+    <div class="legend-item"><span class="das">das</span> neutral / 中性</div>
+    <div class="legend-item"><span class="warn">⚠️</span> unregelmäßig / 不規則</div>
+  </div>
+
+  <!-- Phonetik -->
+  <div class="section-title">🔊 Aussprache-Minute / 発音練習</div>
+  <div class="phon-box">
+    <div class="phon-title">Das harte deutsche Z — Wiederholung &amp; Vertiefung / ドイツ語 z [ts]の復習と応用</div>
+    <div class="phon-de">Bei den Wörtern zwei, zehn und zwanzig steht z für [ts]. Sprich [t] und [s] unmittelbar hintereinander, ohne Vokal dazwischen.</div>
+    <div class="phon-vn">復習　第0課　zehn などのドイツ語本来の単語では z の音は [ts]。舌先で [t] の閉鎖を作り、すぐに [s]へ移ります。母音を挟みません。つづり z は「ツ」の子音だけを出す感覚です。</div>
+    <div class="phon-beispiele">Beispiele: <strong>z</strong>wei · <strong>z</strong>ehn · <strong>z</strong>wanzig · <strong>z</strong>usammen</div>
+  </div>
+  <div class="phon-box">
+    <div class="phon-title">Der „ch"-Laut — Wiederholung / 復習 ch の発音</div>
+    <div class="phon-de">In ich und sprichst steht ch für [ç]. Hebe dafür die Zungenmitte zum harten Gaumen. In acht und auch steht ch für [x]. Hebe dafür den Zungenrücken zum weichen Gaumen.</div>
+    <div class="phon-vn">この課の例では、ch の直前の母音に注目しましょう。i の後の音は [ç]で、舌の中央を硬口蓋に近づけます。 a または au の後の音は [x]で、舌の奥を軟口蓋に近づけます。復習は第0課3ページ。</div>
+    <div class="phon-beispiele">ich の音 [ç]：ich [ɪç] · sprichst [ʃpʁɪçst] ｜ ach の音 [x]：auch [aʊ̯x] · acht [axt] · achtzehn [ˈaxtseːn]</div>
+  </div>
+
+  <div class="section-title">🟡 Die Sprachen-Brücke / 国名と言語名を結び付けよう</div>
+  <div class="tip-box" style="margin-bottom:4px">
+    <div class="tip-de">Viele der Länder kennst du aus Lektion 2. Jetzt lernst du die passenden Sprachen. Nach sprechen stehen die Sprachennamen hier ohne Artikel, zum Beispiel: Ich spreche Deutsch.</div>
+    <div class="tip-vn">第2課の国名と言語名を組み合わせましょう。動詞 sprechen で「～語を話す」と言うとき、普通は言語名に冠詞を付けません。例は Ich spreche Deutsch。</div>
+  </div>
+  <table class="vocab">
+    <colgroup><col style="width:22%"><col style="width:20%"><col style="width:26%"><col style="width:32%"></colgroup>
+    <thead><tr><th>Land / 国</th><th>Sprache</th><th>IPA</th><th>日本語の意味</th></tr></thead>
+    <tbody>
+      <tr><td>Deutschland <span class="ipa" lang="de">[ˈdɔʏ̯tʃlant]</span></td><td>Deutsch</td><td class="phonetik"><span class="ipa" lang="de">[dɔʏ̯tʃ]</span></td><td class="vn-word">ドイツ語</td></tr>
+      <tr><td>England <span class="tip-de" style="font-weight:400;color:#94a3b8;font-size:9px;">(neu!)</span> <span class="ipa" lang="de">[ˈɛŋlant]</span></td><td>Englisch</td><td class="phonetik"><span class="ipa" lang="de">[ˈɛŋlɪʃ]</span></td><td class="vn-word">英語</td></tr>
+      <tr><td>Japan <span class="ipa" lang="de">[ˈjaːpan]</span></td><td>Japanisch</td><td class="phonetik"><span class="ipa" lang="de">[jaˈpaːnɪʃ]</span></td><td class="vn-word">日本語</td></tr>
+      <tr><td>Frankreich <span class="ipa" lang="de">[ˈfʁaŋkʁaɪ̯ç]</span></td><td>Französisch</td><td class="phonetik"><span class="ipa" lang="de">[fʁanˈtsøːzɪʃ]</span></td><td class="vn-word">フランス語</td></tr>
+      <tr><td>Spanien <span class="ipa" lang="de">[ˈʃpaːni̯ən]</span></td><td>Spanisch</td><td class="phonetik"><span class="ipa" lang="de">[ˈʃpaːnɪʃ]</span></td><td class="vn-word">スペイン語</td></tr>
+      <tr><td>Italien <span class="ipa" lang="de">[iˈtaːli̯ən]</span></td><td>Italienisch</td><td class="phonetik"><span class="ipa" lang="de">[itaˈli̯eːnɪʃ]</span></td><td class="vn-word">イタリア語</td></tr>
+    </tbody>
+  </table>
+  <div class="warn-box" style="margin-bottom:4px;">
+    <div class="wb-title">⚠️ Neu: England</div>
+    <div class="wb-de">England ist neu in Lektion 3 — wir lernen es zusammen mit der Sprache <strong>Englisch</strong>.</div>
+    <div class="wb-vn">England（イングランド）は新出語です。 Englisch（英語）と一緒に覚えましょう。</div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 3</span>
+    <span>Seite 1 / 4</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 2 (Zahlen 1-20 + Grammatik sprechen + Übung 1 + Kulturinfo 1) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 3</h1>
+      <h2>Zahlen &amp; Grammatik: „sprechen" / 数字と文法　sprechen</h2>
+    </div>
+    <div class="badge">A1 · Lektion 3</div>
+  </div>
+
+  <!-- Zahlen 1-20 -->
+  <div class="section-title">🔢 Zahlen 0–20 / 数字0–20</div>
+  <div class="two-col">
+    <table class="vocab">
+      <colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+      <thead><tr><th>数字</th><th>Deutsch</th><th>IPA</th></tr></thead>
+      <tbody>
+        <tr><td>0</td><td>null</td><td class="phonetik"><span class="ipa" lang="de">[nʊl]</span></td></tr>
+        <tr><td>1</td><td>ein<strong>s</strong></td><td class="phonetik"><span class="ipa" lang="de">[aɪ̯ns]</span></td></tr>
+        <tr><td>2</td><td>zwei</td><td class="phonetik"><span class="ipa" lang="de">[tsvaɪ̯]</span></td></tr>
+        <tr><td>3</td><td>drei</td><td class="phonetik"><span class="ipa" lang="de">[dʁaɪ̯]</span></td></tr>
+        <tr><td>4</td><td>vier</td><td class="phonetik"><span class="ipa" lang="de">[fiːɐ̯]</span></td></tr>
+        <tr><td>5</td><td>fünf</td><td class="phonetik"><span class="ipa" lang="de">[fʏnf]</span></td></tr>
+        <tr><td>6</td><td>sech<strong>s</strong></td><td class="phonetik"><span class="ipa" lang="de">[zɛks]</span></td></tr>
+        <tr><td>7</td><td>sieben</td><td class="phonetik"><span class="ipa" lang="de">[ˈziːbn̩]</span></td></tr>
+        <tr><td>8</td><td>ach<strong>t</strong></td><td class="phonetik"><span class="ipa" lang="de">[axt]</span></td></tr>
+        <tr><td>9</td><td>neun</td><td class="phonetik"><span class="ipa" lang="de">[nɔʏ̯n]</span></td></tr>
+        <tr><td>10</td><td>zehn</td><td class="phonetik"><span class="ipa" lang="de">[tseːn]</span></td></tr>
+      </tbody>
+    </table>
+    <table class="vocab">
+      <colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+      <thead><tr><th>数字</th><th>Deutsch</th><th>IPA</th></tr></thead>
+      <tbody>
+        <tr><td>11</td><td>elf</td><td class="phonetik"><span class="ipa" lang="de">[ɛlf]</span></td></tr>
+        <tr><td>12</td><td>zwölf</td><td class="phonetik"><span class="ipa" lang="de">[tsvœlf]</span></td></tr>
+        <tr><td>13</td><td>dreizehn</td><td class="phonetik"><span class="ipa" lang="de">[ˈdʁaɪ̯tseːn]</span></td></tr>
+        <tr><td>14</td><td>vierzehn</td><td class="phonetik"><span class="ipa" lang="de">[ˈfɪʁtseːn]</span></td></tr>
+        <tr><td>15</td><td>fünfzehn</td><td class="phonetik"><span class="ipa" lang="de">[ˈfʏnftseːn]</span></td></tr>
+        <tr><td>16</td><td>sech<u>zehn</u> <span class="warn">⚠️</span></td><td class="phonetik"><span class="ipa" lang="de">[ˈzɛçtseːn]</span></td></tr>
+        <tr><td>17</td><td>sieb<u>zehn</u> <span class="warn">⚠️</span></td><td class="phonetik"><span class="ipa" lang="de">[ˈziːptseːn]</span></td></tr>
+        <tr><td>18</td><td>achtzehn</td><td class="phonetik"><span class="ipa" lang="de">[ˈaxtseːn]</span></td></tr>
+        <tr><td>19</td><td>neunzehn</td><td class="phonetik"><span class="ipa" lang="de">[ˈnɔʏ̯ntseːn]</span></td></tr>
+        <tr><td>20</td><td>zwanzig</td><td class="phonetik"><span class="ipa" lang="de">[ˈtsvantsɪç]</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Zwei logische Ausnahmen — genau hinhören!</div>
+    <div class="wb-de"><strong>sechzehn</strong>: Das s am Ende von sechs fällt weg. Das ch klingt wie in ich. · <strong>siebzehn</strong>: Die Endung -en von sieben fällt weg.</div>
+    <div class="wb-vn">16 は sechs の最後の s を取って <b>sechzehn</b> と書きます。ch は ich と同じ [ç] です。17 は sieben の最後の en を取って <b>siebzehn</b> と書きます。</div>
+  </div>
+
+  <div class="section-title">🧮 Mini-Mathe-Spiel / 計算ゲーム</div>
+  <div class="mathe-game">
+    <div class="mathe-game-title">⚡ Rechne und sage die ganze Rechnung laut auf Deutsch!</div>
+    <div class="mathe-game-de"><strong>Beispiel:</strong> 4 + 8 = 12 → „Vier plus acht ist zwölf.“ &nbsp; <strong>plus</strong> = + · <strong>minus</strong> = − · <strong>ist</strong> = =</div>
+    <div class="mathe-game-vn">計算して式全体をドイツ語で読みましょう。plus [plʊs] 足す · minus [ˈmiːnʊs] 引く · ist [ɪst] イコール。</div>
+    <div class="mathe-card-grid">
+      <div class="mathe-card"><div class="rechnung">4 + 8 = ?</div></div>
+      <div class="mathe-card"><div class="rechnung">15 − 6 = ?</div></div>
+      <div class="mathe-card"><div class="rechnung">7 + 9 = ?</div></div>
+      <div class="mathe-card"><div class="rechnung">20 − 5 = ?</div></div>
+    </div>
+  </div>
+
+  <!-- Grammatik: sprechen -->
+  <div class="section-title">📖 Grammatik 1 — Verb „sprechen" ⚠️ / 文法1　動詞 sprechen</div>
+  <div class="tip-box" style="margin-bottom:3px">
+    <div class="tip-de">„sprechen" ist <strong>unregelmäßig</strong>: In der 2. und 3. Person Singular (du / er·sie·es) ändert sich der Stammvokal von „e" zu „i" — der sogenannte <strong>Vokalwechsel</strong>. Das passiert bei vielen wichtigen Verben und du wirst es öfter sehen!</div>
+    <div class="tip-vn">sprechen は不規則動詞です。単数の二人称と三人称（du、er/sie/es）では、語幹の母音が e から i に変わります。同じように変化する動詞はほかにもあります。</div>
+  </div>
+  <table class="konj sprechen-table">
+    <colgroup><col style="width:16%"><col style="width:25%"><col></colgroup>
+    <thead>
+      <tr>
+        <th class="pronomen-col">Pronomen</th>
+        <th>sprechen</th>
+        <th>Beispiel / 例文</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="pronomen">ich</td><td><strong>spreche</strong> <span class="ipa" lang="de">[ˈʃpʁɛçə]</span></td><td class="beispiel">Ich spreche Japanisch. <span>私は日本語を話します。</span></td></tr>
+      <tr><td class="pronomen">du</td><td class="irregular"><strong>sprichst</strong> <span class="ipa" lang="de">[ʃpʁɪçst]</span></td><td class="beispiel">Du sprichst sehr gut Englisch! <span>英語がとても上手ですね！</span></td></tr>
+      <tr><td class="pronomen">er/sie/es</td><td class="irregular"><strong>spricht</strong> <span class="ipa" lang="de">[ʃpʁɪçt]</span></td><td class="beispiel">Er spricht drei Sprachen. <span>彼は3か国語を話せます。</span></td></tr>
+      <tr><td class="pronomen">wir</td><td><strong>sprechen</strong> <span class="ipa" lang="de">[ˈʃpʁɛçn̩]</span></td><td class="beispiel">Wir sprechen zusammen Deutsch. <span>私たちは一緒にドイツ語を話します。</span></td></tr>
+      <tr><td class="pronomen">ihr</td><td><strong>sprecht</strong> <span class="ipa" lang="de">[ʃpʁɛçt]</span></td><td class="beispiel">Sprecht ihr Französisch? <span>皆さんはフランス語を話せますか。</span></td></tr>
+      <tr><td class="pronomen">sie/Sie</td><td><strong>sprechen</strong> <span class="ipa" lang="de">[ˈʃpʁɛçn̩]</span></td><td class="beispiel">Sie sprechen Spanisch. <span>彼らはスペイン語を話します。／あなたはスペイン語を話します。</span></td></tr>
+    </tbody>
+  </table>
+
+  <!-- Häufige Fehler -->
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Du sprechst Deutsch."</span> &nbsp;→&nbsp; <span class="wb-ok">✅ „Du sprichst Deutsch."</span> — der Stamm wird zu „sprich-", NICHT nur die Endung „-st" an „sprech-" angehängt!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Du sprechst Deutsch."</span> &nbsp;→&nbsp; <span class="wb-ok">✅ „Du sprichst Deutsch."</span> — 語幹は sprich-、付ける語尾は -st。</div>
+    <div class="wb-de" style="margin-top:3px;"><span class="wb-err">❌ „Wir sprecht Deutsch.“</span> &nbsp;→&nbsp; <span class="wb-ok">✅ „Wir sprechen Deutsch."</span> — der Vokalwechsel gilt <strong>nur</strong> für du/er/sie/es, nicht für wir!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Wir sprecht Deutsch.“</span> → <span class="wb-ok">✅ „Wir sprechen Deutsch.“</span> — 語幹の母音が変わるのは du と er/sie/es のときだけです。wir のときは語幹の e は変わりません。例：wir sprechen</div>
+  </div>
+
+  <!-- Übung 1 -->
+  <div class="ubung-header">Übung 1 — „sprechen": Lückentext &amp; Übersetzung / 練習1　穴埋めと翻訳</div>
+  <div class="ubung-body">
+    <div class="instr-de">Fülle die Lücken mit der richtigen Form von „sprechen" aus, dann übersetze die letzten beiden Sätze.</div>
+    <div class="instr-vn">動詞 sprechen の正しい形を入れ、最後の2文をドイツ語に訳しましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> Deutsch. <span class="vn-word small">私はドイツ語を話します。</span></div>
+        <div class="fill-line"><span class="num">2.</span> Du <span class="blank"></span> sehr gut Englisch! <span class="vn-word small">英語がとても上手ですね！</span></div>
+        <div class="fill-line"><span class="num">3.</span> Er <span class="blank"></span> drei Sprachen. <span class="vn-word small">彼は3か国語を話せます。</span></div>
+        <div class="fill-line"><span class="num">4.</span> Wir <span class="blank"></span> zusammen Japanisch. <span class="vn-word small">私たちは一緒に日本語を話します。</span></div>
+        <div class="fill-line"><span class="num">5.</span> <span class="blank"></span> ihr Französisch? <span class="vn-word small">皆さんはフランス語を話せますか。</span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">6.</span> 彼女はスペイン語が話せます。 → <span class="blank-xl"></span></div>
+        <div class="fill-line"><span class="num">7.</span> ドイツ語が話せますか。（主語は du） → <span class="blank-xl"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kulturinfo 1 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 EXTRA · KULTURINFO #1 — Die Sprachrealität in Deutschland / 文化メモ1　ドイツの言語事情</div>
+    <div class="kb-de">In Deutschland hört man im Alltag verschiedene Sprachen. Viele Menschen lernen Englisch in der Schule. Filme und Serien gibt es je nach Angebot sowohl auf Deutsch als auch im Original mit Untertiteln. Im Alltag kann man die deutschen Sätze aus dem Kurs ausprobieren.</div>
+    <div class="kb-vn">ドイツでは日常生活でさまざまな言語を耳にします。学校で英語を学ぶ人も多く、映画やドラマは配信先や上映回によってドイツ語吹き替え版や字幕付きの原語版を楽しめます。習った表現を日常会話で使ってみましょう。</div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 3</span>
+    <span>Seite 2 / 4</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 3 (Grammatik: Alter + Hobbys/gerne/Verbmuster) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 3</h1>
+      <h2>Grammatik: Alter &amp; Hobbys / 文法　年齢と趣味</h2>
+    </div>
+    <div class="badge">A1 · Lektion 3</div>
+  </div>
+
+  <!-- Grammatik 2: Alter -->
+  <div class="section-title">📖 Grammatik 2 — Das Alter ausdrücken / 文法2　年齢の言い方</div>
+  <div class="gram-box">
+    <h4>sein + Zahl (+ Jahre alt) / sein＋数字（任意で Jahre alt）</h4>
+    <div class="rule-de">Frage informell: <strong>Wie alt bist du?</strong> &nbsp;|&nbsp; Frage formell: <strong>Wie alt sind Sie?</strong></div>
+    <div class="rule-vn">親しい相手に　Wie alt bist du?（何歳？） ｜ 丁寧に　Wie alt sind Sie?（おいくつですか。）</div>
+    <div class="rule-de" style="margin-top:4px;">Antwort: Subjekt + <strong>sein</strong> + Zahl + (Jahre alt). Der Zusatz „Jahre alt" ist optional, aber sehr üblich.</div>
+    <div class="rule-vn">答え方は「主語＋sein の活用形＋数字」です。数字の後にはよく Jahre altを付けますが、省略もできます。</div>
+    <div class="rule-de" style="margin-top:4px;">Ich <strong>bin</strong> 16 (Jahre alt). &nbsp;|&nbsp; Er <strong>ist</strong> 20 (Jahre alt). &nbsp;|&nbsp; Wir <strong>sind</strong> 17 (Jahre alt).</div>
+  </div>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Ich habe 20 Jahre."</span> &nbsp;→&nbsp; <span class="wb-ok">✅ „Ich bin 20 Jahre alt."</span> — im Deutschen benutzt man für das Alter <strong>sein</strong>, nicht „haben" (anders als z. B. im Französischen oder Spanischen)!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich habe 20 Jahre.“</span> → <span class="wb-ok">✅ „Ich bin 20 Jahre alt.“</span> — 年齢を言うときは sein を使います。「私は20歳です」は Ich bin 20 Jahre alt. と言います。</div>
+  </div>
+
+  <!-- Übung 2 -->
+  <div class="ubung-header">Übung 2 — Das Alter: Lückentext &amp; Übersetzung / 練習2　穴埋めと翻訳</div>
+  <div class="ubung-body">
+    <div class="instr-de">Fülle die Lücken mit der richtigen Form von „sein" aus, dann übersetze die letzten beiden Sätze.</div>
+    <div class="instr-vn">動詞 sein の正しい形を入れ、最後の2文をドイツ語に訳しましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> 15 Jahre alt. <span class="vn-word small">私は15歳です。</span></div>
+        <div class="fill-line"><span class="num">2.</span> Wie alt <span class="blank"></span> du? <span class="vn-word small">何歳ですか。</span></div>
+        <div class="fill-line"><span class="num">3.</span> Er <span class="blank"></span> 20. <span class="vn-word small">彼は20歳です。</span></div>
+        <div class="fill-line"><span class="num">4.</span> Wir <span class="blank"></span> beide 17 Jahre alt. <span class="vn-word small">私たちは2人とも17歳です。</span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">5.</span> 何歳ですか。（主語は du） → <span class="blank-xl"></span></div>
+        <div class="fill-line"><span class="num">6.</span> 彼女は20歳です。 → <span class="blank-xl"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Grammatik 3: Hobbys mit gerne -->
+  <div class="section-title">📖 Grammatik 3 — Hobbys mit „gerne" &amp; Verbmuster / 文法3　 gerne で趣味を話す・動詞の活用</div>
+  <div class="gram-box">
+    <h4>Satzstruktur: Subjekt + Verb + gerne / 語順　主語＋動詞＋gerne</h4>
+    <div class="rule-de">„gerne" (gern) drückt aus, dass man etwas <strong>mag</strong>. In unseren einfachen Sätzen steht „gerne" <strong>meistens nach dem konjugierten Verb</strong>.</div>
+    <div class="rule-vn">gerne と gern はどちらも「～するのが好き」という意味です。この課の平叙文ではgerne は普通、活用した動詞の後に置きます。</div>
+    <div class="rule-de" style="margin-top:4px;">Ich <strong>koche</strong> gerne. &nbsp;|&nbsp; Er <strong>liest</strong> gerne. &nbsp;|&nbsp; Wir <strong>spielen</strong> gerne Fußball.</div>
+  </div>
+  <div class="gram-box">
+    <div class="rule-vn" lang="ja" style="display:flex;flex-wrap:wrap;gap:2px 14px;margin-bottom:4px"><strong>趣味を表す言葉</strong><span style="white-space:nowrap"><b lang="de">kochen</b>＝料理をする</span><span style="white-space:nowrap"><b lang="de">lesen</b>＝読む（読書をする）</span><span style="white-space:nowrap"><b lang="de">tanzen</b>＝踊る</span><span style="white-space:nowrap"><b lang="de">Fußball spielen</b>＝サッカーをする</span><span style="white-space:nowrap"><b lang="de">Musik hören</b>＝音楽を聴く</span></div>
+    <h4>Verbmuster / 動詞の活用</h4>
+    <div class="rule-de"><strong>Regelmäßige Verben = Verbstamm + Endung.</strong> Bei <em>kochen</em> sind die Endungen fett markiert.</div>
+    <div class="rule-vn">規則動詞は語幹と人称語尾からなります。kochen の人称語尾を太字で示しています。</div>
+    <table class="konj">
+      <colgroup><col style="width:17%"><col style="width:28%"><col style="width:27%"><col style="width:28%"></colgroup>
+      <thead><tr><th>Pronomen</th><th>kochen <span class="ipa" lang="de">[ˈkɔxn̩]</span><br><span style="font-size:9px;font-weight:500;">regelmäßig</span></th><th>lesen <span class="ipa" lang="de">[ˈleːzn̩]</span> ⚠️<br><span style="font-size:9px;font-weight:500;">e → ie</span></th><th>tanzen <span class="ipa" lang="de">[ˈtantsn̩]</span> ⚠️<br><span style="font-size:9px;font-weight:500;">Stamm auf -z</span></th></tr></thead>
+      <tbody>
+        <tr><td class="pronomen">ich</td><td>koch<strong>e</strong> <span class="ipa" lang="de">[ˈkɔxə]</span></td><td>lese <span class="ipa" lang="de">[ˈleːzə]</span></td><td>tanze <span class="ipa" lang="de">[ˈtantsə]</span></td></tr>
+        <tr><td class="pronomen">du</td><td>koch<strong>st</strong> <span class="ipa" lang="de">[kɔxst]</span></td><td><strong>liest</strong> <span class="ipa" lang="de">[liːst]</span></td><td><strong>tanzt</strong> <span class="ipa" lang="de">[tantst]</span></td></tr>
+        <tr><td class="pronomen">er/sie/es</td><td>koch<strong>t</strong> <span class="ipa" lang="de">[kɔxt]</span></td><td><strong>liest</strong> <span class="ipa" lang="de">[liːst]</span></td><td>tanzt <span class="ipa" lang="de">[tantst]</span></td></tr>
+        <tr><td class="pronomen">wir</td><td>koch<strong>en</strong> <span class="ipa" lang="de">[ˈkɔxn̩]</span></td><td>lesen <span class="ipa" lang="de">[ˈleːzn̩]</span></td><td>tanzen <span class="ipa" lang="de">[ˈtantsn̩]</span></td></tr>
+        <tr><td class="pronomen">ihr</td><td>koch<strong>t</strong> <span class="ipa" lang="de">[kɔxt]</span></td><td>lest <span class="ipa" lang="de">[leːst]</span></td><td>tanzt <span class="ipa" lang="de">[tantst]</span></td></tr>
+        <tr><td class="pronomen">Sie/sie</td><td>koch<strong>en</strong> <span class="ipa" lang="de">[ˈkɔxn̩]</span></td><td>lesen <span class="ipa" lang="de">[ˈleːzn̩]</span></td><td>tanzen <span class="ipa" lang="de">[ˈtantsn̩]</span></td></tr>
+        <tr><td class="pronomen">gleiches Muster</td><td><strong>spielen <span class="ipa" lang="de">[ˈʃpiːlən]</span>, hören <span class="ipa" lang="de">[ˈhøːʁən]</span></strong></td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Ich gerne spiele Fußball."</span> &nbsp;→&nbsp; <span class="wb-ok">✅ „Ich spiele gerne Fußball."</span> — das Verb bleibt auf Position 2, „gerne" folgt danach!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich gerne spiele Fußball."</span> &nbsp;→&nbsp; <span class="wb-ok">✅ „Ich spiele gerne Fußball."</span>（サッカーをするのが好きです。）<br>この文では動詞 spiele が2番目で、gerne はその後です。</div>
+    <div class="wb-de" style="margin-top:3px;"><span class="wb-err">❌ „Du lesst gerne."</span> &nbsp;→&nbsp; <span class="wb-ok">✅ „Du liest gerne."</span> — bei „lesen" ändert sich e → ie.</div>
+    <div class="wb-vn">lesen は du と er/sie/es のときに e が ie に変わります。語幹 lies- は s で終わるので、第1課の du heißt と同じく、主語が du のときの動詞の語尾は -t です。du liest、er liest と覚えましょう。</div>
+    <div class="wb-de" style="margin-top:3px;"><span class="wb-err">❌ „Du tanzst gerne."</span> &nbsp;→&nbsp; <span class="wb-ok">✅ „Du tanzt gerne."</span> — nach -z kommt bei „du" nur -t.</div>
+    <div class="wb-vn">語幹が -z で終わる動詞では、主語が du のときに語尾は -t になります。例：du tanzt</div>
+  </div>
+
+  <!-- Übung 3 -->
+  <div class="ubung-header">Übung 3 — „gerne": Sätze bilden &amp; Übersetzung / 練習3　 gerne で作文と翻訳</div>
+  <div class="ubung-body">
+    <div class="instr-de">Bilde vollständige Sätze mit „gerne" (ein „(?)" bedeutet: bilde stattdessen eine Frage!), dann übersetze die letzten beiden Sätze.</div>
+    <div class="instr-vn"> gerne を使って文を作りましょう。 (?) のあるものは疑問文にします。最後の2文はドイツ語に訳しましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> ich / kochen → <span class="blank-long"></span></div>
+        <div class="fill-line"><span class="num">2.</span> du / lesen (?) → <span class="blank-long"></span></div>
+        <div class="fill-line"><span class="num">3.</span> er / tanzen → <span class="blank-long"></span></div>
+        <div class="fill-line"><span class="num">4.</span> wir / Fußball spielen → <span class="blank-long"></span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">5.</span> 私は音楽を聴くのが好きです。 → <span class="blank-xl"></span></div>
+        <div class="fill-line"><span class="num">6.</span> 彼らは料理をするのが好きです。 → <span class="blank-xl"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kulturinfo 2 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 EXTRA · KULTURINFO #2 — Das deutsche Vereinsleben / 文化メモ2　ドイツのクラブ活動</div>
+    <div class="kb-de">In Deutschland gibt es vielerorts Vereine für Fußball, Turnen, Gesang oder Schach. Wer ein neues Hobby ausprobieren möchte, kann sich über Vereine, Trainingszeiten und Beiträge in der Nähe informieren. Beim regelmäßigen Training kann man auch neue Leute kennenlernen.</div>
+    <div class="kb-vn">ドイツ各地にはサッカー、体操、合唱、チェスなどのクラブ（Verein）があります。新しい趣味を始めるなら、近所のクラブの活動日や会費を調べてみましょう。定期的に参加すると友達を作る機会も増えます。</div>
+  </div>
+
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 3</span>
+    <span>Seite 3 / 4</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 4 (Dialog + Lesetext/MC + Freies Sprechen + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 3</h1>
+      <h2>Kultur, Lesen, Sprechen &amp; Antworten / 文化・読解・会話・解答</h2>
+    </div>
+    <div class="badge">A1 · Lektion 3</div>
+  </div>
+
+  <!-- Dialog -->
+  <div class="section-title">💬 Beispieldialog / 会話例</div>
+  <div class="dialog-box">
+    <div class="dialog-line"><span class="speaker">Anna:</span>Wie alt bist du?</div>
+    <div class="dialog-line"><span class="speaker">Ben:</span>Ich bin 16 Jahre alt. Und du?</div>
+    <div class="dialog-line"><span class="speaker">Anna:</span>Ich bin auch 16. Was machst du gerne in deiner Freizeit?</div>
+    <div class="dialog-line"><span class="speaker">Ben:</span>Ich spiele gerne Fußball und ich höre gerne Musik. Und du?</div>
+    <div class="dialog-line"><span class="speaker">Anna:</span>Ich lese gerne, und ich spreche gerne Englisch mit meinen Freunden.</div>
+  </div>
+
+  <table class="vocab">
+
+    <thead><tr><th>Wort</th><th>IPA</th><th>日本語の意味</th></tr></thead>
+    <tbody>
+      <tr><td>die Freizeit</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈfʁaɪ̯ˌtsaɪ̯t]</span></td><td class="vn-word">自由時間</td></tr>
+      <tr><td>der Freund / die Freundin</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ fʁɔʏ̯nt] / [diː ˈfʁɔʏ̯ndɪn]</span></td><td class="vn-word">彼氏、男友達／彼女、女友達</td></tr>
+    </tbody>
+  </table>
+
+  <!-- Lesetext -->
+  <div class="section-title">📄 Lesetext / 読解</div><div lang="ja" style="font-size:10.5px;line-height:1.4;color:#334155">まず質問を読み、本文から答えの手がかりを探しましょう。すべての単語が分からなくても大丈夫です。</div>
+  <div class="lese-box">
+    Heute kommt ein neuer Schüler in die Klasse. Er heißt Jonas und kommt aus Österreich. Jonas ist 17 Jahre alt. Er spricht Deutsch, Englisch und ein bisschen Französisch. In seiner Freizeit spielt er gerne Fußball, und er tanzt auch gerne. Die anderen Schüler sind neugierig und fragen: „Spielst du in einem Verein?" Jonas antwortet: „Ja, ich spiele im Fußballverein meiner Stadt!" Die anderen Schüler finden Jonas sehr sympathisch. Jonas hat jetzt neue Freunde in der Klasse.
+  </div>
+
+  <table class="vocab">
+
+    <thead><tr><th>Wort</th><th>IPA</th><th>日本語の意味</th></tr></thead>
+    <tbody>
+      <tr><td>der Schüler / die Schülerin</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈʃyːlɐ] / [diː ˈʃyːləʁɪn]</span></td><td class="vn-word">男子生徒／女子生徒</td></tr>
+      <tr><td>die Klasse</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈklasə]</span></td><td class="vn-word">クラス</td></tr>
+      <tr><td>ein bisschen</td><td class="phonetik"><span class="ipa" lang="de">[aɪ̯n ˈbɪsçən]</span></td><td class="vn-word">少し</td></tr>
+      <tr><td>der Verein</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ fɛɐ̯ˈʔaɪ̯n]</span></td><td class="vn-word">クラブ、協会</td></tr>
+      <tr><td>neugierig</td><td class="phonetik"><span class="ipa" lang="de">[ˈnɔʏ̯ˌɡiːʁɪç]</span></td><td class="vn-word">好奇心が強い</td></tr>
+      <tr><td>sympathisch</td><td class="phonetik"><span class="ipa" lang="de">[zʏmˈpaːtɪʃ]</span></td><td class="vn-word">感じのよい</td></tr>
+      <tr><td>die anderen Schüler</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈandəʁən ˈʃyːlɐ]</span></td><td class="vn-word">ほかの生徒</td></tr>
+      <tr><td>neue Freunde</td><td class="phonetik"><span class="ipa" lang="de">[ˈnɔʏ̯ə ˈfʁɔʏ̯ndə]</span></td><td class="vn-word">新しい友達</td></tr>
+    </tbody>
+  </table>
+  <div class="mc-block">
+    <div class="mc-frage">1. Woher kommt Jonas?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) Deutschland</span>
+      <span><span class="mc-kreis"></span> b) Österreich</span>
+      <span><span class="mc-kreis"></span> c) Frankreich</span>
+    </div>
+    <div class="mc-frage">2. Wie alt ist Jonas?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) 16</span>
+      <span><span class="mc-kreis"></span> b) 17</span>
+      <span><span class="mc-kreis"></span> c) 18</span>
+    </div>
+    <div class="mc-frage">3. Welche Sprachen spricht Jonas?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) Deutsch, Englisch, Französisch</span>
+      <span><span class="mc-kreis"></span> b) nur Deutsch</span>
+      <span><span class="mc-kreis"></span> c) Japanisch, Deutsch</span>
+    </div>
+    <div class="mc-frage">4. Was macht Jonas gerne in seiner Freizeit?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) lesen</span>
+      <span><span class="mc-kreis"></span> b) Fußball spielen und tanzen</span>
+      <span><span class="mc-kreis"></span> c) kochen</span>
+    </div>
+    <div class="mc-frage">5. Wo spielt Jonas Fußball?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) in der Schule</span>
+      <span><span class="mc-kreis"></span> b) im Park</span>
+      <span><span class="mc-kreis"></span> c) im Verein seiner Stadt</span>
+    </div>
+    <div class="mc-frage">6. Wie reagieren die anderen Schüler auf Jonas?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) gelangweilt</span>
+      <span><span class="mc-kreis"></span> b) neugierig und freundlich</span>
+      <span><span class="mc-kreis"></span> c) wütend</span>
+    </div>
+  </div>
+  <div class="freie-frage">
+    <div class="ff-de">✏️ Freie Zusatzfrage: Und du? Welche Sprache oder Sprachen sprichst du?</div>
+    <div class="ff-vn">自由回答　何語が話せますか。話せる言語が一つでも大丈夫です。</div>
+  </div>
+
+  <!-- Freies Sprechen (unter Lesetext & Antworten) -->
+  <div class="section-title">🃏 Freies Sprechen: Sprachen, Alter &amp; Hobbys / 自由に話そう　言語・年齢・趣味</div>
+  <div class="tip-box">
+    <div class="tip-de">Selbstlern-Schritte: 1. Karte ansehen. 2. In 30 Sekunden laut sprechen. 3. Erst danach die Musterlösung unten prüfen. 4. Den Satz noch einmal ohne Hilfe sagen.</div>
+    <div class="tip-vn">学習の手順　1. カードを見ます。2. 声に出します。制限時間は30秒です。3. ページ下の例文と比べます。4. 答えを見ずにもう一度言います。</div>
+  </div>
+  <div class="karten-grid">
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 1</div>
+      <div class="wort-pill">16</div>
+      <div class="prompt-row">
+        <span class="prompt-tag pronomen">ich</span>
+        <span class="prompt-tag verb">sein</span>
+      </div>
+      <div class="anweisung-de">Satz zum Alter!</div>
+      <div class="anweisung-vn">年齢を一文で言いましょう。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 2</div>
+      <div class="wort-pill">Fußball</div>
+      <div class="prompt-row">
+        <span class="prompt-tag pronomen">er</span>
+        <span class="prompt-tag verb">spielen · gerne</span>
+      </div>
+      <div class="anweisung-de">Bilde einen Satz!</div>
+      <div class="anweisung-vn">文を最後まで言いましょう。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 3</div>
+      <div class="wort-pill">Englisch</div>
+      <div class="prompt-row">
+        <span class="prompt-tag pronomen">du</span>
+        <span class="prompt-tag verb">sprechen</span>
+      </div>
+      <div class="anweisung-de">Bilde eine Frage!</div>
+      <div class="anweisung-vn">質問を1つしましょう。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 4</div>
+      <div class="wort-pill">Musik</div>
+      <div class="prompt-row">
+        <span class="prompt-tag pronomen">wir</span>
+        <span class="prompt-tag verb">gerne</span>
+      </div>
+      <div class="anweisung-de">Bilde einen Satz mit „gerne"!</div>
+      <div class="anweisung-vn"> gerne で一文作りましょう。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+  </div>
+
+  <!-- Antworten -->
+  <div class="antworten">
+    <h4>✅ Antworten / 解答</h4>
+    <p><strong>Wiederholung (Lektion 2):</strong> 1. ich komme · du kommst · er/sie/es kommt · wir kommen · ihr kommt · sie/Sie kommen &nbsp; 2. aus der Schweiz · aus Japan &nbsp; 3. z. B. Kommst du aus Spanien? · Kommt er aus Deutschland? · Kommen Sie aus Japan?</p>
+    <p><strong>Übung 1 (sprechen):</strong> 1. spreche &nbsp; 2. sprichst &nbsp; 3. spricht &nbsp; 4. sprechen &nbsp; 5. Sprecht &nbsp; 6. Sie spricht Spanisch. &nbsp; 7. Sprichst du Deutsch?</p>
+    <p><strong>Übung 2 (Alter):</strong> 1. bin &nbsp; 2. bist &nbsp; 3. ist &nbsp; 4. sind &nbsp; 5. Wie alt bist du? &nbsp; 6. Sie ist 20 (Jahre alt).</p>
+    <p><strong>Übung 3 (gerne):</strong> 1. Ich koche gerne. &nbsp; 2. Liest du gerne? &nbsp; 3. Er tanzt gerne. &nbsp; 4. Wir spielen gerne Fußball. &nbsp; 5. Ich höre gerne Musik. &nbsp; 6. Sie kochen gerne. <span style="color:#64748b;">（sie＝彼ら）</span> <span lang="ja">6問とも gerne の代わりに gern も使えます。</span></p>
+    <p><strong>Leseverständnis:</strong> 1. b) Österreich &nbsp; 2. b) 17 &nbsp; 3. a) Deutsch, Englisch, Französisch &nbsp; 4. b) Fußball spielen und tanzen &nbsp; 5. c) im Verein seiner Stadt &nbsp; 6. b) neugierig und freundlich</p>
+    <p><strong>Mini-Mathe-Spiel:</strong> 12 · 9 · 16 · 15</p>
+    <p><strong>Freies Sprechen (Beispiele):</strong> <span lang="ja">解答例（ほかの正しい答えも認められます）</span>  Karte 1: Ich bin 16 (Jahre alt). &nbsp; Karte 2: Er spielt gerne Fußball. &nbsp; Karte 3: Sprichst du Englisch? &nbsp; Karte 4: Wir hören gerne Musik. <span lang="ja">自由回答の解答例：Ich spreche Japanisch. ／ Ich spreche Japanisch und ein bisschen Deutsch.</span></p>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 3 · Viel Erfolg! / お疲れさまでした！</span>
+    <span>Seite 4 / 4</span>
+  </div>
+</div>
+
+</body>
+</html>

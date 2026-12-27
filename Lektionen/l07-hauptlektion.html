@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch A1 — Lektion 7</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 8mm 13mm 4mm 13mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 4px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 90px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 5px 9px; margin-bottom: 4px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0 6px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 1px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 5px 8px; margin-bottom: 4px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 2px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 5px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 5px 9px; margin: 4px 0; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.2; font-size: 11px; }
+.compact .doc-header { padding-bottom: 3px; margin-bottom: 5px; }
+.compact .section-title { margin: 5px 0 3px 0; }
+.compact table { margin-bottom: 3px; }
+.compact table.vocab th, .compact table.vocab td { padding: 2px 5px; }
+.compact .gram-box { padding: 4px 8px; margin-bottom: 3px; }
+.compact .tip-box { padding: 3px 7px; margin: 2px 0; }
+.compact .warn-box { padding: 3px 7px; margin: 2px 0 5px 0; }
+.compact .ubung-header { padding: 2px 8px; }
+.compact .ubung-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .fill-line { margin-bottom: 1px; }
+.compact .footer { margin-top: 3px; padding-top: 2px; }
+.compact .phon-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .kultur-box { padding: 4px 9px; margin: 3px 0 5px 0; }
+.compact .dialog-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .lese-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .mc-block { margin-bottom: 3px; }
+.compact .mc-optionen { margin-bottom: 4px; }
+.compact .ha-box { padding: 4px 9px; }
+.compact .antworten { padding: 4px 9px; }
+.compact .wiederholung-box { padding: 4px 9px; margin-bottom: 5px; }
+.compact .karten-grid { margin-top: 3px; gap: 6px; }
+.compact .sprech-karte { padding: 5px 7px; }
+.compact .sprech-karte .karte-num { padding: 1px 7px; margin-bottom: 3px; }
+.compact .sprech-karte .wort-pill { font-size: 11.5px; padding: 2px 5px; margin-bottom: 3px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 3px; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 3px; }
+.compact .game-box { padding: 4px 9px; margin-bottom: 3px; }
+.compact .gegenteile-box { padding: 5px 10px; margin-bottom: 4px; }
+.compact .wortsalat-item { margin-bottom: 4px; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .game-box: Gamification ===== */
+.game-box { background: linear-gradient(135deg, #fdf4ff 0%, #eff6ff 100%); border: 1.5px dashed #a78bfa; border-radius: 8px; padding: 6px 11px; margin-bottom: 4px; }
+.game-box .game-title { font-size: 10.5px; font-weight: 700; color: #6d28d9; margin-bottom: 2px; }
+.game-box .game-de { font-size: 10px; color: #1a1a1a; margin-bottom: 2px; }
+.game-box .game-vn { font-size: 9.5px; color: #7c3aed; font-style: italic; margin-bottom: 3px; }
+.raetsel-item { font-size: 10.5px; margin-bottom: 3px; color: #4c1d95; }
+.raetsel-item .rt-num { font-weight: 700; color: #6d28d9; margin-right: 3px; }
+
+/* ===== .gegenteile-box: Antonyme-Zuordnungsspiel (Übung 1) ===== */
+.gegenteile-box { border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 12px; background: #fafafa; margin-bottom: 5px; }
+.gegenteile-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 18px; }
+.gegenteile-spalte-label { font-size: 9px; text-transform: uppercase; letter-spacing: 0.4px; color: #94a3b8; font-weight: 700; margin-bottom: 3px; }
+.gt-item { display: flex; align-items: center; gap: 6px; font-size: 10.5px; margin-bottom: 3px; }
+.gt-chip { display: inline-block; background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; font-weight: 700; font-size: 10px; padding: 2px 8px; border-radius: 6px; min-width: 18px; text-align: center; }
+.gt-letter { display: inline-block; background: #fce7f3; border: 1px solid #f9a8d4; color: #9d174d; font-weight: 700; font-size: 10px; padding: 2px 8px; border-radius: 6px; min-width: 18px; text-align: center; }
+.gt-blank { border-bottom: 1px solid #94a3b8; min-width: 26px; display: inline-block; text-align: center; }
+
+/* ===== .wortsalat: Situations-Satzbau-Scramble (Übung 2) ===== */
+.wortsalat-item { margin-bottom: 6px; }
+.wortsalat-num { font-weight: 700; color: #64748b; margin-right: 4px; font-size: 10.5px; }
+.wortsalat-situation { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 2px; margin-left: 20px; }
+.wortsalat-woerter { display: inline-flex; gap: 4px; flex-wrap: wrap; vertical-align: middle; }
+.wort-chip { display: inline-block; background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; font-size: 10px; font-weight: 600; padding: 2px 7px; border-radius: 6px; }
+.wortsalat-answer-row { display: flex; align-items: center; gap: 6px; margin-top: 2px; margin-left: 20px; }
+.wortsalat-arrow { color: #94a3b8; font-weight: 700; }
+
+.postkarte-body { padding: 8px 12px; background: #f0fdff; font-size: 10.5px; line-height: 1.55; min-height: 90px; }
+
+/* ===== Kompakte passive Verständnishilfe ===== */
+.passiv-hilfe {
+  border: 0.5px solid #cbd5e1;
+  border-radius: 5px;
+  overflow: hidden;
+  margin: 2px 0 4px 0;
+  font-size: 9.2px;
+  background: #fff;
+}
+.passiv-hilfe-title {
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 8.8px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-bottom: 0.5px solid #e2e8f0;
+}
+.passiv-hilfe-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.passiv-hilfe-item {
+  display: grid;
+  grid-template-columns: 46% 54%;
+  gap: 4px;
+  padding: 1.5px 6px;
+  border-bottom: 0.5px solid #eef2f7;
+}
+.passiv-hilfe-item:nth-child(odd) {
+  border-right: 0.5px solid #eef2f7;
+}
+.passiv-hilfe .pw { font-weight: 600; color: #374151; }
+.passiv-hilfe .pv { color: #0f766e; }
+@media print {
+  @page { size: A4; margin: 0; }
+}
+
+</style>
+<style>
+@media screen and (max-width: 800px) {
+  .page, .page.compact, .page.roomy {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 0 !important;
+    margin: 0 auto 12px !important;
+    padding: 14px 12px !important;
+  }
+  .doc-header { flex-wrap: wrap; gap: 4px 8px; }
+  .two-col, .three-col, .wiederholung-grid { grid-template-columns: minmax(0, 1fr); }
+  .karten-grid, .mathe-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fill-line { flex-wrap: wrap; }
+  .page .blank, .page .blank-long, .page .blank-xl {
+    min-width: 0;
+    width: min(100%, 12em);
+    max-width: 100%;
+  }
+  .page table { table-layout: fixed; max-width: 100%; }
+  .page table.konj col, .page table.konj th.pronomen-col { width: auto !important; }
+  .page table.konj th, .page table.konj td,
+  .page table.vocab th, .page table.vocab td {
+    padding: 4px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .page table .ipa, .hv-entry { white-space: normal; }
+  .hv-entry { max-width: 100%; overflow-wrap: anywhere; }
+  .travel-poster-img { max-width: 100%; height: auto; }
+}
+</style>
+<style>
+body { font-family:"Segoe UI","Yu Gothic",Arial,sans-serif; }
+.ipa { font-family:"Segoe UI",sans-serif; color:#475569; }
+.konj th .ipa { color:inherit; }
+.passiv-hilfe-item { flex-wrap:wrap; }
+.passiv-hilfe-item .pw .ipa { margin-left:.4em; }
+.baukasten-phrase .ipa { display:block; }
+@media screen {
+  .page { max-width:100%; }
+  .page table td,.page table th { overflow-wrap:anywhere; }
+}
+@media screen and (min-width:801px) {
+  .konj .verb-form { white-space:nowrap; }
+  .verb-form .ipa { margin-left:.35em; }
+}
+@media screen and (max-width:800px) {
+  .page table td,.page table th { white-space:normal !important; overflow-wrap:anywhere; }
+  .page [class$="-grid"], .page .three-col { grid-template-columns:minmax(0,1fr); }
+  .page .karten-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .page .fill-line { flex-wrap:wrap; }
+  .page .passiv-hilfe-item { min-width:0; overflow-wrap:anywhere; }
+}
+</style><style>@page{size:A4;margin:0} @media print{html,body{margin:0!important;padding:0!important}.page{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;break-after:page!important}.page:last-of-type{break-after:auto!important}.page:nth-of-type(2){zoom:0.95}.page:nth-of-type(4){zoom:0.97}}</style></head>
+<body>
+
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Phonetik + Lernziele + Wortschatz + Verben-Tabelle) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 7</h1>
+      <h2>Sein &amp; Haben im Detail</h2>
+      <h2>sein と haben を使い分けよう</h2>
+    </div>
+    <div class="badge">A1 · Lektion 7</div>
+  </div>
+
+  <!-- Wiederholung -->
+  <div class="section-title">⏱️ WIEDERHOLUNG LEKTION 6 / 第6課の復習</div>
+  <div class="wiederholung-box">
+    <div class="wh-title">Grammatik-Warm-up: Possessivartikel &amp; Plural / 文法の復習　所有冠詞と複数形</div>
+    <div class="wiederholung-grid">
+      <div class="wh-item">
+        <div class="wh-laut">mein / meine</div>
+        <div class="wh-mund">Ergänze: ___ Mutter ist nett. (die Mutter)</div>
+        <div class="wh-beispiel">所有冠詞を入れましょう。女性名詞の前ではどんな語尾になりますか。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">Plural</div>
+        <div class="wh-mund">Wie heißt der Plural von „das Kind"?</div>
+        <div class="wh-beispiel">das Kind の複数形は何ですか。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">dein</div>
+        <div class="wh-mund">Ergänze: Ist das ___ Bruder? (der Bruder)</div>
+        <div class="wh-beispiel">1格の男性単数名詞の前で、所有冠詞に -e は必要ですか。</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lernziele -->
+  <div class="section-title">🎯 Lernziele / 学習目標</div>
+  <div class="lernziele">
+    <p class="de">Nach dieser Stunde kannst du: / <span style="font-weight:400; color:#3b82f6;">この課でできるようになること</span></p>
+    <p class="de">✔ „haben" vollständig konjugieren und sicher von „sein" unterscheiden <span class="vn">— haben を正しく活用し、sein と使い分けられる。</span></p>
+    <p class="de">✔ Zustände mit „sein" + Adjektiv beschreiben (ohne Endung!) <span class="vn">— sein と形容詞で状態を表せる。このとき形容詞の形は変わりません。</span></p>
+    <p class="de">✔ Besitz und Ausdrücke mit Nomen mit „haben" ausdrücken <span class="vn">— haben で持っているものを伝え、名詞と組み合わせた表現も使える。</span></p>
+    <p class="de">✔ In typischen A1-Sätzen sicher zwischen „sein" und „haben" wählen <span class="vn">— A1でよく使う文で sein と haben を選べる。</span></p>
+  </div>
+
+  <!-- Legende -->
+  <div class="section-title">🎨 Farbkodierung / 色分けの見方</div>
+  <div class="legend">
+    <div class="legend-item"><span class="der">der</span> maskulin / 男性</div>
+    <div class="legend-item"><span class="die">die</span> feminin / 女性</div>
+    <div class="legend-item"><span class="das">das</span> neutral / 中性</div>
+    <div class="legend-item"><span class="warn">⚠️</span> unregelmäßig / 不規則</div>
+  </div>
+
+  <!-- Phonetik -->
+  <div class="section-title">🔊 Aussprache-Minute / 発音練習</div>
+  <div class="phon-box">
+    <div class="phon-title">ich [ɪç] und ach [ax] / ch の2つの発音</div>
+    <div class="phon-de">Für [ç] wie in ich nähert sich der Zungenrücken dem harten Gaumen. Für [x] wie in ach liegt die Enge weiter hinten, am weichen Gaumen.</div>
+    <div class="phon-vn">ich の [ç] は舌の中央を硬口蓋に近づけ、日本語の「ひ」の子音を出す感覚で発音します。ach の [x] は舌の奥を軟口蓋に近づけます。ich habe と ach を交互に言い、音の違いを聞きましょう。<br>
+Beispiele: ich [ɪç] · mich [mɪç] · ach [ax] · Buch [buːx] · glücklich [ˈɡlʏklɪç]</div>
+  </div>
+
+  <!-- Wortschatz -->
+  <div class="section-title">📚 Wortschatz-Tabelle: Gefühle &amp; Eigenschaften / 語彙表　気持ちと特徴</div>
+  <table class="vocab">
+    <colgroup><col style="width:14%"><col style="width:15%"><col style="width:46%"><col style="width:25%"></colgroup>
+    <thead><tr><th>Adjektiv</th><th>IPA</th><th>Beispielsatz</th><th>日本語の意味（形容詞）</th></tr></thead>
+    <tbody>
+      <tr><td>müde</td><td class="phonetik"><span class="ipa" lang="de">[ˈmyːdə]</span></td><td>Ich bin müde. <span class="vn-word">疲れています。</span></td><td class="vn-word">疲れている</td></tr>
+      <tr><td>glückli<strong>ch</strong></td><td class="phonetik"><span class="ipa" lang="de">[ˈɡlʏklɪç]</span></td><td>Sie ist glücklich. <span class="vn-word">彼女は幸せです。</span></td><td class="vn-word">うれしい、幸せな</td></tr>
+      <tr><td>traurig</td><td class="phonetik"><span class="ipa" lang="de">[ˈtʁaʊ̯ʁɪç]</span></td><td>Er ist traurig. <span class="vn-word">彼は悲しんでいます。</span></td><td class="vn-word">悲しい</td></tr>
+      <tr><td>hungrig</td><td class="phonetik"><span class="ipa" lang="de">[ˈhʊŋʁɪç]</span></td><td>Wir sind hungrig. <span class="vn-word">私たちはおなかがすいています。</span></td><td class="vn-word">おなかがすいている</td></tr>
+      <tr><td>durstig</td><td class="phonetik"><span class="ipa" lang="de">[ˈdʊʁstɪç]</span></td><td>Ich bin durstig. <span class="vn-word">喉が渇いています。</span></td><td class="vn-word">喉が渇いている</td></tr>
+      <tr><td>nervö<strong>s</strong></td><td class="phonetik"><span class="ipa" lang="de">[nɛʁˈvøːs]</span></td><td>Max ist nervös. <span class="vn-word">マックスは緊張しています。</span></td><td class="vn-word">緊張している</td></tr>
+      <tr><td>gestre<strong>sst</strong></td><td class="phonetik"><span class="ipa" lang="de">[ɡəˈʃtʁɛst]</span></td><td>Die Chefin ist gestresst. <span class="vn-word">女性の上司はストレスを感じています。</span></td><td class="vn-word">ストレスを感じている</td></tr>
+      <tr><td>entspann<strong>t</strong></td><td class="phonetik"><span class="ipa" lang="de">[ɛntˈʃpant]</span></td><td>Im Urlaub bin ich entspannt. <span class="vn-word">休暇中はのんびりしています。</span></td><td class="vn-word">くつろいでいる</td></tr>
+      <tr><td>krank</td><td class="phonetik"><span class="ipa" lang="de">[kʁaŋk]</span></td><td>Mein Vater ist krank. <span class="vn-word">父は病気です。</span></td><td class="vn-word">病気の</td></tr>
+      <tr><td>gesun<strong>d</strong></td><td class="phonetik"><span class="ipa" lang="de">[ɡəˈzʊnt]</span></td><td>Die Kinder sind gesund. <span class="vn-word">子どもたちは健康です。</span></td><td class="vn-word">健康な</td></tr>
+      <tr><td>fi<strong>t</strong></td><td class="phonetik"><span class="ipa" lang="de">[fɪt]</span></td><td>Ihr seid fit! <span class="vn-word">みんな、元気いっぱいですね！</span></td><td class="vn-word">元気な、調子のよい</td></tr>
+      <tr><td>sa<strong>tt</strong></td><td class="phonetik"><span class="ipa" lang="de">[zat]</span></td><td>Danke, ich bin satt. <span class="vn-word">ありがとう、もうおなかいっぱいです。</span></td><td class="vn-word">満腹の</td></tr>
+      <tr><td>gro<strong>ß</strong></td><td class="phonetik"><span class="ipa" lang="de">[ɡʁoːs]</span></td><td>Das Auto ist groß. <span class="vn-word">この車は大きいです。</span></td><td class="vn-word">大きい、背が高い</td></tr>
+      <tr><td>klein</td><td class="phonetik"><span class="ipa" lang="de">[klaɪ̯n]</span></td><td>Die Autos sind klein. <span class="vn-word">これらの車は小さいです。</span></td><td class="vn-word">小さい、背が低い</td></tr>
+      <tr><td>ne<strong>tt</strong></td><td class="phonetik"><span class="ipa" lang="de">[nɛt]</span></td><td>Du bist sehr nett. <span class="vn-word">本当に親切ですね。</span></td><td class="vn-word">親切な</td></tr>
+      <tr><td>freundli<strong>ch</strong></td><td class="phonetik"><span class="ipa" lang="de">[ˈfʁɔʏ̯ntlɪç]</span></td><td>Die Verkäuferin ist freundlich. <span class="vn-word">その女性店員は感じがいいです。</span></td><td class="vn-word">にこやかな、親しみやすい</td></tr>
+    </tbody>
+  </table>
+
+  <!-- Verben-Tabelle: haben & sein -->
+  <div class="section-title">🔧 Verben-Tabelle: „haben" (neu) &amp; „sein" (Wiederholung) / 動詞の活用　haben（新出）と sein（復習）</div>
+  <table class="konj">
+    <colgroup><col style="width:90px"><col style="width:*"><col style="width:*"></colgroup>
+    <thead><tr><th class="pronomen-col">Person</th><th>haben <span class="ipa" lang="de">[ˈhaːbn̩]</span> <span lang="ja">持っている、いる</span></th><th>sein <span class="ipa" lang="de">[zaɪ̯n]</span></th></tr></thead>
+    <tbody>
+      <tr><td class="pronomen">ich</td><td class="verb-form"><strong>habe</strong> <span class="ipa" lang="de">[ˈhaːbə]</span></td><td class="verb-form">bin <span class="ipa" lang="de">[bɪn]</span></td></tr>
+      <tr><td class="pronomen">du</td><td class="verb-form"><strong>hast</strong> <span class="warn">⚠️</span> <span class="ipa" lang="de">[hast]</span></td><td class="verb-form">bis<strong>t</strong> <span class="ipa" lang="de">[bɪst]</span></td></tr>
+      <tr><td class="pronomen">er/sie/es</td><td class="verb-form"><strong>hat</strong> <span class="warn">⚠️</span> <span class="ipa" lang="de">[hat]</span></td><td class="verb-form">is<strong>t</strong> <span class="ipa" lang="de">[ɪst]</span></td></tr>
+      <tr><td class="pronomen">wir</td><td class="verb-form"><strong>haben</strong> <span class="ipa" lang="de">[ˈhaːbn̩]</span></td><td class="verb-form">sin<strong>d</strong> <span class="ipa" lang="de">[zɪnt]</span></td></tr>
+      <tr><td class="pronomen">ihr</td><td class="verb-form"><strong>habt</strong> <span class="ipa" lang="de">[haːpt]</span></td><td class="verb-form">sei<strong>d</strong> <span class="ipa" lang="de">[zaɪ̯t]</span></td></tr>
+      <tr><td class="pronomen">sie/Sie</td><td class="verb-form"><strong>haben</strong> <span class="ipa" lang="de">[ˈhaːbn̩]</span></td><td class="verb-form">sin<strong>d</strong> <span class="ipa" lang="de">[zɪnt]</span></td></tr>
+    </tbody>
+  </table>
+  <div class="tip-box">
+<div class="tip-de">💡 Bei du und er/sie/es fällt das b im Stamm hab- weg. Vergleiche <strong>du hast</strong>, <strong>er hat</strong> und <strong>ihr habt</strong>.</div>
+
+    <div class="tip-vn">💡 haben の現在形では、主語が du と er/sie/es のときに語幹の b が落ち、du hast、er/sie/es hat となります。ihr habt は規則どおり hab- に -t を付けます。</div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 7</span>
+    <span>Seite 1 / 5</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 2 (Grammatik 1: haben im Detail + Häufige Fehler + Übung 1 + Kulturinfo 1) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 7</h1>
+      <h2>Die „haben-vs.-sein"-Falle / haben と sein の使い分け</h2>
+    </div>
+    <div class="badge">A1 · Lektion 7</div>
+  </div>
+
+  <!-- Grammatik 1 -->
+  <div class="section-title">📖 Grammatik 1 — „haben" im Detail: Besitz &amp; Ausdrücke mit Nomen / 文法1　haben で所有を表す・名詞と組み合わせる</div>
+  <div class="tip-box">
+    <div class="tip-de">💡 Merke: „haben" + <strong>Nomen</strong> (ein Auto, Hunger, Angst, Zeit) — „sein" + <strong>Adjektiv</strong> (müde, hungrig, nervös). Feste Ausdrücke wie „Hunger haben", „Durst haben", „Angst haben" und „Zeit haben" stehen hier ohne Artikel. Die Merkhilfe gilt für die Ausdrücke in dieser Übung. Du kennst auch sein + Nomen: „Ich bin Lehrer.“</div>
+    <div class="tip-vn">💡 持ち物は ein Auto haben（車を持っている）のように表します。Hunger、Durst、Angst、Zeit は、この課の haben を使う表現では無冠詞です。状態は müde sein のように sein＋形容詞で表せます。職業を言う Ich bin Lehrer.（私は教師です。）のように sein に名詞が続くこともあります。</div>
+  </div>
+  <table class="vocab">
+    <colgroup><col style="width:34%"><col style="width:32%"><col style="width:34%"></colgroup>
+    <thead><tr><th>Ausdruck mit haben</th><th>Beispiel</th><th>例文の意味</th></tr></thead>
+    <tbody>
+      <tr><td>Hunger haben <span class="ipa" lang="de">[ˈhʊŋɐ ˈhaːbn̩]</span></td><td>Ich habe Hunger.</td><td class="vn-word">おなかがすいています。</td></tr>
+      <tr><td>Durst haben <span class="ipa" lang="de">[dʊʁst ˈhaːbn̩]</span></td><td>Er hat Durst.</td><td class="vn-word">彼は喉が渇いています。</td></tr>
+      <tr><td>Angst haben <span class="ipa" lang="de">[aŋst ˈhaːbn̩]</span></td><td>Wir haben Angst.</td><td class="vn-word">私たちは怖がっています。</td></tr>
+      <tr><td>Zeit haben <span class="ipa" lang="de">[tsaɪ̯t ˈhaːbn̩]</span></td><td>Hast du Zeit?</td><td class="vn-word">時間はある？</td></tr>
+      <tr><td>Glück haben <span class="ipa" lang="de">[ɡlʏk ˈhaːbn̩]</span></td><td>Ihr habt Glück!</td><td class="vn-word">みんな、運がいいね！</td></tr>
+      <tr><td>eine Schwester haben / ein Auto haben <span class="ipa" lang="de">[aɪ̯nə ˈʃvɛstɐ ˈhaːbn̩] / [aɪ̯n ˈaʊ̯to ˈhaːbn̩]</span></td><td>Sie hat eine Schwester. / Ich habe ein Auto.</td><td class="vn-word">彼女には姉か妹が1人います。／私は車を1台持っています。</td></tr>
+    </tbody>
+  </table>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Ich habe müde."</span> → <span class="wb-ok">✅ „Ich bin müde."</span> — „müde" ist ein Adjektiv (Zustand), es braucht „sein", nicht „haben"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich habe müde."</span> → <span class="wb-ok">✅ „Ich bin müde."</span> — müde は形容詞です。疲れている状態は sein を使って表します。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich bin Hunger."</span> → <span class="wb-ok">✅ „Ich habe Hunger." / „Ich bin hungrig."</span> — „Hunger" ist ein Nomen → „haben". „hungrig" ist ein Adjektiv → „sein". Beide Sätze sind richtig, aber nicht gemischt!</div>
+<div class="wb-vn">日本語では同じ言い方でも、ドイツ語では名詞なら haben、形容詞なら sein を使います。<br>Ich habe Hunger. ＝ Ich bin hungrig.（おなかがすいています。）<br>Ich habe Durst. ＝ Ich bin durstig.（喉が渇いています。）</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich habe 30 Jahre."</span> → <span class="wb-ok">✅ „Ich bin 30 Jahre alt."</span> — das Alter beschreibt einen Zustand mit „sein" + Adjektiv „alt", nicht „haben"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich habe 30 Jahre."</span> → <span class="wb-ok">✅ „Ich bin 30 Jahre alt."</span> — 年齢には sein を使います。数字の後に Jahre alt を付けてもかまいません。</div>
+  </div>
+
+  <!-- Übung 1: Gegenteile-Zuordnungsspiel -->
+  <div class="ubung-header">Übung 1 — Gegenteile-Zuordnungsspiel: Antonyme finden &amp; Sätze bilden / 練習1　反対語を組み合わせて文を作ろう</div>
+  <div class="ubung-body">
+    <div class="instr-de">Teil A: Ordne jedem Adjektiv links den passenden Buchstaben des Gegenteils rechts zu. Teil B: Bilde damit vollständige Sätze nach dem Muster.</div>
+    <div class="instr-vn">A　左右から意味が反対の形容詞を選んでペアにしましょう。B　例にならって各ペアで文を作りましょう。</div>
+    <div class="gegenteile-box">
+      <div class="gegenteile-grid">
+        <div>
+          <div class="gegenteile-spalte-label">Adjektiv</div>
+          <div class="gt-item"><span class="gt-chip">1</span> traurig <span class="ipa" lang="de">[ˈtʁaʊ̯ʁɪç]</span> <span class="gt-blank"></span></div>
+          <div class="gt-item"><span class="gt-chip">2</span> müde <span class="ipa" lang="de">[ˈmyːdə]</span> <span class="gt-blank"></span></div>
+          <div class="gt-item"><span class="gt-chip">3</span> krank <span class="ipa" lang="de">[kʁaŋk]</span> <span class="gt-blank"></span></div>
+          <div class="gt-item"><span class="gt-chip">4</span> hungrig <span class="ipa" lang="de">[ˈhʊŋʁɪç]</span> <span class="gt-blank"></span></div>
+          <div class="gt-item"><span class="gt-chip">5</span> groß <span class="ipa" lang="de">[ɡʁoːs]</span> <span class="gt-blank"></span></div>
+          <div class="gt-item"><span class="gt-chip">6</span> gestresst <span class="ipa" lang="de">[ɡəˈʃtʁɛst]</span> <span class="gt-blank"></span></div>
+        </div>
+        <div>
+          <div class="gegenteile-spalte-label">Gegenteil</div>
+          <div class="gt-item"><span class="gt-letter">A</span> satt <span class="ipa" lang="de">[zat]</span></div>
+          <div class="gt-item"><span class="gt-letter">B</span> entspannt <span class="ipa" lang="de">[ɛntˈʃpant]</span></div>
+          <div class="gt-item"><span class="gt-letter">C</span> glücklich <span class="ipa" lang="de">[ˈɡlʏklɪç]</span></div>
+          <div class="gt-item"><span class="gt-letter">D</span> gesund <span class="ipa" lang="de">[ɡəˈzʊnt]</span></div>
+          <div class="gt-item"><span class="gt-letter">E</span> klein <span class="ipa" lang="de">[klaɪ̯n]</span></div>
+          <div class="gt-item"><span class="gt-letter">F</span> fit <span class="ipa" lang="de">[fɪt]</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="tip-box">
+      <div class="tip-de">✏️ Muster: „Ich bin nicht traurig, ich bin glücklich!" — Schreibe jetzt 6 eigene Sätze nach diesem Muster mit allen Paaren aus der Liste.</div>
+      <div class="tip-vn">✏️ 例：Ich bin nicht traurig, ich bin glücklich!（悲しくないよ、幸せだよ！）同じ形で6組それぞれの文を作りましょう。</div>
+    </div>
+    <div class="fill-line"><span class="num">1.</span> Ich bin nicht <span class="blank"></span>, ich bin <span class="blank"></span>!</div>
+    <div class="fill-line"><span class="num">2.</span> Ich bin nicht <span class="blank"></span>, ich bin <span class="blank"></span>!</div>
+    <div class="fill-line"><span class="num">3.</span> Ich bin nicht <span class="blank"></span>, ich bin <span class="blank"></span>!</div>
+    <div class="fill-line"><span class="num">4.</span> Ich bin nicht <span class="blank"></span>, ich bin <span class="blank"></span>!</div>
+    <div class="fill-line"><span class="num">5.</span> Ich bin nicht <span class="blank"></span>, ich bin <span class="blank"></span>!</div>
+    <div class="fill-line"><span class="num">6.</span> Ich bin nicht <span class="blank"></span>, ich bin <span class="blank"></span>!</div>
+  </div>
+
+  <!-- Mini-Spiel: SEIN oder HABEN? -->
+  <div class="game-box">
+    <div class="game-title">🎮 MINI-SPIEL — SEIN ODER HABEN? / ミニゲーム　sein と haben のどちら？</div>
+    <div class="game-de">Lies die Situation und wähle <strong>A, B oder C</strong>. Sage danach den vollständigen richtigen Satz laut. Kontrolliere erst anschließend mit den Lösungen unten.</div>
+    <div class="game-vn">Prüfung は「試験」、Nachricht は「知らせ」です。場面を読み、A・B・Cから選んで、文全体を声に出しましょう。最後にまとめて答え合わせをしましょう。</div>
+    <div class="raetsel-item"><strong>1.</strong> 😴 23 Uhr, langer Tag: Ich ___ müde. &nbsp; A) habe &nbsp; B) bin &nbsp; C) heiße</div>
+    <div class="raetsel-item"><strong>2.</strong> 🍕 Mittagspause: Ich ___ Hunger. &nbsp; A) bin &nbsp; B) habe &nbsp; C) komme</div>
+    <div class="raetsel-item"><strong>3.</strong> 🤒 Heute geht es Max nicht gut: Er ___ krank. &nbsp; A) ist &nbsp; B) hat &nbsp; C) wohnt</div>
+    <div class="raetsel-item"><strong>4.</strong> ⏰ Anna kann heute lernen: Sie ___ Zeit. &nbsp; A) ist &nbsp; B) hat &nbsp; C) heißt</div>
+    <div class="raetsel-item"><strong>5.</strong> 😰 Morgen ist die Prüfung: Wir ___ Angst. &nbsp; A) sind &nbsp; B) haben &nbsp; C) sprechen</div>
+    <div class="raetsel-item"><strong>6.</strong> 😌 Nach dem Urlaub: Ihr ___ entspannt. &nbsp; A) seid &nbsp; B) habt &nbsp; C) kommt</div>
+    <div class="raetsel-item"><strong>7.</strong> 🚗 Tom besitzt kein Auto: Er ___ kein Auto. &nbsp; A) ist &nbsp; B) hat &nbsp; C) heißt</div>
+    <div class="raetsel-item"><strong>8.</strong> 😊 Gute Nachricht: Du ___ glücklich. &nbsp; A) hast &nbsp; B) bist &nbsp; C) wohnst</div>
+    <div class="tip-box">
+      <div class="tip-de">🏁 Punkte: 1 Punkt pro richtiger Antwort. <strong>7–8:</strong> sehr sicher · <strong>5–6:</strong> noch einmal laut wiederholen · <strong>0–4:</strong> Regel „sein + Adjektiv / haben + Nomen" noch einmal ansehen.</div>
+      <div class="tip-vn">🏁 正解1問につき1点です。7～8点ならよくできています。5～6点ならもう一度音読しましょう。0～4点なら sein＋形容詞、haben＋名詞を復習しましょう。</div>
+    </div>
+  </div>
+
+  <!-- Kulturinfo 1 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 EXTRA — KULTURINFO #1: Über Gefühle sprechen / 文化メモ1　気持ちを伝える</div>
+    <div class="kb-de">Auf die Frage „Wie geht's?" sind im Deutschen sowohl kurze höfliche Antworten wie „Gut, danke!" als auch persönlichere Antworten wie „Ich bin gestresst" möglich. Wie offen jemand über Gefühle spricht, hängt von Person, Situation und Beziehung ab.</div>
+    <div class="kb-vn">Wie geht’s? と聞かれたら、Gut, danke!（元気です、ありがとう！）と短く答えても、Ich bin gestresst.（ストレスを感じています。）と具体的に伝えてもかまいません。相手との関係や場面に合わせましょう。</div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 7</span>
+    <span>Seite 2 / 5</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 3 (Grammatik 2: Adjektiv-Prädikativ + Häufige Fehler + Übung 2 + Kulturinfo 2) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 7</h1>
+      <h2>Adjektive ohne Endung &amp; Satzbau / 形容詞の形と語順</h2>
+    </div>
+    <div class="badge">A1 · Lektion 7</div>
+  </div>
+
+  <!-- Grammatik 2 -->
+  <div class="section-title">📖 Grammatik 2 — Das prädikative Adjektiv: Keine Endung! / 文法2　述語として使う形容詞には語尾を付けない</div>
+  <div class="tip-box">
+    <div class="tip-de">Ein Adjektiv, das mit sein als Prädikativ verwendet wird, bekommt keine Endung. Das gilt für jedes Genus und für Singular und Plural.</div>
+    <div class="tip-vn">💡 sein に続いて主語の状態を表す形容詞は、主語の性や数にかかわらず同じ形です。</div>
+  </div>
+  <table class="konj">
+    <colgroup><col style="width:80px"><col style="width:*"><col style="width:26%"><col style="width:26%"></colgroup>
+    <thead><tr><th class="pronomen-col">Genus/Numerus</th><th>Beispiel</th><th>Adjektiv-Form</th><th>日本語の意味</th></tr></thead>
+    <tbody>
+      <tr><td class="pronomen"><span class="der">der</span>(m)</td><td>Der Mann ist müde.</td><td><strong>müde</strong> (unverändert) <span class="ipa" lang="de">[ˈmyːdə]</span></td><td class="small">男性は疲れています。</td></tr>
+      <tr><td class="pronomen"><span class="die">die</span>(f)</td><td>Die Frau ist glücklich.</td><td><strong>glücklich</strong> (unverändert) <span class="ipa" lang="de">[ˈɡlʏklɪç]</span></td><td class="small">女性は幸せです。</td></tr>
+      <tr><td class="pronomen"><span class="das">das</span>(n)</td><td>Das Kin<strong>d</strong> ist krank.</td><td><strong>krank</strong> (unverändert) <span class="ipa" lang="de">[kʁaŋk]</span></td><td class="small">子どもは病気です。</td></tr>
+      <tr><td class="pronomen">Plural</td><td>Die Autos sind klein.</td><td><strong>klein</strong> (unverändert) <span class="ipa" lang="de">[klaɪ̯n]</span></td><td class="small">これらの車は小さいです。</td></tr>
+    </tbody>
+  </table>
+  <div class="tip-box">
+    <div class="tip-de">💡 Fokus in Lektion 7: <strong>sein + Adjektiv</strong> → Das Adjektiv bleibt unverändert: „Ich bin müde." · „Sie ist glücklich." · „Wir sind nervös."</div>
+    <div class="tip-vn">💡 sein＋形容詞では、主語に合わせて変わるのは動詞です。例：Ich bin müde. ／ Sie ist glücklich. ／ Wir sind nervös.</div>
+  </div>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Ich bin müdes."</span> → <span class="wb-ok">✅ „Ich bin müde."</span> — ein prädikatives Adjektiv nach „sein" bekommt keine Endung!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich bin müdes."</span> → <span class="wb-ok">✅ „Ich bin müde."</span> — ここでの müde は述語なので、形は変わりません。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Die Autos sind kleine."</span> → <span class="wb-ok">✅ „Die Autos sind klein."</span> — auch im Plural bleibt das prädikative Adjektiv unverändert!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Die Autos sind kleine."</span> → <span class="wb-ok">✅ „Die Autos sind klein."</span> — 主語が複数でも、述語の形容詞に語尾は付きません。</div>
+  </div>
+
+  <!-- Übung 2: Situations-Satzbau-Scramble -->
+  <div class="ubung-header">Übung 2 — Emotions-Check: Situations-Satzbau-Scramble / 練習2　場面に合わせて語句を並べ替えよう</div>
+  <div class="ubung-body">
+    <div class="instr-de">Lies die Situation und bringe die Wörter in die richtige Reihenfolge — achte auf Verbposition und Adjektiv-Endung (keine!).</div>
+    <div class="instr-vn">場面を読み、動詞の位置に注意して文を作りましょう。述語の形容詞はそのまま使います。</div>
+
+    <div class="wortsalat-item">
+      <span class="wortsalat-num">1.</span>
+      <div class="wortsalat-situation">Situation: Prüfung morgen 📝</div>
+      <div class="wortsalat-woerter"><span class="wort-chip">Max</span><span class="wort-chip">nervös</span><span class="wort-chip">ist</span></div>
+      <div class="wortsalat-answer-row"><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+    </div>
+
+    <div class="wortsalat-item">
+      <span class="wortsalat-num">2.</span>
+      <div class="wortsalat-situation">Situation: 22 Uhr, langer Arbeitstag 🌙</div>
+      <div class="wortsalat-woerter"><span class="wort-chip">sehr</span><span class="wort-chip">wir</span><span class="wort-chip">müde</span><span class="wort-chip">sind</span></div>
+      <div class="wortsalat-answer-row"><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+    </div>
+
+    <div class="wortsalat-item">
+      <span class="wortsalat-num">3.</span>
+      <div class="wortsalat-situation">Situation: leerer Kühlschrank, 14 Uhr 🍽️</div>
+      <div class="wortsalat-woerter"><span class="wort-chip">Hunger</span><span class="wort-chip">ich</span><span class="wort-chip">habe</span></div>
+      <div class="wortsalat-answer-row"><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+    </div>
+
+    <div class="wortsalat-item">
+      <span class="wortsalat-num">4.</span>
+      <div class="wortsalat-situation">Situation: neues Fahrrad geschenkt bekommen 🚲</div>
+      <div class="wortsalat-woerter"><span class="wort-chip">glücklich</span><span class="wort-chip">Lena</span><span class="wort-chip">sehr</span><span class="wort-chip">ist</span></div>
+      <div class="wortsalat-answer-row"><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+    </div>
+
+    <div class="wortsalat-item">
+      <span class="wortsalat-num">5.</span>
+      <div class="wortsalat-situation">Situation: Grippe, Bett, Tee 🤒</div>
+      <div class="wortsalat-woerter"><span class="wort-chip">krank</span><span class="wort-chip">bin</span><span class="wort-chip">ich</span><span class="wort-chip">leider</span></div>
+      <div class="wortsalat-answer-row"><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+    </div>
+
+    <div class="wortsalat-item">
+      <span class="wortsalat-num">6.</span>
+      <div class="wortsalat-situation">Situation: Deadline heute, viele E-Mails 💻</div>
+      <div class="wortsalat-woerter"><span class="wort-chip">die</span><span class="wort-chip">gestresst</span><span class="wort-chip">Chefin</span><span class="wort-chip">ist</span></div>
+      <div class="wortsalat-answer-row"><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+    </div>
+  </div>
+
+  <!-- Kulturinfo 2 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 EXTRA — KULTURINFO #2: Auto &amp; Mobilität / 文化メモ2　車と移動手段</div>
+    <div class="kb-de">Das Auto spielt in Deutschland traditionell eine wichtige Rolle. Gleichzeitig nutzen besonders in größeren Städten viele Menschen auch <b>Carsharing</b>, Fahrrad oder öffentliche Verkehrsmittel. Ob jemand ein eigenes Auto hat, hängt unter anderem von Wohnort, Alltag, Kosten und persönlichen Vorlieben ab.</div>
+    <div class="kb-vn">ドイツでは車が広く使われています。大都市ではカーシェアリング（Carsharing）や自転車、公共交通機関も利用されています。車を持つかどうかは住む場所や移動の仕方、費用、好みによって異なります。</div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 7</span>
+    <span>Seite 3 / 5</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 4 (Dialog + Lesetext + MC + Freies Sprechen + Hausaufgaben + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 7</h1>
+      <h2>Dialog, Lesetext &amp; Finale / 会話・読解・まとめ</h2>
+    </div>
+    <div class="badge">A1 · Lektion 7</div>
+  </div>
+
+  <!-- Dialog -->
+  <div class="section-title">💬 Beispieldialog / 会話例</div>
+  <div class="dialog-box">
+    <div class="dialog-line"><span class="speaker">Anna:</span>Hallo Ben! Wie geht's dir?</div>
+    <div class="dialog-line"><span class="speaker">Ben:</span>Ehrlich gesagt, ich bin sehr gestre<strong>sst</strong>. Ich habe morgen eine Prüfung.</div>
+    <div class="dialog-line"><span class="speaker">Anna:</span>Oh nein! Bist du auch nervö<strong>s</strong>?</div>
+    <div class="dialog-line"><span class="speaker">Ben:</span>Ja, ein bisschen. Aber ich habe zum Glück viel Zeit zum Lernen.</div>
+    <div class="dialog-line"><span class="speaker">Anna:</span>Hast du schon Hunger? Wir können zusammen essen.</div>
+    <div class="dialog-line"><span class="speaker">Ben:</span>Ja, ich habe Hunger! Und danach bin ich bestimmt entspannter.</div>
+    <div class="dialog-line"><span class="speaker">Anna:</span>Übrigens: Hast du ein Auto? Dann können wir schnell zum Supermarkt fahren.</div>
+    <div class="dialog-line"><span class="speaker">Ben:</span>Nein, ich habe kein Auto — ich fahre meistens mit dem Bus. Das ist praktisch und günstig.</div>
+  </div>
+
+  <div class="passiv-hilfe">
+    <div class="passiv-hilfe-title">🔎 Verständnishilfe / 会話のための語彙</div>
+    <div class="passiv-hilfe-grid">
+      <div class="passiv-hilfe-item"><span class="pw">ehrlich gesagt <span class="ipa" lang="de">[ˈeːɐ̯lɪç ɡəˈzaːkt]</span></span><span class="pv">正直に言うと</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">übrigens <span class="ipa" lang="de">[ˈyːbʁɪɡəns]</span></span><span class="pv">ところで</span></div>
+    </div>
+  </div>
+
+  <!-- Lesetext -->
+  <div class="section-title">📄 Lesetext / 読解</div>
+  <div class="tip-box">
+    <div class="tip-de">💡 <strong>Lesetipp:</strong> Du musst noch nicht jede Grammatikform im Text verstehen. Suche zuerst die Informationen für die Fragen und achte besonders auf „sein" und „haben".</div>
+    <div class="tip-vn">💡 まず質問を読み、sein と haben に注目して答えの手がかりを探しましょう。まだ習っていない文法は後回しで大丈夫です。</div>
+  </div>
+  <div class="lese-box">
+    Mein Name ist Sofia. Heute bin ich sehr müde, denn ich schlafe schlecht. Ich habe auch ein bisschen Kopfschmerzen, aber ich bin nicht krank — nur müde. Um 8 Uhr habe ich Hunger und esse ein Brötchen. Danach bin ich viel besser gelaunt! Meine Schwester Mia ist heute super glücklich: Sie hat ein neues Fahrrad. Wir haben beide kein Auto, denn wir wohnen mitten in der Stadt und finden Carsharing praktischer. Am Nachmittag habe ich eine wichtige Prüfung. Ich bin ein bisschen nervö<strong>s</strong>, aber ich lerne viel, also bin ich auch zuversichtlich. Nach der Prüfung sind Mia und ich sicher beide sehr entspannt!
+  </div>
+
+  <div class="passiv-hilfe">
+    <div class="passiv-hilfe-title">🔎 Verständnishilfe / 読解のための語彙</div>
+    <div class="passiv-hilfe-grid">
+      <div class="passiv-hilfe-item"><span class="pw">die Kopfschmerzen <span class="ipa" lang="de">[diː ˈkɔpfˌʃmɛʁtsn̩]</span></span><span class="pv">頭痛</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">das Brötchen <span class="ipa" lang="de">[das ˈbʁøːtçən]</span></span><span class="pv">小型のパン</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">gut gelaunt <span class="ipa" lang="de">[ɡuːt ɡəˈlaʊ̯nt]</span></span><span class="pv">機嫌がよい</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">das Carsharing <span class="ipa" lang="de">[das ˈkaːɐ̯ˌʃɛːʁɪŋ]</span></span><span class="pv">カーシェアリング</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">zuversichtlich <span class="ipa" lang="de">[ˈtsuːfɛɐ̯ˌzɪçtlɪç]</span></span><span class="pv">自信がある</span></div>
+    </div>
+  </div>
+  <div class="mc-block">
+    <div class="mc-frage">1. Warum ist Sofia heute müde?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) sie ist krank</span>
+      <span><span class="mc-kreis"></span> b) sie schläft schlecht</span>
+      <span><span class="mc-kreis"></span> c) sie hat eine Prüfung</span>
+    </div>
+    <div class="mc-frage">2. Was hat Sofia um 8 Uhr?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) Durst</span>
+      <span><span class="mc-kreis"></span> b) Angst</span>
+      <span><span class="mc-kreis"></span> c) Hunger</span>
+    </div>
+    <div class="mc-frage">3. Warum ist Mia heute glücklich?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) sie hat ein neues Fahrrad</span>
+      <span><span class="mc-kreis"></span> b) sie hat ein neues Auto</span>
+      <span><span class="mc-kreis"></span> c) sie ist nicht mehr müde</span>
+    </div>
+    <div class="mc-frage">4. Haben Sofia und Mia ein Auto?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) ja, ein großes</span>
+      <span><span class="mc-kreis"></span> b) ja, ein kleines</span>
+      <span><span class="mc-kreis"></span> c) Nein, sie haben kein Auto.</span>
+    </div>
+    <div class="mc-frage">5. Wie fühlt sich Sofia vor der Prüfung?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) nervös, aber zuversichtlich</span>
+      <span><span class="mc-kreis"></span> b) sehr traurig</span>
+      <span><span class="mc-kreis"></span> c) hungrig und durstig</span>
+    </div>
+    <div class="freie-frage">
+      <div class="ff-de">➕ Freie Zusatzfrage: Und wie geht es dir heute? Bist du müde, glücklich oder gestresst? Warum?</div>
+      <div class="ff-vn">自由回答　今日はどんな気分ですか。疲れていますか、うれしいですか、それともストレスを感じていますか。理由も言ってみましょう。 理由は別の短い文で言ってもかまいません。</div>
+    </div>
+  </div>
+
+  <!-- Freies Sprechen -->
+  <div class="section-title">🃏 Freies Sprechen / 自由に話そう</div>
+  <div class="tip-box">
+    <div class="tip-de"><strong>Selbstlern-Routine:</strong> 1. Lies die Karte. 2. Antworte laut in maximal 30 Sekunden. 3. Vergleiche mit dem Modell unten. 4. Sprich noch einmal ohne Hilfe.</div>
+    <div class="tip-vn">1. カードを見ましょう。2. 30秒以内に声に出して答えましょう。3. 下の解答例と比べましょう。4. 何も見ずにもう一度言いましょう。</div>
+  </div>
+  <div class="karten-grid">
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 1</div>
+      <div class="wort-pill">müde / fit</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Wie fühlst du dich gerade?</div>
+      <div class="anweisung-vn">今はどんな気分ですか。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 2</div>
+      <div class="wort-pill">haben</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Hast du heute Hunger oder Durst?</div>
+      <div class="anweisung-vn">今日はおなかがすいていますか。それとも喉が渇いていますか。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 3</div>
+      <div class="wort-pill">Auto / Handy</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Hast du ein Auto? Und ein Handy?</div>
+      <div class="anweisung-vn">車はありますか。携帯電話（das Handy）は持っていますか。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 4</div>
+      <div class="wort-pill">nervös</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Satz</span></div>
+      <div class="anweisung-de">Wann bist du nervös? Antworte in 1–2 Sätzen.</div>
+      <div class="anweisung-vn">どんなときに緊張しますか。（vor einer Prüfung ＝ 試験の前に）1～2文で答えましょう。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+  </div>
+
+  <!-- Selbstcheck -->
+  <div class="ha-box">
+    <h4>✅ Selbstcheck / 自己チェック</h4>
+    <div class="ha-item">□ Ich kann „haben" für alle 6 Personen konjugieren. <div class="ha-vn">haben の現在形を表の6つの主語のグループに合わせて言える。</div></div>
+    <div class="ha-item">□ Ich kann in typischen Sätzen zwischen „sein" und „haben" wählen. <div class="ha-vn">よく使う文で sein と haben を正しく選べる。</div></div>
+    <div class="ha-item">□ Ich kann mindestens 6 Zustände oder Gefühle mit „sein" + Adjektiv ausdrücken. <div class="ha-vn">sein と形容詞で状態や気持ちを6種類以上表せる。</div></div>
+    <div class="ha-item">□ Ich kann „Hunger / Durst / Angst / Zeit haben" richtig verwenden. <div class="ha-vn">Hunger、Durst、Angst、Zeit と haben を組み合わせて使える。</div></div>
+    <div class="ha-item">□ Ich kann spontan 3 Sätze über meinen Zustand oder Besitz sagen. <div class="ha-vn">今の状態や持ち物について、その場で3文言える。</div></div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 7 · Viel Erfolg! / お疲れさまでした！</span>
+    <span>Seite 4 / 5</span>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════ SEITE 5 (Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 7</h1>
+      <h2>Antworten / 解答</h2>
+    </div>
+    <div class="badge">A1 · Lektion 7</div>
+  </div>
+
+  <!-- Antworten -->
+  <div class="antworten">
+    <h4>✅ Antworten / 解答・解答例</h4>
+    <p><strong>Wiederholung (Lektion 6):</strong> 1. Meine Mutter ist nett. &nbsp; 2. die Kinder &nbsp; 3. Nein, bei maskulinen Nomen (der-Wörter) steht kein „-e": „dein Bruder".</p>
+    <p><strong>Übung 1 (Gegenteile):</strong> 1–C (traurig ↔ glücklich) &nbsp; 2–F (müde ↔ fit) &nbsp; 3–D (krank ↔ gesund) &nbsp; 4–A (hungrig ↔ satt) &nbsp; 5–E (groß ↔ klein) &nbsp; 6–B (gestresst ↔ entspannt). Beispielsätze: „Ich bin nicht traurig, ich bin glücklich!" / „Ich bin nicht müde, ich bin fit!" / „Ich bin nicht krank, ich bin gesund!" / „Ich bin nicht hungrig, ich bin satt!" / „Ich bin nicht groß, ich bin klein!" / „Ich bin nicht gestresst, ich bin entspannt!"</p>
+    <p><strong>Übung 2 (Satzbau-Scramble):</strong> 1. Max ist nervös. &nbsp; 2. Wir sind sehr müde. &nbsp; 3. Ich habe Hunger. &nbsp; 4. Lena ist sehr glücklich. &nbsp; 5. Ich bin leider krank. &nbsp; 6. Die Chefin ist gestresst.</p>
+    <p><strong>Mini-Spiel (sein oder haben):</strong> 1. B — Ich bin müde. &nbsp; 2. B — Ich habe Hunger. &nbsp; 3. A — Er ist krank. &nbsp; 4. B — Sie hat Zeit. &nbsp; 5. B — Wir haben Angst. &nbsp; 6. A — Ihr seid entspannt. &nbsp; 7. B — Er hat kein Auto. &nbsp; 8. B — Du bist glücklich.</p>
+    <p><strong>Leseverständnis:</strong> 1. b) sie schläft schlecht &nbsp; 2. c) Hunger &nbsp; 3. a) sie hat ein neues Fahrrad &nbsp; 4. c) Nein, sie haben kein Auto. &nbsp; 5. a) nervös, aber zuversichtlich</p>
+    <p><strong>Freie Zusatzfrage:</strong> Freie Antwort. Prüfe: vollständiger Satz? „sein" oder „haben" richtig? Passt die Begründung zur Antwort? <strong>Modell:</strong> Heute bin ich müde. Ich schlafe zurzeit schlecht.（今日は疲れています。最近よく眠れません。） <span style="font-style:italic;">自由回答です。解答例と比べましょう。文を最後まで言えましたか。sein と haben を正しく選べましたか。理由は答えと合っていますか。</span></p>
+    <p><strong>Freies Sprechen / 解答例（ほかの表現も可能です）</strong> Karte 1: Ich bin gerade fit und motiviert. &nbsp; Karte 2: Ich habe Hunger. Ich bin aber nicht durstig. &nbsp; Karte 3: Nein, ich habe kein Auto, aber ich habe ein Handy. &nbsp; Karte 4: Morgen habe ich eine Prüfung. Ich bin nervös.</p>
+  </div>
+
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 7 · Viel Erfolg! / お疲れさまでした！</span>
+    <span>Seite 5 / 5</span>
+  </div>
+</div>
+
+</body>
+</html>

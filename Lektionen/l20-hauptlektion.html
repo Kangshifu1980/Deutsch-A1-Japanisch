@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Deutsch A1 — Lektion 20</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 8mm 13mm 4mm 13mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.plural { display:inline-block; background:#fef9c3; color:#854d0e; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 4px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 90px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 5px 9px; margin-bottom: 4px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0 6px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 1px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 5px 8px; margin-bottom: 4px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 2px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 5px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 5px 9px; margin: 4px 0; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.2; font-size: 11px; }
+.compact .doc-header { padding-bottom: 3px; margin-bottom: 5px; }
+.compact .section-title { margin: 5px 0 3px 0; }
+.compact table { margin-bottom: 3px; }
+.compact table.vocab th, .compact table.vocab td { padding: 2px 5px; }
+.compact .gram-box { padding: 4px 8px; margin-bottom: 3px; }
+.compact .tip-box { padding: 3px 7px; margin: 2px 0; }
+.compact .warn-box { padding: 3px 7px; margin: 2px 0 5px 0; }
+.compact .ubung-header { padding: 2px 8px; }
+.compact .ubung-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .fill-line { margin-bottom: 1px; }
+.compact .footer { margin-top: 3px; padding-top: 2px; }
+.compact .phon-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .kultur-box { padding: 4px 9px; margin: 3px 0 5px 0; }
+.compact .dialog-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .lese-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .mc-block { margin-bottom: 3px; }
+.compact .mc-optionen { margin-bottom: 4px; }
+.compact .ha-box { padding: 4px 9px; }
+.compact .antworten { padding: 4px 9px; }
+.compact .wiederholung-box { padding: 4px 9px; margin-bottom: 5px; }
+.compact .karten-grid { margin-top: 3px; gap: 6px; }
+.compact .sprech-karte { padding: 5px 7px; }
+.compact .sprech-karte .karte-num { padding: 1px 7px; margin-bottom: 3px; }
+.compact .sprech-karte .wort-pill { font-size: 11.5px; padding: 2px 5px; margin-bottom: 3px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 3px; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 3px; }
+.compact .game-header { padding: 2px 8px; }
+.compact .game-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .wuerfel-grid { margin: 3px 0 4px 0; gap: 6px; }
+.compact .wuerfel-spalte { padding: 4px 6px; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .prompt-tag.satz { background: #fef3c7; color: #92400e; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .game-header / .game-body: Spielelement (wiederverwendet aus L12/L13/L15/L17/L19) ===== */
+.game-header { background: #ea580c; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.game-body { border: 0.5px solid #fdba74; border-top: none; border-radius: 0 0 5px 5px; padding: 6px 8px; margin-bottom: 4px; background: #fff7ed; }
+.game-body .instr-de { font-size: 10px; color: #7c2d12; font-style: italic; }
+.game-body .instr-vn { font-size: 9.5px; color: #c2410c; font-style: italic; margin-bottom: 4px; }
+
+/* ===== .wuerfel-box: Würfel-Legende (wiederverwendet aus L12/L13/L15/L17/L19), hier 3 Spalten ===== */
+.wuerfel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 4px 0 6px 0; }
+.wuerfel-grid.drei-spalten { grid-template-columns: 1fr 1fr 1fr; }
+.wuerfel-spalte { background: white; border: 1px solid #fdba74; border-radius: 8px; padding: 6px 8px; }
+.wuerfel-spalte .ws-title { font-size: 9.5px; font-weight: 700; color: #9a3412; text-align: center; margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.3px; }
+.wuerfel-zeile { display: flex; align-items: center; gap: 5px; font-size: 10px; margin-bottom: 2px; }
+.wuerfel-zahl { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; background: #ea580c; color: white; font-weight: 700; font-size: 9px; border-radius: 4px; flex-shrink: 0; }
+.wuerfel-kombi { display: flex; align-items: center; gap: 6px; font-size: 10.5px; margin-bottom: 3px; flex-wrap: wrap; }
+.wuerfel-kombi .wk-num { font-weight: 700; color: #64748b; min-width: 14px; }
+.wuerfel-kombi .wk-set { display: inline-flex; gap: 3px; }
+.wortsalat-arrow { color: #94a3b8; font-weight: 700; }
+
+/* ===== .punkte-box: Punktesystem-Anzeige (wiederverwendet aus L19) ===== */
+.punkte-box { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 6px 0; }
+.punkte-item { background: #fef9c3; border: 1px solid #fde047; border-radius: 6px; padding: 4px 9px; font-size: 10px; color: #713f12; display: flex; align-items: center; gap: 4px; }
+.punkte-item .pk-zahl { font-weight: 800; color: #92400e; }
+.punkte-item.falle { background: #fee2e2; border-color: #fca5a5; color: #7f1d1d; }
+.punkte-item.falle .pk-zahl { color: #b91c1c; }
+
+/* ===== .bewegung-vergleich: sein vs. haben Kontrast-Tabelle (neu in L20) ===== */
+table.bewegung-vergleich th, table.bewegung-vergleich td { font-size: 11px; padding: 5px 8px; line-height: 1.5; }
+table.bewegung-vergleich th.col-sein { background: #bbf7d0; color: #14532d; }
+table.bewegung-vergleich td.col-sein { background: #f0fdf4; }
+table.bewegung-vergleich th.col-haben { background: #bfdbfe; color: #1e3a8a; }
+table.bewegung-vergleich td.col-haben { background: #eff6ff; }
+.compact table.bewegung-vergleich th, .compact table.bewegung-vergleich td { padding: 4px 7px; }
+
+/* Kompakte passive Verständnishilfe: nur Wort + Japanisch */
+.vok-hilfe{border:.5px solid #cbd5e1;border-radius:4px;overflow:hidden;margin:1px 0 3px;background:#fff;break-inside:avoid}
+.vok-hilfe-title{background:#f8fafc;color:#64748b;font-size:8.3px;font-weight:700;padding:1px 5px;border-bottom:.5px solid #e2e8f0}
+.vok-hilfe-grid{display:grid;grid-template-columns:1fr 1fr}
+.vok-hilfe-item{display:grid;grid-template-columns:48% 52%;gap:2px;padding:1px 5px;font-size:8.7px;line-height:1.15;border-bottom:.5px solid #eef2f7}
+.vok-hilfe-item:nth-child(odd){border-right:.5px solid #eef2f7}
+.vok-hilfe-item:nth-last-child(-n+2){border-bottom:none}
+.vok-hilfe .vw{font-weight:600;color:#374151}.vok-hilfe .vv{color:#0f766e}
+</style>
+<style>body{font-family:"Segoe UI","Yu Gothic",sans-serif}.ipa,.phonetik{text-transform:none}table.vocab th{white-space:normal}@media screen and (max-width:820px){.page,.page.compact{width:100%;max-width:100%;min-height:0;padding:18px 12px}table{max-width:100%;overflow-wrap:anywhere}table.vocab colgroup col{width:auto!important}.karten-grid,.two-col,.wiederholung-grid,.wuerfel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}img,svg{max-width:100%}.fill-line{flex-wrap:wrap}.blank,.blank-long,.blank-xl{max-width:100%}}</style><style>@page{size:A4;margin:0}@media print{html,body{margin:0!important;padding:0!important}.page{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;break-after:page!important}.page:last-of-type{break-after:auto!important}}</style></head>
+<body>
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Aussprache + Lernziele + Wortschatz Verkehrsmittel + Wortschatz Reisen) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 20</h1>
+<h2>Das Perfekt – Teil 2</h2>
+<h2>現在完了形（Perfekt）第2部</h2>
+</div>
+<div class="badge">A1 · Lektion 20</div>
+</div>
+<!-- Wiederholung -->
+<div class="section-title">⏱️ WIEDERHOLUNG LEKTION 19 / 第19課の復習</div>
+<div class="wiederholung-box">
+<div class="wh-title">Grammatik-Warm-up: haben &amp; Partizip / 文法の復習　haben と過去分詞</div>
+<div class="wiederholung-grid">
+<div class="wh-item">
+<div class="wh-laut">haben + Partizip</div>
+<div class="wh-mund">Ergänze: Ich ___ gestern gekocht. (haben)</div>
+<div class="wh-beispiel">haben を正しい形で入れましょう。</div>
+</div>
+<div class="wh-item">
+<div class="wh-laut">-ieren-Regel</div>
+<div class="wh-mund">telefonieren → ___ (kein „ge-"!)</div>
+<div class="wh-beispiel">正しい過去分詞を書きましょう。</div>
+</div>
+<div class="wh-item">
+<div class="wh-laut">Satzklammer</div>
+<div class="wh-mund">Ordne: gestern / habe / gelernt / ich</div>
+<div class="wh-beispiel">語句を並べ替えて文を作りましょう。</div>
+</div>
+</div>
+</div>
+<!-- Aussprache-Minute -->
+<div class="section-title">🔊 Aussprache / 発音練習</div>
+<div class="phon-box">
+<div class="phon-title">Der Diphthong au / 二重母音 au</div>
+<div class="phon-de">In den folgenden Wörtern wird „au“ als Diphthong [aʊ̯] gesprochen.</div>
+<div class="phon-vn">この課の例にある au は [aʊ̯] と発音します。<br/>[a] から [ʊ̯] へ滑らかに移り、1音節で発音します。語末の子音もはっきり発音しましょう。</div>
+<div class="phon-beispiele">das Auto [das ˈaʊ̯to] · der Ausflug [deːɐ̯ ˈaʊ̯sˌfluːk] · der Urlaub [deːɐ̯ ˈuːɐ̯laʊ̯p] · kaufen [ˈkaʊ̯fn̩]</div>
+</div>
+<!-- Lernziele -->
+<div class="section-title">🎯 Lernziele / 学習目標</div>
+<div class="lernziele">
+<p class="de">Nach dieser Stunde kannst du: / <span style="font-weight:400; color:#3b82f6;">この課でできるようになること</span></p>
+<p class="de">✔ Das Perfekt mit „sein" bilden (Bewegungsverben) <span class="vn">— 移動を表す動詞の一部で sein を使って現在完了形を作れる。</span></p>
+<p class="de">✔ Erkennen, welche Verben „sein" statt „haben" nehmen <span class="vn">— この課の動詞で sein と haben を選び分けられる。</span></p>
+<p class="de">✔ Über Verkehrsmittel und Reisen sprechen <span class="vn">— 交通手段や旅行について話せる。</span></p>
+<p class="de">✔ Von einem vergangenen Ausflug oder Urlaub erzählen <span class="vn">— 過去の旅行や休暇のことを話せる。</span></p>
+</div>
+<!-- Wortschatz Verkehrsmittel -->
+<div class="section-title">📚 Verkehrsmittel / 交通手段</div>
+<table class="vocab">
+<colgroup><col style="width:22%"/><col style="width:20%"/><col style="width:33%"/><col style="width:25%"/></colgroup>
+<thead><tr><th>Wort</th><th>発音記号・単数形と複数形</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>🚗 <span class="das">das</span>Auto</td><td class="phonetik">[das ˈaʊ̯to]<br>die Autos [diː ˈaʊ̯tos]</td><td>Ich bin mit dem Auto gefahren. <span class="vn-word">車で行きました。</span></td><td class="vn-word">車</td></tr>
+<tr><td>🚌 <span class="der">der</span>Bu<strong>s</strong></td><td class="phonetik">[deːɐ̯ bʊs]<br>die Busse [diː ˈbʊsə]</td><td>Wir sind mit dem Bus gefahren. <span class="vn-word">私たちはバスで行きました。</span></td><td class="vn-word">バス</td></tr>
+<tr><td>🚆 <span class="der">der</span>Zug</td><td class="phonetik">[deːɐ̯ t͡suːk]<br>die Züge [diː ˈt͡syːɡə]</td><td>Sie is<strong>t</strong> mit dem Zug gefahren. <span class="vn-word">彼女は列車で行きました。</span></td><td class="vn-word">列車</td></tr>
+<tr><td>🚲 <span class="das">das</span>Fahrra<strong>d</strong></td><td class="phonetik">[das ˈfaːɐ̯ˌʁaːt]<br>die Fahrräder [diː ˈfaːɐ̯ˌʁɛːdɐ]</td><td>Er is<strong>t</strong> mit dem Fahrrad gekommen. <span class="vn-word">彼は自転車で来ました。</span></td><td class="vn-word">自転車</td></tr>
+<tr><td>✈️ <span class="das">das</span>Flugzeug</td><td class="phonetik">[das ˈfluːkˌt͡sɔʏ̯k]<br>die Flugzeuge [diː ˈfluːkˌt͡sɔʏ̯ɡə]</td><td>Ich bin mit dem Flugzeug geflogen. <span class="vn-word">飛行機で行きました。</span></td><td class="vn-word">飛行機</td></tr>
+</tbody>
+</table>
+<div class="tip-box">
+<div class="tip-de">💡 Weitere Verkehrsmittel für später: die U-Bahn, das Schiff — heute konzentrieren wir uns erst einmal auf die 5 wichtigsten!</div>
+<div class="tip-vn">💡 発展　die U-Bahn [diː ˈuːˌbaːn] 地下鉄（複数 die U-Bahnen [diː ˈuːˌbaːnən]）、das Schiff [das ʃɪf] 船（複数 die Schiffe [diː ˈʃɪfə]）</div>
+</div>
+<!-- Wortschatz Reisen -->
+<div class="section-title">📚 Reisen &amp; Ausflüge / 旅とお出かけ</div>
+<table class="vocab">
+<colgroup><col style="width:22%"/><col style="width:20%"/><col style="width:33%"/><col style="width:25%"/></colgroup>
+<thead><tr><th>Wort</th><th>発音記号・単数形と複数形</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>🏖️ <span class="der">der</span>Urlaub</td><td class="phonetik">[deːɐ̯ ˈuːɐ̯laʊ̯p]<br>die Urlaube [diː ˈuːɐ̯laʊ̯bə]</td><td>Wir machen zwei Wochen Urlaub. <span class="vn-word">私たちは2週間休暇を取ります。</span></td><td class="vn-word">休暇</td></tr>
+<tr><td>🧳 <span class="die">die</span>Reise</td><td class="phonetik">[diː ˈʁaɪ̯zə]<br>die Reisen [diː ˈʁaɪ̯zn̩]</td><td>Die Reise war lang. <span class="vn-word">長い旅でした。</span></td><td class="vn-word">旅行</td></tr>
+<tr><td>🥾 <span class="der">der</span>Ausflug</td><td class="phonetik">[deːɐ̯ ˈaʊ̯sˌfluːk]<br>die Ausflüge [diː ˈaʊ̯sˌflyːɡə]</td><td>Wir machen einen Ausflug in die Berge. <span class="vn-word">私たちは山へ小旅行に出かけます。</span></td><td class="vn-word">遠足、日帰り旅行</td></tr>
+<tr><td>🎯 <span class="das">das</span>Ziel</td><td class="phonetik">[das t͡siːl]<br>die Ziele [diː ˈt͡siːlə]</td><td>Unser Ziel is<strong>t</strong> Hamburg. <span class="vn-word">目的地はハンブルクです。</span></td><td class="vn-word">目的地</td></tr>
+<tr><td>🧳 <span class="der">der</span>Koffer</td><td class="phonetik">[deːɐ̯ ˈkɔfɐ]<br>die Koffer [diː ˈkɔfɐ]</td><td>Ich packe meinen Koffer. <span class="vn-word">スーツケースに荷物を詰めています。</span></td><td class="vn-word">スーツケース</td></tr>
+<tr><td>🏨 <span class="das">das</span>Hotel</td><td class="phonetik">[das hoˈtɛl]<br>die Hotels [diː hoˈtɛls]</td><td>Das Hotel liegt am Meer. <span class="vn-word">ホテルは海辺にあります。</span></td><td class="vn-word">ホテル</td></tr>
+</tbody>
+</table>
+<div class="footer">
+<span>Deutsch A1 · Lektion 20</span>
+<span>Seite 1 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 2 (Verben/Partizip-Tabelle + Grammatik 1: sein-Regel + Häufige Fehler + Übung 1 + Übung 1b + Übung 1c) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 20</h1>
+<h2>Wann benutzt man sein? / sein を使うのはどんなとき？</h2>
+</div>
+<div class="badge">A1 · Lektion 20</div>
+</div>
+<!-- Verben/Partizip-Tabelle -->
+<div class="section-title">🔧 Infinitiv → Perfekt mit sein / 不定形と sein を使う現在完了形</div>
+<table class="konj">
+<colgroup><col style="width:110px"/><col style="width:*"/><col style="width:*"/></colgroup>
+<thead><tr><th class="pronomen-col">Infinitiv</th><th>Perfekt (er/sie/es)</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td class="pronomen">gehen <span class="ipa" lang="de">[ˈɡeːən]</span></td><td><strong>ist gegangen</strong> [ɪst ɡəˈɡaŋən]</td><td class="vn-word">歩く、行く</td></tr>
+<tr><td class="pronomen">fahren <span class="ipa" lang="de">[ˈfaːʁən]</span></td><td><strong>ist gefahren</strong> [ɪst ɡəˈfaːʁən]</td><td class="vn-word">乗り物で行く、運転する</td></tr>
+<tr><td class="pronomen">fliegen <span class="ipa" lang="de">[ˈfliːɡn̩]</span></td><td><strong>ist geflogen</strong> [ɪst ɡəˈfloːɡn̩]</td><td class="vn-word">飛ぶ、飛行機で行く</td></tr>
+<tr><td class="pronomen">kommen <span class="ipa" lang="de">[ˈkɔmən]</span></td><td><strong>ist gekommen</strong> [ɪst ɡəˈkɔmən]</td><td class="vn-word">来る、到着する</td></tr>
+<tr><td class="pronomen">bleiben <span class="ipa" lang="de">[ˈblaɪ̯bn̩]</span></td><td><strong>ist geblieben</strong> [ɪst ɡəˈbliːbn̩]</td><td class="vn-word">とどまる</td></tr>
+<tr><td class="pronomen">reisen <span class="ipa" lang="de">[ˈʁaɪ̯zn̩]</span></td><td><strong>ist gereist</strong> [ɪst ɡəˈʁaɪ̯st]</td><td class="vn-word">旅行する</td></tr>
+<tr><td class="pronomen">wandern <span class="ipa" lang="de">[ˈvandɐn]</span></td><td><strong>ist gewandert</strong> [ɪst ɡəˈvandɐt]</td><td class="vn-word">ハイキングをする</td></tr>
+</tbody>
+</table>
+<!-- Grammatik 1 -->
+<div class="section-title">📖 Grammatik 1 — Perfekt mit sein / sein を使う現在完了形</div>
+<div class="tip-box">
+<div class="tip-de">💡 Neu: Nicht alle Verben bilden das Perfekt mit „haben". Viele Verben der Ortsveränderung und einige wichtige weitere Verben bilden es mit „sein". Lerne das Hilfsverb am besten zusammen mit dem Verb! Eine kleine, aber sehr wichtige Gruppe von Verben benutzt stattdessen „sein" — nämlich Verben, die eine <strong>Bewegung von einem Ort zum anderen</strong> oder eine <strong>Zustandsänderung</strong> beschreiben.</div>
+<div class="tip-vn">💡 この課では場所や状態の変化を表す動詞の多くが <strong>sein</strong> を使って現在完了形を作ります。 <strong>bleiben</strong> のような動詞も助動詞と一緒に覚えましょう。</div>
+</div>
+<table class="vocab bewegung-vergleich">
+<colgroup><col style="width:50%"/><col style="width:50%"/></colgroup>
+<thead><tr><th class="col-sein">✅ „sein" — Bewegung/Zustandsänderung</th><th class="col-haben">✅ „haben" — hier: bekannte Tätigkeitsverben</th></tr></thead>
+<tbody>
+<tr><td class="col-sein">gehen, fahren, fliegen, kommen, reisen, wandern <span class="vn-word">歩く／乗り物で行く／飛ぶ／到着する／旅行する／ハイキングをする</span></td><td class="col-haben">kochen, arbeiten, lernen, spielen, telefonieren <span class="vn-word">料理する／働く／学ぶ／遊ぶ／電話で話す</span></td></tr>
+<tr><td class="col-sein">Ausnahme: <strong>bleiben</strong> (keine Bewegung, aber trotzdem „sein"!) <span class="vn-word">bleiben は移動を表しませんが sein を使います。</span></td><td class="col-haben">putzen, kaufen, hören, tanzen, lachen <span class="vn-word">掃除する／買う／聴く／踊る／笑う</span></td></tr>
+</tbody>
+</table>
+<div class="gram-box">
+<h4>🔁 Die Perfekt-Klammer mit sein / sein を使う現在完了形の枠構造</h4>
+<div class="rule-de">„<strong style="color:#1e40af;">Ich bin</strong> [ 🥬 gestern nach Berlin 🥬 ] <strong style="color:#b45309;">gefahren</strong>." — „sein" auf Position 2, Partizip am Satzende, genau wie bei „haben" in Lektion 19!</div>
+<div class="rule-vn">この課の平叙文では活用した sein を2番目に、過去分詞を文末に置きます。</div>
+</div>
+<div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="wb-de"><span class="wb-err">❌ „Ich habe nach Berlin gefahren."</span> → <span class="wb-ok">✅ „Ich bin nach Berlin gefahren."</span> — Hier geht es um die Fahrt nach Berlin. In diesem Satz verwendest du „sein“.</div>
+<div class="wb-vn"><span class="wb-err">❌ „Ich habe nach Berlin gefahren."</span> → <span class="wb-ok">✅ „Ich bin nach Berlin gefahren."</span> — ここでの fahren は移動を表すので sein を使います。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Wir sind lange gearbeitet."</span> → <span class="wb-ok">✅ „Wir haben lange gearbeitet."</span> — „arbeiten" ist keine Bewegung, also bleibt es bei „haben"!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Wir sind lange gearbeitet."</span> → <span class="wb-ok">✅ „Wir haben lange gearbeitet."</span> — この課の arbeiten は haben を使います。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Er ist gestern telefoniert."</span> → <span class="wb-ok">✅ „Er hat gestern telefoniert."</span> — „telefonieren" beschreibt keine Bewegung von A nach B — „haben"!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Er ist gestern telefoniert."</span> → <span class="wb-ok">✅ „Er hat gestern telefoniert."</span> — telefonieren は haben を使います。</div>
+</div>
+<!-- Übung 1 -->
+<div class="ubung-header">Übung 1 — sein ergänzen / 練習1　sein の活用</div>
+<div class="ubung-body">
+<div class="instr-de">Alle Sätze hier brauchen „sein" — ergänze nur die richtige Form (bin/bist/ist/sind/seid).</div>
+<div class="instr-vn">どの文も sein を使います。bin、bist、ist、sind、seid から選びましょう。</div>
+<div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> gestern nach Berlin gefahren. <span class="vn-word">（昨日ベルリンへ行きました（乗り物で）。）</span></div>
+<div class="fill-line"><span class="num">2.</span> Du <span class="blank"></span> letzte Woche nach Rom geflogen. <span class="vn-word">（先週ローマへ飛行機で行ったんですね。）</span></div>
+<div class="fill-line"><span class="num">3.</span> Er <span class="blank"></span> ins Hotel gegangen. <span class="vn-word">（彼はホテルに行きました。）</span></div>
+<div class="fill-line"><span class="num">4.</span> Wir <span class="blank"></span> am Wochenende gewandert. <span class="vn-word">（私たちは週末にハイキングをしました。）</span></div>
+<div class="fill-line"><span class="num">5.</span> Ihr <span class="blank"></span> spät gekommen. <span class="vn-word">（みんな、来るのが遅かったね。）</span></div>
+<div class="fill-line"><span class="num">6.</span> Sie (Pl.) <span class="blank"></span> im Hotel geblieben. <span class="vn-word">（彼らはホテルに残りました。）</span></div>
+</div>
+<!-- Übung 1b -->
+<div class="ubung-header">Übung 1b — sein oder haben? / 練習1b　助動詞を選んで活用しよう</div>
+<div class="ubung-body">
+<div class="instr-de">Entscheide mit den Verben aus dieser Lektion: Viele Verben der Ortsveränderung und einige wichtige weitere Verben wie „bleiben" bilden das Perfekt mit „sein". Die übrigen bekannten Verben hier bilden es mit „haben".</div>
+<div class="instr-vn">文の意味に合わせて助動詞を選びましょう。移動を表す動詞や bleiben と、haben を使う動詞を比べましょう。</div>
+<div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> gestern nach Hause gefahren. <span class="vn-word">（昨日家に帰りました（乗り物で）。）</span></div>
+<div class="fill-line"><span class="num">2.</span> Wir <span class="blank"></span> gestern gearbeitet. <span class="vn-word">（私たちは昨日働きました。）</span></div>
+<div class="fill-line"><span class="num">3.</span> Du <span class="blank"></span> letzte Woche nach Berlin geflogen. <span class="vn-word">（先週ベルリンへ飛行機で行ったんですね。）</span></div>
+<div class="fill-line"><span class="num">4.</span> Er <span class="blank"></span> lange telefoniert. <span class="vn-word">（彼は長い間電話で話しました。）</span></div>
+<div class="fill-line"><span class="num">5.</span> Ihr <span class="blank"></span> am Wochenende gewandert. <span class="vn-word">（みんなは週末にハイキングをしたんですね。）</span></div>
+<div class="fill-line"><span class="num">6.</span> Sie (Pl.) <span class="blank"></span> gestern Abend gekommen. <span class="vn-word">（彼らは昨夜着きました。）</span></div>
+</div>
+<!-- Übung 1c -->
+<div class="ubung-header">Übung 1c — Perfekt-Sätze bilden / 練習1c　現在完了形で文を作ろう</div>
+<div class="ubung-body">
+<div class="instr-de">Bilde aus den Satzteilen einen vollständigen Perfekt-Satz — entscheide selbst, ob „sein" oder „haben" richtig ist!</div>
+<div class="instr-vn">与えられた語句から文を作りましょう。助動詞は sein と haben のどちらでしょうか。</div>
+<div class="fill-line"><span class="num">1.</span> ich / letztes Jahr / nach Spanien / fliegen <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">2.</span> wir / gestern / die Wohnung / putzen <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">3.</span> du / am Sonntag / ins Gebirge / wandern <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">4.</span> sie (Sg.) / gestern Abend / lange / telefonieren <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">5.</span> ihr / letzten Sommer / mit dem Zug / fahren <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">6.</span> Sie / vorgestern / spät / kommen <span class="blank-xl"></span></div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 20</span>
+<span>Seite 2 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 3 (Kulturinfo 1 + Grammatik 2: Partizipformen-Merktabelle + Häufige Fehler + Übung 2 + Übung 2b) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 20</h1>
+<h2>Regelmäßige und unregelmäßige Partizipien / 規則変化と不規則変化の過去分詞</h2>
+</div>
+<div class="badge">A1 · Lektion 20</div>
+</div>
+<!-- Kulturinfo 1 -->
+<div class="kultur-box">
+<div class="kb-title">🌍 Die Deutsche Bahn &amp; Reiseziele / ドイツの鉄道と旅行先</div>
+<div class="kb-de">Die Deutsche Bahn (DB) ist das größte Zugunternehmen Deutschlands und verbindet fast jede Stadt im Land. Viele Deutsche nutzen den Zug gern für Städtereisen oder Wochenendausflüge, weil man so bequem und ohne Stau reisen kann. Beliebte Reiseziele sind die Nord- und Ostsee im Norden, die Alpen im Süden (zum Wandern und Skifahren) sowie Städte wie Hamburg, München oder Dresden. Auch Auslandsreisen nach Italien, Spanien oder Österreich sind bei den Deutschen sehr beliebt.</div>
+<div class="kb-vn">ドイツ鉄道（Deutsche Bahn、略称 DB）は多くの都市を結んでいます。北海やバルト海、南部のアルプス地方、ハンブルク、ミュンヘン、ドレスデンなども旅行先の候補です。</div>
+</div>
+<!-- Grammatik 2 -->
+<div class="section-title">📖 Grammatik 2 — Partizipformen / 過去分詞の作り方</div>
+<div class="tip-box">
+<div class="tip-de">💡 Achtung: Ob ein Verb „sein" oder „haben" nimmt, hat NICHTS damit zu tun, ob sein Partizip regelmäßig oder unregelmäßig gebildet wird! Das sind zwei völlig unabhängige Fragen.</div>
+<div class="tip-vn">💡 過去分詞の作り方と、どちらの助動詞を使うかは別々に考えましょう。</div>
+</div>
+<table class="vocab">
+<colgroup><col style="width:22%"/><col style="width:28%"/><col style="width:50%"/></colgroup>
+<thead><tr><th>Infinitiv</th><th>Partizip</th><th>Muster</th></tr></thead>
+<tbody>
+<tr><td>gehen</td><td><strong>gegangen</strong></td><td class="vn-word">不規則（母音変化＋ge- … -en）</td></tr>
+<tr><td>fahren</td><td><strong>gefahren</strong></td><td class="vn-word">不規則（語幹の母音は同じ、ge- … -en）</td></tr>
+<tr><td>fliegen</td><td><strong>geflogen</strong></td><td class="vn-word">不規則（母音変化＋ge- … -en）</td></tr>
+<tr><td>kommen</td><td><strong>gekommen</strong></td><td class="vn-word">不規則（ge- … -en）</td></tr>
+<tr><td>reisen</td><td><strong>gereist</strong></td><td class="vn-word">✅ 規則的（ge- … -t）</td></tr>
+<tr><td>wandern</td><td><strong>gewandert</strong></td><td class="vn-word">✅ 規則的（ge- … -t）</td></tr>
+</tbody>
+</table>
+<div class="gram-box">
+<h4>⭐ reisen und wandern / sein を使う規則動詞2つ</h4>
+<div class="rule-de">Viele Lernende denken: „regelmäßig gebildet = automatisch haben". Das stimmt NICHT! Bei den Verben dieser Lektion hilft dir vor allem die <strong>Bedeutung</strong> des Verbs bei der Wahl von „sein" oder „haben". Die Partizip-Form allein entscheidet nicht über das Hilfsverb.</div>
+<div class="rule-vn">助動詞は文中の動詞の意味に合わせて選びます。reisen と wandern の過去分詞は規則的で、この課の用法ではどちらも sein を使います。</div>
+</div>
+<div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="wb-de"><span class="wb-err">❌ „Ich bin gefliegt."</span> → <span class="wb-ok">✅ „Ich bin geflogen."</span> — unregelmäßiges Partizip, nicht „gefliegt"!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Ich bin gefliegt."</span> → <span class="wb-ok">✅ „Ich bin geflogen."</span> — fliegen の過去分詞は geflogen です。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Du bist gegehen."</span> → <span class="wb-ok">✅ „Du bist gegangen."</span> — auch hier: unregelmäßiges Partizip!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Du bist gegehen."</span> → <span class="wb-ok">✅ „Du bist gegangen."</span> — ここでも不規則な形を使います。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Sie ist gewandern."</span> → <span class="wb-ok">✅ „Sie ist gewandert."</span> — regelmäßiges Partizip endet auf „-t", nicht auf „-n"!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Sie ist gewandern."</span> → <span class="wb-ok">✅ „Sie ist gewandert."</span> — この規則動詞の過去分詞は -t で終わります。</div>
+</div>
+<!-- Übung 2 -->
+<div class="ubung-header">Übung 2 — Perfekt mit ist / 練習2　ist＋過去分詞</div>
+<div class="ubung-body">
+<div class="instr-de">Bilde die Perfekt-Form mit „ist" zum gegebenen Infinitiv.</div>
+<div class="instr-vn">ist と指定された動詞の過去分詞で現在完了形を作りましょう。</div>
+<div class="fill-line"><span class="num">1.</span> gehen → ist <span class="blank"></span> <span class="vn-word">（歩く）</span></div>
+<div class="fill-line"><span class="num">2.</span> fahren → ist <span class="blank"></span> <span class="vn-word">（乗り物で行く）</span></div>
+<div class="fill-line"><span class="num">3.</span> fliegen → ist <span class="blank"></span> <span class="vn-word">（飛行機で行く）</span></div>
+<div class="fill-line"><span class="num">4.</span> kommen → ist <span class="blank"></span> <span class="vn-word">（到着する）</span></div>
+<div class="fill-line"><span class="num">5.</span> reisen → ist <span class="blank"></span> <span class="vn-word">（旅行する）</span></div>
+<div class="fill-line"><span class="num">6.</span> wandern → ist <span class="blank"></span> <span class="vn-word">（ハイキングをする）</span></div>
+</div>
+<!-- Übung 2b -->
+<div class="ubung-header">Übung 2b — Fehler korrigieren / 練習2b　間違いを直そう</div>
+<div class="ubung-body">
+<div class="instr-de">Jeder Satz enthält einen Fehler beim Partizip. Finde ihn und schreibe den korrekten Satz.</div>
+<div class="instr-vn">各文の過去分詞の間違いを見つけ、正しい文全体を書きましょう。</div>
+<div class="fill-line"><span class="num">1.</span> Ich bin gefliegt. <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">2.</span> Du bist gegehen. <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">3.</span> Wir sind gefahrt. <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">4.</span> Sie ist gewandern. <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">5.</span> Er ist gekommt. <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">6.</span> Ihr seid gereisen. <span class="blank-xl"></span></div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 20</span>
+<span>Seite 3 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 4 (GAME: Der Perfekt-Express + Kulturinfo 2) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 20</h1>
+<h2>Der Perfekt-Express / 現在完了形の列車</h2>
+</div>
+<div class="badge">A1 · Lektion 20</div>
+</div>
+<!-- Game: Der Perfekt-Express -->
+<div class="game-header">🚂 Der Perfekt-Express / サイコロで現在完了形を練習しよう</div>
+<div class="game-body">
+<div class="instr-de">Würfle dreimal (oder wähle dreimal eine Zahl von 1–6). Entscheide zuerst: sein oder haben? Bilde dann blitzschnell den korrekten Perfekt-Satz!</div>
+<div class="instr-vn">サイコロを3回振るか、1～6から数字を3つ選びましょう。sein か haben を選んで、現在完了形の文を作りましょう。</div>
+<div class="wuerfel-grid drei-spalten">
+<div class="wuerfel-spalte">
+<div class="ws-title">Würfel 1: Subjekt</div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">1</span> <span>ich <span class="ipa" lang="de">[ɪç]</span><br><span lang="ja">私</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">2</span> <span>du <span class="ipa" lang="de">[duː]</span><br><span lang="ja">親しい相手1人</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">3</span> <span>er/sie <span class="ipa" lang="de">[eːɐ̯ ziː]</span><br><span lang="ja">彼／彼女</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">4</span> <span>wir <span class="ipa" lang="de">[viːɐ̯]</span><br><span lang="ja">私たち</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">5</span> <span>ihr <span class="ipa" lang="de">[iːɐ̯]</span><br><span lang="ja">親しい相手が複数</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">6</span> <span>Sie <span class="ipa" lang="de">[ziː]</span><br><span lang="ja">あなた、皆さん（敬称）</span></span></div>
+</div>
+<div class="wuerfel-spalte">
+<div class="ws-title">Würfel 2: Ziel/Zeit</div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">1</span> <span>gestern nach Berlin <span class="ipa" lang="de">[ˈɡɛstɐn naːx bɛʁˈliːn]</span><br><span lang="ja">昨日・ベルリンへ</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">2</span> <span>letztes Jahr nach Italien <span class="ipa" lang="de">[ˈlɛt͡stəs jaːɐ̯ naːx iˈtaːli̯ən]</span><br><span lang="ja">昨年・イタリアへ</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">3</span> <span>am Wochenende ans Meer <span class="ipa" lang="de">[am ˈvɔxn̩ˌʔɛndə ans meːɐ̯]</span><br><span lang="ja">週末・海辺へ</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">4</span> <span>gestern Abend nach Hause <span class="ipa" lang="de">[ˈɡɛstɐn ˈaːbn̩t naːx ˈhaʊ̯zə]</span><br><span lang="ja">昨夜・家へ</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">5</span> <span>letzten Sommer in die Berge <span class="ipa" lang="de">[ˈlɛt͡stn̩ ˈzɔmɐ ɪn diː ˈbɛʁɡə]</span><br><span lang="ja">去年の夏・山へ</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">6</span> <span>vorgestern <span class="ipa" lang="de">[ˈfoːɐ̯ˌɡɛstɐn]</span><br><span lang="ja">おととい</span></span></div>
+</div>
+<div class="wuerfel-spalte">
+<div class="ws-title">Würfel 3: Aktivität</div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">1</span> <span>fahren <span class="ipa" lang="de">[ˈfaːʁən]</span><br><span lang="ja">乗り物で行く、運転する</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">2</span> <span>fliegen <span class="ipa" lang="de">[ˈfliːɡn̩]</span><br><span lang="ja">飛ぶ</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">3</span> <span>gehen <span class="ipa" lang="de">[ˈɡeːən]</span><br><span lang="ja">歩く、行く</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">4</span> <span>bleiben <span class="ipa" lang="de">[ˈblaɪ̯bn̩]</span><br><span lang="ja">とどまる</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">5</span> <span>wandern <span class="ipa" lang="de">[ˈvandɐn]</span><br><span lang="ja">ハイキングをする</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">6</span> <span>telefonieren 🪤 <span class="ipa" lang="de">[telefoˈniːʁən]</span><br><span lang="ja">電話で話す</span></span></div>
+</div>
+</div>
+<div class="tip-box">
+<div class="tip-de">🪤 Die Falle: Würfelst du bei Würfel 3 eine „6" (telefonieren), benutze nur die <strong>Zeitangabe</strong> aus Würfel 2 (ohne das Ziel) . Bei „bleiben“ (4) kannst du den Ort auch weglassen oder als Wo?-Angabe formulieren.</div>
+<div class="tip-vn">⚠️ 3つ目の数字が6（telefonieren）のときは、2列目から <strong>時を表す語句だけ</strong> を選び、目的地は省きます。4（bleiben）のときは、場所を省くか、Wo? に答える場所の表現に変えましょう。</div><div class="instr-vn">bleiben は「その場所にとどまる」という意味です。Wohin?（どこへ）→ Wo?（どこに）<br>nach Berlin → in Berlin ／ nach Italien → in Italien ／ ans Meer → am Meer<br>nach Hause → zu Hause ／ in die Berge → in den Bergen<br>Ich bin nach Hause gefahren.（家に帰りました。）／ Ich bin zu Hause geblieben.（家にいました。）</div>
+</div>
+<div class="punkte-box">
+<div class="punkte-item">⭐ <span class="pk-zahl">1 Punkt</span> für die richtige Hilfsverb-Wahl (sein/haben)</div>
+<div class="punkte-item">⭐ <span class="pk-zahl">1 Punkt</span> für das korrekte Partizip</div>
+<div class="punkte-item falle">🪤 <span class="pk-zahl">+5 Bonus-Punkte</span> bei korrektem „haben" für telefonieren!</div>
+</div>
+<div class="instr-de" style="margin-bottom:3px;">Vorgegebene Würfe — bilde den Perfekt-Satz: <span class="vn-word" style="font-style:normal;">次の数字の組み合わせで文を作りましょう。</span></div>
+<div class="wuerfel-kombi"><span class="wk-num">1.</span><span class="wk-set"><span class="wuerfel-zahl">3</span><span class="wuerfel-zahl">2</span><span class="wuerfel-zahl">1</span></span><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+<div class="wuerfel-kombi"><span class="wk-num">2.</span><span class="wk-set"><span class="wuerfel-zahl">1</span><span class="wuerfel-zahl">4</span><span class="wuerfel-zahl">6</span></span><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+<div class="wuerfel-kombi"><span class="wk-num">3.</span><span class="wk-set"><span class="wuerfel-zahl">5</span><span class="wuerfel-zahl">5</span><span class="wuerfel-zahl">5</span></span><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+<div class="wuerfel-kombi"><span class="wk-num">4.</span><span class="wk-set" style="color:#9a3412; font-weight:700; font-size:9.5px;">🎲 Freie Runde — würfle selbst!</span><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+<div class="instr-de" style="margin-top:4px;">🪞 Selbsteinschätzung (kein Partner nötig!): <span class="vn-word" style="font-style:normal;">一人で練習した後の確認</span></div>
+<div class="fill-line">Wie viele Punkte hast du erreicht? <span class="blank"></span> / In die Falle getappt? <span class="blank"></span></div>
+</div>
+<!-- Kulturinfo 2 -->
+<div class="kultur-box">
+<div class="kb-title">🌍 Fernweh / 遠くへ旅に出たい気持ち</div>
+<div class="kb-de">Das deutsche Wort „Fernweh" bedeutet wörtlich „Schmerz nach der Ferne" — die starke Sehnsucht, neue, weit entfernte Orte zu entdecken. Es ist das Gegenteil von „Heimweh" (Sehnsucht nach zu Hause). Viele Sprachen haben kein einziges Wort dafür! Das zeigt, wie wichtig Reisen und Entdecken in der deutschen Kultur sind — kein Wunder, dass die Deutschen zu den reisefreudigsten Nationen Europas gehören.</div>
+<div class="kb-vn">Fernweh は遠くへ旅に出たいという強い気持ちです。Heimweh（故郷を懐かしむ気持ち）と一緒に覚えましょう。</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 20</span>
+<span>Seite 4 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 5 (Dialog + Lesetext + MC) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 20</h1>
+<h2>Dialog &amp; Lesetext / 会話と読解</h2>
+</div>
+<div class="badge">A1 · Lektion 20</div>
+</div>
+<!-- Dialog -->
+<div class="section-title">💬 Beispieldialog / 会話例</div>
+<div class="dialog-box">
+<div class="dialog-line"><span class="speaker">Anna:</span>Wohin bist du in den Urlaub gefahren?</div>
+<div class="dialog-line"><span class="speaker">Ben:</span>Ich bin nach Italien geflogen! Und du, wohin bist du gereist?</div>
+<div class="dialog-line"><span class="speaker">Anna:</span>Ich bin mit dem Auto ans Meer gefahren, mit meiner Familie.</div>
+<div class="dialog-line"><span class="speaker">Ben:</span>Was habt ihr dort gemacht?</div>
+<div class="dialog-line"><span class="speaker">Anna:</span>Wir sind jeden Tag gewandert und haben viele Fotos gemacht.</div>
+<div class="dialog-line"><span class="speaker">Ben:</span>Und ich bin in Rom viel zu Fuß gegangen und habe die Stadt fotografiert.</div>
+<div class="dialog-line"><span class="speaker">Anna:</span>Bist du auch mit dem Zug gefahren?</div>
+<div class="dialog-line"><span class="speaker">Ben:</span>Ja, einmal! Ich bin mit dem Zug nach Florenz gefahren.</div>
+<div class="dialog-line"><span class="speaker">Anna:</span>Das klingt toll! Ich möchte nächstes Jahr auch mit dem Zug reisen.</div>
+<div class="dialog-line"><span class="speaker">Ben:</span>Gute Idee!</div>
+</div><div class="vok-hilfe"><div class="vok-hilfe-title">🔎 Verständnishilfe / 会話のための語彙</div><div class="vok-hilfe-grid"><div class="vok-hilfe-item"><span class="vw">ans Meer <span class="ipa" lang="de">[ans meːɐ̯]</span></span><span class="vv">海辺へ</span></div><div class="vok-hilfe-item"><span class="vw">zu Fuß <span class="ipa" lang="de">[t͡suː fuːs]</span></span><span class="vv">徒歩で</span></div><div class="vok-hilfe-item"><span class="vw">einmal <span class="ipa" lang="de">[ˈaɪ̯nmaːl]</span></span><span class="vv">一度</span></div><div class="vok-hilfe-item"><span class="vw">Das klingt toll! <span class="ipa" lang="de">[das klɪŋt tɔl]</span></span><span class="vv">すてきですね！</span></div></div></div>
+<!-- Lesetext -->
+<div class="section-title">📄 Lesetext / 読解</div>
+<div class="lese-box"><div class="instr-vn">losfahren → ist losgefahren（出発した）／ ankommen → ist angekommen（着いた）／ essen → hat gegessen（食べた）</div>
+    Lisa und Tom sind letztes Wochenende in die Berge gefahren. Am Freitagabend haben sie die Koffer gepackt und sind dann früh ins Bett gegangen. Am Samstagmorgen sind sie mit dem Zug in die Berge gefahren — die Fahrt hat drei Stunden gedauert. Im Hotel haben sie schnell eingecheckt. Am Nachmittag sind sie gewandert und haben die schöne Landschaft fotografiert. Am Abend sind sie müde, aber glücklich ins Hotel zurückgekommen. Dort haben sie zusammen gelacht und Musik gehört. Am Sonntag sind sie noch einmal gewandert, bevor sie am Abend wieder mit dem Zug nach Hause gefahren sind. „Ein perfektes Wochenende!", haben Lisa und Tom am Ende gesagt.
+  </div><div class="vok-hilfe"><div class="vok-hilfe-title">🔎 Verständnishilfe / 読解のための語彙</div><div class="vok-hilfe-grid"><div class="vok-hilfe-item"><span class="vw">die Fahrt <span class="ipa" lang="de">[diː faːɐ̯t]</span><br>die Fahrten <span class="ipa" lang="de">[diː ˈfaːɐ̯tn̩]</span></span><span class="vv">乗り物での移動（ここでは列車での移動）</span></div><div class="vok-hilfe-item"><span class="vw">dauern <span class="ipa" lang="de">[ˈdaʊ̯ɐn]</span></span><span class="vv">続く、時間がかかる</span></div><div class="vok-hilfe-item"><span class="vw">einchecken <span class="ipa" lang="de">[ˈaɪ̯nˌt͡ʃɛkn̩]</span></span><span class="vv">チェックインする</span></div><div class="vok-hilfe-item"><span class="vw">die Landschaft <span class="ipa" lang="de">[diː ˈlantˌʃaft]</span><br>die Landschaften <span class="ipa" lang="de">[diː ˈlantˌʃaftn̩]</span></span><span class="vv">景色</span></div></div></div>
+<div class="mc-block">
+<div class="mc-frage">1. Wohin sind Lisa und Tom gefahren?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) ans Meer</span>
+<span><span class="mc-kreis"></span> b) in die Stadt</span>
+<span><span class="mc-kreis"></span> c) in die Berge</span>
+</div>
+<div class="mc-frage">2. Was haben sie am Freitagabend gemacht?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) sie sind sofort gefahren</span>
+<span><span class="mc-kreis"></span> b) sie haben die Koffer gepackt</span>
+<span><span class="mc-kreis"></span> c) sie haben telefoniert</span>
+</div>
+<div class="mc-frage">3. Wie lange hat die Zugfahrt gedauert?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) drei Stunden</span>
+<span><span class="mc-kreis"></span> b) eine Stunde</span>
+<span><span class="mc-kreis"></span> c) einen ganzen Tag</span>
+</div>
+<div class="mc-frage">4. Was haben sie am Nachmittag gemacht?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) sie haben nur telefoniert</span>
+<span><span class="mc-kreis"></span> b) sie sind sofort nach Hause gefahren</span>
+<span><span class="mc-kreis"></span> c) sie sind gewandert und haben fotografiert</span>
+</div>
+<div class="mc-frage">5. Wie sind sie am Abend ins Hotel zurückgekommen?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) mit dem Auto</span>
+<span><span class="mc-kreis"></span> b) müde, aber glücklich</span>
+<span><span class="mc-kreis"></span> c) mit dem Flugzeug</span>
+</div>
+<div class="mc-frage">6. Wann sind sie wieder nach Hause gefahren?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) am Sonntagabend</span>
+<span><span class="mc-kreis"></span> b) am Samstagabend</span>
+<span><span class="mc-kreis"></span> c) am Montagmorgen</span>
+</div>
+<div class="freie-frage">
+<div class="ff-de">➕ Freie Zusatzfrage: Bist du schon einmal gereist oder gewandert? Wohin bist du gefahren oder geflogen? Antworte zuerst selbst und vergleiche danach mit dem Modell auf Seite 6.</div>
+<div class="ff-vn">➕ 自由回答　旅行やハイキングをしたことがありますか。どこに行きましたか。答えてから6ページの例と比べましょう。</div>
+</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 20</span>
+<span>Seite 5 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 6 (Freies Sprechen + Abschlussaufgabe + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 20</h1>
+<h2>Freies Sprechen, Abschlussaufgabe &amp; Antworten / 会話・総合練習・解答</h2>
+</div>
+<div class="badge">A1 · Lektion 20</div>
+</div>
+<!-- Freies Sprechen -->
+<div class="section-title">🃏 Freies Sprechen / 自由に話そう</div>
+<div class="tip-box">
+<div class="tip-de">Sprich zuerst selbst. Versuche etwa 30 Sekunden zu antworten und vergleiche danach mit den Beispielen unten.</div>
+<div class="tip-vn">まず自分で30秒ほど話し、下の解答例と比べましょう。</div>
+</div>
+<div class="karten-grid">
+<div class="sprech-karte">
+<div class="karte-num">Karte 1</div>
+<div class="wort-pill">reisen</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Wohin bist du letztes Jahr gereist?</div>
+<div class="anweisung-vn">去年はどこへ旅行しましたか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 2</div>
+<div class="wort-pill">Verkehrsmittel</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Wie bist du gestern nach Hause gekommen?</div>
+<div class="anweisung-vn">昨日はどうやって家に帰りましたか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 3</div>
+<div class="wort-pill">wandern</div>
+<div class="prompt-row"><span class="prompt-tag satz">Satz</span></div>
+<div class="anweisung-de">Bilde einen Perfekt-Satz mit „wandern" oder „reisen".</div>
+<div class="anweisung-vn">wandern または reisen で現在完了形の文を作りましょう。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 4</div>
+<div class="wort-pill">fliegen</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Bist du schon einmal geflogen? Wohin?</div>
+<div class="anweisung-vn">飛行機に乗ったことがありますか。どこに行きましたか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+</div>
+<!-- Abschlussaufgabe -->
+<div class="ha-box">
+<h4>🎯 Abschlussaufgabe / 総合練習</h4>
+<div class="ha-item">✏️ <strong>Meine letzte Reise / 前回の旅行</strong> Schreibe zuerst selbst 5–6 Sätze im Perfekt über deinen letzten Ausflug oder Urlaub. Benutze mindestens 3 Verben mit „sein“ und mindestens 2 Verben mit „haben“. Vergleiche danach mit dem Modell und dem Selbstcheck unten.
+      <div class="ha-vn">最近の旅行や休暇について、自分で5～6文書きましょう。sein と組み合わせる動詞を3つ以上、haben と組み合わせる動詞を2つ以上使いましょう。書き終えたら解答例とチェック項目を確認しましょう。</div>
+</div>
+</div>
+<!-- Antworten -->
+<div class="antworten">
+<h4>✅ Antworten / 解答</h4>
+<p><strong>Wiederholung (Lektion 19):</strong> 1. habe   2. telefoniert   3. Ich habe gestern gelernt. / Gestern habe ich gelernt.</p>
+<p><strong>Übung 1 (nur sein):</strong> 1. bin   2. bist   3. ist   4. sind   5. seid   6. sind</p>
+<p><strong>Übung 1b (sein/haben-Form):</strong> 1. bin   2. haben   3. bist   4. hat   5. seid   6. sind</p>
+<p><strong>Übung 1c (ganze Perfekt-Sätze):</strong> 1. Ich bin letztes Jahr nach Spanien geflogen.   2. Wir haben gestern die Wohnung geputzt.   3. Du bist am Sonntag ins Gebirge gewandert.   4. Sie hat gestern Abend lange telefoniert.   5. Ihr seid letzten Sommer mit dem Zug gefahren.   6. Sie sind vorgestern spät gekommen.</p>
+<p><strong>Übung 2 (Partizip mit ist):</strong> 1. gegangen   2. gefahren   3. geflogen   4. gekommen   5. gereist   6. gewandert</p>
+<p><strong>Übung 2b (Fehler korrigieren):</strong> 1. Ich bin geflogen.   2. Du bist gegangen.   3. Wir sind gefahren.   4. Sie ist gewandert.   5. Er ist gekommen.   6. Ihr seid gereist.</p>
+<p><strong>Perfekt-Express, Beispiele:</strong> 1. (3,2,1) Er ist letztes Jahr nach Italien gefahren.   2. (1,4,6) Ich habe gestern Abend telefoniert. (+5 Bonus, da nur die Zeitangabe verwendet wurde!)   3. (5,5,5) Ihr seid letzten Sommer in die Berge gewandert.</p>
+<p><strong>Leseverständnis:</strong> 1. c) in die Berge   2. b) sie haben die Koffer gepackt   3. a) drei Stunden   4. c) sie sind gewandert und haben fotografiert   5. b) müde, aber glücklich   6. a) am Sonntagabend</p>
+<p><strong>Freie Zusatzfrage – Modell:</strong> Ja, ich bin schon gereist. Letztes Jahr bin ich nach Nagano gefahren. Ich bin mit dem Zug gefahren und bin dort viel gewandert.<br/><span style="font-style:italic;">解答例　旅行をしたことがあります。去年、電車で長野に行き、現地でたくさんハイキングをしました。</span><br/><strong>Selbstcheck:</strong> Mindestens 2–3 vollständige Sätze? „sein“ korrekt konjugiert? Partizip am Satzende? Reise-/Bewegungsverb passend verwendet?<br/><span style="font-style:italic;">自己チェック　2～3文で答えましたか。sein の活用は正しく、過去分詞は文末にありますか。動詞の選び方は適切ですか。</span></p>
+<p><strong>Freies Sprechen (Beispiele):</strong> Karte 1: Letztes Jahr bin ich nach Portugal gereist.   Karte 2: Ich bin gestern mit dem Bus nach Hause gekommen.   Karte 3: Wir sind am Wochenende gewandert.   Karte 4: Ja, ich bin schon nach England geflogen.<br/><strong>Selbstcheck:</strong> Hilfsverb „sein“ korrekt? Partizip korrekt? Partizip am Satzende? Deine Antwort darf anders sein.<br/><span style="font-style:italic;">自己チェック　sein と過去分詞を正しく使えましたか。過去分詞は文末にありますか。答えは違ってもかまいません。</span></p>
+<p><strong>Abschlussaufgabe – Modell:</strong> Letztes Jahr bin ich mit meiner Familie nach Kobe gefahren. Wir sind am Morgen sehr früh losgefahren und am Mittag angekommen. Im Urlaub sind wir viel gewandert. Am Abend haben wir im Hotel gegessen und lange telefoniert. Am nächsten Tag haben wir viele Fotos gemacht.<br/><span style="font-style:italic;">解答例　去年、家族で神戸へ行きました。朝早く出発し、昼に着きました。休暇中はよくハイキングをしました。夜はホテルで食事をして、長い間電話で話しました。翌日は写真をたくさん撮りました。</span><br/><strong>Selbstcheck:</strong> 5–6 Sätze? Mindestens 3 Verben mit „sein“? Mindestens 2 Verben mit „haben“? Hilfsverb korrekt? Partizip am Satzende?<br/><span style="font-style:italic;">□ 5～6文　□ sein を使う動詞が3つ以上　□ haben を使う動詞が2つ以上　□ 助動詞が正しい　□ 過去分詞は文末</span></p>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 20 · お疲れさまでした！</span>
+<span>Seite 6 / 6</span>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Deutsch A1 — Lektion 11</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 7mm 12mm 3mm 12mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.plural { display:inline-block; background:#fef9c3; color:#854d0e; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 4px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 90px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 5px 9px; margin-bottom: 4px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0 6px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 1px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 5px 8px; margin-bottom: 4px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 2px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 5px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 5px 9px; margin: 4px 0; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.14; font-size: 10.7px; }
+.compact .doc-header { padding-bottom: 2px; margin-bottom: 4px; }
+.compact .section-title { margin: 4px 0 2px 0; }
+.compact table { margin-bottom: 2px; }
+.compact table.vocab th, .compact table.vocab td { padding: 1.5px 5px; }
+.compact .gram-box { padding: 3px 7px; margin-bottom: 2px; }
+.compact .tip-box { padding: 2px 6px; margin: 1px 0; }
+.compact .warn-box { padding: 2px 6px; margin: 1px 0 3px 0; }
+.compact .ubung-header { padding: 1px 7px; }
+.compact .ubung-body { padding: 3px 7px; margin-bottom: 2px; }
+.compact .fill-line { margin-bottom: 0px; }
+.compact .footer { margin-top: 2px; padding-top: 1px; }
+.compact .phon-box { padding: 2px 7px; margin-bottom: 2px; }
+.compact .kultur-box { padding: 3px 8px; margin: 2px 0 3px 0; }
+.compact .dialog-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .lese-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .mc-block { margin-bottom: 2px; }
+.compact .mc-optionen { margin-bottom: 3px; }
+.compact .ha-box { padding: 3px 8px; }
+.compact .antworten { padding: 3px 8px; }
+.compact .wiederholung-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .karten-grid { margin-top: 2px; gap: 5px; }
+.compact .sprech-karte { padding: 4px 6px; }
+.compact .sprech-karte .karte-num { padding: 1px 6px; margin-bottom: 2px; }
+.compact .sprech-karte .wort-pill { font-size: 11px; padding: 2px 4px; margin-bottom: 2px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 2px; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 2px; }
+.compact .gegenteile-box { padding: 4px 9px; margin-bottom: 3px; }
+.compact .wortsalat-item { margin-bottom: 3px; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .gegenteile-box: Zuordnungsspiel ===== */
+.gegenteile-box { border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 12px; background: #fafafa; margin-bottom: 5px; }
+.gegenteile-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 18px; }
+.gegenteile-spalte-label { font-size: 9px; text-transform: uppercase; letter-spacing: 0.4px; color: #94a3b8; font-weight: 700; margin-bottom: 3px; }
+.gt-item { display: flex; align-items: center; gap: 6px; font-size: 10.5px; margin-bottom: 3px; }
+.gt-chip { display: inline-block; background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; font-weight: 700; font-size: 10px; padding: 2px 8px; border-radius: 6px; min-width: 18px; text-align: center; }
+.gt-letter { display: inline-block; background: #fce7f3; border: 1px solid #f9a8d4; color: #9d174d; font-weight: 700; font-size: 10px; padding: 2px 8px; border-radius: 6px; min-width: 18px; text-align: center; }
+.gt-blank { border-bottom: 1px solid #94a3b8; min-width: 26px; display: inline-block; text-align: center; }
+
+/* ===== .wortsalat: Satzbau-Scramble (auch für das Spiel genutzt) ===== */
+.wortsalat-item { margin-bottom: 6px; }
+.wortsalat-num { font-weight: 700; color: #64748b; margin-right: 4px; font-size: 10.5px; }
+.wortsalat-situation { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 2px; margin-left: 20px; }
+.wortsalat-woerter { display: inline-flex; gap: 4px; flex-wrap: wrap; vertical-align: middle; }
+.wort-chip { display: inline-block; background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; font-size: 10px; font-weight: 600; padding: 2px 7px; border-radius: 6px; }
+.wortsalat-answer-row { display: flex; align-items: center; gap: 6px; margin-top: 2px; margin-left: 20px; }
+.wortsalat-arrow { color: #94a3b8; font-weight: 700; }
+
+/* ===== .game-header: Spielelement (aktive Auflockerung) ===== */
+.game-header { background: #ea580c; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.game-body { border: 0.5px solid #fdba74; border-top: none; border-radius: 0 0 5px 5px; padding: 6px 8px; margin-bottom: 4px; background: #fff7ed; }
+.game-body .instr-de { font-size: 10px; color: #7c2d12; font-style: italic; }
+.game-body .instr-vn { font-size: 9.5px; color: #c2410c; font-style: italic; margin-bottom: 4px; }
+.game-body .wort-chip { background: #ffedd5; border-color: #fdba74; color: #7c2d12; }
+
+
+/* ===== Verständnishilfe wie in den vorherigen Lektionen ===== */
+.hilfe-vocab { margin: 2px 0 5px 0; border: 0.5px solid #dbe3ea; border-radius: 5px; overflow: hidden; }
+.hilfe-vocab .hilfe-title { background:#f8fafc; color:#64748b; font-size:9px; font-weight:700; padding:2px 6px; }
+.hilfe-vocab table { margin:0; table-layout:fixed; }
+.hilfe-vocab td { padding:1.5px 6px; border-top:0.5px solid #e2e8f0; font-size:9.5px; }
+.hilfe-vocab td:first-child { width:45%; font-weight:600; }
+.hilfe-vocab td:last-child { color:#0f766e; }
+
+/* ===== Platzhalter für die geplante Uhr-Grafik (Bild wird später erstellt) ===== */
+.clock-placeholder { border:1.5px dashed #94a3b8; border-radius:10px; background:#f8fafc; padding:14px 12px; margin:5px 0 8px; text-align:center; }
+.clock-placeholder .cp-title { font-size:13px; font-weight:800; color:#1e3a8a; margin-bottom:5px; }
+.clock-placeholder .cp-main { display:grid; grid-template-columns:1fr 90px 1fr; gap:8px; align-items:center; margin:8px auto; max-width:620px; }
+.clock-placeholder .cp-side { border-radius:8px; padding:12px 8px; font-size:18px; font-weight:900; }
+.clock-placeholder .cp-nach { background:#dbeafe; color:#1e40af; }
+.clock-placeholder .cp-vor { background:#ffedd5; color:#9a3412; }
+.clock-placeholder .cp-half { background:#fef9c3; color:#854d0e; border-radius:50%; width:86px; height:86px; display:flex; align-items:center; justify-content:center; font-weight:900; margin:auto; }
+.clock-placeholder .cp-note { font-size:9.5px; color:#64748b; }
+
+
+/* ===== Uhrzeit-Training: größere Schrift + analoge Uhren ===== */
+.clock-training { font-size: 12.5px; line-height: 1.3; }
+.clock-training .section-title { font-size: 12px; }
+.clock-training .instr-de { font-size: 11.5px; font-weight: 600; }
+.clock-training .instr-vn { font-size: 10.8px; }
+.clock-visual { display:flex; justify-content:center; margin:4px 0 7px; }
+.clock-visual svg { width:520px; max-width:100%; height:auto; }
+.mini-clock-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px 14px; margin-top:7px; }
+.mini-clock-item { text-align:center; font-size:11px; font-weight:700; }
+.mini-clock-item svg { width:92px; height:92px; display:block; margin:0 auto 2px; }
+.adverb-vn { display:block; color:#0f766e; font-size:9px; font-weight:500; margin-top:1px; }
+.exercise-row { font-size:10.5px; margin:3px 0; display:flex; align-items:center; gap:5px; }
+.exercise-row .line { flex:1; border-bottom:1px solid #94a3b8; height:13px; }
+
+.selfcheck-box { background:#f0fdf4; border-left:3px solid #16a34a; border-radius:0 6px 6px 0; padding:5px 9px; margin:4px 0; font-size:10px; }
+.selfcheck-box .sc-title { font-weight:700; color:#166534; margin-bottom:2px; }
+.selfcheck-box .sc-vn { color:#15803d; font-size:9.5px; margin-bottom:2px; }
+.selfcheck-box .sc-item { margin:1px 0; color:#14532d; }
+.model-box { background:#eff6ff; border:0.5px solid #93c5fd; border-radius:6px; padding:5px 9px; margin:4px 0; font-size:10px; }
+.model-box .model-title { font-weight:700; color:#1e40af; margin-bottom:2px; }
+.model-box .model-vn { color:#2563eb; font-size:9.5px; margin-top:2px; }
+
+@media print {
+  .dialog-box, .hilfe-vocab, .ha-box, .antworten, .selfcheck-box, .model-box { break-inside: avoid; page-break-inside: avoid; }
+}
+</style>
+<style>
+body {font-family:"Segoe UI","Yu Gothic","Noto Sans CJK JP",sans-serif}
+.ipa,.phonetik {font-family:"Segoe UI","Doulos SIL","Yu Gothic",sans-serif; white-space:normal}
+.ipa {font-weight:400; color:#475569}
+table.vocab th {white-space:normal}
+.wuerfel-zeile .ipa {display:block}
+@media screen and (max-width:820px) {
+  .page,.page.compact {width:100%; min-height:0; min-width:0; padding:18px 12px}
+  table {max-width:100%; overflow-wrap:anywhere}
+  table.vocab colgroup col {width:auto !important}
+  table.vocab td,.vocab th {padding-inline:4px}
+  .mini-clock-grid,.karten-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mini-clock-item svg {max-width:100%}
+  .two-col,.gegenteile-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wuerfel-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .wuerfel-spalte {overflow-wrap:anywhere}
+  .wuerfel-kombi .blank-long {min-width:0; width:100%}
+  .blank,.blank-long,.blank-xl {max-width:100%}
+  .fill-line {flex-wrap:wrap}
+}
+</style>
+<style>@page{size:A4;margin:0}@media print{html,body{margin:0!important;padding:0!important}.page{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;break-after:page!important}.page:last-of-type{break-after:auto!important}}</style><style>@media print{}.vok-hilfe-item{grid-template-columns:minmax(0,48fr) minmax(0,52fr);overflow-wrap:anywhere}</style></head>
+<body>
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Phonetik + Lernziele + Wortschatz Uhrzeit + Tageszeiten) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 11</h1>
+<h2>Uhrzeiten &amp; Tagesablauf</h2>
+<h2>時刻と一日の過ごし方</h2>
+</div>
+<div class="badge">A1 · Lektion 11</div>
+</div>
+<!-- Wiederholung -->
+<div class="section-title">⏱️ WIEDERHOLUNG LEKTION 10 / 第10課の復習</div>
+<div class="wiederholung-box">
+<div class="wh-title">Grammatik-Warm-up: Lokaler Dativ mit „in“, „an“, „auf“ / 文法の復習　場所を表す3格</div>
+<div class="wiederholung-grid">
+<div class="wh-item">
+<div class="wh-laut">im/am</div>
+<div class="wh-mund">Ergänze: Der Tisch ist ___ Zimmer. (in + dem)</div>
+<div class="wh-beispiel">im と am のどちらを入れますか。</div>
+</div>
+<div class="wh-item">
+<div class="wh-laut">an der Wand</div>
+<div class="wh-mund">Wo hängt die Lampe? (Präposition + Artikel)</div>
+<div class="wh-beispiel">ランプは壁に掛かっています。どの前置詞と冠詞を使いますか。</div>
+</div>
+<div class="wh-item">
+<div class="wh-laut">Richtig?</div>
+<div class="wh-mund">„Das Bild ist auf der Wand." — ist das richtig?</div>
+<div class="wh-beispiel">この文は正しいですか。間違いがあれば直しましょう。</div>
+</div>
+</div>
+</div>
+<!-- Lernziele -->
+<div class="section-title">🎯 Lernziele / 学習目標</div>
+<div class="lernziele">
+<p class="de">Nach dieser Stunde kannst du: / <span style="font-weight:400; color:#3b82f6;">この課でできるようになること</span></p>
+<p class="de">✔ Die Uhrzeit formell (offiziell) und informell (umgangssprachlich) nennen <span class="vn">— 時刻表の読み方と日常会話の言い方で時刻を伝えられる。</span></p>
+<p class="de">✔ Trennbare Verben korrekt in der Verbklammer verwenden <span class="vn">— 分離動詞を正しい位置に置いて文を作れる。</span></p>
+<p class="de">✔ Mit „um", „gegen" und „von...bis" Zeitpunkte und Zeiträume ausdrücken <span class="vn">— um、gegen、von … bis … で時刻や時間帯を表せる。</span></p>
+<p class="de">✔ Den eigenen Tagesablauf chronologisch und zusammenhängend beschreiben <span class="vn">— 自分の一日を時間の順に説明できる。</span></p>
+</div>
+<!-- Legende -->
+<div class="section-title">🎨 Farbkodierung / 色分けの見方</div>
+<div class="legend">
+<div class="legend-item"><span class="der">der</span> maskulin / 男性</div>
+<div class="legend-item"><span class="die">die</span> feminin / 女性</div>
+<div class="legend-item"><span class="das">das</span> neutral / 中性</div>
+<div class="legend-item"><span class="warn">⚠️</span> unregelmäßig / 不規則</div>
+</div>
+<!-- Phonetik -->
+<div class="section-title">🔊 Aussprache-Minute / 発音練習</div>
+<div class="phon-box">
+<div class="phon-title">Langes und kurzes a: nach und acht / 長母音と短母音</div>
+<div class="phon-de">In nach [naːx] ist das a lang. In acht [axt] ist es kurz. Beide Wörter enthalten [x]. In acht folgt danach noch [t].</div>
+<div class="phon-vn">nach [naːx] の a は長く、acht [axt] の a は短く発音します。どちらにも [x] があり、acht ではその後に [t] が続きます。<br/>[x] は舌の奥を軟口蓋に近づけ、狭い隙間に息を通して出します。</div>
+<div class="phon-beispiele">Beispiele: n<strong>a</strong>ch [naːx] · <strong>a</strong>cht [axt] · Viertel n<strong>a</strong>ch <strong>a</strong>cht [ˈfɪʁtl̩ naːx axt]</div>
+</div>
+<!-- Wortschatz Uhrzeit -->
+<div class="section-title">📚 Wortschatz-Tabelle: Die Uhrzeit / 時刻と時間の語彙</div>
+<table class="vocab">
+<colgroup><col style="width:18%"/><col style="width:18%"/><col style="width:39%"/><col style="width:25%"/></colgroup>
+<thead><tr><th>Wort</th><th>発音記号・単数形と複数形</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>🕐 <span class="die">die</span>Uhr</td><td class="phonetik"><span class="ipa" lang="de">[diː uːɐ̯]<br>die Uhren [diː ˈuːʁən]</span></td><td>Wie viel Uhr is<strong>t</strong> es? <span class="vn-word">今何時ですか。</span></td><td class="vn-word">時計、～時</td></tr>
+<tr><td>⏳ <span class="die">die</span>Stunde</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈʃtʊndə]<br>die Stunden [diː ˈʃtʊndn̩]</span></td><td>Der Deutschkurs dauer<strong>t</strong> eine Stunde. <span class="vn-word">ドイツ語の授業は1時間です。</span></td><td class="vn-word">～時間（長さ）</td></tr>
+<tr><td>⏱️ <span class="die">die</span>Minute</td><td class="phonetik"><span class="ipa" lang="de">[diː miˈnuːtə]<br>die Minuten [diː miˈnuːtn̩]</span></td><td>Ich komme in fünf Minuten. <span class="vn-word">5分後に着きます。</span></td><td class="vn-word">分</td></tr>
+<tr><td>🕓 <span class="das">das</span>Viertel</td><td class="phonetik"><span class="ipa" lang="de">[das ˈfɪʁtl̩]<br>die Viertel [diː ˈfɪʁtl̩]</span></td><td>Es is<strong>t</strong> Viertel nach neun. <span class="vn-word">今は9時15分です。</span></td><td class="vn-word">4分の1（ここでは15分）</td></tr>
+<tr><td>➗ halb</td><td class="phonetik"><span class="ipa" lang="de">[halp]</span></td><td>Es is<strong>t</strong> halb ach<strong>t</strong>. <span class="vn-word">今は7時半です。</span></td><td class="vn-word">半分（時刻では次の正時の30分前）</td></tr>
+<tr><td>➡️ nach</td><td class="phonetik"><span class="ipa" lang="de">[naːx]</span></td><td>zehn nach zwei <span class="vn-word">2時10分</span></td><td class="vn-word">～時を…分過ぎて</td></tr>
+<tr><td>⬅️ vor</td><td class="phonetik"><span class="ipa" lang="de">[foːɐ̯]</span></td><td>zehn vor zwei <span class="vn-word">2時10分前（1時50分）</span></td><td class="vn-word">～時の…分前</td></tr>
+<tr><td>🌙 <span class="die">die</span>Mitternach<strong>t</strong></td><td class="phonetik"><span class="ipa" lang="de">[diː ˈmɪtɐnaxt]</span></td><td>Um Mitternach<strong>t</strong> schlafe ich schon. <span class="vn-word">夜中の12時にはもう寝ています。</span></td><td class="vn-word">午前0時、真夜中</td></tr>
+<tr><td>☀️ <span class="der">der</span>Mittag</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈmɪtaːk]<br>die Mittage [diː ˈmɪtaːɡə]</span></td><td>Um Mittag esse ich zu Hause. <span class="vn-word">昼は家で食べます。</span></td><td class="vn-word">正午、昼</td></tr>
+</tbody>
+</table>
+<div class="tip-box">
+<div class="tip-de">💡 Achtung, Logikfalle: „halb acht" bedeutet <strong>7:30</strong>, nicht 8:30! Man denkt auf Deutsch vorwärts zur nächsten vollen Stunde — „halb" heißt „auf dem halben Weg zu acht Uhr".</div>
+<div class="tip-vn">💡 halb acht は <strong>7:30</strong>です。日本語の「7時半」と違い、halb の後には次の正時を言います。</div>
+</div>
+<!-- Uhrzeit: Offiziell vs. Informell -->
+<div class="section-title">🕘 Uhrzeit sagen: Offiziell und informell / 時刻表と日常会話での時刻の言い方</div>
+<table class="vocab">
+<colgroup><col style="width:14%"/><col style="width:43%"/><col style="width:43%"/></colgroup>
+<thead>
+<tr>
+<th>Digital</th>
+<th style="background:#dbeafe; color:#1e40af;">🔵 Offiziell / 時刻表の読み方</th>
+<th style="background:#ffedd5; color:#9a3412;">🟠 Informell / 日常会話</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight:700;">9:00</td>
+<td style="background:#eff6ff; color:#1e3a8a;">neun Uhr<br><span class="ipa">[nɔʏ̯n uːɐ̯]</span></td>
+<td style="background:#fff7ed; color:#7c2d12;">neun Uhr <span class="ipa">[nɔʏ̯n uːɐ̯]</span><br/>Punk<strong>t</strong> neun <span class="ipa">[pʊŋkt nɔʏ̯n]</span><br/><span class="vn-word" style="font-size:8.8px;">= genau 9:00 (betont) / 9時ちょうどであることを強調</span></td>
+</tr>
+<tr>
+<td style="font-weight:700;">9:05</td>
+<td style="background:#eff6ff; color:#1e3a8a;">neun Uhr fünf<br><span class="ipa">[nɔʏ̯n uːɐ̯ fʏnf]</span></td>
+<td style="background:#fff7ed; color:#7c2d12;">fünf nach neun<br><span class="ipa">[fʏnf naːx nɔʏ̯n]</span></td>
+</tr>
+<tr>
+<td style="font-weight:700;">9:15</td>
+<td style="background:#eff6ff; color:#1e3a8a;">neun Uhr fünfzehn<br><span class="ipa">[nɔʏ̯n uːɐ̯ ˈfʏnfˌt͡seːn]</span></td>
+<td style="background:#fff7ed; color:#7c2d12;">Viertel nach neun<br><span class="ipa">[ˈfɪʁtl̩ naːx nɔʏ̯n]</span></td>
+</tr>
+<tr>
+<td style="font-weight:700;">9:30</td>
+<td style="background:#eff6ff; color:#1e3a8a;">neun Uhr dreißig<br><span class="ipa">[nɔʏ̯n uːɐ̯ ˈdʁaɪ̯sɪç]</span></td>
+<td style="background:#fff7ed; color:#7c2d12;">halb zehn ⚠️<br><span class="ipa">[halp t͡seːn]</span></td>
+</tr>
+<tr>
+<td style="font-weight:700;">9:40</td>
+<td style="background:#eff6ff; color:#1e3a8a;">neun Uhr vierzig<br><span class="ipa">[nɔʏ̯n uːɐ̯ ˈfɪʁt͡sɪç]</span></td>
+<td style="background:#fff7ed; color:#7c2d12;">zwanzig vor zehn<br><span class="ipa">[ˈt͡svant͡sɪç foːɐ̯ t͡seːn]</span></td>
+</tr>
+<tr>
+<td style="font-weight:700;">9:45</td>
+<td style="background:#eff6ff; color:#1e3a8a;">neun Uhr fünfundvierzig<br><span class="ipa">[nɔʏ̯n uːɐ̯ ˈfʏnfʊntˌfɪʁt͡sɪç]</span></td>
+<td style="background:#fff7ed; color:#7c2d12;">Viertel vor zehn<br><span class="ipa">[ˈfɪʁtl̩ foːɐ̯ t͡seːn]</span></td>
+</tr>
+<tr>
+<td style="font-weight:700;">9:55</td>
+<td style="background:#eff6ff; color:#1e3a8a;">neun Uhr fünfundfünfzig<br><span class="ipa">[nɔʏ̯n uːɐ̯ ˈfʏnfʊntˌfʏnft͡sɪç]</span></td>
+<td style="background:#fff7ed; color:#7c2d12;">fünf vor zehn<br><span class="ipa">[fʏnf foːɐ̯ t͡seːn]</span></td>
+</tr>
+<tr><td style="font-weight:700;">17:45</td><td style="background:#eff6ff;color:#1e3a8a;">siebzehn Uhr fünfundvierzig<br><span class="ipa">[ˈziːpˌt͡seːn uːɐ̯ ˈfʏnfʊntˌfɪʁt͡sɪç]</span></td><td style="background:#fff7ed;color:#7c2d12;">Viertel vor sechs<br><span class="ipa">[ˈfɪʁtl̩ foːɐ̯ zɛks]</span></td></tr>
+</tbody>
+</table>
+<div class="tip-box">
+<div class="tip-de">💡 <span style="color:#1e40af; font-weight:700;">Offiziell</span> hörst du am Bahnhof, im Radio oder auf Digitaluhren. <span style="color:#9a3412; font-weight:700;">Informell</span> benutzt du im Gespräch mit Freunden und Familie. Die ⚠️-Zeile „halb zehn" ist die häufigste Fehlerquelle — sie bedeutet 9:30, nicht 10:30! <strong>„Punkt neun"</strong> ist gesprochen/informell und betont: <strong>genau 9:00 Uhr</strong>.</div>
+<div class="tip-vn">💡 <span style="color:#1e40af; font-weight:700;">時刻表の読み方</span> 駅の放送やラジオなどで使います。デジタル時計の表示と同じ順です。 <span style="color:#9a3412; font-weight:700;">日常会話の言い方</span> 会話でよく使います。halb zehn は9時半です。 <strong>„Punkt neun"</strong> は会話で使い、次の意味を強調します。 <strong>9時ちょうど</strong>.</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 11</span>
+<span>Seite 1 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 2 NEU (Uhrzeit-Training + geplante Uhrgrafik) ═══════════════════════════════ -->
+<div class="page compact clock-training">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 11</h1>
+<h2>Uhrzeit-Training / 時刻を言う練習</h2>
+</div>
+<div class="badge">A1 · Lektion 11</div>
+</div>
+<div class="section-title">🕘 Visuelle Merkhilfe: nach – halb – vor / 時計で見る「～分過ぎ」「半」「～分前」</div>
+<div class="clock-visual"><svg aria-label="時刻の読み方　nach・halb・vor" role="img" viewBox="0 0 520 380"><path d="M 260 45 A 125 125 0 0 1 260 295 L 260 45 Z" fill="#dcfce7" opacity="0.8"></path><path d="M 260 295 A 125 125 0 0 1 260 45 L 260 295 Z" fill="#fee2e2" opacity="0.8"></path><circle cx="260" cy="170" fill="none" r="125" stroke="#334155" stroke-width="3"></circle><line stroke="#475569" stroke-width="2" x1="260.0" x2="260.0" y1="55.0" y2="45.0"></line><line stroke="#475569" stroke-width="1" x1="272.5" x2="273.1" y1="50.7" y2="45.7"></line><line stroke="#475569" stroke-width="1" x1="284.9" x2="286.0" y1="52.6" y2="47.7"></line><line stroke="#475569" stroke-width="1" x1="297.1" x2="298.6" y1="55.9" y2="51.1"></line><line stroke="#475569" stroke-width="1" x1="308.8" x2="310.8" y1="60.4" y2="55.8"></line><line stroke="#475569" stroke-width="2" x1="317.5" x2="322.5" y1="70.4" y2="61.7"></line><line stroke="#475569" stroke-width="1" x1="330.5" x2="333.5" y1="72.9" y2="68.9"></line><line stroke="#475569" stroke-width="1" x1="340.3" x2="343.6" y1="80.8" y2="77.1"></line><line stroke="#475569" stroke-width="1" x1="349.2" x2="352.9" y1="89.7" y2="86.4"></line><line stroke="#475569" stroke-width="1" x1="357.1" x2="361.1" y1="99.5" y2="96.5"></line><line stroke="#475569" stroke-width="2" x1="359.6" x2="368.3" y1="112.5" y2="107.5"></line><line stroke="#475569" stroke-width="1" x1="369.6" x2="374.2" y1="121.2" y2="119.2"></line><line stroke="#475569" stroke-width="1" x1="374.1" x2="378.9" y1="132.9" y2="131.4"></line><line stroke="#475569" stroke-width="1" x1="377.4" x2="382.3" y1="145.1" y2="144.0"></line><line stroke="#475569" stroke-width="1" x1="379.3" x2="384.3" y1="157.5" y2="156.9"></line><line stroke="#475569" stroke-width="2" x1="375.0" x2="385.0" y1="170.0" y2="170.0"></line><line stroke="#475569" stroke-width="1" x1="379.3" x2="384.3" y1="182.5" y2="183.1"></line><line stroke="#475569" stroke-width="1" x1="377.4" x2="382.3" y1="194.9" y2="196.0"></line><line stroke="#475569" stroke-width="1" x1="374.1" x2="378.9" y1="207.1" y2="208.6"></line><line stroke="#475569" stroke-width="1" x1="369.6" x2="374.2" y1="218.8" y2="220.8"></line><line stroke="#475569" stroke-width="2" x1="359.6" x2="368.3" y1="227.5" y2="232.5"></line><line stroke="#475569" stroke-width="1" x1="357.1" x2="361.1" y1="240.5" y2="243.5"></line><line stroke="#475569" stroke-width="1" x1="349.2" x2="352.9" y1="250.3" y2="253.6"></line><line stroke="#475569" stroke-width="1" x1="340.3" x2="343.6" y1="259.2" y2="262.9"></line><line stroke="#475569" stroke-width="1" x1="330.5" x2="333.5" y1="267.1" y2="271.1"></line><line stroke="#475569" stroke-width="2" x1="317.5" x2="322.5" y1="269.6" y2="278.3"></line><line stroke="#475569" stroke-width="1" x1="308.8" x2="310.8" y1="279.6" y2="284.2"></line><line stroke="#475569" stroke-width="1" x1="297.1" x2="298.6" y1="284.1" y2="288.9"></line><line stroke="#475569" stroke-width="1" x1="284.9" x2="286.0" y1="287.4" y2="292.3"></line><line stroke="#475569" stroke-width="1" x1="272.5" x2="273.1" y1="289.3" y2="294.3"></line><line stroke="#475569" stroke-width="2" x1="260.0" x2="260.0" y1="285.0" y2="295.0"></line><line stroke="#475569" stroke-width="1" x1="247.5" x2="246.9" y1="289.3" y2="294.3"></line><line stroke="#475569" stroke-width="1" x1="235.1" x2="234.0" y1="287.4" y2="292.3"></line><line stroke="#475569" stroke-width="1" x1="222.9" x2="221.4" y1="284.1" y2="288.9"></line><line stroke="#475569" stroke-width="1" x1="211.2" x2="209.2" y1="279.6" y2="284.2"></line><line stroke="#475569" stroke-width="2" x1="202.5" x2="197.5" y1="269.6" y2="278.3"></line><line stroke="#475569" stroke-width="1" x1="189.5" x2="186.5" y1="267.1" y2="271.1"></line><line stroke="#475569" stroke-width="1" x1="179.7" x2="176.4" y1="259.2" y2="262.9"></line><line stroke="#475569" stroke-width="1" x1="170.8" x2="167.1" y1="250.3" y2="253.6"></line><line stroke="#475569" stroke-width="1" x1="162.9" x2="158.9" y1="240.5" y2="243.5"></line><line stroke="#475569" stroke-width="2" x1="160.4" x2="151.7" y1="227.5" y2="232.5"></line><line stroke="#475569" stroke-width="1" x1="150.4" x2="145.8" y1="218.8" y2="220.8"></line><line stroke="#475569" stroke-width="1" x1="145.9" x2="141.1" y1="207.1" y2="208.6"></line><line stroke="#475569" stroke-width="1" x1="142.6" x2="137.7" y1="194.9" y2="196.0"></line><line stroke="#475569" stroke-width="1" x1="140.7" x2="135.7" y1="182.5" y2="183.1"></line><line stroke="#475569" stroke-width="2" x1="145.0" x2="135.0" y1="170.0" y2="170.0"></line><line stroke="#475569" stroke-width="1" x1="140.7" x2="135.7" y1="157.5" y2="156.9"></line><line stroke="#475569" stroke-width="1" x1="142.6" x2="137.7" y1="145.1" y2="144.0"></line><line stroke="#475569" stroke-width="1" x1="145.9" x2="141.1" y1="132.9" y2="131.4"></line><line stroke="#475569" stroke-width="1" x1="150.4" x2="145.8" y1="121.2" y2="119.2"></line><line stroke="#475569" stroke-width="2" x1="160.4" x2="151.7" y1="112.5" y2="107.5"></line><line stroke="#475569" stroke-width="1" x1="162.9" x2="158.9" y1="99.5" y2="96.5"></line><line stroke="#475569" stroke-width="1" x1="170.8" x2="167.1" y1="89.7" y2="86.4"></line><line stroke="#475569" stroke-width="1" x1="179.7" x2="176.4" y1="80.8" y2="77.1"></line><line stroke="#475569" stroke-width="1" x1="189.5" x2="186.5" y1="72.9" y2="68.9"></line><line stroke="#475569" stroke-width="2" x1="202.5" x2="197.5" y1="70.4" y2="61.7"></line><line stroke="#475569" stroke-width="1" x1="211.2" x2="209.2" y1="60.4" y2="55.8"></line><line stroke="#475569" stroke-width="1" x1="222.9" x2="221.4" y1="55.9" y2="51.1"></line><line stroke="#475569" stroke-width="1" x1="235.1" x2="234.0" y1="52.6" y2="47.7"></line><line stroke="#475569" stroke-width="1" x1="247.5" x2="246.9" y1="50.7" y2="45.7"></line><text fill="#111827" font-size="18" font-weight="700" text-anchor="middle" x="309.0" y="90.1">1</text><text fill="#111827" font-size="18" font-weight="700" text-anchor="middle" x="344.9" y="126.0">2</text><text fill="#111827" font-size="18" font-weight="700" text-anchor="middle" x="358.0" y="175.0">3</text><text fill="#111827" font-size="18" font-weight="700" text-anchor="middle" x="344.9" y="224.0">4</text><text fill="#111827" font-size="18" font-weight="700" text-anchor="middle" x="309.0" y="259.9">5</text><text fill="#111827" font-size="18" font-weight="700" text-anchor="middle" x="260.0" y="273.0">6</text><text fill="#111827" font-size="18" font-weight="700" text-anchor="middle" x="211.0" y="259.9">7</text><text fill="#111827" font-size="18" font-weight="700" text-anchor="middle" x="175.1" y="224.0">8</text><text fill="#111827" font-size="18" font-weight="700" text-anchor="middle" x="162.0" y="175.0">9</text><text fill="#111827" font-size="18" font-weight="700" text-anchor="middle" x="175.1" y="126.0">10</text><text fill="#111827" font-size="18" font-weight="700" text-anchor="middle" x="211.0" y="90.1">11</text><text fill="#111827" font-size="18" font-weight="700" text-anchor="middle" x="260.0" y="77.0">12</text><text fill="#475569" font-size="11" font-weight="700" text-anchor="middle" x="334.5" y="45.0">5</text><text fill="#475569" font-size="11" font-weight="700" text-anchor="middle" x="389.0" y="99.5">10</text><text fill="#475569" font-size="11" font-weight="700" text-anchor="middle" x="409.0" y="174.0">15</text><text fill="#475569" font-size="11" font-weight="700" text-anchor="middle" x="389.0" y="248.5">20</text><text fill="#475569" font-size="11" font-weight="700" text-anchor="middle" x="334.5" y="303.0">25</text><text fill="#475569" font-size="11" font-weight="700" text-anchor="middle" x="260.0" y="323.0">30</text><text fill="#475569" font-size="11" font-weight="700" text-anchor="middle" x="185.5" y="303.0">35</text><text fill="#475569" font-size="11" font-weight="700" text-anchor="middle" x="131.0" y="248.5">40</text><text fill="#475569" font-size="11" font-weight="700" text-anchor="middle" x="111.0" y="174.0">45</text><text fill="#475569" font-size="11" font-weight="700" text-anchor="middle" x="131.0" y="99.5">50</text><text fill="#475569" font-size="11" font-weight="700" text-anchor="middle" x="185.5" y="45.0">55</text><circle cx="260" cy="170" fill="#111827" r="4"></circle><text fill="#15803d" font-size="22" font-weight="900" text-anchor="middle" x="400" y="55">NACH</text><text fill="#15803d" font-size="12" font-weight="700" text-anchor="middle" x="400" y="75">～時…分過ぎ</text><text fill="#b91c1c" font-size="22" font-weight="900" text-anchor="middle" x="120" y="55">VOR</text><text fill="#b91c1c" font-size="12" font-weight="700" text-anchor="middle" x="120" y="75">～時…分前</text><text fill="#b45309" font-size="21" font-weight="900" text-anchor="middle" x="260" y="348">HALB</text><text fill="#b45309" font-size="11" font-weight="700" text-anchor="middle" x="260" y="366">halb acht＝7時半</text><text fill="#1e3a8a" font-size="13" font-weight="800" text-anchor="middle" x="260" y="18">00 / PUNKT</text></svg></div>
+<div class="tip-box">
+<div class="tip-de">💡 In dieser Übung sagen wir zehn nach neun (9:10), halb zehn (9:30) und zehn vor zehn (9:50). Bei halb und vor nennen wir hier die nächste volle Stunde.</div>
+<div class="tip-vn">💡 この練習では、9時10分は zehn nach neun、9時半は halb zehn、9時50分は zehn vor zehn と言います。halb と vor の後には次の正時の数字が来ます。</div>
+</div>
+<div class="ubung-header">Uhrzeit-Übung — Sprich! / 時計を見て声に出そう</div>
+<div class="ubung-body">
+<div class="instr-de">Sieh auf die Uhren und sage die Uhrzeit <strong>informell</strong> laut. Benutze <strong>nach, halb oder vor</strong>.</div>
+<div class="instr-vn">時計を見て、 <strong>日常会話の言い方</strong>で時刻を言いましょう。<strong>nach、halb、vor</strong> を使います。</div>
+<div class="mini-clock-grid"><div class="mini-clock-item"><span>1.</span><svg aria-hidden="true" viewbox="0 0 100 100"><circle cx="50" cy="50" fill="white" r="43" stroke="#334155" stroke-width="2"></circle><line stroke="#64748b" stroke-width="2" x1="50.0" x2="50.0" y1="13.0" y2="8.0"></line><line stroke="#64748b" stroke-width="2" x1="68.5" x2="71.0" y1="18.0" y2="13.6"></line><line stroke="#64748b" stroke-width="2" x1="82.0" x2="86.4" y1="31.5" y2="29.0"></line><line stroke="#64748b" stroke-width="2" x1="87.0" x2="92.0" y1="50.0" y2="50.0"></line><line stroke="#64748b" stroke-width="2" x1="82.0" x2="86.4" y1="68.5" y2="71.0"></line><line stroke="#64748b" stroke-width="2" x1="68.5" x2="71.0" y1="82.0" y2="86.4"></line><line stroke="#64748b" stroke-width="2" x1="50.0" x2="50.0" y1="87.0" y2="92.0"></line><line stroke="#64748b" stroke-width="2" x1="31.5" x2="29.0" y1="82.0" y2="86.4"></line><line stroke="#64748b" stroke-width="2" x1="18.0" x2="13.6" y1="68.5" y2="71.0"></line><line stroke="#64748b" stroke-width="2" x1="13.0" x2="8.0" y1="50.0" y2="50.0"></line><line stroke="#64748b" stroke-width="2" x1="18.0" x2="13.6" y1="31.5" y2="29.0"></line><line stroke="#64748b" stroke-width="2" x1="31.5" x2="29.0" y1="18.0" y2="13.6"></line><line stroke="#111827" stroke-linecap="round" stroke-width="4" x1="50" x2="28.7" y1="50" y2="61.1"></line><line stroke="#1e40af" stroke-linecap="round" stroke-width="2.5" x1="50" x2="67.0" y1="50" y2="20.6"></line><circle cx="50" cy="50" fill="#111827" r="3"></circle></svg></div><div class="mini-clock-item"><span>2.</span><svg aria-hidden="true" viewbox="0 0 100 100"><circle cx="50" cy="50" fill="white" r="43" stroke="#334155" stroke-width="2"></circle><line stroke="#64748b" stroke-width="2" x1="50.0" x2="50.0" y1="13.0" y2="8.0"></line><line stroke="#64748b" stroke-width="2" x1="68.5" x2="71.0" y1="18.0" y2="13.6"></line><line stroke="#64748b" stroke-width="2" x1="82.0" x2="86.4" y1="31.5" y2="29.0"></line><line stroke="#64748b" stroke-width="2" x1="87.0" x2="92.0" y1="50.0" y2="50.0"></line><line stroke="#64748b" stroke-width="2" x1="82.0" x2="86.4" y1="68.5" y2="71.0"></line><line stroke="#64748b" stroke-width="2" x1="68.5" x2="71.0" y1="82.0" y2="86.4"></line><line stroke="#64748b" stroke-width="2" x1="50.0" x2="50.0" y1="87.0" y2="92.0"></line><line stroke="#64748b" stroke-width="2" x1="31.5" x2="29.0" y1="82.0" y2="86.4"></line><line stroke="#64748b" stroke-width="2" x1="18.0" x2="13.6" y1="68.5" y2="71.0"></line><line stroke="#64748b" stroke-width="2" x1="13.0" x2="8.0" y1="50.0" y2="50.0"></line><line stroke="#64748b" stroke-width="2" x1="18.0" x2="13.6" y1="31.5" y2="29.0"></line><line stroke="#64748b" stroke-width="2" x1="31.5" x2="29.0" y1="18.0" y2="13.6"></line><line stroke="#111827" stroke-linecap="round" stroke-width="4" x1="50" x2="31.0" y1="50" y2="35.4"></line><line stroke="#1e40af" stroke-linecap="round" stroke-width="2.5" x1="50" x2="84.0" y1="50" y2="50.0"></line><circle cx="50" cy="50" fill="#111827" r="3"></circle></svg></div><div class="mini-clock-item"><span>3.</span><svg aria-hidden="true" viewbox="0 0 100 100"><circle cx="50" cy="50" fill="white" r="43" stroke="#334155" stroke-width="2"></circle><line stroke="#64748b" stroke-width="2" x1="50.0" x2="50.0" y1="13.0" y2="8.0"></line><line stroke="#64748b" stroke-width="2" x1="68.5" x2="71.0" y1="18.0" y2="13.6"></line><line stroke="#64748b" stroke-width="2" x1="82.0" x2="86.4" y1="31.5" y2="29.0"></line><line stroke="#64748b" stroke-width="2" x1="87.0" x2="92.0" y1="50.0" y2="50.0"></line><line stroke="#64748b" stroke-width="2" x1="82.0" x2="86.4" y1="68.5" y2="71.0"></line><line stroke="#64748b" stroke-width="2" x1="68.5" x2="71.0" y1="82.0" y2="86.4"></line><line stroke="#64748b" stroke-width="2" x1="50.0" x2="50.0" y1="87.0" y2="92.0"></line><line stroke="#64748b" stroke-width="2" x1="31.5" x2="29.0" y1="82.0" y2="86.4"></line><line stroke="#64748b" stroke-width="2" x1="18.0" x2="13.6" y1="68.5" y2="71.0"></line><line stroke="#64748b" stroke-width="2" x1="13.0" x2="8.0" y1="50.0" y2="50.0"></line><line stroke="#64748b" stroke-width="2" x1="18.0" x2="13.6" y1="31.5" y2="29.0"></line><line stroke="#64748b" stroke-width="2" x1="31.5" x2="29.0" y1="18.0" y2="13.6"></line><line stroke="#111827" stroke-linecap="round" stroke-width="4" x1="50" x2="33.0" y1="50" y2="67.0"></line><line stroke="#1e40af" stroke-linecap="round" stroke-width="2.5" x1="50" x2="50.0" y1="50" y2="84.0"></line><circle cx="50" cy="50" fill="#111827" r="3"></circle></svg></div><div class="mini-clock-item"><span>4.</span><svg aria-hidden="true" viewbox="0 0 100 100"><circle cx="50" cy="50" fill="white" r="43" stroke="#334155" stroke-width="2"></circle><line stroke="#64748b" stroke-width="2" x1="50.0" x2="50.0" y1="13.0" y2="8.0"></line><line stroke="#64748b" stroke-width="2" x1="68.5" x2="71.0" y1="18.0" y2="13.6"></line><line stroke="#64748b" stroke-width="2" x1="82.0" x2="86.4" y1="31.5" y2="29.0"></line><line stroke="#64748b" stroke-width="2" x1="87.0" x2="92.0" y1="50.0" y2="50.0"></line><line stroke="#64748b" stroke-width="2" x1="82.0" x2="86.4" y1="68.5" y2="71.0"></line><line stroke="#64748b" stroke-width="2" x1="68.5" x2="71.0" y1="82.0" y2="86.4"></line><line stroke="#64748b" stroke-width="2" x1="50.0" x2="50.0" y1="87.0" y2="92.0"></line><line stroke="#64748b" stroke-width="2" x1="31.5" x2="29.0" y1="82.0" y2="86.4"></line><line stroke="#64748b" stroke-width="2" x1="18.0" x2="13.6" y1="68.5" y2="71.0"></line><line stroke="#64748b" stroke-width="2" x1="13.0" x2="8.0" y1="50.0" y2="50.0"></line><line stroke="#64748b" stroke-width="2" x1="18.0" x2="13.6" y1="31.5" y2="29.0"></line><line stroke="#64748b" stroke-width="2" x1="31.5" x2="29.0" y1="18.0" y2="13.6"></line><line stroke="#111827" stroke-linecap="round" stroke-width="4" x1="50" x2="46.9" y1="50" y2="26.2"></line><line stroke="#1e40af" stroke-linecap="round" stroke-width="2.5" x1="50" x2="16.0" y1="50" y2="50.0"></line><circle cx="50" cy="50" fill="#111827" r="3"></circle></svg></div><div class="mini-clock-item"><span>5.</span><svg aria-hidden="true" viewbox="0 0 100 100"><circle cx="50" cy="50" fill="white" r="43" stroke="#334155" stroke-width="2"></circle><line stroke="#64748b" stroke-width="2" x1="50.0" x2="50.0" y1="13.0" y2="8.0"></line><line stroke="#64748b" stroke-width="2" x1="68.5" x2="71.0" y1="18.0" y2="13.6"></line><line stroke="#64748b" stroke-width="2" x1="82.0" x2="86.4" y1="31.5" y2="29.0"></line><line stroke="#64748b" stroke-width="2" x1="87.0" x2="92.0" y1="50.0" y2="50.0"></line><line stroke="#64748b" stroke-width="2" x1="82.0" x2="86.4" y1="68.5" y2="71.0"></line><line stroke="#64748b" stroke-width="2" x1="68.5" x2="71.0" y1="82.0" y2="86.4"></line><line stroke="#64748b" stroke-width="2" x1="50.0" x2="50.0" y1="87.0" y2="92.0"></line><line stroke="#64748b" stroke-width="2" x1="31.5" x2="29.0" y1="82.0" y2="86.4"></line><line stroke="#64748b" stroke-width="2" x1="18.0" x2="13.6" y1="68.5" y2="71.0"></line><line stroke="#64748b" stroke-width="2" x1="13.0" x2="8.0" y1="50.0" y2="50.0"></line><line stroke="#64748b" stroke-width="2" x1="18.0" x2="13.6" y1="31.5" y2="29.0"></line><line stroke="#64748b" stroke-width="2" x1="31.5" x2="29.0" y1="18.0" y2="13.6"></line><line stroke="#111827" stroke-linecap="round" stroke-width="4" x1="50" x2="73.6" y1="50" y2="54.2"></line><line stroke="#1e40af" stroke-linecap="round" stroke-width="2.5" x1="50" x2="79.4" y1="50" y2="67.0"></line><circle cx="50" cy="50" fill="#111827" r="3"></circle></svg></div><div class="mini-clock-item"><span>6.</span><svg aria-hidden="true" viewbox="0 0 100 100"><circle cx="50" cy="50" fill="white" r="43" stroke="#334155" stroke-width="2"></circle><line stroke="#64748b" stroke-width="2" x1="50.0" x2="50.0" y1="13.0" y2="8.0"></line><line stroke="#64748b" stroke-width="2" x1="68.5" x2="71.0" y1="18.0" y2="13.6"></line><line stroke="#64748b" stroke-width="2" x1="82.0" x2="86.4" y1="31.5" y2="29.0"></line><line stroke="#64748b" stroke-width="2" x1="87.0" x2="92.0" y1="50.0" y2="50.0"></line><line stroke="#64748b" stroke-width="2" x1="82.0" x2="86.4" y1="68.5" y2="71.0"></line><line stroke="#64748b" stroke-width="2" x1="68.5" x2="71.0" y1="82.0" y2="86.4"></line><line stroke="#64748b" stroke-width="2" x1="50.0" x2="50.0" y1="87.0" y2="92.0"></line><line stroke="#64748b" stroke-width="2" x1="31.5" x2="29.0" y1="82.0" y2="86.4"></line><line stroke="#64748b" stroke-width="2" x1="18.0" x2="13.6" y1="68.5" y2="71.0"></line><line stroke="#64748b" stroke-width="2" x1="13.0" x2="8.0" y1="50.0" y2="50.0"></line><line stroke="#64748b" stroke-width="2" x1="18.0" x2="13.6" y1="31.5" y2="29.0"></line><line stroke="#64748b" stroke-width="2" x1="31.5" x2="29.0" y1="18.0" y2="13.6"></line><line stroke="#111827" stroke-linecap="round" stroke-width="4" x1="50" x2="54.2" y1="50" y2="73.6"></line><line stroke="#1e40af" stroke-linecap="round" stroke-width="2.5" x1="50" x2="20.6" y1="50" y2="67.0"></line><circle cx="50" cy="50" fill="#111827" r="3"></circle></svg></div><div class="mini-clock-item"><span>7.</span><svg aria-hidden="true" viewbox="0 0 100 100"><circle cx="50" cy="50" fill="white" r="43" stroke="#334155" stroke-width="2"></circle><line stroke="#64748b" stroke-width="2" x1="50.0" x2="50.0" y1="13.0" y2="8.0"></line><line stroke="#64748b" stroke-width="2" x1="68.5" x2="71.0" y1="18.0" y2="13.6"></line><line stroke="#64748b" stroke-width="2" x1="82.0" x2="86.4" y1="31.5" y2="29.0"></line><line stroke="#64748b" stroke-width="2" x1="87.0" x2="92.0" y1="50.0" y2="50.0"></line><line stroke="#64748b" stroke-width="2" x1="82.0" x2="86.4" y1="68.5" y2="71.0"></line><line stroke="#64748b" stroke-width="2" x1="68.5" x2="71.0" y1="82.0" y2="86.4"></line><line stroke="#64748b" stroke-width="2" x1="50.0" x2="50.0" y1="87.0" y2="92.0"></line><line stroke="#64748b" stroke-width="2" x1="31.5" x2="29.0" y1="82.0" y2="86.4"></line><line stroke="#64748b" stroke-width="2" x1="18.0" x2="13.6" y1="68.5" y2="71.0"></line><line stroke="#64748b" stroke-width="2" x1="13.0" x2="8.0" y1="50.0" y2="50.0"></line><line stroke="#64748b" stroke-width="2" x1="18.0" x2="13.6" y1="31.5" y2="29.0"></line><line stroke="#64748b" stroke-width="2" x1="31.5" x2="29.0" y1="18.0" y2="13.6"></line><line stroke="#111827" stroke-linecap="round" stroke-width="4" x1="50" x2="28.7" y1="50" y2="38.9"></line><line stroke="#1e40af" stroke-linecap="round" stroke-width="2.5" x1="50" x2="33.0" y1="50" y2="20.6"></line><circle cx="50" cy="50" fill="#111827" r="3"></circle></svg></div><div class="mini-clock-item"><span>8.</span><svg aria-hidden="true" viewbox="0 0 100 100"><circle cx="50" cy="50" fill="white" r="43" stroke="#334155" stroke-width="2"></circle><line stroke="#64748b" stroke-width="2" x1="50.0" x2="50.0" y1="13.0" y2="8.0"></line><line stroke="#64748b" stroke-width="2" x1="68.5" x2="71.0" y1="18.0" y2="13.6"></line><line stroke="#64748b" stroke-width="2" x1="82.0" x2="86.4" y1="31.5" y2="29.0"></line><line stroke="#64748b" stroke-width="2" x1="87.0" x2="92.0" y1="50.0" y2="50.0"></line><line stroke="#64748b" stroke-width="2" x1="82.0" x2="86.4" y1="68.5" y2="71.0"></line><line stroke="#64748b" stroke-width="2" x1="68.5" x2="71.0" y1="82.0" y2="86.4"></line><line stroke="#64748b" stroke-width="2" x1="50.0" x2="50.0" y1="87.0" y2="92.0"></line><line stroke="#64748b" stroke-width="2" x1="31.5" x2="29.0" y1="82.0" y2="86.4"></line><line stroke="#64748b" stroke-width="2" x1="18.0" x2="13.6" y1="68.5" y2="71.0"></line><line stroke="#64748b" stroke-width="2" x1="13.0" x2="8.0" y1="50.0" y2="50.0"></line><line stroke="#64748b" stroke-width="2" x1="18.0" x2="13.6" y1="31.5" y2="29.0"></line><line stroke="#64748b" stroke-width="2" x1="31.5" x2="29.0" y1="18.0" y2="13.6"></line><line stroke="#111827" stroke-linecap="round" stroke-width="4" x1="50" x2="66.2" y1="50" y2="32.3"></line><line stroke="#1e40af" stroke-linecap="round" stroke-width="2.5" x1="50" x2="67.0" y1="50" y2="79.4"></line><circle cx="50" cy="50" fill="#111827" r="3"></circle></svg></div></div>
+</div>
+<div class="ubung-header">Digitale Zeiten — Sprich! / 数字を見て時刻を言おう</div>
+<div class="ubung-body"><div class="instr-de">Sage beide Uhrzeiten offiziell und informell.</div><div class="instr-vn">次の時刻を時刻表の読み方と日常会話の言い方の両方で言いましょう。</div><div class="fill-line">1. <strong>14:10</strong></div><div class="fill-line">2. <strong>18:30</strong></div></div>
+<div class="footer"><span>Deutsch A1 · Lektion 11</span><span>Seite 2 / 6</span></div>
+</div>
+<!-- ═══════════════════════════════ SEITE 2 (Tageszeiten-Wortschatz + Verben-Tabelle trennbare Verben komplett + Grammatik 1 + Häufige Fehler + GAME) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 11</h1>
+<h2>Trennbare Verben &amp; die Verbklammer / 分離動詞と枠構造</h2>
+</div>
+<div class="badge">A1 · Lektion 11</div>
+</div>
+<!-- Wortschatz Tagesablauf -->
+<div class="section-title">📚 Wortschatz-Tabelle: Tageszeiten &amp; Tagesablauf / 時間帯と日課</div>
+<table class="vocab">
+<colgroup><col style="width:20%"/><col style="width:16%"/><col style="width:14%"/><col style="width:28%"/><col style="width:22%"/></colgroup>
+<thead><tr><th>Tageszeit</th><th>発音記号・単数形と複数形</th><th>Adverb / 副詞</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>🌅 <span class="der">der</span>Morgen</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈmɔʁɡn̩]<br>die Morgen [diː ˈmɔʁɡn̩]</span></td><td><strong>morgens [ˈmɔʁɡn̩s]</strong></td><td>Morgens trinke ich Kaffee. <span class="vn-word">朝はコーヒーを飲みます。</span></td><td class="vn-word">朝</td></tr>
+<tr><td>🌤️ <span class="der">der</span>Vormittag</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈfoːɐ̯mɪtaːk]<br>die Vormittage [diː ˈfoːɐ̯mɪtaːɡə]</span></td><td><strong>vormittags [ˈfoːɐ̯mɪtaːks]</strong></td><td>Vormittags arbeite ich. <span class="vn-word">午前中は働きます。</span></td><td class="vn-word">午前</td></tr>
+<tr><td>🌇 <span class="der">der</span>Nachmittag</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈnaːxmɪtaːk]<br>die Nachmittage [diː ˈnaːxmɪtaːɡə]</span></td><td><strong>nachmittags [ˈnaːxmɪtaːks]</strong></td><td>Nachmittags lerne ich Deutsch. <span class="vn-word">午後はドイツ語を勉強します。</span></td><td class="vn-word">午後</td></tr>
+<tr><td>🌆 <span class="der">der</span>Aben<strong>d</strong></td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈaːbn̩t]<br>die Abende [diː ˈaːbn̩də]</span></td><td><strong>abends [ˈaːbn̩t͡s]</strong></td><td>Abends sehe ich fern. <span class="vn-word">夜はテレビを見ます。</span></td><td class="vn-word">夕方、夜</td></tr>
+<tr><td>🌃 <span class="die">die</span>Na<strong>cht</strong></td><td class="phonetik"><span class="ipa" lang="de">[diː naxt]<br>die Nächte [diː ˈnɛçtə]</span></td><td><strong>nachts [naxt͡s]</strong></td><td>Nachts schlafe ich tief. <span class="vn-word">夜はぐっすり眠ります。</span></td><td class="vn-word">夜間</td></tr>
+<tr><td>📅 <span class="der">der</span>Tag</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ taːk]<br>die Tage [diː ˈtaːɡə]</span></td><td><strong>täglich [ˈtɛːklɪç]</strong></td><td>Mein Tag beginn<strong>t</strong> um 7 Uhr. <span class="vn-word">私の一日は7時に始まります。</span></td><td class="vn-word">一日</td></tr>
+</tbody>
+</table>
+<!-- Verben-Tabelle -->
+<div class="section-title">🔧 Verben-Tabelle: aufstehen [ˈaʊ̯fˌʃteːən] · 起きる</div>
+<table class="konj">
+<colgroup><col style="width:90px"/><col style="width:*"/><col style="width:*"/></colgroup>
+<thead><tr><th class="pronomen-col">Pronomen</th><th>aufstehen</th><th>Beispiel / 例文</th></tr></thead>
+<tbody>
+<tr><td class="pronomen">ich</td><td>stehe … <strong>auf</strong> <span class="ipa">[ˈʃteːə … aʊ̯f]</span></td><td class="beispiel" style="text-align:left;">Ich stehe um 7 Uhr auf. <span class="vn-word">7時に起きます。</span></td></tr>
+<tr><td class="pronomen">du</td><td>stehst … <strong>auf</strong> <span class="ipa">[ʃteːst … aʊ̯f]</span></td><td class="beispiel" style="text-align:left;">Du stehst früh auf. <span class="vn-word">朝早く起きるんですね。</span></td></tr>
+<tr><td class="pronomen">er/sie/es</td><td>steht … <strong>auf</strong> <span class="ipa">[ʃteːt … aʊ̯f]</span></td><td class="beispiel" style="text-align:left;">Er steht um 6 Uhr auf. <span class="vn-word">彼は6時に起きます。</span></td></tr>
+<tr><td class="pronomen">wir</td><td>stehen … <strong>auf</strong> <span class="ipa">[ˈʃteːən … aʊ̯f]</span></td><td class="beispiel" style="text-align:left;">Wir stehen zusammen auf. <span class="vn-word">私たちは一緒に起きます。</span></td></tr>
+<tr><td class="pronomen">ihr</td><td>steht … <strong>auf</strong> <span class="ipa">[ʃteːt … aʊ̯f]</span></td><td class="beispiel" style="text-align:left;">Ihr steht spät auf. <span class="vn-word">みんなは遅く起きます。</span></td></tr>
+<tr><td class="pronomen">sie/Sie</td><td>stehen … <strong>auf</strong> <span class="ipa">[ˈʃteːən … aʊ̯f]</span></td><td class="beispiel" style="text-align:left;">Sie stehen um 8 Uhr auf. <span class="vn-word">（三人称複数）彼らは8時に起きます。／（敬称）8時にお起きになります。</span></td></tr>
+</tbody>
+</table>
+<table class="vocab">
+<colgroup><col style="width:20%"/><col style="width:22%"/><col style="width:42%"/><col style="width:16%"/></colgroup>
+<thead><tr><th>Weitere trennbare Verben</th><th>発音記号</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>an|fangen ⚠️</td><td class="phonetik"><span class="ipa" lang="de">[ˈanˌfaŋən]</span></td><td>Der Unterricht fäng<strong>t</strong> um 9 Uhr an. <span class="vn-word">授業は9時に始まります。</span></td><td class="vn-word">始まる、始める</td></tr>
+<tr><td>auf|hören</td><td class="phonetik"><span class="ipa" lang="de">[ˈaʊ̯fˌhøːʁən]</span></td><td>Ich höre um 17 Uhr auf. <span class="vn-word">17時に仕事を終えます。</span></td><td class="vn-word">終える、やめる</td></tr>
+<tr><td>ein|kaufen</td><td class="phonetik"><span class="ipa" lang="de">[ˈaɪ̯nˌkaʊ̯fn̩]</span></td><td>Lisa kauf<strong>t</strong> im Supermarkt ein. <span class="vn-word">リサはスーパーで買い物をします。</span></td><td class="vn-word">買い物をする</td></tr>
+<tr><td>an|rufen</td><td class="phonetik"><span class="ipa" lang="de">[ˈanˌʁuːfn̩]</span></td><td>Er ruf<strong>t</strong> am Abend seine Mutter an. <span class="vn-word">彼は夜、母親に電話をします。</span></td><td class="vn-word">電話をかける</td></tr>
+<tr><td>fern|sehen ⚠️</td><td class="phonetik"><span class="ipa" lang="de">[ˈfɛʁnˌzeːən]</span></td><td>Wir sehen abends gerne fern. <span class="vn-word">私たちは夜テレビを見るのが好きです。</span></td><td class="vn-word">テレビを見る</td></tr>
+</tbody>
+</table>
+<!-- Grammatik 1 -->
+<div class="section-title">📖 Grammatik 1 — Die Verbklammer bei trennbaren Verben / 分離動詞の枠構造</div>
+<div class="tip-box">
+<div class="tip-de">💡 Trennbare Verben bestehen aus <strong>Präfix + Verb</strong> (z. B. auf + stehen). Im Aussagesatz steht der <strong>konjugierte Verbteil</strong> auf <strong>Position 2</strong> — das Präfix wandert dagegen ganz ans <strong>Satzende</strong>. Der konjugierte Verbteil und das Präfix umschließen so den Rest des Satzes wie eine Klammer — daher der Name „Verbklammer".</div>
+<div class="tip-vn">💡 分離動詞の基本形は <strong>前つづり＋動詞</strong> です（例：auf＋stehen）。この課の平叙文では、 <strong>活用した動詞</strong> を <strong>2番目</strong> に、前つづりを <strong>文末</strong>に置きます。ほかの語句を両側から挟むこの形を枠構造（Verbklammer）と呼びます。</div>
+</div>
+<div class="gram-box">
+<h4>Satzmuster / 文の形</h4>
+<div class="rule-de">Ich <strong style="color:#1e40af;">stehe</strong> um 7 Uhr <strong style="color:#b45309;">auf</strong>.  |  Der Deutschkurs <strong style="color:#1e40af;">fängt</strong> um 9 Uhr <strong style="color:#b45309;">an</strong>.</div>
+<div class="rule-vn">2番目＝活用した動詞（青）｜文末＝分離する前つづり（オレンジ）</div>
+</div>
+<div class="warn-box">
+<div class="wb-title">Umformung und häufiger Fehler / 書き換えとよくある間違い</div>
+<div class="wb-de"><strong>Formuliere im Satzmuster dieser Lektion:</strong> <span>„Ich stehe auf um 7 Uhr.“</span> → <span class="wb-ok">✅ „Ich stehe um 7 Uhr auf."</span> — im neutralen Satzmuster steht das Präfix am Satzende.</div>
+<div class="wb-vn"><strong>この課の基本語順に直しましょう。</strong> <span>„Ich stehe auf um 7 Uhr.“</span> → <span class="wb-ok">✅ „Ich stehe um 7 Uhr auf."</span> — この課で練習する基本語順では前つづりを文末に置きます。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich aufstehe um 7 Uhr."</span> → <span class="wb-ok">✅ „Ich stehe um 7 Uhr auf."</span> — man darf das Verb nicht als Ganzes auf Position 2 stellen; dort steht der konjugierte Verbteil!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Ich aufstehe um 7 Uhr."</span> → <span class="wb-ok">✅ „Ich stehe um 7 Uhr auf."</span> — この平叙文では活用した動詞を2番目に入れます。</div>
+<div class="wb-de" style="margin-top:2px;"><strong>Formuliere im Satzmuster dieser Lektion:</strong> <span>„Fängt der Unterricht an um 9 Uhr?“</span> → <span class="wb-ok">✅ „Fängt der Unterricht um 9 Uhr an?"</span> — diese Ja/Nein-Frage beginnt mit dem konjugierten Verb. Das Präfix steht am Ende.</div>
+<div class="wb-vn"><strong>この課の基本語順に直しましょう。</strong> <span>„Fängt der Unterricht an um 9 Uhr?“</span> → <span class="wb-ok">✅ „Fängt der Unterricht um 9 Uhr an?"</span> — この疑問文では活用した動詞を先頭に、前つづりを文末に置きます。</div>
+</div>
+<!-- Neue Zusatzübung statt GAME -->
+<div class="ubung-header">Zusatzübung — Trennbare Verben: Bilde Sätze / 追加練習　分離動詞で文を作ろう</div>
+<div class="ubung-body">
+<div class="instr-de">Bilde aus den Angaben einen vollständigen Satz. Achte auf die Verbklammer.</div>
+<div class="instr-vn">枠構造に注意して、与えられた語句で文を作りましょう。</div>
+<div class="exercise-row"><span class="num">1.</span><span>ich / um 6 Uhr / aufstehen</span><span class="line"></span></div>
+<div class="exercise-row"><span class="num">2.</span><span>der Deutschkurs / um 9 Uhr / anfangen</span><span class="line"></span></div>
+<div class="exercise-row"><span class="num">3.</span><span>wir / im Supermarkt / einkaufen</span><span class="line"></span></div>
+<div class="exercise-row"><span class="num">4.</span><span>du / deine Mutter / am Abend / anrufen</span><span class="line"></span></div>
+<div class="exercise-row"><span class="num">5.</span><span>ihr / abends / gerne / fernsehen</span><span class="line"></span></div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 11</span>
+<span>Seite 3 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 3 (Übung 1 + Grammatik 2 + Häufige Fehler + Übung 2 + Kulturinfo 1 + Kulturinfo 2, kompakt) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 11</h1>
+<h2>Übungen &amp; Zeitangaben: um, gegen, von … bis … / 練習と時の表現</h2>
+</div>
+<div class="badge">A1 · Lektion 11</div>
+</div>
+<!-- Übung 1 -->
+<div class="ubung-header">Übung 1 — Ergänze das trennbare Verb / 練習1　分離動詞の穴埋め</div>
+<div class="ubung-body">
+<div class="instr-de">Ergänze die passende Form des Verbs in Klammern — denk an die Verbklammer (konjugierter Verbteil auf Position 2, Präfix am Ende)!</div>
+<div class="instr-vn">括弧内の動詞を正しい形にしましょう。平叙文では活用した動詞が2番目、前つづりが文末です。</div>
+<div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> um 6 Uhr <span class="blank"></span>. (aufstehen <span class="vn-word">起きる</span>)</div>
+<div class="fill-line"><span class="num">2.</span> Der Film <span class="blank"></span> um 20 Uhr <span class="blank"></span>. (anfangen <span class="vn-word">始まる、始める</span>)</div>
+<div class="fill-line"><span class="num">3.</span> Wir <span class="blank"></span> am Samstag <span class="blank"></span>. (einkaufen <span class="vn-word">買い物をする</span>)</div>
+<div class="fill-line"><span class="num">4.</span> Du <span class="blank"></span> deine Freundin <span class="blank"></span>. (anrufen <span class="vn-word">電話をかける</span>)</div>
+<div class="fill-line"><span class="num">5.</span> Ihr <span class="blank"></span> am Abend gerne <span class="blank"></span>. (fernsehen <span class="vn-word">テレビを見る</span>)</div>
+<div class="fill-line"><span class="num">6.</span> Wann <span class="blank"></span> der Kurs <span class="blank"></span>? (aufhören <span class="vn-word">終える</span>)</div>
+</div>
+<!-- Grammatik 2 -->
+<div class="section-title">📖 Grammatik 2 — Zeitangaben: um, gegen, von … bis … / 時の表現</div>
+<table class="vocab">
+<colgroup><col style="width:16%"/><col style="width:32%"/><col style="width:52%"/></colgroup>
+<thead><tr><th>Präposition</th><th>Bedeutung</th><th>Beispiel</th></tr></thead>
+<tbody>
+<tr><td><strong>um</strong></td><td class="vn-word">決まった時刻に</td><td>Ich stehe um 7 Uhr auf. <span class="vn-word">7時に起きます。</span></td></tr>
+<tr><td><strong>gegen</strong></td><td class="vn-word">およその時刻に</td><td>Ich komme gegen 8 Uhr an. <span class="vn-word">8時ごろに着きます。</span></td></tr>
+<tr><td><strong>von...bis</strong></td><td class="vn-word">開始と終了</td><td>Ich arbeite von 8 bis 16 Uhr. <span class="vn-word">8時から16時まで働きます。</span></td></tr>
+</tbody>
+</table>
+<div class="warn-box">
+<div class="wb-title">Umformung und häufiger Fehler / 書き換えとよくある間違い</div>
+<div class="wb-de"><strong>Formuliere mit von … bis …:</strong> <span>„Ich arbeite von 8 bis um 16 Uhr.“</span> → <span class="wb-ok">✅ „Ich arbeite von 8 bis 16 Uhr."</span> — im geübten Muster folgt die zweite Uhrzeit direkt auf „bis“.</div>
+<div class="wb-vn"><strong>von … bis … を使って書き換えましょう。</strong> <span>„Ich arbeite von 8 bis um 16 Uhr.“</span> → <span class="wb-ok">✅ „Ich arbeite von 8 bis 16 Uhr."</span> — この練習では営業時間や勤務時間を von … bis …（～から…まで）で表します。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich stehe in 7 Uhr auf."</span> → <span class="wb-ok">✅ „Ich stehe um 7 Uhr auf."</span> — Für einen genauen Zeitpunkt in diesem Beispiel verwendest du „um“.</div>
+<div class="wb-vn"><span class="wb-err">❌ „Ich stehe in 7 Uhr auf."</span> → <span class="wb-ok">✅ „Ich stehe um 7 Uhr auf."</span> — この文では特定の時刻を um で示します。</div>
+</div>
+<!-- Übung 2 -->
+<div class="ubung-header">Übung 2 — Lückentext: um, gegen oder von … bis …? / 練習2　時を表す前置詞</div>
+<div class="ubung-body">
+<div class="instr-de">Ergänze die passende Präposition. Manchmal brauchst du zwei Lücken für „von...bis"!</div>
+<div class="instr-vn">適切な前置詞を入れましょう。von … bis … では空欄を2つ埋めます。</div>
+<div class="fill-line"><span class="num">1.</span> Ich stehe <span class="blank"></span> 7 Uhr auf. <span class="vn-word">（7時に起きます。）</span></div>
+<div class="fill-line"><span class="num">2.</span> Der Unterricht dauert <span class="blank"></span> 9 <span class="blank"></span> 11 Uhr. <span class="vn-word">（授業は9時から11時までです。）</span></div>
+<div class="fill-line"><span class="num">3.</span> Wir treffen uns <span class="blank"></span> Mittag. Ich komme <span class="blank"></span> 12 Uhr. <span class="vn-word">（正午に会います。私は12時ごろに着きます。）</span></div>
+<div class="fill-line"><span class="num">4.</span> Das Geschäft hat <span class="blank"></span> 9 <span class="blank"></span> 20 Uhr geöffnet. <span class="vn-word">（店は9時から20時まで開いています。）</span></div>
+<div class="fill-line"><span class="num">5.</span> Er kommt <span class="blank"></span> 18 Uhr nach Hause. (genaue Uhrzeit) <span class="vn-word">（彼は18時に帰宅します。時刻は決まっています。）</span></div>
+<div class="fill-line"><span class="num">6.</span> <span class="blank"></span> Mitternacht schlafen die meisten Leute schon. <span class="vn-word">（午前0時にはほとんどの人がもう寝ています。）</span></div>
+<div class="fill-line"><span class="num">7.</span> Die Pause ist <span class="blank"></span> 12 <span class="blank"></span> 13 Uhr. <span class="vn-word">（休憩は12時から13時までです。）</span></div>
+<div class="fill-line"><span class="num">8.</span> Der Film beginnt <span class="blank"></span> 20 Uhr — vielleicht etwas später. <span class="vn-word">（映画は20時ごろ始まります。もう少し遅くなるかもしれません。）</span></div>
+</div>
+<!-- Kulturinfo 1 -->
+<div class="kultur-box">
+<div class="kb-title">🌍 KULTURINFO #1 — Pünktlichkeit in Deutschland / ドイツでの待ち合わせ</div>
+<div class="kb-de">Pünktlichkeit gilt in Deutschland als wichtige Tugend: Wer „um 9 Uhr" eingeladen ist, sollte spätestens dann da sein. Nur die Deutsche Bahn ist manchmal nicht so pünktlich — darüber machen sich Deutsche gerne selbst lustig!</div>
+<div class="kb-vn">ドイツでは9時の約束なら、通常9時には着いているようにします。遅れそうなら早めに連絡しましょう。</div>
+</div>
+<!-- Kulturinfo 2 -->
+<div class="kultur-box">
+<div class="kb-title">🌍 KULTURINFO #2 — Ruhezeiten / 静かに過ごす時間帯</div>
+<div class="kb-de">In Deutschland gibt es vielerorts <b>Ruhezeiten</b>. Die Regeln können je nach Ort und Hausordnung unterschiedlich sein. Viele Geschäfte sind sonntags geschlossen.</div>
+<div class="kb-vn">ドイツの多くの地域には <b>静かに過ごす時間帯</b> があります。具体的な決まりは地域や建物の規則によって異なります。日曜は休みの店が多いです。</div>
+</div>
+<div class="section-title">💬 Beispieldialog / 会話例</div><div class="dialog-box">
+<div class="dialog-line"><span class="speaker">Tom:</span>Guten Morgen, Sara! Du siehst müde aus. Wie spät is<strong>t</strong> es überhaupt?</div>
+<div class="dialog-line"><span class="speaker">Sara:</span>Es is<strong>t</strong> erst halb neun. Ich stehe normalerweise erst gegen 10 Uhr auf — ich bin eine echte Nachteule.</div>
+<div class="dialog-line"><span class="speaker">Tom:</span>Wirklich? Ich stehe jeden Tag um 6 Uhr auf, jogge und frühstücke um 7 Uhr.</div>
+<div class="dialog-line"><span class="speaker">Sara:</span>Das könnte ich nie! Bei mir fäng<strong>t</strong> der Tag erst richtig an, wenn ich meinen ersten Kaffee trinke.</div>
+<div class="dialog-line"><span class="speaker">Tom:</span>Und wann arbeitest du?</div>
+<div class="dialog-line"><span class="speaker">Sara:</span>Ich arbeite von 11 bis 19 Uhr im Homeoffice. Danach kaufe ich oft noch schnell ein.</div>
+<div class="dialog-line"><span class="speaker">Tom:</span>Ich höre schon um 16 Uhr auf. Dann rufe ich oft meine Eltern an und sehe abends fern.</div>
+<div class="dialog-line"><span class="speaker">Sara:</span>Klingt entspannt! Ich schlafe selten vor Mitternach<strong>t</strong> ein — wir sind wirklich ganz verschieden!</div>
+</div><div class="hilfe-vocab">
+<div class="hilfe-title">🔎 Verständnishilfe zum Dialog / 会話のための語彙</div>
+<table><tbody>
+<tr><td>müde aussehen [ˈmyːdə ˈaʊ̯sˌzeːən]</td><td>疲れて見える</td></tr>
+<tr><td>überhaupt [yːbɐˈhaʊ̯pt]</td><td>いったい、ところで</td></tr>
+<tr><td>normalerweise [nɔʁˈmaːlɐˌvaɪ̯zə]</td><td>ふだんは</td></tr>
+<tr><td>die Nachteule [diː ˈnaxtˌɔʏ̯lə]</td><td>夜型の人</td></tr>
+<tr><td>das Homeoffice [das ˈhoʊ̯mˌɔfɪs]</td><td>在宅勤務</td></tr>
+<tr><td>Klingt entspannt!</td><td>ゆったり過ごせそうだね！</td></tr><tr><td>einschlafen</td><td>寝つく</td></tr>
+</tbody></table>
+</div><div class="footer">
+<span>Deutsch A1 · Lektion 11</span>
+<span>Seite 4 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 5 (Lesetext + MC + Freies Sprechen + Hausaufgaben + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 11</h1>
+<h2>Lesetext, Sprechen &amp; Finale / 読解・会話・まとめ</h2>
+</div>
+<div class="badge">A1 · Lektion 11</div>
+</div>
+<!-- Dialog -->
+
+
+
+<!-- Lesetext -->
+<div class="section-title">📄 Lesetext / 読解</div>
+<div class="lese-box">
+    Ich heiße Max und wohne in Leipzig. Von Montag bis Freitag stehe ich um 7 Uhr auf. Um 7:30 Uhr frühstücke ich. Danach fahre ich zur Universität. Mein erster Kurs fäng<strong>t</strong> um 9 Uhr an.<br/><br/>
+    Von 9 bis 12 Uhr bin ich an der Universität. Gegen 12:30 Uhr esse ich mit Freunden. Am Nachmittag lerne ich oder kaufe im Supermarkt ein. Gegen 17 Uhr bin ich wieder zu Hause.<br/><br/>
+    Am Abend koche ich und sehe manchmal fern. Um 23 Uhr gehe ich ins Bett. Am Wochenende stehe ich später auf – meistens gegen 9 Uhr.
+  </div>
+<div class="hilfe-vocab">
+<div class="hilfe-title">🔎 Verständnishilfe zum Lesetext / 読解のための語彙</div>
+<table><tbody>
+<tr><td>von Montag bis Freitag [fɔn ˈmoːntaːk bɪs ˈfʁaɪ̯taːk]</td><td>月曜から金曜まで</td></tr>
+<tr><td>danach [daˈnaːx]</td><td>それから</td></tr>
+<tr><td>die Universität [diː univɛʁziˈtɛːt]</td><td>大学</td></tr>
+<tr><td>wieder [ˈviːdɐ]</td><td>また、再び</td></tr>
+<tr><td>zu Hause [t͡suː ˈhaʊ̯zə]</td><td>家で</td></tr>
+<tr><td>später [ˈʃpɛːtɐ]</td><td>少し後で</td></tr>
+<tr><td>meistens [ˈmaɪ̯stn̩s]</td><td>たいてい</td></tr>
+</tbody></table>
+</div>
+<div class="mc-block">
+<div class="mc-frage">1. Wann steht Max von Montag bis Freitag auf?</div>
+<div class="mc-optionen"><span><span class="mc-kreis"></span> a) um 7 Uhr</span><span><span class="mc-kreis"></span> b) um 8 Uhr</span><span><span class="mc-kreis"></span> c) um 9 Uhr</span></div>
+<div class="mc-frage">2. Wann fängt sein erster Kurs an?</div>
+<div class="mc-optionen"><span><span class="mc-kreis"></span> a) um 7:30 Uhr</span><span><span class="mc-kreis"></span> b) um 9 Uhr</span><span><span class="mc-kreis"></span> c) um 12 Uhr</span></div>
+<div class="mc-frage">3. Von wann bis wann ist Max an der Universität?</div>
+<div class="mc-optionen"><span><span class="mc-kreis"></span> a) von 7 bis 9 Uhr</span><span><span class="mc-kreis"></span> b) von 9 bis 12 Uhr</span><span><span class="mc-kreis"></span> c) von 12 bis 17 Uhr</span></div>
+<div class="mc-frage">4. Was macht Max am Nachmittag?</div>
+<div class="mc-optionen"><span><span class="mc-kreis"></span> a) Er schläft.</span><span><span class="mc-kreis"></span> b) Er lernt oder kauft ein.</span><span><span class="mc-kreis"></span> c) Er sieht fern.</span></div>
+<div class="mc-frage">5. Wann geht Max ins Bett?</div>
+<div class="mc-optionen"><span><span class="mc-kreis"></span> a) um 21 Uhr</span><span><span class="mc-kreis"></span> b) um 22 Uhr</span><span><span class="mc-kreis"></span> c) um 23 Uhr</span></div>
+<div class="mc-frage">6. Wann steht Max am Wochenende auf?</div>
+<div class="mc-optionen"><span><span class="mc-kreis"></span> a) gegen 7 Uhr</span><span><span class="mc-kreis"></span> b) gegen 8 Uhr</span><span><span class="mc-kreis"></span> c) gegen 9 Uhr</span></div>
+<div class="freie-frage">
+<div class="ff-de">➕ Freie Zusatzfrage: Wie sieht dein typischer Tagesablauf aus? Wann stehst du auf, und wann gehst du ins Bett?</div>
+<div class="ff-vn">➕ 自由回答　ふだんはどんな一日を過ごしますか。何時に起きて何時に寝ますか。</div>
+</div>
+</div>
+<!-- Freies Sprechen -->
+<div class="section-title">🃏 Freies Sprechen / 自由に話そう</div>
+<div class="tip-box">
+<div class="tip-de">Beantworte die Frage sofort und vollständig — du hast nur 30 Sekunden!</div>
+<div class="tip-vn">30秒以内に文を最後まで声に出して答えましょう。</div>
+</div>
+<div class="karten-grid">
+<div class="sprech-karte">
+<div class="karte-num">Karte 1</div>
+<div class="wort-pill">aufstehen</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Um wie viel Uhr stehst du normalerweise auf?</div>
+<div class="anweisung-vn">ふだんは何時に起きますか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 2</div>
+<div class="wort-pill">Wochenende</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Ist dein Tagesablauf am Wochenende anders? Wie?</div>
+<div class="anweisung-vn">週末は平日と何が違いますか。（später ＝ より遅く）</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 3</div>
+<div class="wort-pill">Frühaufsteher / Nachteule</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Bist du eher ein Frühaufsteher oder eine Nachteule?</div>
+<div class="anweisung-vn">朝型（Frühaufsteher）ですか、夜型（Nachteule）ですか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 4</div>
+<div class="wort-pill">von...bis</div>
+<div class="prompt-row"><span class="prompt-tag frage">Satz</span></div>
+<div class="anweisung-de">Bilde einen Satz mit „von...bis" über deinen Arbeits- oder Schultag.</div>
+<div class="anweisung-vn">von … bis … を使い、仕事や授業の時間を一文で言いましょう。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+</div>
+<div class="selfcheck-box">
+<div class="sc-title">✅ Nach dem Sprechen: Selbstcheck / 会話の自己チェック</div>
+<div class="sc-vn">Deine Antwort darf vom Beispiel abweichen. Prüfe die Lernziele. / 解答例と違ってもかまいません。学習目標に照らして確認しましょう。</div>
+<div class="sc-item">□ Ich habe in einem vollständigen Satz geantwortet. / 文を最後まで言えた。</div>
+<div class="sc-item">□ Bei trennbaren Verben steht das Präfix am Satzende. / 分離動詞の前つづりを文末に置けた。</div>
+<div class="sc-item">□ Meine Zeitangabe mit um / gegen / von...bis passt zur Bedeutung. / 意味に合う時の表現を選べた。</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 11</span>
+<span>Seite 5 / 6</span>
+</div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 6 (Selbstlern-Finale + Modelle + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 11</h1>
+<h2>Selbstlern-Finale: Modell &amp; Selbstcheck / 自習のまとめ・解答例と自己チェック</h2>
+</div>
+<div class="badge">A1 · Lektion 11</div>
+</div>
+<div class="section-title">🧭 Freie Zusatzfrage — Modell &amp; Selbstcheck / 自由回答の例と自己チェック</div>
+<div class="model-box">
+<div class="model-title">💡 Modellantwort / 解答例</div>
+<div>Ich stehe normalerweise um 7 Uhr auf. Gegen 8 Uhr fahre ich zur Arbeit. Am Abend esse ich zu Hause und gegen 23 Uhr gehe ich ins Bett.</div>
+<div class="model-vn">ふだんは7時に起きて、8時ごろ仕事に出かけます。夜は家で食事をし、23時ごろ寝ます。</div>
+</div>
+<div class="selfcheck-box">
+<div class="sc-title">✅ Selbstcheck / 自己チェック</div>
+<div class="sc-item">□ Habe ich mindestens zwei Angaben zu meinem Tagesablauf gemacht? / 日課を2つ以上言えましたか。</div>
+<div class="sc-item">□ Habe ich mindestens eine Uhrzeit richtig verwendet? / 具体的な時刻を1つ以上正しく言えましたか。</div>
+<div class="sc-item">□ Falls ich ein trennbares Verb benutze: Steht das Präfix am Ende? / 分離動詞を使った場合、前つづりを文末に置きましたか。</div>
+</div>
+<div class="ubung-header">Abschlussaufgabe — Mein Tagesablauf / 総合練習　私の一日</div>
+<div class="ubung-body">
+<div class="instr-de"><strong>Schreibe zuerst selbst 6–8 Sätze</strong> über deinen typischen Tagesablauf. Benutze mindestens <strong>3 trennbare Verben</strong> und mindestens je einmal <strong>um</strong>, <strong>gegen</strong> und <strong>von...bis</strong>. Lies das Modell erst danach und vergleiche.</div>
+<div class="instr-vn">ふだんの一日について、まず自分で6～8文書きましょう。分離動詞を3つ以上使い、um、gegen、von … bis … もそれぞれ1回以上使ってください。書き終わったら、解答例と比べましょう。</div>
+<div class="fill-line"><span class="num">1.</span><span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">2.</span><span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">3.</span><span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">4.</span><span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">5.</span><span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">6.</span><span class="blank-xl"></span></div>
+</div>
+<div class="model-box">
+<div class="model-title">📝 Modell: Mein Tagesablauf / 作文例　私の一日</div>
+<div>Ich stehe normalerweise um 6:30 Uhr auf. Um 7 Uhr frühstücke ich. Gegen 8 Uhr fahre ich zur Arbeit. Ich arbeite von 9 bis 17 Uhr. Nach der Arbeit kaufe ich oft im Supermarkt ein. Am Abend rufe ich manchmal meine Familie an. Gegen 22 Uhr sehe ich noch kurz fern. Um 23 Uhr gehe ich ins Bett.</div>
+<div class="model-vn">ふだんは6時半に起き、7時に朝食を取り、8時ごろ仕事に出かけます。9時から17時まで働きます。仕事の後はよくスーパーで買い物をします。夜はときどき家族に電話をします。22時ごろ少しテレビを見て、23時に寝ます。</div>
+</div>
+<div class="selfcheck-box">
+<div class="sc-title">✅ Selbstcheck für deinen Tagesablauf / 一日の説明を振り返ろう</div>
+<div class="sc-item">□ Ich habe meinen Tagesablauf in mehreren verständlichen Sätzen beschrieben. / 自分の一日を分かりやすく説明できた。</div>
+<div class="sc-item">□ Ich habe mindestens 3 trennbare Verben benutzt. / 分離動詞を3つ以上使えた。</div>
+<div class="sc-item">□ Die Präfixe stehen am Satzende. / 分離する前つづりを文末に置けた。</div>
+<div class="sc-item">□ Ich habe um, gegen und von...bis jeweils mindestens einmal benutzt. / um、gegen、von … bis … をそれぞれ1回以上使えた。</div>
+<div class="sc-item">□ Ich habe meine Sätze mit dem Modell verglichen, aber nicht einfach abgeschrieben. / 自分で書いてから解答例と比べた。</div>
+</div>
+<div class="antworten">
+<h4>✅ Antworten / 解答</h4>
+<p><strong>Wiederholung (Lektion 10):</strong> 1. im (in + dem, das Zimmer ist neutral)   2. an der Wand   3. Falsch — richtig ist „Das Bild ist an der Wand." (Bilder hängen seitlich AN der Wand, nicht AUF ihr)</p>
+<p><strong>Uhrzeit-Übung (mündlich):</strong> 1. fünf nach acht   2. Viertel nach zehn   3. halb acht   4. Viertel vor zwölf   5. zwanzig nach drei   6. zwanzig vor sechs   7. fünf vor zehn   8. 1:25 – fünfundzwanzig nach eins / auch fünf vor halb zwei（1時半の5分前）</p>
+<p><strong>Digitale Zeiten / 数字で示した時刻　</strong> 1. vierzehn Uhr zehn / zehn nach zwei (nachmittags) · 2. achtzehn Uhr dreißig / halb sieben (abends)</p>
+<p><strong>Zusatzübung (Trennbare Verben):</strong> 1. Ich stehe um 6 Uhr auf. 2. Der Deutschkurs fängt um 9 Uhr an. 3. Wir kaufen im Supermarkt ein. 4. Du rufst am Abend deine Mutter an. / Rufst du deine Mutter am Abend an? 5. Ihr seht abends gerne fern.</p>
+<p><strong>Übung 1 (Verbklammer-Baukasten):</strong> 1. stehe ... auf   2. fängt ... an   3. kaufen ... ein   4. rufst ... an   5. seht ... fern   6. hört ... auf</p>
+<p><strong>Übung 2 (um/gegen/von...bis):</strong> 1. um   2. von / bis   3. um / gegen   4. von / bis   5. um   6. Um (Mitternacht)   7. von / bis   8. gegen</p>
+<p><strong>Leseverständnis:</strong> 1. a) um 7 Uhr   2. b) um 9 Uhr   3. b) von 9 bis 12 Uhr   4. b) Er lernt oder kauft ein.   5. c) um 23 Uhr   6. c) gegen 9 Uhr</p>
+<p><strong>Freie Zusatzfrage:</strong> Individuelle Antwort. Vergleiche deine Antwort mit der Modellantwort oben und benutze den Selbstcheck. Inhalt und Uhrzeiten dürfen natürlich anders sein.</p>
+<p><strong>Freies Sprechen / 解答例（ほかの答えも可能です）</strong> Karte 1: Ich stehe um 7 Uhr auf.   Karte 2: Ja, am Wochenende stehe ich später auf.   Karte 3: Ich bin eher ein Frühaufsteher.   Karte 4: Ich arbeite von 9 bis 17 Uhr.</p>
+</div><div class="footer">
+<span>Deutsch A1 · Lektion 11 · お疲れさまでした！</span>
+<span>Seite 6 / 6</span>
+</div>
+</div>
+
+
+</body>
+</html>

@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch A1 — Lektion 1</title>
+<style>
+@page { size: A4; margin: 0; }
+@media print {
+  html, body { margin: 0 !important; padding: 0 !important; background: #fff !important; }
+  .page {
+    width: 210mm !important;
+    min-height: 0 !important;
+    height: 297mm !important;
+    padding: 10mm 13mm 8mm 13mm !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    page-break-after: always !important;
+    break-after: page !important;
+    overflow: visible;
+  }
+  .page.compact { padding: 9mm 13mm 7mm 13mm !important; }
+  .page.roomy { padding: 10mm 13mm 8mm 13mm !important; font-size: 11.5px !important; line-height: 1.38 !important; }
+  .page:last-child { page-break-after: auto !important; break-after: auto !important; }
+  .section-title { margin-top: 5px !important; }
+  .help-vocab { margin: 5px 0 7px !important; padding: 6px 9px !important; }
+  .karten-grid { gap: 6px !important; margin-top: 4px !important; }
+  .sprech-karte { padding: 6px 9px !important; }
+  .dialog-box, .help-vocab, .rhythm-note, .lese-box, .mc-block, .kultur-box, .gram-box, .selfcheck, .sprech-karte, table, .wh-box, .lernziele {
+    break-inside: avoid !important; page-break-inside: avoid !important;
+  }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.plu { display:inline-block; background:#fef9c3; color:#854d0e; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+.wh-box { background: #f0f9ff; border: 0.5px solid #bae6fd; border-radius: 8px; padding: 7px 12px; margin-bottom: 8px; }
+.wh-box .wh-title { font-size: 10.5px; font-weight: 700; color: #075985; margin-bottom: 4px; }
+.wh-item { font-size: 10.5px; color: #1a1a1a; margin-bottom: 3px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 6px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; white-space: nowrap; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 80px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+table.konj tr:nth-child(even) td:not(.pronomen) { background: #f8fafc; }
+table.konj td.irregular { color: #b45309; font-weight: 700; }
+table.konj td.beispiel { text-align: left; font-size: 10px; color: #374151; }
+table.konj td.beispiel span { color: #0f766e; font-size: 9.5px; }
+table.konj td .ipa-sub { display: inline; font-weight: 400; color: #64748b; font-size: 9px; margin-left: 3px; }
+.satzbau { display: flex; gap: 6px; margin: 6px 0; flex-wrap: wrap; }
+.satzbau .pos { border-radius: 6px; padding: 5px 10px; text-align: center; flex: 1; min-width: 80px; }
+.satzbau .pos .pos-num { font-size: 8.5px; font-weight: 700; color: #64748b; text-transform: uppercase; }
+.satzbau .pos .pos-label { font-size: 10.5px; font-weight: 700; }
+.satzbau .pos.subj { background: #dbeafe; border: 1px solid #93c5fd; }
+.satzbau .pos.subj .pos-label { color: #1e40af; }
+.satzbau .pos.verb { background: #fef3c7; border: 1px solid #fcd34d; }
+.satzbau .pos.verb .pos-label { color: #92400e; }
+.satzbau .pos.rest { background: #dcfce7; border: 1px solid #86efac; }
+.satzbau .pos.rest .pos-label { color: #14532d; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 6px 10px; margin-bottom: 6px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 4px; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 5px 9px; margin: 4px 0 8px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 3px; }
+.fehler-item { margin-bottom: 4px; padding-bottom: 4px; border-bottom: 1px dashed #fed7aa; }
+.fehler-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+.fehler-item .falsch { color: #b91c1c; font-weight: 700; }
+.fehler-item .richtig { color: #15803d; font-weight: 700; }
+.fehler-item .erkl-de { color: #7c2d12; margin-top: 1px; }
+.fehler-item .erkl-vn { color: #c2410c; font-style: italic; }
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-sub { font-size: 10px; font-weight: 700; color: #4338ca; margin: 2px 0 3px; text-transform: uppercase; letter-spacing: 0.4px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 3px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 6px 8px; margin-bottom: 6px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 4px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 90px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 200px; display: inline-block; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.wortsalat { background: #f8fafc; border: 0.5px dashed #94a3b8; border-radius: 5px; padding: 3px 8px; font-size: 10.5px; color: #374151; margin-bottom: 2px; font-style: italic; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 6px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 10px; color: #166534; margin-bottom: 2px; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 6px 10px; margin-top: 6px; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10.5px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 10px; }
+.footer { margin-top: 8px; padding-top: 4px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.22; font-size: 11.2px; }
+.compact .doc-header { padding-bottom: 4px; margin-bottom: 6px; }
+.compact .section-title { margin: 6px 0 3px 0; }
+.compact table { margin-bottom: 4px; }
+.compact table.vocab th, .compact table.vocab td { padding: 2px 5px; }
+.compact table.konj th, .compact table.konj td { padding: 2px 4px; }
+.compact .gram-box { padding: 5px 9px; margin-bottom: 3px; }
+.compact .warn-box { padding: 3px 7px; margin: 2px 0 8px 0; }
+.compact .kultur-box { padding: 5px 9px; margin: 4px 0 8px 0; }
+.compact .ubung-header { padding: 2px 8px; }
+.compact .ubung-body { padding: 5px 8px; margin-bottom: 4px; }
+.compact .ubung-body .instr-vn { margin-bottom: 2px; }
+.compact .fill-line { margin-bottom: 1px; }
+.compact .footer { margin-top: 4px; padding-top: 3px; }
+.compact .phon-box { padding: 4px 8px; margin-bottom: 4px; }
+.compact .wh-box { padding: 5px 9px; margin-bottom: 6px; }
+
+.roomy { font-size: 12.5px; line-height: 1.55; }
+.roomy .doc-header { margin-bottom: 12px; padding-bottom: 7px; }
+.roomy .section-title { font-size: 12px; margin: 14px 0 7px 0; }
+.roomy .ha-box { padding: 9px 15px; margin-top: 8px; }
+.roomy .ha-box h4 { font-size: 12.5px; margin-bottom: 7px; }
+.roomy .ha-item { font-size: 12px; margin-bottom: 9px; }
+.roomy .ha-item .ha-vn { font-size: 11px; }
+.roomy .antworten { padding: 9px 15px; margin-top: 10px; }
+.roomy .antworten h4 { font-size: 12.5px; margin-bottom: 6px; }
+.roomy .antworten p { font-size: 11.5px; margin-bottom: 5px; line-height: 1.5; }
+.roomy .footer { margin-top: 14px; padding-top: 7px; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 6px 10px; margin-bottom: 6px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 2px; }
+.phon-box .phon-de { font-size: 10px; color: #1a1a1a; margin-bottom: 2px; }
+.phon-box .phon-vn { font-size: 9.5px; color: #6d28d9; font-style: italic; margin-bottom: 3px; }
+.phon-box .phon-liste { font-size: 10px; color: #4c1d95; }
+.phon-box .phon-liste span { display: inline-block; margin-right: 12px; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 12px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 12.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 6px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.pronomen { background: #dcfce7; color: #14532d; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.mc-block { margin-bottom: 6px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; flex-direction: column; gap: 1px; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; padding-left: 4px; }
+.mc-optionen span { display: flex; align-items: center; gap: 4px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; flex-shrink: 0; }
+
+.selfcheck { background:#f0fdf4; border-left:3px solid #16a34a; border-radius:0 6px 6px 0; padding:6px 9px; margin:6px 0; font-size:10px; }
+.selfcheck .sc-title { font-weight:700; color:#166534; margin-bottom:3px; }
+.selfcheck .sc-vn { color:#0f766e; font-style:italic; margin-top:3px; }
+.rhythm-note { background:#eff6ff; border-left:3px solid #2563eb; border-radius:0 6px 6px 0; padding:5px 9px; margin:5px 0 7px; font-size:10px; }
+.next-step { background:#eef2ff; border:1px solid #a5b4fc; border-radius:8px; padding:10px 12px; margin-top:8px; }
+.next-step h4 { color:#3730a3; margin-bottom:4px; }
+
+  .help-vocab { margin: 10px 0 14px; padding: 10px 12px; border: 1px solid #b9cbe8; border-radius: 8px; background: #f7faff; font-size: 0.93em; }
+  .help-vocab .hv-title { font-weight: 700; margin-bottom: 5px; }
+  .help-vocab .hv-note { color: #555; margin-bottom: 6px; }
+  .help-vocab .hv-items { line-height: 1.65; }
+</style>
+<style>
+@page { size:A4; margin:0; }
+body { font-family: "Segoe UI", "Yu Gothic", "Noto Sans CJK JP", Arial, sans-serif; }
+.ipa { color:#475569; font: 1.04em "Segoe UI", "DejaVu Sans", sans-serif; white-space:nowrap; }
+.konj th .ipa { color:inherit; }
+.hv-entry { display:inline-block; margin-right:0.8em; }
+.phonetik { white-space:normal; }
+.vocab th { white-space:normal !important; }
+@media screen {
+  .page { max-width:100%; }
+}
+@media print {
+  .page, .page.compact, .page.roomy { height:auto !important; min-height:0 !important; max-height:none !important; overflow:visible !important; }
+  .ubung-header, .section-title { break-after:avoid; }
+  .ubung-body, .hv-entry, .antworten p, .mc-block { break-inside:avoid; }
+}
+</style>
+<style>
+@media screen and (max-width: 800px) {
+  .page, .page.compact, .page.roomy {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 0 !important;
+    margin: 0 auto 12px !important;
+    padding: 14px 12px !important;
+  }
+  .doc-header { flex-wrap: wrap; gap: 4px 8px; }
+  .two-col, .three-col, .wiederholung-grid { grid-template-columns: minmax(0, 1fr); }
+  .karten-grid, .mathe-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fill-line { flex-wrap: wrap; }
+  .page .blank, .page .blank-long, .page .blank-xl {
+    min-width: 0;
+    width: min(100%, 12em);
+    max-width: 100%;
+  }
+  .page table { table-layout: fixed; max-width: 100%; }
+  .page table.konj col, .page table.konj th.pronomen-col { width: auto !important; }
+  .page table.konj th, .page table.konj td,
+  .page table.vocab th, .page table.vocab td {
+    padding: 4px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .page table .ipa, .hv-entry { white-space: normal; }
+  .hv-entry { max-width: 100%; overflow-wrap: anywhere; }
+  .travel-poster-img { max-width: 100%; height: auto; }
+}
+</style>
+<style>@media print{.page:nth-of-type(4){zoom:.92}}</style></head>
+<body>
+<!-- ═════════════════════════════ SEITE 1 / 7 ═════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 1</h1>
+      <h2>Begrüßung &amp; Sich vorstellen / あいさつと自己紹介</h2>
+    </div>
+    <div class="badge">A1 · Lektion 1 · Seite 1 / 7</div>
+  </div>
+
+  <div class="section-title">🔄 WIEDERHOLUNG / 復習</div>
+  <div class="wh-box">
+    <div class="wh-title">Beantworte drei Fragen zu Lektion 0 / 第0課の復習です。次の3問に答えましょう。</div>
+    <div class="wh-item"><b>1.</b> „Ich bin mude." — Was ist falsch? <span class="vn-word">どこが間違っていますか。</span></div>
+    <div class="wh-item"><b>2.</b> Wie spricht man „der Tag" am Ende aus? <span class="vn-word">der Tag の語末の g はどう読みますか。</span></div>
+    <div class="wh-item"><b>3.</b> „Das Wetter ist schon." — Welches Wort ist falsch? <span class="vn-word">つづりが違うのはどの単語ですか。</span></div>
+  </div>
+
+  <div class="section-title">🔊 AUSSPRACHE / 発音</div>
+  <div class="phon-box">
+    <div class="phon-title">Fokuslaut: Gesprochenes „H" versus stummes Dehnungs-„h" <span style="font-weight:400; color:#7c3aed;">/ 発音のポイント　音を出す [h] と発音しない h</span></div>
+    <div class="phon-de">💡 Beispiele: In „hallo“ und „heißen“ hört man am Wortanfang [h]. In „wohnen“ und „gehen“ bleibt das h stumm.</div>
+    <div class="phon-vn">💡 単語 hallo、heißen の語頭の h の音は [h]。喉からそっと息を出します。wohnen の h は発音せず、前の母音を長く伸ばします。gehen の h も発音しません。直前の e の音は [eː]。</div>
+    <div class="phon-vn">IPA 記号の見方　［ ］内は発音です。ˈ は最も強く読む音節の前に、ˌ は次に強く読む音節の前に置きます。ː は直前の母音を伸ばす印です。ʃ は sch の代表的な発音です。ç の例は ich、x の例は acht。n̩ の記号は、 n だけで一音節になることを示します。例は heißen の語末です。</div>
+    <div class="phon-liste">
+      <span><b>hallo</b> — [haˈloː] · h 発音</span>
+      <span><b>heißen</b> — [ˈhaɪ̯sn̩] · h 発音</span>
+      <span><b>wohnen</b> — [ˈvoːnən] · h 発音しない</span>
+      <span><b>gehen</b> — [ˈɡeːən] · h 発音しない</span>
+    </div>
+  </div>
+
+  <div class="section-title">🎯 LERNZIELE / 学習目標</div>
+  <div class="lernziele">
+    <p class="de">Nach dieser Lektion kannst du: <span style="font-weight:400; color:#3b82f6;">この課でできるようになること</span></p>
+    <p class="de">✓ Personen formell und informell begrüßen und verabschieden. <span class="vn">— 場面に応じて出会いと別れのあいさつをする。</span></p>
+    <p class="de">✓ Den eigenen Namen nennen und nach dem Namen anderer fragen. <span class="vn">— 名前を名乗り、相手の名前を尋ねる。</span></p>
+    <p class="de">✓ Die Grundstruktur von Aussagesätzen (Subjekt–Verb–Rest) verstehen. <span class="vn">— 平叙文の基本語順（主語・動詞・その他）を理解する。</span></p>
+    <p class="de">✓ Zu jedem Subjekt die passende Form von sein und heißen auswählen. <span class="vn">— 主語に合う sein と heißen の活用形を選べる。</span></p>
+  </div>
+<div class="section-title">🎨 FARBKODIERUNG / 冠詞の色分け</div>
+  <div class="legend">
+    <div class="legend-item"><span class="der">der</span> maskulin / 男性</div>
+    <div class="legend-item"><span class="die">die</span> feminin / 女性</div>
+    <div class="legend-item"><span class="das">das</span> neutral / 中性</div>
+    <div class="legend-item"><span class="plu">Plural</span> 複数</div>
+    <div class="legend-item"><span class="warn">⚠️</span> unregelmäßig / 不規則</div>
+  </div>
+
+  <div class="section-title">📚 WORTSCHATZ — BEGRÜSSUNG &amp; ABSCHIED / 語彙　出会いと別れのあいさつ</div>
+  <table class="vocab">
+    <colgroup><col style="width:26%"><col style="width:24%"><col style="width:40%"><col style="width:10%"></colgroup>
+    <thead><tr><th>Deutsch</th><th>IPA</th><th>日本語の意味</th><th>⚠️</th></tr></thead>
+    <tbody>
+      <tr><td>Hallo</td><td class="phonetik"><span class="ipa" lang="de">[haˈloː]</span></td><td class="vn-word">やあ（親しい相手に）</td><td></td></tr>
+      <tr><td>Guten Tag</td><td class="phonetik"><span class="ipa" lang="de">[ˈɡuːtn̩ taːk]</span></td><td class="vn-word">こんにちは（丁寧）</td><td></td></tr>
+      <tr><td>Tschüss</td><td class="phonetik"><span class="ipa" lang="de">[tʃʏs]</span></td><td class="vn-word">じゃあね（親しい相手に）</td><td></td></tr>
+      <tr><td>Auf Wiedersehen</td><td class="phonetik"><span class="ipa" lang="de">[aʊ̯f ˈviːdɐˌzeːən]</span></td><td class="vn-word">さようなら（丁寧）</td><td></td></tr>
+      <tr><td><span class="der">der</span>Name</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈnaːmə]</span></td><td class="vn-word">名前</td><td></td></tr>
+      <tr><td><span class="der">der</span>Vorname</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈfoːɐ̯ˌnaːmə]</span></td><td class="vn-word">下の名前</td><td></td></tr>
+      <tr><td><span class="der">der</span>Nachname</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈnaːxˌnaːmə]</span></td><td class="vn-word">名字</td><td></td></tr>
+      <tr><td><span class="die">die</span>Begrüßung</td><td class="phonetik"><span class="ipa" lang="de">[diː bəˈɡʁyːsʊŋ]</span></td><td class="vn-word">あいさつ</td><td></td></tr>
+      <tr><td><span class="der">der</span>Abschie<strong>d</strong></td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈapˌʃiːt]</span></td><td class="vn-word">別れのあいさつ</td><td></td></tr>
+    </tbody>
+  </table>
+
+  <div class="section-title">👤 PERSONALPRONOMEN / 人称代名詞</div>
+  <table class="vocab">
+    <colgroup><col style="width:26%"><col style="width:24%"><col style="width:50%"></colgroup>
+    <thead><tr><th>Deutsch</th><th>IPA</th><th>日本語の意味</th></tr></thead>
+    <tbody>
+      <tr><td><b>ich</b></td><td class="phonetik"><span class="ipa" lang="de">[ɪç]</span></td><td class="vn-word">私</td></tr>
+      <tr><td><b>du</b></td><td class="phonetik"><span class="ipa" lang="de">[duː]</span></td><td class="vn-word">親しい相手1人を指す言葉</td></tr>
+      <tr><td><b>er / sie / es</b></td><td class="phonetik"><span class="ipa" lang="de">[eːɐ̯] / [ziː] / [ɛs]</span></td><td class="vn-word">彼／彼女／それ</td></tr>
+      <tr><td><b>wir</b></td><td class="phonetik"><span class="ipa" lang="de">[viːɐ̯]</span></td><td class="vn-word">私たち</td></tr>
+      <tr><td><b>ihr</b></td><td class="phonetik"><span class="ipa" lang="de">[iːɐ̯]</span></td><td class="vn-word">親しい相手2人以上を指す言葉</td></tr>
+      <tr><td><b>sie</b> (Plural)</td><td class="phonetik"><span class="ipa" lang="de">[ziː]</span></td><td class="vn-word">彼ら／彼女たち／それら（三人称複数）</td></tr>
+      <tr><td><b>Sie</b></td><td class="phonetik"><span class="ipa" lang="de">[ziː]</span></td><td class="vn-word">あなた／皆さん（敬称）</td></tr>
+    </tbody>
+  </table>
+  <div class="phon-box">
+    <div class="phon-title">🔊 Kurz sprechen / 声に出してみよう</div>
+    <div class="phon-de">Sprich jedes Pronomen zweimal laut. Die Aussprachehilfe ist nur eine Annäherung für den Einstieg.</div>
+    <div class="phon-vn">人称代名詞をそれぞれ2回読みましょう。表の国際音声記号も参考にしてください。</div>
+  </div>
+<div class="footer">
+    <span>Deutsch A1 · Lektion 1</span>
+    <span>Seite 1 / 7</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 2 / 7 ═════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 1</h1>
+      <h2>Grammatik 1: Aussagesatz &amp; „sein" / 文法1　平叙文と動詞 sein</h2>
+    </div>
+    <div class="badge">A1 · Lektion 1 · Seite 2 / 7</div>
+  </div>
+
+  <div class="section-title">📖 GRAMMATIK 1 — DER AUSSAGESATZ (SUBJEKT–VERB–REST) &amp; DAS VERB „SEIN" / 文法1　平叙文（主語＋動詞＋その他）と動詞 sein</div>
+  <div class="gram-box">
+    <h4>Die Grundstruktur des deutschen Aussagesatzes / ドイツ語の平叙文の基本語順</h4>
+    <div class="rule-de">Für den Anfang benutzen wir dieses Grundmuster: <b>SUBJEKT + VERB + REST</b>. Das konjugierte Verb steht dabei auf <b>Position 2</b>.</div>
+    <div class="rule-vn">日本語では動詞が文末に来ることが多いですが、ドイツ語の平叙文では活用した動詞を<b>2番目</b>に置きます。単語ではなく、意味のまとまりで数えます。例：Am Ende der Stunde｜sagt｜die Lehrerin …</div>
+  </div>
+  <div class="satzbau">
+    <div class="pos subj"><div class="pos-num">Position 1</div><div class="pos-label">Ich</div></div>
+    <div class="pos verb"><div class="pos-num">Position 2</div><div class="pos-label">heiße</div></div>
+    <div class="pos rest"><div class="pos-num">Rest</div><div class="pos-label">Max.</div></div>
+  </div>
+  <div class="satzbau">
+    <div class="pos subj"><div class="pos-num">Position 1</div><div class="pos-label">Wir</div></div>
+    <div class="pos verb"><div class="pos-num">Position 2</div><div class="pos-label">sind</div></div>
+    <div class="pos rest"><div class="pos-num">Rest</div><div class="pos-label">Studenten.</div></div>
+  </div>
+
+  <table class="konj">
+    <colgroup><col style="width:20%"><col style="width:18%"><col style="width:20%"><col style="width:42%"></colgroup>
+    <thead><tr><th class="pronomen-col">Pronomen</th><th>sein</th><th>IPA</th><th>Beispiel</th></tr></thead>
+    <tbody>
+      <tr><td class="pronomen">ich</td><td class="irregular"><strong>bin</strong></td><td class="phonetik"><span class="ipa" lang="de">[bɪn]</span></td><td class="beispiel">Ich bin müde. <span>疲れました。</span></td></tr>
+      <tr><td class="pronomen">du</td><td class="irregular">bi<strong>st</strong></td><td class="phonetik"><span class="ipa" lang="de">[bɪst]</span></td><td class="beispiel">Du bi<strong>st</strong> nett. <span>親切ですね。</span></td></tr>
+      <tr><td class="pronomen">er/sie/es</td><td class="irregular">i<strong>st</strong></td><td class="phonetik"><span class="ipa" lang="de">[ɪst]</span></td><td class="beispiel">Er i<strong>st</strong> Lehrer. <span>彼は教師です。</span></td></tr>
+      <tr><td class="pronomen">wir</td><td class="irregular">sin<strong>d</strong></td><td class="phonetik"><span class="ipa" lang="de">[zɪnt]</span></td><td class="beispiel">Wir sin<strong>d</strong> hier. <span>私たちはここにいます。</span></td></tr>
+      <tr><td class="pronomen">ihr</td><td class="irregular">sei<strong>d</strong></td><td class="phonetik"><span class="ipa" lang="de">[zaɪ̯t]</span></td><td class="beispiel">Ihr sei<strong>d</strong> pünktlich. <span>皆さんは時間どおりですね。</span></td></tr>
+      <tr><td class="pronomen">sie/Sie</td><td class="irregular">sin<strong>d</strong></td><td class="phonetik"><span class="ipa" lang="de">[zɪnt]</span></td><td class="beispiel">Sie sin<strong>d</strong> Kollegen. <span>彼らは同僚です。（三人称複数）<br>皆さんは同僚です。（複数への敬称）</span></td></tr>
+    </tbody>
+  </table>
+<div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="fehler-item">
+      <div><span class="falsch">❌ Falsch:</span> Ihr sind hier.</div>
+      <div><span class="richtig">✅ Richtig:</span> Ihr sei<strong>d</strong> hier.</div>
+      <div class="erkl-de">Erklärung: Zu „ihr" gehört immer <b>seid</b>, niemals <b>sind</b>. „sind" gehört nur zu „wir" und „sie/Sie".</div>
+      <div class="erkl-vn">ihr に続く形は seid、wir と sie/Sie に続く形は sind。</div>
+    </div>
+    <div class="fehler-item">
+      <div><span class="falsch">❌ Falsch:</span> Ich bist Max.</div>
+      <div><span class="richtig">✅ Richtig:</span> Ich bin Max.</div>
+      <div class="erkl-de">Erklärung: „bist" gehört nur zu „du". Bei „ich" heißt es immer <b>bin</b>.</div>
+      <div class="erkl-vn">du に続く形は bist、ich に続く形は bin。</div>
+    </div>
+  </div>
+<div class="ubung-header">📝 ÜBUNG 1 — Lückentext: bin / bist / ist / sind / seid / 練習1　穴埋め</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze die richtige Form von „sein" für alle 6 Personen.</div>
+    <div class="instr-vn">主語に合わせて sein の正しい形を入れましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> Anna. <span class="vn-word small">私は Annaです。</span></div>
+        <div class="fill-line"><span class="num">2.</span> Du <span class="blank"></span> sehr nett. <span class="vn-word small">とても親切ですね。</span></div>
+        <div class="fill-line"><span class="num">3.</span> Er <span class="blank"></span> Student. <span class="vn-word small">彼は大学生です。</span></div>
+        <div class="fill-line"><span class="num">4.</span> Wir <span class="blank"></span> hier. <span class="vn-word small">私たちはここにいます。</span></div>
+        <div class="fill-line"><span class="num">5.</span> Ihr <span class="blank"></span> pünktlich. <span class="vn-word small">皆さんは時間どおりですね。</span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">6.</span> Sie (Plural) <span class="blank"></span> Kollegen. <span class="vn-word small">彼らは同僚です。</span></div>
+        <div class="fill-line"><span class="num">7.</span> Ich <span class="blank"></span> nicht müde. <span class="vn-word small">疲れていません。</span></div>
+        <div class="fill-line"><span class="num">8.</span> Du <span class="blank"></span> hier. <span class="vn-word small">ここにいます。</span></div>
+        <div class="fill-line"><span class="num">9.</span> Es <span class="blank"></span> schon spät. <span class="vn-word small">もう遅い時間です。</span></div>
+        <div class="fill-line"><span class="num">10.</span> Wir <span class="blank"></span> gute Freunde. <span class="vn-word small">私たちは仲のよい友達です。</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="selfcheck"><div class="sc-title">🛑 KURZ PRÜFEN / 確認しよう</div>Kannst du ohne Tabelle sagen: <b>ich → bin · du → bist · er/sie/es → ist · wir → sind · ihr → seid · sie/Sie → sind</b>?<br>✅ Ja → weiter. &nbsp; 🔄 Noch nicht → Schau noch einmal auf die Tabelle und wiederhole Übung 1.<div class="sc-vn">表を見ずに sein の活用を言えますか。言えたら先へ進みましょう。難しければ表を見直して、練習1にもう一度取り組みましょう。</div></div>
+<div class="footer">
+    <span>Deutsch A1 · Lektion 1</span>
+    <span>Seite 2 / 7</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 3 / 7 ═════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 1</h1>
+      <h2>Grammatik 2: Das Verb „heißen" / 文法2　動詞 heißen</h2>
+    </div>
+    <div class="badge">A1 · Lektion 1 · Seite 3 / 7</div>
+  </div>
+
+  <div class="section-title" style="text-transform:none;">📖 GRAMMATIK 2 — DAS VERB „HEIßEN" / 文法2　動詞 heißen</div>
+  <div class="gram-box">
+    <h4>Wie man nach dem Namen fragt und antwortet / 名前の尋ね方と答え方</h4>
+    <div class="rule-de"><b>MERKE:</b> Lerne die Formen zuerst als Muster. Besonders wichtig: <b>du → heißt</b> und <b>er/sie/es → heißt</b>.</div>
+    <div class="rule-vn">表で練習しましょう。特に注意するのは、du と er/sie/es がどちらも heißt になることです。</div>
+  </div>
+
+  <table class="konj">
+    <colgroup><col style="width:19%"><col style="width:19%"><col style="width:20%"><col style="width:42%"></colgroup>
+    <thead><tr><th class="pronomen-col">Pronomen</th><th>heißen</th><th>IPA</th><th>Beispiel</th></tr></thead>
+    <tbody>
+      <tr><td class="pronomen">ich</td><td><strong>heiße</strong></td><td class="phonetik"><span class="ipa" lang="de">[ˈhaɪ̯sə]</span></td><td class="beispiel">Ich heiße Max. <span>私の名前は Maxです。</span></td></tr>
+      <tr><td class="pronomen">du</td><td class="irregular"><strong>heißt</strong></td><td class="phonetik"><span class="ipa" lang="de">[haɪ̯st]</span></td><td class="beispiel">Du heiß<strong>t</strong> Lisa. <span>名前は Lisaです。</span></td></tr>
+      <tr><td class="pronomen">er/sie/es</td><td class="irregular"><strong>heißt</strong></td><td class="phonetik"><span class="ipa" lang="de">[haɪ̯st]</span></td><td class="beispiel">Sie heiß<strong>t</strong> Anna. <span>彼女の名前は Annaです。</span></td></tr>
+      <tr><td class="pronomen">wir</td><td><strong>heißen</strong></td><td class="phonetik"><span class="ipa" lang="de">[ˈhaɪ̯sn̩]</span></td><td class="beispiel">Wir heißen Maria und Tom. <span>私たちの名前は Maria と Tomです。</span></td></tr>
+      <tr><td class="pronomen">ihr</td><td class="irregular"><strong>heißt</strong></td><td class="phonetik"><span class="ipa" lang="de">[haɪ̯st]</span></td><td class="beispiel">Ihr heiß<strong>t</strong> Klaus und Petra. <span>お二人の名前は Klaus と Petraです。</span></td></tr>
+      <tr><td class="pronomen">sie/Sie</td><td><strong>heißen</strong></td><td class="phonetik"><span class="ipa" lang="de">[ˈhaɪ̯sn̩]</span></td><td class="beispiel">Sie heißen Müller. <span>（三人称複数）彼らの名字は Müller です。／（敬称）お名字は Müller です。<br>文の最初ではどちらも Sie と書くので、会話の流れから意味を判断します。</span></td></tr>
+    </tbody>
+  </table>
+<div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="fehler-item">
+      <div><span class="falsch">❌ Falsch:</span> du heißst</div>
+      <div><span class="richtig">✅ Richtig:</span> du heiß<strong>t</strong></div>
+      <div class="erkl-de">Für L1 genügt: Merke dir <b>du heißt</b>, nicht „du heißst“. Warum? Der Stamm endet bereits auf den S-Laut <b>ß</b>.</div>
+      <div class="erkl-vn">覚えよう　 du heißt。語幹の末尾が ß なので、主語が du のときの動詞の語尾は -t。</div>
+    </div>
+    <div class="fehler-item">
+      <div><span class="falsch">❌ Falsch:</span> er heißen</div>
+      <div><span class="richtig">✅ Richtig:</span> er heiß<strong>t</strong></div>
+      <div class="erkl-de">Erklärung: „er/sie/es" nimmt die Endung -t, nicht die Pluralform -en, die nur zu „wir" und „sie/Sie" gehört.</div>
+      <div class="erkl-vn">er/sie/es の語尾も -t。ここでの -en を使う主語は wir と sie/Sie。</div>
+    </div>
+  </div>
+
+  <div class="ubung-header">📝 ÜBUNG 2 — Lückentext: heiße / heißt / heißen / 練習2　穴埋め</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze die richtige Form von „heißen" für alle 6 Personen.</div>
+    <div class="instr-vn">主語に合わせて heißen の正しい形を入れましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> Klaus. <span class="vn-word small">私の名前は Klausです。</span></div>
+        <div class="fill-line"><span class="num">2.</span> Du <span class="blank"></span> Anna. <span class="vn-word small">名前は Annaです。</span></div>
+        <div class="fill-line"><span class="num">3.</span> Er <span class="blank"></span> Tom. <span class="vn-word small">彼の名前は Tomです。</span></div>
+        <div class="fill-line"><span class="num">4.</span> Wir <span class="blank"></span> Maria und Peter. <span class="vn-word small">私たちの名前は Maria と Peterです。</span></div>
+        <div class="fill-line"><span class="num">5.</span> Ihr <span class="blank"></span> Lisa und Max. <span class="vn-word small">お二人の名前は Lisa と Maxです。</span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">6.</span> Sie (Plural) <span class="blank"></span> Schmidt. <span class="vn-word small">彼らの名字は Schmidtです。</span></div>
+        <div class="fill-line"><span class="num">7.</span> Wie <span class="blank"></span> du? <span class="vn-word small">名前は何ですか。</span></div>
+        <div class="fill-line"><span class="num">8.</span> Wie <span class="blank"></span> Sie? <span class="vn-word small">お名前は何とおっしゃいますか。</span></div>
+        <div class="fill-line"><span class="num">9.</span> Meine Schwester <span class="blank"></span> Julia. <span class="vn-word small">私の姉（妹）の名前は Juliaです。</span></div>
+        <div class="fill-line"><span class="num">10.</span> Meine Eltern <span class="blank"></span> Wagner. <span class="vn-word small">両親の名字は Wagnerです。</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="selfcheck"><div class="sc-title">🛑 KURZ PRÜFEN / 確認しよう</div>Kannst du ohne Tabelle sagen: <b>ich → heiße · du → heißt · er/sie/es → heißt · wir → heißen · ihr → heißt · sie/Sie → heißen</b>?<br>⚠️ Besonders wichtig: <b>du heißt</b> — nicht „du heißst“.<br>✅ Ja → weiter. &nbsp; 🔄 Noch nicht → Schau noch einmal auf die Tabelle und wiederhole Übung 2.<div class="sc-vn">表を見ずに heißen の活用を言えますか。特に注意する形は du heißt。言えたら先へ。難しければ表を見直して、練習2にもう一度取り組みましょう。</div></div>
+<div class="kultur-box">
+    <div class="kb-title">🌍 SPRACH- &amp; KULTURTIPP — DU ODER SIE? / <span lang="ja"> <span style="text-transform:none">du</span> それとも <span style="text-transform:none">Sie</span>？</span></div>
+    <div class="kb-de"><b>du</b> benutzt man informell, zum Beispiel mit Freunden, Familie und Personen, mit denen man vertraut ist. <b>Sie</b> benutzt man höflich/formell, besonders bei unbekannten Personen oder in formellen Situationen.<br><br><b>Wichtig für L1:</b> Das höfliche <b>Sie</b> verwendet dieselbe Verbform wie <b>sie (Plural)</b>: <b>du bist → Sie sind</b> und <b>du heißt → Sie heißen</b>.</div>
+    <div class="kb-vn">家族や友人など親しい相手には du。初対面の人や改まった場では敬称の Sie。敬称の Sie と複数の sie は動詞の形が同じです。例は du bist → Sie sind、du heißt → Sie heißen。</div>
+    <div class="rule-de" style="margin-top:8px;"><b>Infografik „Sie vs. du“:</b> Dort findest du weitere Beispiele und Erklärungen. Für L1 musst du vor allem <b>du bist / Sie sind</b> und <b>du heißt / Sie heißen</b> aktiv können. Die weiteren Formen auf der Infografik dienen zunächst vor allem zum Verstehen.</div>
+    <div class="rule-vn">「Sie と du」の図解にも例があります。まずは次の形を練習しましょう。 du bist / Sie sind と du heißt / Sie heißen。ほかの形は意味が分かれば十分です。</div>
+  </div>
+<div class="footer">
+    <span>Deutsch A1 · Lektion 1</span>
+    <span>Seite 3 / 7</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 4 / 7 ═════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 1</h1>
+      <h2>Grammatik 3: W-Fragen / 文法3　疑問詞を使う疑問文</h2>
+    </div>
+    <div class="badge">A1 · Lektion 1 · Seite 4 / 7</div>
+  </div>
+
+  <div class="section-title">📖 GRAMMATIK 3 — W-FRAGEN (WER, WIE) &amp; SATZSTRUKTUR IM VERGLEICH / 文法3　疑問詞（wer、wie）を使う文と語順の比較</div>
+  <div class="gram-box">
+    <h4>Position 1 + Position 2 + Position 3 — die goldene Regel / 基本語順　1番目＋2番目＋3番目</h4>
+    <div class="rule-de">Das Fragewort steht auf Position 1, das konjugierte Verb auf Position 2. In „Wie heißt du?“ folgt dann das Subjekt. In Fragen wie „Wer kommt?“ kann wer selbst das Subjekt sein.</div>
+    <div class="rule-vn">この課で扱う wie の疑問文は、疑問詞、活用した動詞、主語の順です。wer が主語のとき、動詞の直前に来るのは wer。</div>
+  </div>
+  <div class="satzbau">
+    <div class="pos rest" style="background:#fce7f3; border-color:#f9a8d4;"><div class="pos-num">Position 1</div><div class="pos-label">Wie</div></div>
+    <div class="pos verb"><div class="pos-num">Position 2</div><div class="pos-label">heißt</div></div>
+    <div class="pos subj"><div class="pos-num">Position 3</div><div class="pos-label">du?</div></div>
+  </div>
+
+  <div class="gram-box" style="margin-top:10px;">
+    <h4>Zwei wichtige Fragen / よく使う2種類の疑問文</h4>
+    <div class="rule-de"><b>Wer | bist | du?</b> — Wer? fragt nach einer Person.<br><b>Wer | ist | das?</b><br><b>Wie | heißt | du?</b> — Wie heißt …? fragt nach dem Namen.<br><b>Wie | heißen | Sie?</b></div>
+    <div class="rule-vn"><b>Wer bist du?</b> 誰なの？ · <b>Wer ist das?</b> あの人は誰ですか。<br><b>Wie heißt du?</b> 名前は何ていうの？ · <b>Wie heißen Sie?</b> お名前を教えていただけますか。 <span lang="ja">同年代の人と気軽に話す場では Wie heißt du?、改まった場では Wie heißen Sie? を使いましょう。Wer bist du? は言い方によってはぶっきらぼうに聞こえます。</span></div>
+  </div>
+<table class="konj">
+    <colgroup><col style="width:22%"><col style="width:38%"><col style="width:40%"></colgroup>
+    <thead><tr><th class="pronomen-col">Pronomen</th><th>W-Frage mit „heißen"</th><th>IPA</th></tr></thead>
+    <tbody>
+      <tr><td class="pronomen">ich</td><td class="beispiel">Wie heiße ich?</td><td class="phonetik"><span class="ipa" lang="de">[viː ˈhaɪ̯sə ɪç]</span></td></tr>
+      <tr><td class="pronomen">du</td><td class="beispiel">Wie heiß<strong>t</strong> du?</td><td class="phonetik"><span class="ipa" lang="de">[viː haɪ̯st duː]</span></td></tr>
+      <tr><td class="pronomen">er/sie/es</td><td class="beispiel">Wie heiß<strong>t</strong> er?</td><td class="phonetik"><span class="ipa" lang="de">[viː haɪ̯st eːɐ̯]</span></td></tr>
+      <tr><td class="pronomen">wir</td><td class="beispiel">Wie heißen wir?</td><td class="phonetik"><span class="ipa" lang="de">[viː ˈhaɪ̯sn̩ viːɐ̯]</span></td></tr>
+      <tr><td class="pronomen">ihr</td><td class="beispiel">Wie heiß<strong>t</strong> ihr?</td><td class="phonetik"><span class="ipa" lang="de">[viː haɪ̯st iːɐ̯]</span></td></tr>
+      <tr><td class="pronomen">sie/Sie</td><td class="beispiel">Wie heißen Sie?</td><td class="phonetik"><span class="ipa" lang="de">[viː ˈhaɪ̯sn̩ ziː]</span></td></tr>
+    </tbody>
+  </table>
+
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="fehler-item">
+      <div><span class="falsch">❌ Falsch:</span> Wie du heißt?</div>
+      <div><span class="richtig">✅ Richtig:</span> Wie heiß<strong>t</strong> du?</div>
+      <div class="erkl-de">Erklärung: In den direkten W-Fragen dieser Lektion steht das gebeugte Verb auf Position 2. In „Wie heißt du?“ folgt das Subjekt dem Verb. In „Wer ist das?“ fragt man nach einer Person.</div>
+      <div class="erkl-vn">日本語の「名前は何ですか」では疑問詞が途中に来ます。ドイツ語の Wie heißt du? では最初に疑問詞 wie、次に動詞 heißt、最後に主語 du。</div>
+    </div>
+  </div>
+
+  <div class="ubung-header">📝 ÜBUNG 3 — Wortsalat: Aussagesatz oder W-Frage? / 練習3　平叙文と疑問文の並べ替え</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ordne die Wörter zu einem grammatisch korrekten Satz.</div>
+    <div class="instr-vn">単語を並べ替えて正しい文を作りましょう。</div>
+    <div class="wortsalat">1. heißt / wie / du / ?</div>
+    <div class="fill-line"><span class="blank-long"></span></div>
+    <div class="wortsalat">2. bin / Anna / ich</div>
+    <div class="fill-line"><span class="blank-long"></span></div>
+    <div class="wortsalat">3. das / wer / ist / ?</div>
+    <div class="fill-line"><span class="blank-long"></span></div>
+    <div class="wortsalat">4. seid / pünktlich / ihr</div>
+    <div class="fill-line"><span class="blank-long"></span></div>
+    <div class="wortsalat">5. heißen / wie / Sie / ?</div>
+    <div class="fill-line"><span class="blank-long"></span></div>
+  </div>
+
+  <div class="section-title">💬 BEISPIELDIALOG / 会話例</div>
+<div class="rhythm-note"><b>🔊 Hören &amp; nachsprechen:</b> Höre zuerst den Dialog. Lies beim zweiten Hören mit. <b>/</b> zeigt eine kurze Sinn- bzw. Rhythmusgruppe: Die Wörter zwischen zwei Strichen sprichst du zusammen.<br><span class="vn-word">まず会話を聞き、2回目は文字を目で追いましょう。記号 / は意味の区切りです。区切りの中は続けて読みます。</span><br><span class="small">Falls es eine Aufnahme gibt, findest du sie bei den Begleitmaterialien zu Lektion 1 in Google Classroom. Ohne Aufnahme kannst du den Text laut lesen.<br><span class="vn-word">音声がある場合は Google Classroom の第1課の補助教材を確認してください。音声がなければ音読しましょう。</span></span></div>
+<div class="dialog-box">
+    <div class="dialog-sub">Teil A — Beim ersten Treffen im Kurs / A　語学クラスで初めて会った二人の会話</div>
+    <div class="dialog-line"><span class="speaker">Tom:</span>Hallo! / Wie <b>heiß<strong>t</strong> du</b>?</div>
+    <div class="dialog-line"><span class="speaker">Lisa:</span>Hallo! / <b>Ich heiße</b> Lisa. / Und du?</div>
+    <div class="dialog-line"><span class="speaker">Tom:</span><b>Ich bin</b> Tom. / Freut mich!</div>
+    <div class="dialog-line"><span class="speaker">Lisa:</span>Freut mich auch! / Bis später!</div>
+    <div class="dialog-line"><span class="speaker">Tom:</span>Bis später! / Tschüss!</div>
+    <div class="dialog-line"><span class="speaker">Lisa:</span>Tschüss!</div>
+  </div>
+  <div class="dialog-box">
+    <div class="dialog-sub">Teil B — Formell (im Beruf oder in der Schule) / B　職場や学校での丁寧な会話</div>
+    <div class="dialog-line"><span class="speaker">Frau Klein:</span>Guten Tag! / Wie <b>heißen Sie</b>, bitte? <span lang="ja">お名前を伺ってもよろしいですか。</span></div>
+    <div class="dialog-line"><span class="speaker">Herr Sato:</span>Guten Tag! / <b>Ich heiße</b> Ken Sato <span class="vn-word" lang="ja">（佐藤 健）</span>. / Freut mich!</div>
+    <div class="dialog-line"><span class="speaker">Frau Klein:</span><b>Ich bin</b> Frau Klein. / Freut mich auch!</div>
+    <div class="dialog-line"><span class="speaker">Herr Sato:</span>Auf Wiedersehen, Frau Klein.</div>
+    <div class="dialog-line"><span class="speaker">Frau Klein:</span>Auf Wiedersehen, Herr Sato!</div>
+  </div>
+
+
+<div class="footer">
+    <span>Deutsch A1 · Lektion 1</span>
+    <span>Seite 4 / 7</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 5 / 7 ═════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 1</h1>
+      <h2>Lesetext &amp; Kultur / 読解と文化</h2>
+    </div>
+    <div class="badge">A1 · Lektion 1 · Seite 5 / 7</div>
+  </div>
+
+  <div class="help-vocab">
+    <div class="hv-title">📘 WÖRTER ZUM DIALOG / 会話のための語彙</div>
+    <div class="hv-note">Diese Wörter musst du noch nicht aktiv lernen. Sie helfen dir, den Dialog zu verstehen. / 今は会話の中で意味が分かれば十分です。</div>
+    <div class="hv-items"><span class="hv-entry"><b lang="de">und</b> <span class="ipa" lang="de">[ʊnt]</span> と</span> <span class="hv-entry"><b lang="de">auch</b> <span class="ipa" lang="de">[aʊ̯x]</span> ～も</span> <span class="hv-entry"><b lang="de">bitte</b> <span class="ipa" lang="de">[ˈbɪtə]</span> （ここでは質問を丁寧にする言葉）</span> <span class="hv-entry"><b lang="de">Freut mich!</b> <span class="ipa" lang="de">[fʁɔʏ̯t mɪç]</span> はじめまして！</span> <span class="hv-entry"><b lang="de">später</b> <span class="ipa" lang="de">[ˈʃpɛːtɐ]</span> あとで</span></div>
+  </div>
+
+  <div class="section-title">📖 LESETEXT / 読解</div>
+<div class="rhythm-note"><b>Lies zuerst die Fragen.</b> Mit Aufnahme (Google Classroom, Lektion 1) hörst du zuerst ohne Text zu und liest beim zweiten Hören mit. Ohne Aufnahme suchst du die Antworten direkt im Text. Lies zum Schluss laut und achte auf die Pausen bei <b>/</b>.<br><span class="vn-word">まず質問を読みましょう。音声（Google Classroom 第1課）がある場合は、本文を見ずに一度聞いてから、本文を見ながらもう一度聞きましょう。音声がない場合は、本文を読んで答えを探しましょう。最後に、/ の区切りを意識して音読しましょう。</span></div>
+  <div class="lese-box">
+    Heute ist der erste Tag im Deutschkurs. / Alle Studenten sitzen im Klassenzimmer / und lernen sich kennen. / Die Lehrerin sagt: „Guten Tag! / Ich bin Frau Bauer. / Wie heißt ihr?" / Ein Student antwortet: „Ich heiße Jonas.“ / Eine andere Studentin sagt: „Ich heiße Yui Tanaka.“ <span class="vn-word" lang="ja">（田中 結衣）</span> / Alle sind ein bisschen nervös, / aber auch sehr neugierig. / Am Ende der Stunde sagt die Lehrerin: „Sehr gut, / das war ein toller erster Tag! / Bis morgen!"
+  </div>
+
+  <div class="help-vocab">
+    <div class="hv-title">📘 WÖRTER ZUM VERSTEHEN / 読解のための語彙</div>
+    <div class="hv-note">Diese Wörter musst du noch nicht aktiv lernen. Sie helfen dir, den Lesetext zu verstehen. / 今は本文の中で意味が分かれば十分です。</div>
+    <div class="hv-items"><span class="hv-entry"><b lang="de">heute</b> <span class="ipa" lang="de">[ˈhɔʏ̯tə]</span> 今日</span> <span class="hv-entry"><b lang="de">der erste Tag</b> <span class="ipa" lang="de">[deːɐ̯ ˈeːɐ̯stə taːk]</span> 初日</span> <span class="hv-entry"><b lang="de">der Deutschkurs</b> <span class="ipa" lang="de">[deːɐ̯ ˈdɔʏ̯tʃˌkʊʁs]</span> ドイツ語講座</span> <span class="hv-entry"><b lang="de">das Klassenzimmer</b> <span class="ipa" lang="de">[das ˈklasn̩ˌtsɪmɐ]</span> 教室</span> <span class="hv-entry"><b lang="de">sich kennenlernen</b> <span class="ipa" lang="de">[zɪç ˈkɛnən ˌlɛʁnən]</span> 知り合う</span> <span class="hv-entry"><b lang="de">die Lehrerin</b> <span class="ipa" lang="de">[diː ˈleːʁəʁɪn]</span> 女性教師</span> <span class="hv-entry"><b lang="de">antworten</b> <span class="ipa" lang="de">[ˈantvɔʁtn̩]</span> 答える</span> <span class="hv-entry"><b lang="de">ein bisschen</b> <span class="ipa" lang="de">[aɪ̯n ˈbɪsçən]</span> 少し</span> <span class="hv-entry"><b lang="de">nervös</b> <span class="ipa" lang="de">[nɛʁˈvøːs]</span> 緊張している</span> <span class="hv-entry"><b lang="de">neugierig</b> <span class="ipa" lang="de">[ˈnɔʏ̯ˌɡiːʁɪç]</span> 好奇心が強い</span> <span class="hv-entry"><b lang="de">am Ende</b> <span class="ipa" lang="de">[am ˈɛndə]</span> 最後に</span> <span class="hv-entry"><b lang="de">toll</b> <span class="ipa" lang="de">[tɔl]</span> すばらしい</span></div>
+  </div>
+<div class="mc-block">
+    <div class="mc-frage">1. Wie heißt die Lehrerin? / 先生の名前は何ですか。</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) Frau Klein</span>
+      <span><span class="mc-kreis"></span> b) Frau Bauer</span>
+      <span><span class="mc-kreis"></span> c) Frau Sato</span>
+    </div>
+    <div class="mc-frage">2. Wie heißt der Student? / 男子学生の名前は何ですか。</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) Tom</span>
+      <span><span class="mc-kreis"></span> b) Jonas</span>
+      <span><span class="mc-kreis"></span> c) Max</span>
+    </div>
+    <div class="mc-frage">3. Wie heißt die Studentin? / 女子学生の名前は何ですか。</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) Lisa</span>
+      <span><span class="mc-kreis"></span> b) Yui Tanaka</span>
+      <span><span class="mc-kreis"></span> c) Anna</span>
+    </div>
+    <div class="mc-frage">4. Wie fühlen sich die Studenten am ersten Tag? / 初日の学生たちはどんな気持ちですか。</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) gelangweilt</span>
+      <span><span class="mc-kreis"></span> b) nervös, aber neugierig</span>
+      <span><span class="mc-kreis"></span> c) wütend</span>
+    </div>
+    <div class="mc-frage">5. Was sagt die Lehrerin am Ende der Stunde? / 授業の最後に先生は何と言いましたか。</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) „Auf Wiedersehen für immer!"</span>
+      <span><span class="mc-kreis"></span> b) „Das war schwer."</span>
+      <span><span class="mc-kreis"></span> c) „Bis morgen!"</span>
+    </div>
+    <div class="mc-frage" style="margin-top:5px;">✍️ Freie Zusatzfrage / 自由回答</div>
+    <div class="small" style="color:#374151;">Wie heißt du? / 名前は何ですか。</div>
+    <div class="selfcheck">
+      <div class="sc-title">🪞 SELBSTCHECK / 自己チェック</div>
+      Antworte zuerst <b>laut und ohne Lösung</b>. Danach prüfe:<br>
+      □ Ich beginne mit <b>Ich</b>. &nbsp; □ Ich benutze <b>heiße</b>. &nbsp; □ Ich sage meinen Namen.<br>
+      <b>Mögliche Antwort:</b> Ich heiße Ken Sato. / Ich heiße Aoi Suzuki. <span class="vn-word" lang="ja">（鈴木 葵）</span>
+      <div class="sc-vn">まず声に出して答え、例と比べましょう。文の最初に Ich を置き、 heißeを正しく使って名前を言えましたか。</div>
+    </div>
+</div>
+
+
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 1</span>
+    <span>Seite 5 / 7</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 6 / 7 ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 1</h1>
+      <h2>Freies Sprechen / 自由に話そう</h2>
+    </div>
+    <div class="badge">A1 · Lektion 1 · Seite 6 / 7</div>
+  </div>
+
+  <div class="kultur-box">
+    <div class="kb-title">🌍 KULTURINFO #2 — „Du" versus „Sie" / 文化メモ　du と Sie</div>
+    <div class="kb-de">Im Deutschen verwendet man <b>du</b> für eine Person und <b>ihr</b> für mehrere Personen, wenn die Situation informell ist, zum Beispiel bei Familie, Freunden, Mitschülern und Kindern. <b>Sie</b> ist die formelle Anrede für eine oder mehrere Personen und wird immer großgeschrieben. Man verwendet sie häufig bei unbekannten Erwachsenen, Vorgesetzten und in offiziellen Situationen. Wenn man unsicher ist, beginnt man höflich mit „Sie". Später kann jemand vorschlagen: „Wollen wir uns duzen?"</div>
+    <div class="kb-vn">親しい相手が1人なら du、複数なら ihr。家族や友人、クラスメート、子どもなどに使います。敬称の Sie は人数を問わず、必ず大文字で書き始めます。面識のない大人や上司、改まった場では Sie。迷ったときもまずは Sie。相手からこう提案されることもあります。「Wollen wir uns duzen?」（お互いに du で話しませんか。）</div>
+  </div>
+
+  <div class="section-title">🃏 FREIES SPRECHEN / 自由に話そう</div>
+  <div class="tip-box" style="background:#fefce8; border-left:3px solid #ca8a04; border-radius:0 6px 6px 0; padding:5px 9px; margin:4px 0 8px 0; font-size:10px;">
+    <div style="color:#713f12; font-weight:600;">Bearbeite die vier Karten nacheinander. Sprich jede Antwort laut. Versuche zuerst ohne Hilfe zu antworten.</div>
+    <div style="color:#854d0e;">4枚のカードに順番に取り組みます。まずは自分で声に出して答えましょう。</div>
+  </div>
+  <div class="karten-grid">
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 1</div>
+      <div class="wort-pill">Namen sagen</div>
+      <div class="prompt-row"><span class="prompt-tag pronomen">ich</span></div>
+      <div class="anweisung-de">Sag deinen vollständigen Namen!</div>
+      <div class="anweisung-vn">フルネームを言いましょう。</div>
+      <div class="timer-badge">🎙️ laut sprechen</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 2</div>
+      <div class="wort-pill">nach Namen fragen</div>
+      <div class="prompt-row"><span class="prompt-tag pronomen">du</span></div>
+      <div class="anweisung-de">Stell die Frage laut: Du möchtest den Namen einer Person wissen.</div>
+      <div class="anweisung-vn">相手の名前を声に出して尋ねましょう。</div>
+      <div class="timer-badge">🎙️ laut sprechen</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 3</div>
+      <div class="wort-pill">formell begrüßen</div>
+      <div class="prompt-row"><span class="prompt-tag pronomen">Sie</span></div>
+      <div class="anweisung-de">Begrüße eine fremde Person formell!</div>
+      <div class="anweisung-vn">初対面の人に丁寧にあいさつしましょう。</div>
+      <div class="timer-badge">🎙️ laut sprechen</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 4</div>
+      <div class="wort-pill">Freunde verabschieden</div>
+      <div class="prompt-row"><span class="prompt-tag pronomen">ihr</span></div>
+      <div class="anweisung-de">Verabschiede dich informell von zwei Freunden!</div>
+      <div class="anweisung-vn">友達2人に親しみを込めて別れのあいさつをしましょう。</div>
+      <div class="timer-badge">🎙️ laut sprechen</div>
+    </div>
+  </div>
+  <div class="selfcheck">
+    <div class="sc-title">✅ MUSTERANTWORTEN &amp; SPRECH-SELBSTCHECK / 解答例と会話の確認</div>
+    <b>Wichtig:</b> Sprich jede Karte zuerst selbst. Sieh erst danach auf die Beispiele.<br>
+    <span class="sc-vn">まず自分で話してから例を見ましょう。</span><br><br>
+    <b>Karte 1:</b> „Ich heiße Ken Sato.“ / „Ich bin Ken Sato.“<br>
+    <b>Karte 2:</b> „Wie heißt du?“<br>
+    <b>Karte 3:</b> „Guten Tag! Wie heißen Sie?“<br>
+    <b>Karte 4:</b> „Tschüss! Bis später!“ / „Tschüss! Bis morgen!“<br><br>
+    <b>Prüfe dich:</b> □ passende Anrede (<b>du / Sie / ihr</b>) &nbsp; □ richtige Verbform &nbsp; □ vollständiger Ausdruck &nbsp; □ laut und verständlich gesprochen
+    <div class="sc-vn">呼び方や動詞の形は適切ですか。文を最後まで、はっきり言えましたか。</div>
+  </div>
+<div class="footer">
+    <span>Deutsch A1 · Lektion 1</span>
+    <span>Seite 6 / 7</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 7 / 7 ═════════════════════════════ -->
+<div class="page roomy">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 1</h1>
+      <h2>Antworten, Selbstcheck &amp; Abschluss / 解答・自己チェック・まとめ</h2>
+    </div>
+    <div class="badge">A1 · Lektion 1 · Seite 7 / 7</div>
+  </div>
+<div class="antworten">
+    <h4>✅ ANTWORTEN / 解答</h4>
+    <p><strong>Wiederholung (Lektion 0):</strong> 1. Ich bin müde. · 2. Tag の語末の g の音は [k]。 · 3. 「天気がいい」と言うときは、schon（もう）ではなく schön（美しい、よい）を使います。正しい文は Das Wetter ist schön. です。</p>
+    <p><strong>Übung 1 (sein):</strong> 1. bin &nbsp; 2. bist &nbsp; 3. ist &nbsp; 4. sind &nbsp; 5. seid &nbsp; 6. sind &nbsp; 7. bin &nbsp; 8. bist &nbsp; 9. ist &nbsp; 10. sind</p>
+    <p><strong>Übung 2 (heißen):</strong> 1. heiße &nbsp; 2. heißt &nbsp; 3. heißt &nbsp; 4. heißen &nbsp; 5. heißt &nbsp; 6. heißen &nbsp; 7. heißt &nbsp; 8. heißen &nbsp; 9. heißt &nbsp; 10. heißen</p>
+    <p><strong>Übung 3 (Wortsalat):</strong> 1. Wie heißt du? &nbsp; 2. Ich bin Anna. &nbsp; 3. Wer ist das? &nbsp; 4. Ihr seid pünktlich. &nbsp; 5. Wie heißen Sie?</p>
+    <p><strong>Lesetext — Multiple Choice:</strong> 1. b) Frau Bauer &nbsp; 2. b) Jonas &nbsp; 3. b) Yui Tanaka &nbsp; 4. b) nervös, aber neugierig &nbsp; 5. c) „Bis morgen!"</p>
+    <p><strong>Freie Zusatzfrage:</strong> Mögliche Antwort: „Ich heiße Ken Sato.“ / „Ich heiße Aoi Suzuki.“ — andere Namen sind natürlich ebenfalls richtig. Kontrolliere mit dem Selbstcheck unter der Zusatzfrage.</p>
+  </div>
+
+  <div class="selfcheck">
+    <div class="sc-title">🪞 BIN ICH BEREIT FÜR DEN NÄCHSTEN SCHRITT? / 次の課に進む前に</div>
+    □ Ich kann jemanden mit <b>Hallo / Guten Tag</b> begrüßen. <span lang="ja">あいさつができる。</span><br>
+    □ Ich kann meinen Namen sagen: <b>Ich heiße … / Ich bin …</b> <span lang="ja">自分の名前を言える。</span><br>
+    □ Ich kann fragen: <b>Wie heißt du? / Wie heißen Sie?</b> <span lang="ja">相手の名前を尋ねられる。</span><br>
+    □ Ich erkenne die wichtigsten Formen von <b>sein</b> und <b>heißen</b>. <span lang="ja">sein と heißen の主な活用形が分かる。</span><br>
+    <div class="sc-vn">大半ができたら次へ進みましょう。すべてを完璧にする必要はありません。</div>
+  </div>
+<div class="next-step">
+    <h4>✅ Lektion 1 geschafft! / 第1課を修了しました！</h4>
+    <div>Gehe jetzt zurück zu <b>Google Classroom</b>. Dort siehst du, welche Materialien zu Lektion 1 als Nächstes dran sind. Du musst noch nicht alles perfekt können.</div>
+    <div class="vn-word" style="margin-top:3px;">次は Google Classroomに戻り、第1課の教材を確認しましょう。学習予定に沿って練習を続けてください。</div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 1 · Viel Erfolg! / お疲れさまでした！</span>
+    <span>Seite 7 / 7</span>
+  </div>
+</div>
+
+</body>
+</html>

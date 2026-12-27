@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch A1 — Lektion 21</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 8mm 13mm 4mm 13mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.plural { display:inline-block; background:#fef9c3; color:#854d0e; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 4px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 90px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+table.konj td.beispiel { text-align: left; font-size: 10px; color: #374151; }
+table.konj td.beispiel span { color: #0f766e; font-size: 9.5px; }
+table.konj td.hilfsverb { font-weight: 700; }
+table.konj td.hilfsverb.haben { color: #1e40af; }
+table.konj td.hilfsverb.sein { color: #b45309; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 5px 9px; margin-bottom: 4px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0 6px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 1px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 5px 8px; margin-bottom: 4px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 2px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 5px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 5px 9px; margin: 4px 0; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.2; font-size: 11px; }
+.compact .doc-header { padding-bottom: 3px; margin-bottom: 5px; }
+.compact .section-title { margin: 5px 0 3px 0; }
+.compact table { margin-bottom: 3px; }
+.compact table.vocab th, .compact table.vocab td { padding: 2px 5px; }
+.compact .gram-box { padding: 4px 8px; margin-bottom: 3px; }
+.compact .tip-box { padding: 3px 7px; margin: 2px 0; }
+.compact .warn-box { padding: 3px 7px; margin: 2px 0 5px 0; }
+.compact .ubung-header { padding: 2px 8px; }
+.compact .ubung-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .fill-line { margin-bottom: 1px; }
+.compact .footer { margin-top: 3px; padding-top: 2px; }
+.compact .phon-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .kultur-box { padding: 4px 9px; margin: 3px 0 5px 0; }
+.compact .dialog-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .lese-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .mc-block { margin-bottom: 3px; }
+.compact .mc-optionen { margin-bottom: 4px; }
+.compact .ha-box { padding: 4px 9px; }
+.compact .antworten { padding: 4px 9px; }
+.compact .wiederholung-box { padding: 4px 9px; margin-bottom: 5px; }
+.compact .karten-grid { margin-top: 3px; gap: 6px; }
+.compact .sprech-karte { padding: 5px 7px; }
+.compact .sprech-karte .karte-num { padding: 1px 7px; margin-bottom: 3px; }
+.compact .sprech-karte .wort-pill { font-size: 11.5px; padding: 2px 5px; margin-bottom: 3px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 3px; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 3px; }
+.compact .merk-box { padding: 5px 10px; margin: 4px 0 6px 0; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .prompt-tag.satz { background: #fef3c7; color: #92400e; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .merk-box: Perfekt-Merkkasten (neu in L21) — fasst L19+L20 zusammen und bereitet L21 vor ===== */
+.merk-box { background: #fff1f2; border: 1.5px solid #fda4af; border-radius: 8px; padding: 7px 12px; margin: 6px 0 8px 0; }
+.merk-box .mb-title { font-size: 11px; font-weight: 700; color: #9f1239; margin-bottom: 4px; }
+.merk-box .mb-step { font-size: 10.5px; color: #1a1a1a; margin-bottom: 2px; }
+.merk-box .mb-step strong { color: #9f1239; }
+.merk-box .mb-step .mb-vn { color: #be123c; font-size: 10px; font-style: italic; }
+.merk-box .mb-beispiel { display: inline-block; background: white; border: 0.5px solid #fecdd3; border-radius: 4px; padding: 1px 6px; font-size: 10px; color: #881337; margin-left: 3px; }
+
+/* ===== Partizip-Referenztabelle (neu in L21) ===== */
+table.partizip th.col-inf { background: #dbeafe; color: #1e3a8a; }
+table.partizip td.col-inf { background: #eff6ff; font-weight: 600; }
+table.partizip th.col-part { background: #fde68a; color: #92400e; }
+table.partizip td.col-part { background: #fffbeb; font-weight: 700; }
+table.partizip th.col-hilf { background: #bbf7d0; color: #14532d; width: 60px; }
+table.partizip td.col-hilf { background: #f0fdf4; text-align: center; font-weight: 700; }
+</style>
+<style>body{font-family:"Segoe UI","Yu Gothic",sans-serif}.ipa,.phonetik{text-transform:none}table.vocab th{white-space:normal}@media screen and (max-width:820px){.page,.page.compact{width:100%;max-width:100%;min-height:0;padding:18px 12px}table{max-width:100%;overflow-wrap:anywhere}table.vocab colgroup col{width:auto!important}.karten-grid,.two-col,.wiederholung-grid,.wuerfel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}img,svg{max-width:100%}.fill-line{flex-wrap:wrap}.blank,.blank-long,.blank-xl{max-width:100%}}</style></head>
+<body>
+
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Aussprache + Lernziele + Wortschatz Zeitausdrücke) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 21</h1>
+      <h2>Das Perfekt – Teil 3</h2>
+      <h2>現在完了形（Perfekt）③</h2>
+    </div>
+    <div class="badge">A1 · Lektion 21</div>
+  </div>
+
+  <!-- Wiederholung -->
+  <div class="section-title">⏱️ WIEDERHOLUNG LEKTION 20 / 第20課の復習</div>
+  <div class="wiederholung-box">
+    <div class="wh-title">Grammatik-Warm-up: haben &amp; sein / 現在完了形の2つの助動詞</div>
+    <div class="wiederholung-grid">
+      <div class="wh-item">
+        <div class="wh-laut">kochen</div>
+        <div class="wh-mund">Ich ___ gestern Suppe ___. (Hilfsverb + Partizip II bilden!)</div>
+        <div class="wh-beispiel">助動詞と過去分詞を正しい形で入れましょう。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">fahren</div>
+        <div class="wh-mund">Wir ___ nach Berlin ___. (Hilfsverb + Partizip II bilden!)</div>
+        <div class="wh-beispiel">助動詞と過去分詞を正しい形で入れましょう。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">gehen</div>
+        <div class="wh-mund">Ich ___ nach Hause ___. (Hilfsverb + Partizip II bilden!)</div>
+        <div class="wh-beispiel">助動詞と過去分詞を正しい形で入れましょう。</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Aussprache-Minute -->
+  <div class="section-title">🔊 Aussprache / 発音練習</div>
+  <div class="phon-box">
+    <div class="phon-title">Wortakzent bei trennbaren Verben / 分離動詞の過去分詞のアクセント</div>
+    <div class="phon-de">Bei diesen trennbaren Verben steht „ge-“ im Partizip nach der Vorsilbe. Der Wortakzent liegt auf der <strong>Vorsilbe</strong> (dem trennbaren Präfix), nicht auf dem „ge-"! Sprich laut und deutlich betont:</div>
+    <div class="phon-vn">次の分離動詞では ge- を前つづりの後に入れます。アクセントは <strong>分離する前つづり</strong>にあります。声に出して練習しましょう。</div>
+    <div class="phon-beispiele"><strong>AUF</strong>gestanden [ˈaʊ̯fɡəˌʃtandn̩] &nbsp;|&nbsp; <strong>EIN</strong>gekauft [ˈaɪ̯nɡəˌkaʊ̯ft] &nbsp;|&nbsp; <strong>AN</strong>gerufen [ˈanɡəˌʁuːfn̩] &nbsp;|&nbsp; <strong>FERN</strong>gesehen [ˈfɛʁnɡəˌzeːən]</div>
+  </div>
+
+  <!-- Lernziele -->
+  <div class="section-title">🎯 Lernziele / 学習目標</div>
+  <div class="lernziele">
+    <p class="de">✅ Ich kann die 12 wichtigsten unregelmäßigen Partizipien aktiv und korrekt anwenden.</p>
+    <p class="vn">✅ よく使う不規則な過去分詞を12個、正しく使える。</p>
+    <p class="de">✅ Ich kann trennbare Verben korrekt ins Perfekt setzen (trennbares Präfix + ge- + Partizipstamm + Endung).</p>
+    <p class="vn">✅ この課の分離動詞の過去分詞を書ける。</p>
+    <p class="de">✅ Ich kann sicher zwischen den Hilfsverben haben und sein entscheiden.</p>
+    <p class="vn">✅ 文の意味に合わせて haben と sein を使い分けられる。</p>
+  </div>
+
+  <!-- Wortschatz Zeitausdrücke -->
+  <div class="section-title">📚 Zeitausdrücke der Vergangenheit / 過去を表す時間表現</div>
+  <table class="vocab">
+    <colgroup><col style="width:22%"><col style="width:20%"><col style="width:33%"><col style="width:25%"></colgroup>
+    <thead><tr><th>Wort</th><th>IPA</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+    <tbody>
+      <tr><td>📅 gestern</td><td class="phonetik">[ˈɡɛstɐn]</td><td>Gestern habe ich viel gearbeite<strong>t</strong>. <span class="vn-word">昨日は長い時間働きました。</span></td><td class="vn-word">昨日</td></tr>
+      <tr><td>📅 vorgestern</td><td class="phonetik">[ˈfoːɐ̯ˌɡɛstɐn]</td><td>Vorgestern habe ich sie angerufen. <span class="vn-word">おととい彼女に電話しました。</span></td><td class="vn-word">おととい</td></tr>
+      <tr><td>📅 letzte Woche</td><td class="phonetik">[ˈlɛt͡stə ˈvɔxə]</td><td>Letzte Woche habe ich viel gearbeitet. <span class="vn-word">先週はたくさん仕事をしました。</span></td><td class="vn-word">先週</td></tr>
+      <tr><td>📅 letzten Mona<strong>t</strong></td><td class="phonetik">[ˈlɛt͡stn̩ ˈmoːnat]</td><td>Letzten Monat habe ich viel gelesen. <span class="vn-word">先月はたくさん本を読みました。</span></td><td class="vn-word">先月</td></tr>
+      <tr><td>📅 letztes Jahr</td><td class="phonetik">[ˈlɛt͡stəs jaːɐ̯]</td><td>Letztes Jahr sind wir nach Rom gefahren. <span class="vn-word">去年、私たちはローマに行きました。</span></td><td class="vn-word">去年</td></tr>
+      <tr><td>📅 neulich</td><td class="phonetik">[ˈnɔʏ̯lɪç]</td><td>Neulich habe ich einen Film gesehen. <span class="vn-word">先日、映画を見ました。</span></td><td class="vn-word">先日、この前</td></tr>
+      <tr><td>📅 vor zwei Tagen</td><td class="phonetik">[foːɐ̯ t͡svaɪ̯ ˈtaːɡn̩]</td><td>Vor zwei Tagen hat sie mir geholfen. <span class="vn-word">2日前に彼女が手伝ってくれました。</span></td><td class="vn-word">2日前</td></tr>
+      <tr><td>🏫 <span class="die">die</span>Schule</td><td class="phonetik">[diː ˈʃuːlə]<br>die Schulen [diː ˈʃuːlən]</td><td>Ich habe mein Buch in der Schule vergessen. <span class="vn-word">学校に本を忘れてきました。</span></td><td class="vn-word">学校</td></tr>
+      <tr><td>💼 <span class="die">die</span>Arbei<strong>t</strong></td><td class="phonetik">[diː ˈaʁbaɪ̯t]<br>die Arbeiten [diː ˈaʁbaɪ̯tn̩]</td><td>Die Arbeit hat lange gedauer<strong>t</strong>. <span class="vn-word">その仕事には長い時間がかかりました。</span></td><td class="vn-word">仕事</td></tr>
+      <tr><td>📺 <span class="die">die</span>Nachrichten (Pl.)</td><td class="phonetik">[diː ˈnaːxˌʁɪçtn̩]（複数形）／ die Nachricht [diː ˈnaːxˌʁɪçt]</td><td>Wir haben die Nachrichten gesehen. <span class="vn-word">私たちはニュースを見ました。</span></td><td class="vn-word">ニュース、知らせ</td></tr>
+      <tr><td>🛒 <span class="der">der</span>Supermark<strong>t</strong></td><td class="phonetik">[deːɐ̯ ˈzuːpɐˌmaʁkt]<br>die Supermärkte [diː ˈzuːpɐˌmɛʁktə]</td><td>Ich habe im Supermarkt eingekauft. <span class="vn-word">スーパーで買い物をしました。</span></td><td class="vn-word">スーパーマーケット</td></tr>
+    </tbody>
+  </table>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 21</span>
+    <span>Seite 1 / 6</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 2 (Verben-Tabelle unregelmäßig + Merkkasten + Grammatik 1 + Häufige Fehler + Übung 1) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 21</h1>
+      <h2>Unregelmäßige Partizipien / 不規則な過去分詞</h2>
+    </div>
+    <div class="badge">A1 · Lektion 21</div>
+  </div>
+
+  <!-- Verben-Tabelle -->
+  <div class="section-title">🔧 Zwölf unregelmäßige Partizipien / よく使う不規則な過去分詞12個</div>
+  <table class="konj partizip">
+    <colgroup><col style="width:33%"><col style="width:33%"><col style="width:*"></colgroup>
+    <thead><tr><th class="col-inf">Infinitiv</th><th class="col-part">Partizip II</th><th class="col-hilf">Hilfsverb</th></tr></thead>
+    <tbody>
+      <tr><td class="col-inf">essen <span class="ipa" lang="de">[ˈɛsn̩]</span> <span lang="ja-JP">食べる</span></td><td class="col-part">gegessen <span class="ipa" lang="de">[ɡəˈɡɛsn̩]</span></td><td class="col-hilf">haben <span class="ipa" lang="de">[ˈhaːbn̩]</span></td></tr>
+      <tr><td class="col-inf">trinken <span class="ipa" lang="de">[ˈtʁɪŋkn̩]</span> <span lang="ja-JP">飲む</span></td><td class="col-part">getrunken <span class="ipa" lang="de">[ɡəˈtʁʊŋkn̩]</span></td><td class="col-hilf">haben <span class="ipa" lang="de">[ˈhaːbn̩]</span></td></tr>
+      <tr><td class="col-inf">lesen <span class="ipa" lang="de">[ˈleːzn̩]</span> <span lang="ja-JP">読む</span></td><td class="col-part">gelesen <span class="ipa" lang="de">[ɡəˈleːzn̩]</span></td><td class="col-hilf">haben <span class="ipa" lang="de">[ˈhaːbn̩]</span></td></tr>
+      <tr><td class="col-inf">schreiben <span class="ipa" lang="de">[ˈʃʁaɪ̯bn̩]</span> <span lang="ja-JP">書く</span></td><td class="col-part">geschrieben <span class="ipa" lang="de">[ɡəˈʃʁiːbn̩]</span></td><td class="col-hilf">haben <span class="ipa" lang="de">[ˈhaːbn̩]</span></td></tr>
+      <tr><td class="col-inf">sehen <span class="ipa" lang="de">[ˈzeːən]</span> <span lang="ja-JP">見る</span></td><td class="col-part">gesehen <span class="ipa" lang="de">[ɡəˈzeːən]</span></td><td class="col-hilf">haben <span class="ipa" lang="de">[ˈhaːbn̩]</span></td></tr>
+      <tr><td class="col-inf">nehmen <span class="ipa" lang="de">[ˈneːmən]</span> <span lang="ja-JP">取る、乗り物を利用する</span></td><td class="col-part">genommen <span class="ipa" lang="de">[ɡəˈnɔmən]</span></td><td class="col-hilf">haben <span class="ipa" lang="de">[ˈhaːbn̩]</span></td></tr>
+      <tr><td class="col-inf">geben <span class="ipa" lang="de">[ˈɡeːbn̩]</span> <span lang="ja-JP">与える</span></td><td class="col-part">gegeben <span class="ipa" lang="de">[ɡəˈɡeːbn̩]</span></td><td class="col-hilf">haben <span class="ipa" lang="de">[ˈhaːbn̩]</span></td></tr>
+      <tr><td class="col-inf">finden <span class="ipa" lang="de">[ˈfɪndn̩]</span> <span lang="ja-JP">見つける</span></td><td class="col-part">gefunden <span class="ipa" lang="de">[ɡəˈfʊndn̩]</span></td><td class="col-hilf">haben <span class="ipa" lang="de">[ˈhaːbn̩]</span></td></tr>
+      <tr><td class="col-inf">sprechen <span class="ipa" lang="de">[ˈʃpʁɛçn̩]</span> <span lang="ja-JP">話す</span></td><td class="col-part">gesprochen <span class="ipa" lang="de">[ɡəˈʃpʁɔxn̩]</span></td><td class="col-hilf">haben <span class="ipa" lang="de">[ˈhaːbn̩]</span></td></tr>
+      <tr><td class="col-inf">helfen <span class="ipa" lang="de">[ˈhɛlfn̩]</span> <span lang="ja-JP">手伝う、助ける</span></td><td class="col-part">geholfen <span class="ipa" lang="de">[ɡəˈhɔlfn̩]</span></td><td class="col-hilf">haben <span class="ipa" lang="de">[ˈhaːbn̩]</span></td></tr>
+      <tr><td class="col-inf">schlafen <span class="ipa" lang="de">[ˈʃlaːfn̩]</span> <span lang="ja-JP">眠る</span></td><td class="col-part">geschlafen <span class="ipa" lang="de">[ɡəˈʃlaːfn̩]</span></td><td class="col-hilf">haben <span class="ipa" lang="de">[ˈhaːbn̩]</span></td></tr>
+      <tr><td class="col-inf">vergessen <span class="ipa" lang="de">[fɛɐ̯ˈɡɛsn̩]</span> <span lang="ja-JP">忘れる</span> ⚠️</td><td class="col-part">vergessen <span class="ipa" lang="de">[fɛɐ̯ˈɡɛsn̩]</span></td><td class="col-hilf">haben <span class="ipa" lang="de">[ˈhaːbn̩]</span></td></tr>
+    </tbody>
+  </table>
+  <div class="tip-box">
+    <div class="tip-de">💡 Achtung bei „vergessen": Das Partizip sieht genauso aus wie der Infinitiv — <strong>kein „ge-"</strong>, weil „ver-" schon eine unbetonte Vorsilbe ist!</div>
+    <div class="tip-vn">💡 vergessen は過去分詞も同じ形です。ver- はアクセントのない非分離の前つづりなので、ge- は付けません。</div>
+  </div>
+
+  <!-- Merkkasten -->
+  <div class="merk-box">
+    <div class="mb-title">🧠 Perfekt-Merkkasten / 第19・20課の復習</div>
+    <div class="mb-step"><strong>1. Hilfsverb wählen / 助動詞を選ぶ</strong> Bei den hier bekannten Verben steht <strong>sein</strong> besonders bei Ortsveränderung und Zustandswechsel; feste Verben wie <strong>bleiben</strong> lernst du zusätzlich. Sonst steht bei den bekannten Tätigkeitsverben meist <strong>haben</strong>. <span class="mb-vn">この課では、場所の移動や状態の変化を表す動詞に sein を使うことが多く、その他の活動を表す動詞の多くは haben を使います。bleiben は sein とセットで覚えましょう。</span></div>
+    <div class="mb-step"><strong>2. Partizip bilden / 過去分詞を作る</strong></div>
+    <div class="mb-step" style="margin-left:10px;">• regelmäßig → ge...t <span class="mb-beispiel">gekocht</span></div>
+    <div class="mb-step" style="margin-left:10px;">• unregelmäßig → meistens ge...en <span class="mb-beispiel">gegessen</span></div>
+    <div class="mb-step" style="margin-left:10px;">• trennbar → trennbares Präfix + ge- + Partizipstamm + Endung <span class="mb-beispiel">ein-ge-kauf-t</span> <span class="mb-beispiel">auf-ge-stand-en</span></div>
+  </div>
+
+  <!-- Grammatik 1 -->
+  <div class="section-title">📖 Grammatik 1 — Unregelmäßige Partizipien / 不規則な過去分詞</div>
+  <div class="tip-box">
+    <div class="tip-de">💡 Unregelmäßige Verben ändern im Partizip II oft ihren <strong>Stammvokal</strong> (der Wortkern verändert sich) und enden meistens auf <strong>-en</strong> statt auf -t: „<strong style="color:#1e40af;">essen</strong>" → „<strong style="color:#b45309;">gegessen</strong>", nicht „geesst"!</div>
+    <div class="tip-vn">💡 この課の不規則動詞の多くは、過去分詞になると <strong>語幹の母音</strong> が変わります。語尾は <strong>-en</strong> です。母音が変わらない例もあります（essen → gegessen）。</div>
+  </div>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Ich habe Pizza geesst."</span> → <span class="wb-ok">✅ „Ich habe Pizza gegessen."</span> — „essen" ist unregelmäßig, kein „ge...t"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich habe Pizza geesst."</span> → <span class="wb-ok">✅ „Ich habe Pizza gegessen."</span> — essen の過去分詞は gegessen です。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Er hat mir geholft."</span> → <span class="wb-ok">✅ „Er hat mir geholfen."</span> — die Endung ist -en, nicht -t!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Er hat mir geholft."</span> → <span class="wb-ok">✅ „Er hat mir geholfen."</span> — この過去分詞の語尾は -en です。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich habe das gevergessen."</span> → <span class="wb-ok">✅ „Ich habe das vergessen."</span> — bei „ver-" gibt es KEIN zusätzliches „ge-"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich habe das gevergessen."</span> → <span class="wb-ok">✅ „Ich habe das vergessen."</span> — ver- は非分離の前つづりなので、ge- は付きません。</div>
+  </div>
+
+  <!-- Übung 1 -->
+  <div class="ubung-header">Übung 1 — Partizipien einsetzen / 練習1　過去分詞を入れよう</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze jeden Satz mit dem korrekten Partizip II aus der Tabelle oben.</div>
+    <div class="instr-vn">表から適切な過去分詞を選んで書きましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Ich habe gestern ein Buch <span class="blank"></span>. (lesen) <span class="vn-word">（昨日本を1冊読みました。）</span></div>
+    <div class="fill-line"><span class="num">2.</span> Wir haben zusammen Kaffee <span class="blank"></span>. (trinken) <span class="vn-word">（私たちは一緒にコーヒーを飲みました。）</span></div>
+    <div class="fill-line"><span class="num">3.</span> Sie hat mit ihrer Mutter <span class="blank"></span>. (sprechen) <span class="vn-word">（彼女は母親と話しました。）</span></div>
+    <div class="fill-line"><span class="num">4.</span> Er hat mir bei den Hausaufgaben <span class="blank"></span>. (helfen) <span class="vn-word">（彼は宿題を手伝ってくれました。）</span></div>
+    <div class="fill-line"><span class="num">5.</span> Ich habe meinen Schlüssel <span class="blank"></span>. (vergessen) <span class="vn-word">（鍵を忘れました。）</span></div>
+    <div class="fill-line"><span class="num">6.</span> Wir haben acht Stunden <span class="blank"></span>. (schlafen) <span class="vn-word">（私たちは8時間眠りました。）</span></div>
+  </div>
+
+  <!-- Übung 2 -->
+  <div class="ubung-header">Übung 2 — Weitere Partizipien / 練習2　さらに6つの過去分詞</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze auch diese Sätze mit dem korrekten Partizip II — diesmal mit den restlichen 6 Verben aus der Tabelle.</div>
+    <div class="instr-vn">表に残った6つの過去分詞を入れましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Ich habe heute Morgen ein Ei <span class="blank"></span>. (essen) <span class="vn-word">（今朝、卵を1個食べました。）</span></div>
+    <div class="fill-line"><span class="num">2.</span> Wir haben den neuen Film im Kino <span class="blank"></span>. (sehen) <span class="vn-word">（私たちは映画館で新作映画を見ました。）</span></div>
+    <div class="fill-line"><span class="num">3.</span> Er hat den Bus um 8 Uhr <span class="blank"></span>. (nehmen) <span class="vn-word">（彼は8時にバスに乗りました。）</span></div>
+    <div class="fill-line"><span class="num">4.</span> Die Lehrerin hat uns viele Informationen <span class="blank"></span>. (geben) <span class="vn-word">（先生は私たちにたくさんの情報をくれました。）</span></div>
+    <div class="fill-line"><span class="num">5.</span> Ich habe meinen Schlüssel endlich <span class="blank"></span>. (finden) <span class="vn-word">（やっと鍵を見つけました。）</span></div>
+    <div class="fill-line"><span class="num">6.</span> Sie hat einen langen Brief <span class="blank"></span>. (schreiben) <span class="vn-word">（彼女は長い手紙を書きました。）</span></div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 21</span>
+    <span>Seite 2 / 6</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 3 (Kulturinfo 1 + Verben-Tabelle trennbar + Grammatik 2 + Häufige Fehler + Übung 2) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 21</h1>
+      <h2>Trennbare Verben im Perfekt / 分離動詞の現在完了形</h2>
+    </div>
+    <div class="badge">A1 · Lektion 21</div>
+  </div>
+
+  <!-- Kulturinfo 1 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 Mündliches und schriftliches Deutsch / 話し言葉と書き言葉</div>
+    <div class="kb-de">In der gesprochenen Alltagssprache ist das Perfekt sehr wichtig: „Ich habe gegessen." In Büchern, Zeitungen und formellen Texten liest man häufig auch das Präteritum: „Ich aß." Einige sehr häufige Verben werden auch beim Sprechen oft im Präteritum benutzt. In L19–L21 konzentrierst du dich zuerst auf das Perfekt.</div>
+    <div class="kb-vn">会話で過去の出来事を話すときは Ich habe gegessen. のように現在完了形をよく使います。本や新聞、改まった文章では Ich aß. のような過去形もよく見かけます。sein や haben などは会話でも過去形をよく使います。</div>
+  </div>
+
+  <!-- Verben-Tabelle -->
+  <div class="section-title">🔧 Trennbare Verben im Perfekt / 分離動詞の過去分詞</div>
+  <table class="konj partizip">
+    <colgroup><col style="width:33%"><col style="width:33%"><col style="width:*"></colgroup>
+    <thead><tr><th class="col-inf">Infinitiv</th><th class="col-part">Partizip II</th><th class="col-hilf">Hilfsverb</th></tr></thead>
+    <tbody>
+      <tr><td class="col-inf">aufstehen <span class="ipa" lang="de">[ˈaʊ̯fˌʃteːən]</span> <span lang="ja-JP">起きる</span> <span class="vn-word">(L11)</span></td><td class="col-part">aufgestanden <span class="ipa" lang="de">[ˈaʊ̯fɡəˌʃtandn̩]</span></td><td class="col-hilf">sein <span class="ipa" lang="de">[zaɪ̯n]</span></td></tr>
+      <tr><td class="col-inf">einkaufen <span class="ipa" lang="de">[ˈaɪ̯nˌkaʊ̯fn̩]</span> <span lang="ja-JP">買い物をする</span> <span class="vn-word">(L11・L19)</span></td><td class="col-part">eingekauft <span class="ipa" lang="de">[ˈaɪ̯nɡəˌkaʊ̯ft]</span></td><td class="col-hilf">haben <span class="ipa" lang="de">[ˈhaːbn̩]</span></td></tr>
+      <tr><td class="col-inf">fernsehen <span class="ipa" lang="de">[ˈfɛʁnˌzeːən]</span> <span lang="ja-JP">テレビを見る</span> <span class="vn-word">(L11)</span></td><td class="col-part">ferngesehen <span class="ipa" lang="de">[ˈfɛʁnɡəˌzeːən]</span></td><td class="col-hilf">haben <span class="ipa" lang="de">[ˈhaːbn̩]</span></td></tr>
+      <tr><td class="col-inf">anrufen <span class="ipa" lang="de">[ˈanˌʁuːfn̩]</span> <span lang="ja-JP">電話をかける</span> <span class="vn-word">(L11)</span></td><td class="col-part">angerufen <span class="ipa" lang="de">[ˈanɡəˌʁuːfn̩]</span></td><td class="col-hilf">haben <span class="ipa" lang="de">[ˈhaːbn̩]</span></td></tr>
+      <tr><td class="col-inf">mitkommen <span class="ipa" lang="de">[ˈmɪtˌkɔmən]</span> <span lang="ja-JP">一緒に来る、同行する</span> <span class="vn-word">(kommen：L2)</span></td><td class="col-part">mitgekommen <span class="ipa" lang="de">[ˈmɪtɡəˌkɔmən]</span></td><td class="col-hilf">sein <span class="ipa" lang="de">[zaɪ̯n]</span></td></tr>
+      <tr><td class="col-inf">zurückkommen <span class="ipa" lang="de">[t͡suˈʁʏkˌkɔmən]</span> <span lang="ja-JP">戻ってくる</span> <span class="vn-word">(zurückgekommen：L20 読解)</span></td><td class="col-part">zurückgekommen <span class="ipa" lang="de">[t͡suˈʁʏkɡəˌkɔmən]</span></td><td class="col-hilf">sein <span class="ipa" lang="de">[zaɪ̯n]</span></td></tr>
+    </tbody>
+  </table>
+
+  <!-- Grammatik 2 -->
+  <div class="section-title">📖 Grammatik 2 — Die Position von ge- / ge- の位置</div>
+  <div class="tip-box">
+    <div class="tip-de">💡 Bei den trennbaren Verben dieser Lektion steht „ge-“ direkt nach dem trennbaren Präfix. Danach folgen der Partizipstamm und die Endung. <strong>auf-ge-stand-en</strong> → aufgestanden. <strong>ein-ge-kauf-t</strong> → eingekauft.</div>
+    <div class="tip-vn">💡 この課の分離動詞の過去分詞は<strong>前つづり＋ge-＋過去分詞の語幹＋語尾</strong>の順で作ります。例　auf-ge-stand-en → aufgestanden、ein-ge-kauf-t → eingekauft。</div><br>aufstehen → Ich stehe früh auf. → Ich bin früh aufgestanden.<br>einkaufen → Ich kaufe heute ein. → Ich habe heute eingekauft.<br>現在形で文末に置いた auf や ein は、過去分詞では動詞の先頭に付けて一語で書きます。この2例では前つづりのすぐ後に ge- が入ります。
+  </div>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Ich habe gefernsehen."</span> → <span class="wb-ok">✅ „Ich habe ferngesehen."</span> — das „ge-" gehört zwischen „fern" und „sehen", nicht davor!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich habe gefernsehen."</span> → <span class="wb-ok">✅ „Ich habe ferngesehen."</span> — ferngesehen では fern と sehen の間に ge- を入れます。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich bin gestern aufgestanden früh."</span> → <span class="wb-ok">✅ „Ich bin gestern früh aufgestanden."</span> — das Partizip steht ganz am Satzende!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich bin gestern aufgestanden früh."</span> → <span class="wb-ok">✅ „Ich bin gestern früh aufgestanden."</span> — この課の平叙文では過去分詞を文末に置きます。</div>
+  </div>
+
+  <!-- Übung 3 -->
+  <div class="ubung-header">Übung 3 — Trennbare Verben / 練習3　分離動詞の過去分詞</div>
+  <div class="ubung-body">
+    <div class="instr-de">Bilde das Partizip II der trennbaren Verben und ergänze den Satz.</div>
+    <div class="instr-vn">括弧内の動詞を過去分詞にしましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Ich bin heute um 7 Uhr <span class="blank"></span>. (aufstehen) <span class="vn-word">（今日は7時に起きました。）</span></div>
+    <div class="fill-line"><span class="num">2.</span> Meine Mutter hat gestern <span class="blank"></span>. (einkaufen) <span class="vn-word">（母は昨日買い物をしました。）</span></div>
+    <div class="fill-line"><span class="num">3.</span> Ich habe meinen Freund <span class="blank"></span>. (anrufen) <span class="vn-word">（友達に電話しました。）</span></div>
+    <div class="fill-line"><span class="num">4.</span> Am Abend haben wir <span class="blank"></span>. (fernsehen) <span class="vn-word">（私たちは昨夜テレビを見ました。）</span></div>
+    <div class="fill-line"><span class="num">5.</span> Er ist zur Party <span class="blank"></span>. (mitkommen) <span class="vn-word">（彼も一緒にパーティーに行きました。）</span></div>
+    <div class="fill-line"><span class="num">6.</span> Sie ist spät <span class="blank"></span>. (zurückkommen) <span class="vn-word">（彼女は帰りが遅くなりました。）</span></div>
+  </div>
+
+  <!-- Übung 4 -->
+  <div class="ubung-header">Übung 4 — Weitere trennbare Verben / 練習4　同じ動詞を別の文で使おう</div>
+  <div class="ubung-body">
+    <div class="instr-de">Dieselben Verben, aber neue Sätze und andere Personen — bilde wieder das Partizip II.</div>
+    <div class="instr-vn">適切な過去分詞を書きましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Hast du deine Oma schon <span class="blank"></span>? (anrufen) <span class="vn-word">（おばあちゃんに電話した？）</span></div>
+    <div class="fill-line"><span class="num">2.</span> Ist deine jüngere Schwester zum Konzert <span class="blank"></span>? (mitkommen) <span class="vn-word">（妹さんも一緒にコンサートに行ったの？）</span></div>
+    <div class="fill-line"><span class="num">3.</span> Wann bist du heute <span class="blank"></span>? (aufstehen) <span class="vn-word">（今日は何時に起きたの？）</span></div>
+    <div class="fill-line"><span class="num">4.</span> Wann seid ihr von der Reise <span class="blank"></span>? (zurückkommen) <span class="vn-word">（みんなは旅行からいつ帰ってきたの？）</span></div>
+    <div class="fill-line"><span class="num">5.</span> Meine Eltern haben am Samstag für die Party <span class="blank"></span>. (einkaufen) <span class="vn-word">（両親は土曜日にパーティーの買い出しをしました。）</span></div>
+    <div class="fill-line"><span class="num">6.</span> Die Kinder haben bis spät in die Nacht <span class="blank"></span>. (fernsehen) <span class="vn-word">（子どもたちは遅くまでテレビを見ていました。）</span></div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 21</span>
+    <span>Seite 3 / 6</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 4 (Grammatik 3: Das ganze Perfekt + Häufige Fehler + Übung 3 + Beispieldialog) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 21</h1>
+      <h2>Grammatik 3 — Welches Hilfsverb passt? / 助動詞の選び方</h2>
+    </div>
+    <div class="badge">A1 · Lektion 21</div>
+  </div>
+
+  <!-- Grammatik 3 -->
+  <div class="tip-box">
+    <div class="tip-de">💡 Jetzt verbinden wir alles aus L19, L20 und L21! Die meisten Verben nehmen <strong>haben</strong>. <strong>sein</strong> steht besonders oft bei Ortsveränderung (fahren, gehen, kommen, mitkommen, zurückkommen) und bei Zustandswechseln (z. B. aufstehen, aufwachen, einschlafen). Einige wichtige Verben wie <strong>bleiben</strong> lernst du zusätzlich als feste „sein"-Verben.</div>
+    <div class="tip-vn">💡 多くの動詞は <strong>haben</strong> を使って現在完了形を作ります。この課で扱う、移動や状態の変化を表す動詞には通常 <strong>sein</strong>を使います。例は fahren、kommen、aufstehen です。bleiben などは助動詞とセットで覚えましょう。</div>
+  </div>
+  <div class="gram-box">
+    <h4>🔁 Entscheidungshilfe / 助動詞を選ぶヒント</h4>
+    <div class="rule-de">Frage 1: Bewegt sich das Subjekt von einem Ort zu einem anderen? → JA → <strong>sein</strong> (gehen, fahren, kommen, mitkommen, zurückkommen) &nbsp;|&nbsp; Frage 2: Verändert sich ein Zustand? → JA → <strong>sein</strong> (aufstehen, aufwachen, einschlafen) &nbsp;|&nbsp; Zusätzlich: feste <strong>sein</strong>-Verben wie „bleiben“ lernen. &nbsp;|&nbsp; Sonst: bei den hier bekannten Tätigkeitsverben meist <strong>haben</strong>. (essen, trinken, lesen, einkaufen, anrufen, fernsehen ...)</div>
+    <div class="rule-vn">この課の例文で、主語がある場所から別の場所へ移動しましたか。その場合は多くが <strong>sein</strong> です。主語の状態が変わりましたか。その場合も多くが <strong>sein</strong>です。その他の活動には主に次の助動詞を使います。 <strong>haben</strong> (essen, trinken, lesen, einkaufen, anrufen, fernsehen...)</div>
+  </div>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Ich habe aufgestanden."</span> → <span class="wb-ok">✅ „Ich bin aufgestanden."</span> — „aufstehen" wird hier mit „sein" gebildet!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich habe aufgestanden."</span> → <span class="wb-ok">✅ „Ich bin aufgestanden."</span> — ここでは aufstehen に sein を使います。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich bin ferngesehen."</span> → <span class="wb-ok">✅ „Ich habe ferngesehen."</span> — Fernsehen ist keine Bewegung, also „haben"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich bin ferngesehen."</span> → <span class="wb-ok">✅ „Ich habe ferngesehen."</span> — fernsehen には haben を使います。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Wir sind eingekauft."</span> → <span class="wb-ok">✅ „Wir haben eingekauft."</span> — einkaufen ist eine Tätigkeit, keine Ortsveränderung!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Wir sind eingekauft."</span> → <span class="wb-ok">✅ „Wir haben eingekauft."</span> — einkaufen には haben を使います。</div>
+  </div>
+
+  <!-- Übung 5 -->
+  <div class="ubung-header">Übung 5 — haben oder sein? / 練習5　助動詞を選ぼう</div>
+  <div class="ubung-body">
+    <div class="instr-de">Wähle das richtige Hilfsverb und bilde den vollständigen Perfekt-Satz.</div>
+    <div class="instr-vn">助動詞を選び、現在完了形の文を完成させましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Ich ___ gestern viel Wasser <span class="blank"></span>. (trinken) <span class="vn-word">（昨日は水をたくさん飲みました。）</span></div>
+    <div class="fill-line"><span class="num">2.</span> Du ___ heute Morgen früh <span class="blank"></span>. (aufstehen) <span class="vn-word">（今日はずいぶん早く起きたね。）</span></div>
+    <div class="fill-line"><span class="num">3.</span> Er ___ seine Schlüssel <span class="blank"></span>. (vergessen) <span class="vn-word">（彼は鍵を忘れました。）</span></div>
+    <div class="fill-line"><span class="num">4.</span> Wir ___ gestern Abend <span class="blank"></span>. (fernsehen) <span class="vn-word">（私たちは昨夜テレビを見ました。）</span></div>
+    <div class="fill-line"><span class="num">5.</span> Sie ___ zur Party <span class="blank"></span>. (mitkommen) <span class="vn-word">（彼女も一緒にパーティーに行きました。）</span></div>
+    <div class="fill-line"><span class="num">6.</span> Ihr ___ mir mit den Hausaufgaben <span class="blank"></span>. (helfen) <span class="vn-word">（みんなが宿題を手伝ってくれました。）</span></div>
+  </div>
+
+  <!-- Übung 6 -->
+  <div class="ubung-header">Übung 6 — Perfekt-Marathon / 練習6　総合練習</div>
+  <div class="ubung-body">
+    <div class="instr-de">Jetzt kommt alles zusammen: regelmäßige Verben (L19), Bewegungsverben (L20) und unregelmäßige/trennbare Verben (L21). Ergänze Hilfsverb UND Partizip II.</div>
+    <div class="instr-vn">第19～21課のまとめです。各文に助動詞と過去分詞を入れましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Ich ___ gestern Nudeln ___. (kochen) <span class="vn-word">（昨日、麺をゆでました。）</span></div>
+    <div class="fill-line"><span class="num">2.</span> Wir ___ letztes Jahr nach Spanien ___. (fahren) <span class="vn-word">（去年、私たちはスペインに行きました。）</span></div>
+    <div class="fill-line"><span class="num">3.</span> Er ___ am Wochenende Fußball ___. (spielen) <span class="vn-word">（彼は週末にサッカーをしました。）</span></div>
+    <div class="fill-line"><span class="num">4.</span> Sie ___ letzte Woche zu spät ___. (kommen) <span class="vn-word">（彼女は先週、来るのが遅かったです。）</span></div>
+    <div class="fill-line"><span class="num">5.</span> Ich ___ gestern ein spannendes Buch ___. (lesen) <span class="vn-word">（昨日、おもしろい本を1冊読みました。）</span></div>
+    <div class="fill-line"><span class="num">6.</span> Du ___ heute früh ___. (aufstehen) <span class="vn-word">（今日はずいぶん早く起きたね。）</span></div>
+    <div class="fill-line"><span class="num">7.</span> Wir ___ den Bus um 9 Uhr ___. (nehmen) <span class="vn-word">（私たちは9時にバスに乗りました。）</span></div>
+    <div class="fill-line"><span class="num">8.</span> Ihr ___ eure Freunde ___. (anrufen) <span class="vn-word">（みんなは友達に電話しました。）</span></div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 21</span>
+    <span>Seite 4 / 6</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 5 (Kulturinfo 2 + Lesetext + MC-Fragen) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 21</h1>
+      <h2>Dialog, Lesetext &amp; Kulturinfo / 会話・読解・文化</h2>
+    </div>
+    <div class="badge">A1 · Lektion 21</div>
+  </div>
+
+  <!-- Beispieldialog -->
+  <div class="section-title">💬 Beispieldialog / 会話例</div>
+  <div class="dialog-box">
+    <div class="dialog-line"><span class="speaker">Lena:</span>Wie war dein Tag gestern?</div>
+    <div class="dialog-line"><span class="speaker">Tom:</span>Ganz gut! Ich bin früh aufgestanden.</div>
+    <div class="dialog-line"><span class="speaker">Lena:</span>Und dann?</div>
+    <div class="dialog-line"><span class="speaker">Tom:</span>Ich habe gefrühstückt und dann meine Freundin angerufen.</div>
+    <div class="dialog-line"><span class="speaker">Lena:</span>Habt ihr euch getroffen?</div>
+    <div class="dialog-line"><span class="speaker">Tom:</span>Ja! Wir sind zusammen einkaufen gegangen und haben ein Buch gekauft.</div>
+    <div class="dialog-line"><span class="speaker">Lena:</span>Und am Abend?</div>
+    <div class="dialog-line"><span class="speaker">Tom:</span>Am Abend habe ich ferngesehen. Dann bin ich schlafen gegangen.</div>
+  </div>
+
+  <!-- Kulturinfo 2 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 Samstag als Einkaufstag / ドイツの土曜日と買い物</div>
+    <div class="kb-de">In Deutschland haben die meisten Geschäfte sonntags geschlossen — das nennt man den „Sonntagsschutz". Deshalb ist der Samstag für viele Deutsche der wichtigste Einkaufstag der Woche: Supermärkte, Einkaufsstraßen und Innenstädte sind oft sehr voll. Viele Familien haben samstags eingekauft, das Wochenende geplant und Freunde angerufen, bevor am Sonntag fast alle Läden geschlossen bleiben.</div>
+    <div class="kb-vn">ドイツでは日曜日に休む店が多いため、土曜日に買い物をする人が少なくありません。土曜日のショッピングセンターやスーパー、街の中心部は多くの人でにぎわいます。</div>
+  </div>
+
+  <!-- Lesetext -->
+  <div class="section-title">📄 Lesetext / 読解</div>
+  <div class="instr-vn"><strong>読解のヒント　</strong>sich verabreden＝会う約束をする ／ der Anruf＝電話 ／ rechtzeitig＝間に合ううちに ／ einfallen → ist eingefallen＝ふと思い出した</div><div class="lese-box">
+    Am Samstag ist Familie Berger früh aufgestanden, denn sie hatte viel zu tun. Zuerst hat Frau Berger gefrühstückt und dann ihre Schwester angerufen, um sich für den Nachmittag zu verabreden. Danach sind die Kinder mit ihrem Vater in den Supermarkt gefahren, um für die ganze Woche einzukaufen. Sie haben Brot, Obst und Gemüse gekauft und dabei auch an Getränke für die Geburtstagsfeier am Sonntag gedacht. Am Nachmittag hat Frau Berger ein Buch gelesen, während die Kinder mit ihren Freunden gesprochen haben. Am Abend hat die ganze Familie zusammen gegessen und danach gemeinsam die Nachrichten gesehen. Herr Berger hat fast vergessen, dass er noch einen wichtigen Anruf machen musste — zum Glück ist ihm das rechtzeitig eingefallen! Nach einem langen, aber schönen Tag sind alle müde ins Bett gegangen.
+  </div>
+  <div class="mc-block">
+    <div class="mc-frage">1. Warum ist Familie Berger am Samstag früh aufgestanden?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) weil das Wetter schlecht war</span>
+      <span><span class="mc-kreis"></span> b) weil sie viel zu tun hatte</span>
+      <span><span class="mc-kreis"></span> c) weil sie verreisen wollten</span>
+    </div>
+    <div class="mc-frage">2. Wen hat Frau Berger angerufen?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) ihre Mutter</span>
+      <span><span class="mc-kreis"></span> b) ihre Freundin</span>
+      <span><span class="mc-kreis"></span> c) ihre Schwester</span>
+    </div>
+    <div class="mc-frage">3. Wer ist mit dem Vater in den Supermarkt gefahren?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) die Kinder</span>
+      <span><span class="mc-kreis"></span> b) die Nachbarn</span>
+      <span><span class="mc-kreis"></span> c) niemand</span>
+    </div>
+    <div class="mc-frage">4. Was hat Frau Berger am Nachmittag gemacht?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) sie hat geschlafen</span>
+      <span><span class="mc-kreis"></span> b) sie hat ferngesehen</span>
+      <span><span class="mc-kreis"></span> c) sie hat ein Buch gelesen</span>
+    </div>
+    <div class="mc-frage">5. Was hat Herr Berger fast vergessen?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) einen wichtigen Anruf</span>
+      <span><span class="mc-kreis"></span> b) das Abendessen</span>
+      <span><span class="mc-kreis"></span> c) den Geburtstag</span>
+    </div>
+    <div class="mc-frage">6. Was hat die Familie am Abend zusammen gesehen?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) einen Film</span>
+      <span><span class="mc-kreis"></span> b) die Nachrichten</span>
+      <span><span class="mc-kreis"></span> c) ein Fußballspiel</span>
+    </div>
+    <div class="freie-frage">
+      <div class="ff-de">➕ Freie Zusatzfrage: Was hast du letztes Wochenende gemacht? Erzähle mindestens 3 Sätze im Perfekt. Antworte zuerst selbst und vergleiche danach mit dem Modell auf Seite 6.</div>
+      <div class="ff-vn">➕ 応用　先週末は何をしましたか。現在完了形で3文以上話してから、6ページの例と比べましょう。</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 21</span>
+    <span>Seite 5 / 6</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 6 (Freies Sprechen + Abschlussaufgabe + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 21</h1>
+      <h2>Freies Sprechen, Abschlussaufgabe &amp; Antworten / 自由会話・まとめの課題・解答</h2>
+    </div>
+    <div class="badge">A1 · Lektion 21</div>
+  </div>
+
+  <!-- Freies Sprechen -->
+  <div class="section-title">🃏 Freies Sprechen / 自由会話</div>
+  <div class="tip-box">
+    <div class="tip-de">Sprich zuerst selbst. Versuche etwa 30 Sekunden zu antworten und vergleiche danach mit den Beispielen unten.</div>
+    <div class="tip-vn">まず自分で30秒ほど話し、下の例と比べましょう。</div>
+  </div>
+  <div class="karten-grid">
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 1</div>
+      <div class="wort-pill">gestern</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Was hast du gestern gegessen und getrunken?</div>
+      <div class="anweisung-vn">昨日は何を食べ、何を飲みましたか。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 2</div>
+      <div class="wort-pill">aufstehen</div>
+      <div class="prompt-row"><span class="prompt-tag satz">Satz</span></div>
+      <div class="anweisung-de">Bilde einen Satz im Perfekt mit „aufstehen".</div>
+      <div class="anweisung-vn">aufstehen を使って現在完了形の文を作りましょう。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 3</div>
+      <div class="wort-pill">letzte Woche</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Hast du letzte Woche jemanden angerufen? Wen?</div>
+      <div class="anweisung-vn">先週、誰かに電話しましたか。誰にですか。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 4</div>
+      <div class="wort-pill">haben oder sein?</div>
+      <div class="prompt-row"><span class="prompt-tag satz">Satz</span></div>
+      <div class="anweisung-de">Bilde einen Satz im Perfekt mit „einkaufen" — welches Hilfsverb brauchst du?</div>
+      <div class="anweisung-vn">einkaufen を使って現在完了形の文を作りましょう。助動詞はどちらですか。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+  </div>
+
+  <!-- Abschlussaufgabe -->
+  <div class="ha-box">
+    <h4>🎯 Abschlussaufgabe / まとめの課題</h4>
+    <div class="ha-item">✏️ <strong>Mein Tag gestern / 昨日の一日</strong> Schreibe zuerst selbst einen kurzen Text mit 6–8 Sätzen über deinen gestrigen Tag im Perfekt. Benutze mindestens 2 unregelmäßige Verben, 2 trennbare Verben, mindestens 1 Satz mit „haben“ und mindestens 1 Satz mit „sein“. Vergleiche danach mit dem Modell und dem Selbstcheck unten.
+      <div class="ha-vn">昨日したことを現在完了形で6～8文書きましょう。不規則動詞と分離動詞をそれぞれ2つ以上使い、haben と sein を少なくとも1回ずつ使います。書いたら例とチェック項目を確認しましょう。</div>
+    </div>
+    <div class="ha-item">💡 <strong>Optional / 任意課題</strong> Frage eine Person „Was hast du letztes Wochenende gemacht?“ und notiere die Antwort. Wenn du allein lernst, erfinde stattdessen eine Person und schreibe 3–4 Perfekt-Sätze für sie.
+      <div class="ha-vn">相手に Was hast du letztes Wochenende gemacht? と尋ね、答えを書き留めましょう。一人で練習するときは架空の人物を一人決め、その人について現在完了形で3～4文書きましょう。</div>
+    </div>
+  </div>
+
+  <!-- Antworten -->
+  <div class="antworten">
+    <h4>✅ Antworten / 解答</h4>
+    <p><strong>Wiederholung (Lektion 20):</strong> 1. habe gekocht &nbsp; 2. sind gefahren &nbsp; 3. bin gegangen</p>
+    <p><strong>Übung 1 (unregelmäßige Partizipien):</strong> 1. gelesen &nbsp; 2. getrunken &nbsp; 3. gesprochen &nbsp; 4. geholfen &nbsp; 5. vergessen &nbsp; 6. geschlafen</p>
+    <p><strong>Übung 2 (unregelmäßige Partizipien, Teil 2):</strong> 1. gegessen &nbsp; 2. gesehen &nbsp; 3. genommen &nbsp; 4. gegeben &nbsp; 5. gefunden &nbsp; 6. geschrieben</p>
+    <p><strong>Übung 3 (trennbare Verben):</strong> 1. aufgestanden &nbsp; 2. eingekauft &nbsp; 3. angerufen &nbsp; 4. ferngesehen &nbsp; 5. mitgekommen &nbsp; 6. zurückgekommen</p>
+    <p><strong>Übung 4 (trennbare Verben, Teil 2):</strong> 1. angerufen &nbsp; 2. mitgekommen &nbsp; 3. aufgestanden &nbsp; 4. zurückgekommen &nbsp; 5. eingekauft &nbsp; 6. ferngesehen</p>
+    <p><strong>Übung 5 (haben oder sein):</strong> 1. habe getrunken &nbsp; 2. bist aufgestanden &nbsp; 3. hat vergessen &nbsp; 4. haben ferngesehen &nbsp; 5. ist mitgekommen &nbsp; 6. habt geholfen</p>
+    <p><strong>Übung 6 (Perfekt-Marathon L19+L20+L21):</strong> 1. habe gekocht &nbsp; 2. sind gefahren &nbsp; 3. hat gespielt &nbsp; 4. ist gekommen &nbsp; 5. habe gelesen &nbsp; 6. bist aufgestanden &nbsp; 7. haben genommen &nbsp; 8. habt angerufen</p>
+    <p><strong>Leseverständnis:</strong> 1. b) weil sie viel zu tun hatte &nbsp; 2. c) ihre Schwester &nbsp; 3. a) die Kinder &nbsp; 4. c) sie hat ein Buch gelesen &nbsp; 5. a) einen wichtigen Anruf &nbsp; 6. b) die Nachrichten</p>
+    <p><strong>Freie Zusatzfrage – Modell:</strong> Letztes Wochenende habe ich lange geschlafen. Danach habe ich meine Mutter angerufen. Am Abend habe ich ferngesehen.<br><span style="font-style:italic;">解答例　先週末はたっぷり寝ました。それから母に電話しました。夜はテレビを見ました。</span><br><strong>Selbstcheck:</strong> Mindestens 3 vollständige Perfekt-Sätze? Hilfsverb korrekt? Partizip korrekt? Partizip am Satzende?<br><span style="font-style:italic;">自己チェック　現在完了形で3文言えましたか。助動詞と過去分詞は正しく、過去分詞は文末にありますか。</span></p>
+    <p><strong>Freies Sprechen (Beispiele):</strong> Karte 1: Ich habe gestern Reis gegessen und Wasser getrunken. &nbsp; Karte 2: Ich bin heute um 8 Uhr aufgestanden. &nbsp; Karte 3: Ja, ich habe letzte Woche meine Mutter angerufen. &nbsp; Karte 4: Ich habe gestern eingekauft. Hilfsverb: haben.<br><strong>Selbstcheck:</strong> Hilfsverb korrekt? Partizip korrekt? Partizip am Satzende? Deine Antwort darf anders sein.<br><span style="font-style:italic;">自己チェック　助動詞と過去分詞は正しいですか。過去分詞を文末に置きましたか。答えは一例です。</span></p>
+    <p><strong>Abschlussaufgabe – Modell:</strong> Gestern bin ich um 7 Uhr aufgestanden. Danach habe ich gefrühstückt und Kaffee getrunken. Am Vormittag habe ich meine Mutter angerufen. Später habe ich im Supermarkt eingekauft. Am Nachmittag habe ich ein Buch gelesen. Am Abend habe ich ferngesehen und bin früh schlafen gegangen.<br><span style="font-style:italic;">解答例　昨日は7時に起きました。それから朝食をとり、コーヒーを飲みました。午前中に母に電話しました。それからスーパーで買い物をしました。午後は本を読みました。夜はテレビを見て、その後早めに寝ました。</span><br><strong>Selbstcheck:</strong> 6–8 Sätze? Mindestens 2 unregelmäßige Verben? Mindestens 2 trennbare Verben? Mindestens 1 Satz mit „haben“ und 1 Satz mit „sein“? Partizip jeweils am Satzende?<br><span style="font-style:italic;">□ 6～8文　□ 不規則動詞を2つ以上　□ 分離動詞を2つ以上　□ haben と sein を各1回以上　□ 過去分詞は文末</span></p>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 21 · この調子で頑張りましょう！</span>
+    <span>Seite 6 / 6</span>
+  </div>
+</div>
+
+</body>
+</html>

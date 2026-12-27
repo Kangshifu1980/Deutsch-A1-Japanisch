@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Deutsch A1 — Lektion 14</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 7mm 12mm 3mm 12mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.plural { display:inline-block; background:#fef9c3; color:#854d0e; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.same-form { background:#dcfce7; color:#166534; font-weight:800; border-radius:4px; padding:1px 4px; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 4px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 90px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 5px 9px; margin-bottom: 4px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0 6px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 1px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 5px 8px; margin-bottom: 4px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 2px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 5px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 5px 9px; margin: 4px 0; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.14; font-size: 10.7px; }
+.compact .doc-header { padding-bottom: 2px; margin-bottom: 4px; }
+.compact .section-title { margin: 4px 0 2px 0; }
+.compact table { margin-bottom: 2px; }
+.compact table.vocab th, .compact table.vocab td { padding: 1.5px 5px; }
+.compact .gram-box { padding: 3px 7px; margin-bottom: 2px; }
+.compact .tip-box { padding: 2px 6px; margin: 1px 0; }
+.compact .warn-box { padding: 2px 6px; margin: 1px 0 3px 0; }
+.compact .ubung-header { padding: 1px 7px; }
+.compact .ubung-body { padding: 3px 7px; margin-bottom: 2px; }
+.compact .fill-line { margin-bottom: 0px; }
+.compact .footer { margin-top: 2px; padding-top: 1px; }
+.compact .phon-box { padding: 2px 7px; margin-bottom: 2px; }
+.compact .kultur-box { padding: 3px 8px; margin: 2px 0 3px 0; }
+.compact .dialog-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .lese-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .mc-block { margin-bottom: 2px; }
+.compact .mc-optionen { margin-bottom: 3px; }
+.compact .ha-box { padding: 3px 8px; }
+.compact .antworten { padding: 3px 8px; }
+.compact .wiederholung-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .karten-grid { margin-top: 2px; gap: 5px; }
+.compact .sprech-karte { padding: 4px 6px; }
+.compact .sprech-karte .karte-num { padding: 1px 6px; margin-bottom: 2px; }
+.compact .sprech-karte .wort-pill { font-size: 11px; padding: 2px 4px; margin-bottom: 2px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 2px; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 2px; }
+.compact .wortsalat-item { margin-bottom: 3px; }
+.compact .baukasten-box { padding: 4px 9px; margin-bottom: 3px; }
+.compact .brief-karte { padding: 5px 8px; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .prompt-tag.satz { background: #fef3c7; color: #92400e; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .game-header: Spielelement ===== */
+.game-header { background: #ea580c; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.game-body { border: 0.5px solid #fdba74; border-top: none; border-radius: 0 0 5px 5px; padding: 6px 8px; margin-bottom: 4px; background: #fff7ed; }
+.game-body .instr-de { font-size: 10px; color: #7c2d12; font-style: italic; }
+.game-body .instr-vn { font-size: 9.5px; color: #c2410c; font-style: italic; margin-bottom: 4px; }
+.schild-zeile { display: flex; align-items: center; gap: 8px; font-size: 10.5px; margin-bottom: 5px; flex-wrap: wrap; background: white; border: 1px solid #fdba74; border-radius: 6px; padding: 5px 8px; }
+.schild-icon { font-size: 16px; min-width: 26px; text-align: center; }
+.schild-label { font-size: 9.5px; color: #7c2d12; font-style: italic; min-width: 150px; }
+
+/* ===== .baukasten-box & .brief-karte: Schreib-Format (wiederverwendet aus L6/L12/L13) ===== */
+.baukasten-box { border: 1px solid #fde68a; border-radius: 8px; padding: 7px 12px; background: #fffbeb; margin-bottom: 6px; }
+.baukasten-title { font-size: 10.5px; font-weight: 700; color: #92400e; margin-bottom: 4px; }
+.baukasten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px 10px; }
+.baukasten-kategorie-label { font-size: 9px; font-weight: 700; text-transform: uppercase; color: #b45309; margin-bottom: 3px; border-bottom: 1px solid #fde68a; padding-bottom: 2px; }
+.baukasten-phrase { font-size: 10px; color: #1a1a1a; margin-bottom: 4px; background: white; border: 1px solid #fde68a; border-radius: 5px; padding: 3px 6px; }
+.baukasten-phrase .bp-vn { display: block; color: #b45309; font-style: italic; font-size: 9px; margin-top: 1px; }
+.brief-karte { border: 1.5px dashed #94a3b8; border-radius: 8px; padding: 8px 12px; background: #fafafa; min-height: 145px; }
+.brief-karte .bk-header { font-size: 10px; font-weight: 700; color: #475569; margin-bottom: 6px; display: flex; justify-content: space-between; }
+.brief-lines { border-bottom: 1px solid #cbd5e1; height: 16px; margin-bottom: 6px; }
+
+/* Kompakte passive Verständnishilfe: nur Wort + Japanisch */
+.vok-hilfe{border:.5px solid #cbd5e1;border-radius:4px;overflow:hidden;margin:1px 0 3px;background:#fff;break-inside:avoid}
+.vok-hilfe-title{background:#f8fafc;color:#64748b;font-size:8.3px;font-weight:700;padding:1px 5px;border-bottom:.5px solid #e2e8f0}
+.vok-hilfe-grid{display:grid;grid-template-columns:1fr 1fr}
+.vok-hilfe-item{display:grid;grid-template-columns:48% 52%;gap:2px;padding:1px 5px;font-size:8.7px;line-height:1.15;border-bottom:.5px solid #eef2f7}
+.vok-hilfe-item:nth-child(odd){border-right:.5px solid #eef2f7}
+.vok-hilfe-item:nth-last-child(-n+2){border-bottom:none}
+.vok-hilfe .vw{font-weight:600;color:#374151}.vok-hilfe .vv{color:#0f766e}
+</style>
+<style>
+body {font-family:"Segoe UI","Yu Gothic",sans-serif}
+.ipa,.phonetik {font-family:"Segoe UI","Yu Gothic",sans-serif;text-transform:none}
+.baukasten-phrase .ipa {display:block;color:#475569;font-weight:400}
+table.vocab th {white-space:normal}
+.pronomen {white-space:nowrap}
+.signs {list-style:none;padding:0;margin:.4em 0;display:grid;gap:4px}
+.signs li {display:grid;grid-template-columns:2ch 4em minmax(8em,1fr) minmax(4em,2fr);gap:6px;align-items:center;padding:4px 6px;border:1px solid #fdba74;border-radius:6px}
+.signs .sign {font-size:1.35em;text-align:center}
+.signs .answer {border-bottom:1px solid #94a3b8;height:1em}
+.signs .ipa {color:#475569}
+@media screen and (max-width:820px) {
+ .page,.page.compact {width:100%;max-width:100%;min-height:0;padding:18px 12px}
+ table {max-width:100%;overflow-wrap:anywhere}
+ table.vocab colgroup col {width:auto !important}
+ table.vocab td,table.vocab th {padding-inline:4px}
+ img,svg {max-width:100%}
+ .karten-grid,.two-col,.wiederholung-grid,.wuerfel-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fill-line {flex-wrap:wrap}
+ .blank,.blank-long,.blank-xl {max-width:100%}
+ .wuerfel-kombi,.wortsalat-answer-row {flex-wrap:wrap}
+ .wuerfel-kombi .blank-xl,.wortsalat-answer-row .blank-xl {min-width:0}
+ .pronomen {white-space:normal}
+}
+</style><style>@page{size:A4;margin:0}@media print{html,body{margin:0!important;padding:0!important}.page{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;break-after:page!important}.page:last-of-type{break-after:auto!important}}</style><style>@media print{.page:nth-of-type(3){zoom:0.96}.page:nth-of-type(5){zoom:0.92}}.vok-hilfe-item{grid-template-columns:minmax(0,48fr) minmax(0,52fr);overflow-wrap:anywhere}</style></head>
+<body>
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Aussprache + Lernziele + Wortschatz Regeln + Wortschatz Wünsche) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 14</h1>
+<h2>Regeln &amp; Wünsche</h2>
+<h2>ルールと希望</h2>
+</div>
+<div class="badge">A1 · Lektion 14</div>
+</div>
+<!-- Wiederholung -->
+<div class="section-title">⏱️ WIEDERHOLUNG LEKTION 13 / 第13課の復習</div>
+<div class="wiederholung-box">
+<div class="wh-title">Grammatik-Warm-up: können und mögen / 文法の復習　können と mögen</div>
+<div class="wiederholung-grid">
+<div class="wh-item">
+<div class="wh-laut">Sandwich</div>
+<div class="wh-mund">Ergänze: Ich ___ gut ___. (schwimmen, können)</div>
+<div class="wh-beispiel">können と括弧内の動詞を使って空欄を埋めましょう。</div>
+</div>
+<div class="wh-item">
+<div class="wh-laut">Richtig?</div>
+<div class="wh-mund">Formuliere mit „gerne“: „Ich mag Musik hören.“</div>
+<div class="wh-beispiel">その活動が好きだと言うには、どう書き換えますか。</div>
+</div>
+<div class="wh-item">
+<div class="wh-laut">Erinnerung</div>
+<div class="wh-mund">Was steht in den geübten Aussagesätzen am Satzende?</div>
+<div class="wh-beispiel">これまでに練習した助動詞のある平叙文では、本動詞はどこに置きますか。</div>
+</div>
+</div>
+</div>
+<!-- Aussprache-Minute -->
+<div class="section-title">🔊 AUSSPRACHE-MINUTE / 発音練習</div>
+<div class="phon-box">
+<div class="phon-title">Vokalisches r / 母音化する r</div>
+<div class="phon-de">Nach einem Vokal kann r vokalisch klingen, etwa in „wir“ und „der“. Die Endung -er wird oft als [ɐ] gesprochen. In Wörtern wie „darf“ ist auch die konsonantische Aussprache [ʁ] üblich.</div>
+<div class="phon-vn">wir や der などで母音の後に来る r は、軽く短い [ɐ̯] になることがよくあります。Fehler の語尾 -er は普通 [ɐ] です。darf などでは子音の [ʁ] が聞こえることもあります。<br/>母音に続く [ɐ̯] と語尾 -er の [ɐ] の違いに注意して読みましょう。</div>
+<div class="phon-beispiele">darf [daʁf] · für [fyːɐ̯] · wir [viːɐ̯] · der [deːɐ̯] · Fehler [ˈfeːlɐ]</div>
+</div>
+<!-- Lernziele -->
+<div class="section-title">🎯 Lernziele / 学習目標</div>
+<div class="lernziele">
+<p class="de">Nach dieser Stunde kannst du: / <span style="font-weight:400; color:#3b82f6;">この課でできるようになること</span></p>
+<p class="de">✔ Regeln, Verbote und Erlaubnisse ausdrücken (dürfen) <span class="vn">— dürfen で許可と禁止を表せる。</span></p>
+<p class="de">✔ Absichten und feste Pläne formulieren (wollen) <span class="vn">— wollen で意思や予定を伝えられる。</span></p>
+<p class="de">✔ Empfehlungen und den Willen anderer Personen wiedergeben (sollen) <span class="vn">— sollen で人からの助言や指示を伝えられる。</span></p>
+<p class="de">✔ „nicht dürfen" (Verbot) von „nicht müssen" (keine Pflicht) unterscheiden <span class="vn">— nicht dürfen（してはいけない）と nicht müssen（しなくてもよい）を区別できる。</span></p>
+</div>
+<!-- Wortschatz Regeln & Verbote -->
+<div class="section-title">📚 Wortschatz-Tabelle: Regeln &amp; Verbote / ルールと禁止事項</div>
+<table class="vocab">
+<colgroup><col style="width:22%"/><col style="width:20%"/><col style="width:33%"/><col style="width:25%"/></colgroup>
+<thead><tr><th>Wort</th><th>発音記号・単数形と複数形</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>🚭 <span class="das">das</span>Rauchverbot</td><td class="phonetik"><span class="ipa" lang="de">[das ˈʁaʊ̯xfɛɐ̯ˌboːt]<br>die Rauchverbote [diː ˈʁaʊ̯xfɛɐ̯ˌboːtə]</span></td><td>Hier gil<strong>t</strong> Rauchverbot. <span class="vn-word">ここは禁煙です。</span></td><td class="vn-word">喫煙禁止</td></tr>
+<tr><td>🅿️ Parken verboten</td><td class="phonetik"><span class="ipa" lang="de">[ˈpaʁkn̩ fɛɐ̯ˈboːtn̩]</span></td><td>Parken is<strong>t</strong> hier verboten. <span class="vn-word">ここは駐車禁止です。</span></td><td class="vn-word">駐車禁止</td></tr>
+<tr><td>🔇 <span class="die">die</span>Ruhezeit</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈʁuːəˌt͡saɪ̯t]<br>die Ruhezeiten [diː ˈʁuːəˌt͡saɪ̯tn̩]</span></td><td>Nach 22 Uhr is<strong>t</strong> Ruhezeit. <span class="vn-word">夜10時以降は静かに過ごす時間です。</span></td><td class="vn-word">静かに過ごす時間帯</td></tr>
+<tr><td>🗑️ <span class="die">die</span>Mülltrennung</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈmʏlˌtʁɛnʊŋ]</span></td><td>Die Mülltrennung is<strong>t</strong> in Deutschland sehr wichtig. <span class="vn-word">ドイツではごみの分別が大切です。</span></td><td class="vn-word">ごみの分別</td></tr>
+<tr><td>📵 <span class="das">das</span>Handyverbot</td><td class="phonetik"><span class="ipa" lang="de">[das ˈhɛndiˌfɛɐ̯boːt]<br>die Handyverbote [diː ˈhɛndiˌfɛɐ̯boːtə]</span></td><td>In der Schule gib<strong>t</strong> es Handyverbot. <span class="vn-word">学校では携帯電話の使用が禁止されています。</span></td><td class="vn-word">携帯電話の使用禁止</td></tr>
+<tr><td>🐕 Hunde verboten</td><td class="phonetik"><span class="ipa" lang="de">[ˈhʊndə fɛɐ̯ˈboːtn̩]</span></td><td>Hunde sind in diesem Park verboten. <span class="vn-word">この公園には犬を連れて入れません。</span></td><td class="vn-word">犬の立ち入り禁止</td></tr>
+<tr><td>📜 <span class="die">die</span>Hausordnung</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈhaʊ̯sˌʔɔʁdnʊŋ]<br>die Hausordnungen [diː ˈhaʊ̯sˌʔɔʁdnʊŋən]</span></td><td>Lies bitte die Hausordnung genau! <span class="vn-word">建物の規則をよく読んでください。</span></td><td class="vn-word">建物の利用規則</td></tr>
+<tr><td>✅ <span class="die">die</span>Erlaubnis</td><td class="phonetik"><span class="ipa" lang="de">[diː ɛɐ̯ˈlaʊ̯pnɪs]<br>die Erlaubnisse [diː ɛɐ̯ˈlaʊ̯pnɪsə]</span></td><td>Ich brauche eine Erlaubnis von meinen Eltern. <span class="vn-word">両親の許可が必要です。</span></td><td class="vn-word">許可</td></tr>
+</tbody>
+</table>
+<!-- Wortschatz Wünsche & Pläne -->
+<div class="section-title">📚 Wortschatz-Tabelle: Wünsche &amp; Pläne / 希望と計画</div>
+<table class="vocab">
+<colgroup><col style="width:22%"/><col style="width:20%"/><col style="width:33%"/><col style="width:25%"/></colgroup>
+<thead><tr><th>Wort</th><th>発音記号・単数形と複数形</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>🌠 <span class="der">der</span>Wunsch</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ vʊnʃ]<br>die Wünsche [diː ˈvʏnʃə]</span></td><td>Mein größter Wunsch is<strong>t</strong> eine Weltreise. <span class="vn-word">いちばんの夢は世界一周です。</span></td><td class="vn-word">願い、希望</td></tr>
+<tr><td>🗓️ <span class="der">der</span>Plan</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ plaːn]<br>die Pläne [diː ˈplɛːnə]</span></td><td>Ich habe schon einen Plan für das Wochenende. <span class="vn-word">週末の予定はもうあります。</span></td><td class="vn-word">計画、予定</td></tr>
+<tr><td>🎯 vorhaben</td><td class="phonetik"><span class="ipa" lang="de">[ˈfoːɐ̯ˌhaːbn̩]</span></td><td>Was has<strong>t</strong> du heute Abend vor? <span class="vn-word">今夜は何をするつもり？</span></td><td class="vn-word">～する予定である</td></tr>
+<tr><td>🏁 <span class="das">das</span>Ziel</td><td class="phonetik"><span class="ipa" lang="de">[das t͡siːl]<br>die Ziele [diː ˈt͡siːlə]</span></td><td>Mein Ziel ist, gut Deutsch zu sprechen. <span class="vn-word">目標はドイツ語を上手に話すことです。</span></td><td class="vn-word">目標</td></tr>
+<tr><td>💭 träumen von</td><td class="phonetik"><span class="ipa" lang="de">[ˈtʁɔʏ̯mən fɔn]</span></td><td>Ich träume von einem eigenen Haus. <span class="vn-word">自分の家を持つのが夢です。</span></td><td class="vn-word">～を夢見る</td></tr>
+<tr><td>📏 <span class="die">die</span>Regel</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈʁeːɡl̩]<br>die Regeln [diː ˈʁeːɡl̩n]</span></td><td>In jedem Spiel gib<strong>t</strong> es Regeln. <span class="vn-word">どのゲームにもルールがあります。</span></td><td class="vn-word">規則、ルール</td></tr>
+<tr><td>🚫 <span class="das">das</span>Verbot</td><td class="phonetik"><span class="ipa" lang="de">[das fɛɐ̯ˈboːt]<br>die Verbote [diː fɛɐ̯ˈboːtə]</span></td><td>Das Verbot gil<strong>t</strong> für alle Gäste. <span class="vn-word">この禁止事項はすべての利用者に適用されます。</span></td><td class="vn-word">禁止、禁止事項</td></tr>
+</tbody>
+</table>
+<div class="footer">
+<span>Deutsch A1 · Lektion 14</span>
+<span>Seite 1 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 2 (Verben-Tabelle wollen + Grammatik 1 + Häufige Fehler + Übung 1) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 14</h1>
+<h2>Das Modalverb wollen / 話法の助動詞 wollen　意思と計画</h2>
+</div>
+<div class="badge">A1 · Lektion 14</div>
+</div>
+<!-- Verben-Tabelle -->
+<div class="section-title">🔧 Verben-Tabelle: wollen <span class="ipa">[ˈvɔlən]</span> · ～したい、～するつもりだ ⚠️</div>
+<table class="konj">
+<colgroup><col style="width:90px"/><col style="width:*"/><col style="width:*"/></colgroup>
+<thead><tr><th class="pronomen-col">Pronomen</th><th>wollen</th><th>Beispiel / 例文</th></tr></thead>
+<tbody>
+<tr><td class="pronomen">ich</td><td><span class="same-form">will <span class="ipa">[vɪl]</span></span></td><td class="beispiel" style="text-align:left;">Ich will heute ins Kino gehen. <span class="vn-word">今日は映画を見に行きたいです。</span></td></tr>
+<tr><td class="pronomen">du</td><td><strong>willst <span class="ipa">[vɪlst]</span></strong></td><td class="beispiel" style="text-align:left;">Willst du mitkommen? <span class="vn-word">一緒に行く？</span></td></tr>
+<tr><td class="pronomen">er/sie/es</td><td><span class="same-form">will <span class="ipa">[vɪl]</span></span></td><td class="beispiel" style="text-align:left;">Sie will Ärztin werden. <span class="vn-word">彼女は医師になりたいと思っています。</span></td></tr>
+<tr><td class="pronomen">wir</td><td><strong>wollen <span class="ipa" lang="de">[ˈvɔlən]</span></strong></td><td class="beispiel" style="text-align:left;">Wir wollen nächstes Jahr nach Berlin reisen. <span class="vn-word">私たちは来年ベルリンへ旅行したいです。</span></td></tr>
+<tr><td class="pronomen">ihr</td><td><strong>wollt <span class="ipa">[vɔlt]</span></strong></td><td class="beispiel" style="text-align:left;">Wollt ihr auch kommen? <span class="vn-word">みんなも来たい？</span></td></tr>
+<tr><td class="pronomen">sie/Sie</td><td><strong>wollen <span class="ipa" lang="de">[ˈvɔlən]</span></strong></td><td class="beispiel" style="text-align:left;">Sie wollen ein neues Auto kaufen. <span class="vn-word">（三人称複数）彼らは新車を買うつもりです。／（敬称）新車を買うご予定ですね。</span></td></tr>
+</tbody>
+</table>
+<div class="tip-box"><div class="tip-de">🟢 Merke: <strong>ich will = er/sie/es will</strong> — bei Modalverben sind diese Formen gleich.</div><div class="tip-vn">🟢 覚えよう　 <strong>ich will = er/sie/es will</strong> — 現在形の一人称単数と三人称単数は同じ形です。</div></div>
+<!-- Grammatik 1 -->
+<div class="section-title">📖 Grammatik 1 — wollen im Aussagesatz / 平叙文での wollen の位置</div>
+<div class="tip-box">
+<div class="tip-de">💡 „wollen“ kann einen <strong>starken Willen</strong> oder eine <strong>feste Absicht</strong> aus (= etwas fest vorhaben). Wie alle Modalverben aus L12/L13 funktioniert es im <strong>Modalverb-Sandwich</strong>: „wollen" konjugiert auf <strong>Position 2</strong>, das Vollverb im <strong>Infinitiv</strong> ganz am <strong>Satzende</strong>. Beispiel: „<strong style="color:#1e40af;">Ich will</strong> [ 🥬 nächstes Jahr 🥬 ] <strong style="color:#b45309;">nach Berlin reisen</strong>."</div>
+<div class="tip-vn">💡 wollen は「～したい」という<strong>意思</strong>や「～するつもりだ」という<strong>予定</strong>を表します。前の2課で学んだ話法の助動詞と同じく、 <strong>枠構造</strong>を作ります。平叙文では活用した wollen は <strong>2番目</strong>、本動詞は <strong>不定形</strong> にして <strong>文末</strong>に置きます。</div>
+</div>
+<div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="wb-de"><span class="wb-err">❌ „Ich wolle ins Kino gehen."</span> → <span class="wb-ok">✅ „Ich will ins Kino gehen."</span> — „wollen" ist unregelmäßig: ich will, nicht „wolle"!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Ich wolle ins Kino gehen."</span> → <span class="wb-ok">✅ „Ich will ins Kino gehen."</span> — ここで練習する直説法現在の形は ich will です。</div>
+<div class="wb-de" style="margin-top:2px;"><span>Übungsmuster: „Er will gehen ins Kino.“</span> → <span class="wb-ok">✅ „Er will ins Kino gehen."</span> — das Vollverb steht im Infinitiv ganz am Satzende!</div>
+<div class="wb-vn"><span>Übungsmuster: „Er will gehen ins Kino.“</span> → <span class="wb-ok">✅ „Er will ins Kino gehen."</span> — この課の平叙文では本動詞を不定形で文末に置きます。</div>
+<div class="wb-de" style="margin-top:2px;"><span>Übungsmuster: „Wir wollen nach Hause fahren gerne.“</span> → <span class="wb-ok">✅ „Wir wollen gerne nach Hause fahren."</span> — im geübten Satz steht „gerne“ vor der Infinitivgruppe.</div>
+<div class="wb-vn"><span>Übungsmuster: „Wir wollen nach Hause fahren gerne.“</span> → <span class="wb-ok">✅ „Wir wollen gerne nach Hause fahren."</span> — この文型では gerne を本動詞の前に置きます。</div>
+</div>
+<!-- Übung 1 -->
+<div class="ubung-header">Übung 1 — Satzklammer: Richtig oder falsch? / 練習1　正しい文を見分け、間違いを直そう</div>
+<div class="ubung-body">
+<div class="instr-de">Prüfe jeden Satz: Ist das Modalverb-Sandwich mit „wollen" korrekt gebaut? Wenn nicht, korrigiere den Satz komplett.</div>
+<div class="instr-vn">wollen と本動詞の形や位置を確認しましょう。間違いがあれば文全体を書き直しましょう。</div>
+<div class="fill-line"><span class="num">1.</span> „Ich will Deutsch lernen." <span class="vn-word">（ドイツ語を学びたいです。）</span> → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">2.</span> „Du willst spielst Fußball." <span class="vn-word">（サッカーがしたいんですね。）</span> → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">3.</span> „Er wollen ein Eis essen." <span class="vn-word">（彼はアイスクリームを食べたがっています。）</span> → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">4.</span> „Wir wollt zusammen kochen." <span class="vn-word">（私たちは一緒に料理をしたいです。）</span> → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">5.</span> „Ihr wollt gerne tanzt." <span class="vn-word">（みんなは踊りたいんですね。）</span> → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">6.</span> „Sie will fernsehe schauen." <span class="vn-word">（彼女はテレビを見たがっています。）</span> → <span class="blank-xl"></span></div>
+<div class="tip-box">
+<div class="tip-de">💡 Tipp: Nur EIN Satz ist schon ein perfekt gebautes Sandwich — die anderen fünf brauchen deine Korrektur!</div>
+<div class="tip-vn">💡 正しい文は1つです。残りの5文を直しましょう。</div>
+</div>
+</div>
+<div class="ubung-header">Übung 1b — wollen richtig konjugieren / 練習1b　wollen の活用</div>
+<div class="ubung-body">
+<div class="instr-de">Ergänze die richtige Form von „wollen“. Das Vollverb steht schon im Infinitiv am Satzende.</div>
+<div class="instr-vn">wollen を正しい形で入れましょう。本動詞の不定形はすでに文末にあります。</div>
+<div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> heute Pizza kochen.</div>
+<div class="fill-line"><span class="num">2.</span> Du <span class="blank"></span> am Samstag Freunde treffen.</div>
+<div class="fill-line"><span class="num">3.</span> Er <span class="blank"></span> nächstes Jahr Deutsch lernen.</div>
+<div class="fill-line"><span class="num">4.</span> Wir <span class="blank"></span> am Wochenende ins Kino gehen.</div>
+<div class="fill-line"><span class="num">5.</span> Ihr <span class="blank"></span> heute zusammen einkaufen.</div>
+<div class="fill-line"><span class="num">6.</span> Sie <span class="blank"></span> morgen früh anfangen.</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 14</span>
+<span>Seite 2 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 3 (Verben-Tabelle dürfen + Grammatik 2 + Häufige Fehler + Kulturinfo 1 + Übung 2) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 14</h1>
+<h2>Das Modalverb dürfen / 話法の助動詞 dürfen　許可と禁止</h2>
+</div>
+<div class="badge">A1 · Lektion 14</div>
+</div>
+<!-- Verben-Tabelle -->
+<div class="section-title">🔧 Verben-Tabelle: dürfen <span class="ipa">[ˈdʏʁfn̩]</span> · ～してもよい ⚠️</div>
+<table class="konj">
+<colgroup><col style="width:90px"/><col style="width:*"/><col style="width:*"/></colgroup>
+<thead><tr><th class="pronomen-col">Pronomen</th><th>dürfen</th><th>Beispiel / 例文</th></tr></thead>
+<tbody>
+<tr><td class="pronomen">ich</td><td><span class="same-form">darf <span class="ipa">[daʁf]</span></span></td><td class="beispiel" style="text-align:left;">Ich darf heute länger aufbleiben. <span class="vn-word">今日は少し遅く寝てもいいんです。</span></td></tr>
+<tr><td class="pronomen">du</td><td><strong>darfst <span class="ipa">[daʁfst]</span></strong></td><td class="beispiel" style="text-align:left;">Darfst du am Wochenende ausgehen? <span class="vn-word">週末は外出してもいいの？</span></td></tr>
+<tr><td class="pronomen">er/sie/es</td><td><span class="same-form">darf <span class="ipa">[daʁf]</span></span></td><td class="beispiel" style="text-align:left;">Er darf hier nicht rauchen. <span class="vn-word">彼はここでたばこを吸ってはいけません。</span></td></tr>
+<tr><td class="pronomen">wir</td><td><strong>dürfen <span class="ipa" lang="de">[ˈdʏʁfn̩]</span></strong></td><td class="beispiel" style="text-align:left;">Wir dürfen im Park Fußball spielen. <span class="vn-word">私たちは公園でサッカーをしてもかまいません。</span></td></tr>
+<tr><td class="pronomen">ihr</td><td><strong>dürft <span class="ipa">[dʏʁft]</span></strong></td><td class="beispiel" style="text-align:left;">Ihr dürft die Musik lauter machen. <span class="vn-word">みんな、音楽の音量を少し上げてもいいですよ。</span></td></tr>
+<tr><td class="pronomen">sie/Sie</td><td><strong>dürfen <span class="ipa" lang="de">[ˈdʏʁfn̩]</span></strong></td><td class="beispiel" style="text-align:left;">Sie dürfen hier parken. <span class="vn-word">（三人称複数）彼らはここに駐車できます。／（敬称）こちらに駐車してもかまいません。</span></td></tr>
+</tbody>
+</table>
+<div class="tip-box"><div class="tip-de">🟢 Merke: <strong>ich darf = er/sie/es darf</strong> — bei Modalverben sind diese Formen gleich.</div><div class="tip-vn">🟢 覚えよう　 <strong>ich darf = er/sie/es darf</strong> — 現在形の一人称単数と三人称単数は同じ形です。</div></div>
+<!-- Grammatik 2 -->
+<div class="section-title">📖 Grammatik 2 — dürfen und nicht dürfen / 許可と禁止</div>
+<div class="tip-box">
+<div class="tip-de">💡 „dürfen" drückt eine <strong>Erlaubnis</strong> aus (= etwas tun dürfen, weil es erlaubt ist). ACHTUNG: In der verneinten Form „nicht dürfen" bedeutet es ein <strong>VERBOT</strong> — nicht das Fehlen einer Pflicht!</div>
+<div class="tip-vn">💡 dürfen は <strong>許可</strong> を、nicht dürfen は <strong>禁止</strong>を表します。</div>
+</div>
+<div class="gram-box">
+<h4>🔁 Vergleich: nicht dürfen und nicht müssen / 「してはいけない」と「しなくてもよい」</h4>
+<div class="rule-de">„nicht dürfen" = <strong>VERBOT</strong>: „Du darfst hier nicht parken."  |  „nicht müssen" = <strong>KEINE PFLICHT</strong>: „Du musst heute nicht arbeiten."</div>
+<div class="rule-vn">„nicht dürfen" = <strong>禁止</strong> （～してはいけない）｜nicht müssen ＝ <strong>義務がない</strong> （～しなくてもよい）</div>
+</div>
+<div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="wb-de"><span class="wb-err">❌ „Du dürfst hier parken."</span> → <span class="wb-ok">✅ „Du darfst hier parken."</span> — bei „du" heißt es „darfst", nicht „dürfst"!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Du dürfst hier parken."</span> → <span class="wb-ok">✅ „Du darfst hier parken."</span> — 主語が du のときは darfst です。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Er darf spielen Fußball."</span> → <span class="wb-ok">✅ „Er darf Fußball spielen."</span> — das Vollverb steht im Infinitiv ganz am Satzende!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Er darf spielen Fußball."</span> → <span class="wb-ok">✅ „Er darf Fußball spielen."</span> — この課の平叙文では本動詞を不定形で文末に置きます。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich muss hier nicht rauchen." (gemeint: Verbot)</span> → <span class="wb-ok">✅ „Ich darf hier nicht rauchen."</span> — für ein VERBOT immer „nicht dürfen" benutzen, nicht „nicht müssen"!</div>
+<div class="wb-vn"><span class="wb-err">„Ich muss hier nicht rauchen.“（ここでたばこを吸う必要はありません。）</span> → <span class="wb-ok">✅ „Ich darf hier nicht rauchen."</span> — 禁煙なら Ich darf hier nicht rauchen.（ここでたばこを吸ってはいけません。）と言います。</div>
+</div>
+<!-- Kulturinfo 1 -->
+<div class="kultur-box">
+<div class="kb-title">🌍 KULTURINFO #1 — Regeln &amp; Verbotsschilder / ルールと禁止の表示</div>
+<div class="kb-de">In Deutschland sieht man an vielen Orten Schilder mit Regeln und Verboten, zum Beispiel „Rauchen verboten“, „Parken verboten“ oder Hinweise zur Ruhezeit. Solche Schilder zeigen, was an einem bestimmten Ort erlaubt oder nicht erlaubt ist.</div>
+<div class="kb-vn">ドイツの街や建物では禁煙、駐車禁止、静かに過ごす時間帯などの表示を見かけます。何についての規則か、どこで何時に適用されるかを確認しましょう。</div>
+</div>
+<!-- Übung 2 -->
+<div class="ubung-header">Übung 2 — Erlaubnis oder Verbot? / 練習2　dürfen の活用と許可・禁止</div>
+<div class="ubung-body">
+<div class="instr-de">Ergänze die richtige Form von „dürfen". Achte darauf, ob eine Erlaubnis oder (mit „nicht") ein Verbot gemeint ist!</div>
+<div class="instr-vn">dürfen を正しい形で入れましょう。この練習では nicht のある文が禁止を表します。</div>
+<div class="fill-line"><span class="num">1.</span> In der Bibliothek <span class="blank"></span> man nicht laut sprechen. <span class="vn-word">（図書館では大声で話してはいけません。）</span></div>
+<div class="fill-line"><span class="num">2.</span> <span class="blank"></span> ich dein Handy benutzen? <span class="vn-word">（携帯電話をちょっと借りてもいい？）</span></div>
+<div class="fill-line"><span class="num">3.</span> Kinder <span class="blank"></span> hier nicht allein schwimmen. <span class="vn-word">（子どもだけでここで泳いではいけません。）</span></div>
+<div class="fill-line"><span class="num">4.</span> Du <span class="blank"></span> gerne bei uns übernachten. <span class="vn-word">（うちに泊まってもいいよ。）</span></div>
+<div class="fill-line"><span class="num">5.</span> Wir <span class="blank"></span> im Büro nicht rauchen. <span class="vn-word">（私たちはオフィスで喫煙してはいけません。）</span></div>
+<div class="fill-line"><span class="num">6.</span> <span class="blank"></span> ihr am Wochenende lange schlafen? <span class="vn-word">（みんなは週末、朝寝坊してもいいの？）</span></div>
+</div>
+<div class="ubung-header">Übung 2b — Verbot oder keine Pflicht? / 練習2b　禁止か、義務がないのか</div>
+<div class="ubung-body">
+  <div class="instr-de">Ergänze <strong>darfst</strong> oder <strong>musst</strong>.</div>
+  <div class="instr-vn">空欄に入る形を選びましょう。 <strong>darfst</strong> または <strong>musst</strong>。</div>
+  <div class="fill-line"><span class="num">1.</span> Hier <span class="blank"></span> du nicht rauchen. Es ist verboten.</div>
+  <div class="fill-line"><span class="num">2.</span> Heute <span class="blank"></span> du nicht arbeiten. Du hast frei.</div>
+</div>
+<!-- Verben-Tabelle sollen (vorgezogen) -->
+<div class="section-title">🔧 Verben-Tabelle: sollen <span class="ipa">[ˈzɔlən]</span> · ～するように言われている ⚠️</div>
+<table class="konj">
+<colgroup><col style="width:90px"/><col style="width:*"/><col style="width:*"/></colgroup>
+<thead><tr><th class="pronomen-col">Pronomen</th><th>sollen</th><th>Beispiel / 例文</th></tr></thead>
+<tbody>
+<tr><td class="pronomen">ich</td><td><span class="same-form">soll <span class="ipa">[zɔl]</span></span></td><td class="beispiel" style="text-align:left;">Ich soll heute Abend anrufen. <span class="vn-word">今夜、電話するように言われています。</span></td></tr>
+<tr><td class="pronomen">du</td><td><strong>sollst <span class="ipa">[zɔlst]</span></strong></td><td class="beispiel" style="text-align:left;">Du sollst mehr Wasser trinken. <span class="vn-word">もっと水を飲むように言われているんだね。</span></td></tr>
+<tr><td class="pronomen">er/sie/es</td><td><span class="same-form">soll <span class="ipa">[zɔl]</span></span></td><td class="beispiel" style="text-align:left;">Er soll pünktlich sein. <span class="vn-word">彼は時間どおりに来るように言われています。</span></td></tr>
+<tr><td class="pronomen">wir</td><td><strong>sollen <span class="ipa" lang="de">[ˈzɔlən]</span></strong></td><td class="beispiel" style="text-align:left;">Wir sollen die Hausaufgaben machen. <span class="vn-word">私たちは宿題をするように言われています。</span></td></tr>
+<tr><td class="pronomen">ihr</td><td><strong>sollt <span class="ipa">[zɔlt]</span></strong></td><td class="beispiel" style="text-align:left;">Ihr sollt leiser sein. <span class="vn-word">みんな、もう少し静かにしてほしいそうです。</span></td></tr>
+<tr><td class="pronomen">sie/Sie</td><td><strong>sollen <span class="ipa" lang="de">[ˈzɔlən]</span></strong></td><td class="beispiel" style="text-align:left;">Sie sollen den Arzt fragen. <span class="vn-word">（三人称複数）彼らは医師に聞くように言われています。／（敬称）お医者さんに相談するようにとのことです。</span></td></tr>
+</tbody>
+</table>
+<div class="tip-box"><div class="tip-de">🟢 Merke: <strong>ich soll = er/sie/es soll</strong> — bei Modalverben sind diese Formen gleich.</div><div class="tip-vn">🟢 覚えよう　 <strong>ich soll = er/sie/es soll</strong> — 現在形の一人称単数と三人称単数は同じ形です。</div></div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 14</span>
+<span>Seite 3 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 4 (Grammatik 3 + Häufige Fehler + Übung 3 (nur sollen) + Übung 4 (Mix) + GAME) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 14</h1>
+<h2>Das Modalverb sollen / 話法の助動詞 sollen　助言と指示</h2>
+</div>
+<div class="badge">A1 · Lektion 14</div>
+</div>
+<!-- Grammatik 3 -->
+<div class="section-title">📖 Grammatik 3 — sollen: Empfehlung oder Auftrag / sollen で助言や頼まれたことを伝える</div>
+<div class="tip-box">
+<div class="tip-de">💡 „sollen" drückt eine <strong>Empfehlung</strong>, einen <strong>Auftrag</strong> oder eine <strong>Erwartung einer anderen Person</strong> aus (z. B. eines Arztes, Chefs oder Lehrers). „müssen" bedeutet dagegen: Etwas ist <strong>notwendig</strong> oder <strong>Pflicht</strong>.</div>
+<div class="tip-vn">💡 sollen は人からの <strong>助言</strong>、 <strong>頼まれたこと</strong> または <strong>指示</strong> （医師や上司、先生の言葉など）を伝えます。müssen は <strong>必要なこと</strong> または <strong>義務</strong>を表します。</div>
+</div>
+<div class="gram-box">
+<h4>🔁 Vergleich: sollen und müssen / sollen と müssen の違い</h4>
+<div class="rule-de"><strong>„müssen"</strong> = etwas ist <strong>notwendig / Pflicht</strong>: „Ich muss morgen arbeiten."  |  <strong>„sollen"</strong> = jemand <strong>sagt, erwartet oder empfiehlt</strong>, dass ich etwas tue: „Der Arzt sagt, ich soll mehr schlafen."</div>
+<div class="rule-vn"><strong>„müssen"</strong> は、ある行動が <strong>必要だという意味です</strong>。例：Ich muss morgen arbeiten.（明日は仕事をしなければなりません。）｜  <strong>„sollen"</strong> は、ほかの人からの <strong>指示・希望・助言</strong> を伝えます。例：Der Arzt sagt, ich soll mehr schlafen.（医師にもっと寝るように言われています。） <br><b>Soll ich …?</b> は、相手の希望を確かめたり、何かを申し出たりするときにも使います。例：Soll ich das Fenster schließen?（窓を閉めましょうか。）</div>
+</div>
+<div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="wb-de"><span class="wb-err">❌ „Ich sollst mehr schlafen."</span> → <span class="wb-ok">✅ „Ich soll mehr schlafen."</span> — „ich soll", nicht „ich sollst" — die Personalendung von „du" nicht verwechseln!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Ich sollst mehr schlafen."</span> → <span class="wb-ok">✅ „Ich soll mehr schlafen."</span> — 主語が ich のときは soll です。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Du sollen pünktlich kommen."</span> → <span class="wb-ok">✅ „Du sollst pünktlich kommen."</span> — die richtige Personalform für „du" ist „sollst"!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Du sollen pünktlich kommen."</span> → <span class="wb-ok">✅ „Du sollst pünktlich kommen."</span> — 主語が du のときは sollst です。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Er soll trinken mehr Wasser."</span> → <span class="wb-ok">✅ „Er soll mehr Wasser trinken."</span> — das Vollverb steht im Infinitiv ganz am Satzende!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Er soll trinken mehr Wasser."</span> → <span class="wb-ok">✅ „Er soll mehr Wasser trinken."</span> — この課の平叙文では本動詞を不定形で文末に置きます。</div>
+</div>
+<!-- Übung 3 -->
+<div class="ubung-header">Übung 3 — Nur sollen / 練習3　sollen の活用</div>
+<div class="ubung-body">
+<div class="instr-de">Ergänze die richtige Form von „sollen".</div>
+<div class="instr-vn">sollen を正しい形で入れましょう。</div>
+<div class="fill-line"><span class="num">1.</span> Der Arzt sagt, ich <span class="blank"></span> mehr schlafen. <span class="vn-word">（医師にもっと寝るように言われています。）</span></div>
+<div class="fill-line"><span class="num">2.</span> Du <span class="blank"></span> deine Hausaufgaben machen. <span class="vn-word">（宿題をするように言われているんだね。）</span></div>
+<div class="fill-line"><span class="num">3.</span> Wir <span class="blank"></span> pünktlich sein. <span class="vn-word">（私たちは時間どおりに来るように言われています。）</span></div>
+<div class="fill-line"><span class="num">4.</span> <span class="blank"></span> ich das Fenster schließen? <span class="vn-word">（窓を閉めましょうか。）</span></div>
+<div class="fill-line"><span class="num">5.</span> Ihr <span class="blank"></span> die Musik leiser machen. <span class="vn-word">（みんな、音楽の音量を下げるようにとのことです。）</span></div>
+<div class="fill-line"><span class="num">6.</span> Meine Chefin sagt, wir <span class="blank"></span> mehr Pausen machen. <span class="vn-word">（上司から、もっとこまめに休憩を取るように言われています。）</span></div>
+</div>
+<!-- Übung 4 -->
+<div class="ubung-header">Übung 4 — Wollen, dürfen oder sollen? / 練習4　話法の助動詞を選ぼう</div>
+<div class="ubung-body">
+<div class="instr-de">Welches Modalverb passt am besten: wollen, dürfen oder sollen? Ergänze die richtige Form.</div>
+<div class="instr-vn">wollen、dürfen、sollen から意味に合う動詞を選び、主語に合わせて活用しましょう。</div>
+<div class="fill-line"><span class="num">1.</span> Der Arzt sagt, ich <span class="blank"></span> weniger Kaffee trinken. <span class="vn-word">（医師にコーヒーを控えるように言われています。）</span></div>
+<div class="fill-line"><span class="num">2.</span> Ich <span class="blank"></span> nächstes Jahr nach Japan reisen. <span class="vn-word">（来年は日本へ旅行したいです。）</span></div>
+<div class="fill-line"><span class="num">3.</span> Hier <span class="blank"></span> man nicht rauchen. <span class="vn-word">（ここは禁煙です。）</span></div>
+<div class="fill-line"><span class="num">4.</span> <span class="blank"></span> du auch Medizin studieren? <span class="vn-word">（医学を勉強したいの？）</span></div>
+<div class="fill-line"><span class="num">5.</span> Meine Mutter sagt, ich <span class="blank"></span> mein Zimmer aufräumen. <span class="vn-word">（母に部屋を片付けるように言われています。）</span></div>
+<div class="fill-line"><span class="num">6.</span> <span class="blank"></span> wir hier fotografieren? <span class="vn-word">（ここで写真を撮ってもいいですか。）</span></div>
+</div>
+<div class="section-title">Schilder-Detektiv / 標識を見て文を作ろう</div><div class="instr-de">Schau dir jedes Schild an und schreibe einen vollständigen Satz mit „dürfen“ oder „nicht dürfen“.</div><div class="instr-vn">それぞれの標識について、dürfen または nicht dürfen を使って一文ずつ書きましょう。</div><div class="instr-vn">一般的なルールには、特定の人を指さない man を使えます。Man darf hier … ／ Man darf hier nicht …　⑥ kostenlos ＝ 無料で、eintreten ＝ 入る</div><ol class="signs"><li><strong>1.</strong><span class="sign" aria-hidden="true">🚭</span><div>Rauchverbot <span class="ipa" lang="de">[das ˈʁaʊ̯xfɛɐ̯ˌboːt]</span><br>禁煙</div><span class="answer" aria-hidden="true"></span></li><li><strong>2.</strong><span class="sign" aria-hidden="true">🅿️</span><div>Parken erlaubt <span class="ipa" lang="de">[ˈpaʁkn̩ ɛɐ̯ˈlaʊ̯pt]</span><br>駐車可</div><span class="answer" aria-hidden="true"></span></li><li><strong>3.</strong><span class="sign" aria-hidden="true">🐕 ⛔</span><div>Hunde verboten <span class="ipa" lang="de">[ˈhʊndə fɛɐ̯ˈboːtn̩]</span><br>犬の立ち入り禁止</div><span class="answer" aria-hidden="true"></span></li><li><strong>4.</strong><span class="sign" aria-hidden="true">📷 ✓</span><div>Fotografieren erlaubt <span class="ipa" lang="de">[fotoɡʁaˈfiːʁən ɛɐ̯ˈlaʊ̯pt]</span><br>撮影可</div><span class="answer" aria-hidden="true"></span></li><li><strong>5.</strong><span class="sign" aria-hidden="true">🔇</span><div>Ruhezeit ab 22 Uhr <span class="ipa" lang="de">[ˈʁuːəˌt͡saɪ̯t ap ˈt͡svaɪ̯ʊntˌt͡svant͡sɪç uːɐ̯]</span><br>22時からはお静かに</div><span class="answer" aria-hidden="true"></span></li><li><strong>6.</strong><span class="sign" aria-hidden="true">🚪 ✓</span><div>Eintritt frei <span class="ipa" lang="de">[ˈaɪ̯nˌtʁɪt fʁaɪ̯]</span><br>入場無料</div><span class="answer" aria-hidden="true"></span></li></ol>
+<div class="footer">
+<span>Deutsch A1 · Lektion 14</span>
+<span>Seite 4 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 5 (Dialog + Lesetext + MC) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 14</h1>
+<h2>Dialog &amp; Lesetext / 会話と読解</h2>
+</div>
+<div class="badge">A1 · Lektion 14</div>
+</div>
+<!-- Dialog -->
+<div class="section-title">💬 Beispieldialog / 会話例</div>
+<div class="dialog-box">
+<div class="dialog-line"><span class="speaker">Anna:</span>Jonas, ich will heute Abend eine kleine Party machen. Is<strong>t</strong> das okay?</div>
+<div class="dialog-line"><span class="speaker">Jonas:</span>Klar! Aber wir sollen ab 22 Uhr leise sein — das steh<strong>t</strong> in der Hausordnung.</div>
+<div class="dialog-line"><span class="speaker">Anna:</span>Stimmt, das habe ich vergessen. Dürfen wir wenigstens draußen auf dem Balkon feiern?</div>
+<div class="dialog-line"><span class="speaker">Jonas:</span>Ja, das dürfen wir. Aber wir sollen die Nachbarn vorher informieren, das is<strong>t</strong> höflich.</div>
+<div class="dialog-line"><span class="speaker">Anna:</span>Gute Idee! Und was machen wir mit dem Müll danach?</div>
+<div class="dialog-line"><span class="speaker">Jonas:</span>Wir müssen die Mülltrennung beachten — das is<strong>t</strong> Pflicht im Haus.</div>
+<div class="dialog-line"><span class="speaker">Anna:</span>Klar, das mache ich morgen früh. Willst du auch kommen?</div>
+<div class="dialog-line"><span class="speaker">Jonas:</span>Na klar, ich will auf jeden Fall dabei sein!</div>
+</div><div class="vok-hilfe"><div class="vok-hilfe-title">🔎 Verständnishilfe zum Dialog / 会話のための語彙</div><div class="vok-hilfe-grid"><div class="vok-hilfe-item"><span class="vw">die Hausordnung [diː ˈhaʊ̯sˌʔɔʁdnʊŋ]</span><span class="vv">建物の利用規則</span></div><div class="vok-hilfe-item"><span class="vw">wenigstens [ˈveːnɪçstn̩s]</span><span class="vv">少なくとも</span></div><div class="vok-hilfe-item"><span class="vw">höflich [ˈhøːflɪç]</span><span class="vv">礼儀正しい</span></div><div class="vok-hilfe-item"><span class="vw">auf jeden Fall [aʊ̯f ˈjeːdn̩ fal]</span><span class="vv">必ず</span></div></div></div>
+<!-- Lesetext -->
+<div class="section-title">📄 Lesetext / 読解</div>
+<div class="lese-box">
+    Yui Tanaka（田中 結衣） wohnt in einer WG in Hamburg. In der WG gibt es klare Regeln. Nach 22 Uhr darf man keine laute Musik hören. Jede Woche soll eine Person die Küche putzen. Yui findet die Regeln gut. Am Samstag will sie Freunde aus Japan einladen. Zuerst fragt sie ihre Mitbewohner. Nächste Woche will Yui ein Praktikum bei einer Firma anfangen. Ihr Professor sagt: „Du sollst dich gut vorbereiten und pünktlich sein.“ Yui ist ein bisschen nervös, aber sie freut sich auf das Praktikum.
+  </div><div class="vok-hilfe"><div class="vok-hilfe-title">🔎 Verständnishilfe zum Lesetext / 読解のための語彙</div><div class="vok-hilfe-grid"><div class="vok-hilfe-item"><span class="vw">die WG [diː veːˈɡeː]</span><span class="vv">ルームシェアをしている住居</span></div><div class="vok-hilfe-item"><span class="vw">der Mitbewohner [deːɐ̯ ˈmɪtbəˌvoːnɐ] / die Mitbewohnerin [diː ˈmɪtbəˌvoːnəʁɪn]</span><span class="vv">同居人（男性／女性）</span></div><div class="vok-hilfe-item"><span class="vw">das Praktikum [das ˈpʁaktikʊm]</span><span class="vv">インターンシップ、実習</span></div><div class="vok-hilfe-item"><span class="vw">sich vorbereiten [zɪç ˈfoːɐ̯bəˌʁaɪ̯tn̩]</span><span class="vv">準備をする</span></div></div></div>
+<div class="tip-box">
+<div class="tip-de"><strong>Verständnishilfe:</strong> die WG = Wohngemeinschaft · die Mitbewohner = Personen, die mit dir wohnen · das Praktikum = Arbeit zum Lernen · sich vorbereiten = etwas vorher gut planen/lernen</div>
+<div class="tip-vn"><strong>読解のヒント　</strong>ユイが「してはいけないこと」「するように言われていること」「したいこと」に注目して読みましょう。</div>
+</div>
+<div class="mc-block">
+<div class="mc-frage">1. Wo wohnt Yui?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) in einem Hotel</span>
+<span><span class="mc-kreis"></span> b) in einer WG in Hamburg</span>
+<span><span class="mc-kreis"></span> c) bei ihren Eltern</span>
+</div>
+<div class="mc-frage">2. Was darf man in der WG nach 22 Uhr nicht?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) schlafen</span>
+<span><span class="mc-kreis"></span> b) kochen</span>
+<span><span class="mc-kreis"></span> c) laute Musik hören</span>
+</div>
+<div class="mc-frage">3. Was soll man laut Plan jede Woche machen?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) die Küche putzen</span>
+<span><span class="mc-kreis"></span> b) einkaufen gehen</span>
+<span><span class="mc-kreis"></span> c) die Miete bezahlen</span>
+</div>
+<div class="mc-frage">4. Wen will Yui bald einladen?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) ihre Kollegen</span>
+<span><span class="mc-kreis"></span> b) ihre Freunde aus Japan</span>
+<span><span class="mc-kreis"></span> c) ihre Familie</span>
+</div>
+<div class="mc-frage">5. Was macht Yui zuerst?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) ihre Mitbewohner fragen</span>
+<span><span class="mc-kreis"></span> b) die Wohnung putzen</span>
+<span><span class="mc-kreis"></span> c) einkaufen gehen</span>
+</div>
+<div class="mc-frage">6. Was will Yui nächste Woche anfangen?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) einen Deutschkurs</span>
+<span><span class="mc-kreis"></span> b) einen Urlaub</span>
+<span><span class="mc-kreis"></span> c) ein Praktikum</span>
+</div>
+<div class="freie-frage">
+<div class="ff-de">➕ Freie Zusatzfrage: Und du? Was darfst, musst oder sollst du zu Hause oder in der Schule/Arbeit tun?</div>
+<div class="ff-vn">➕ 自由回答　家や学校、職場で何をしてもよいですか。何をしなければなりませんか。何をするように言われていますか。</div>
+<div class="ff-de" style="margin-top:4px;"><strong>Modell:</strong> Zu Hause muss ich mein Zimmer aufräumen. Ich darf am Wochenende länger schlafen. Meine Mutter sagt, ich soll mehr im Haushalt helfen.</div>
+<div class="ff-vn"><strong>解答例　</strong> 家では部屋を片付けなければなりません。週末は朝寝坊してもいいです。母にはもっと家事を手伝うように言われています。</div>
+<div class="ff-de" style="margin-top:3px;"><strong>Selbstcheck:</strong> Habe ich ein passendes Modalverb gewählt? Steht das Vollverb im Infinitiv am Satzende?</div>
+<div class="ff-vn"><strong>自己チェック　</strong> 助動詞の意味は合っていますか。平叙文で本動詞を不定形にして文末に置けましたか。</div>
+</div>
+</div>
+<!-- Kulturinfo 2 -->
+<div class="kultur-box">
+<div class="kb-title">🌍 KULTURINFO #2 — Jugendschutz in Deutschland / ドイツの青少年保護</div>
+<div class="kb-de">In Deutschland gibt es besondere <b>Regeln zum Schutz von Kindern und Jugendlichen</b>. Je nach Alter gelten zum Beispiel Regeln für bestimmte Veranstaltungen, Medien oder den Verkauf bestimmter Produkte. Die genauen Regeln können von der Situation abhängen. Für diese Lektion ist wichtig: Auch im Alltag begegnet man Regeln mit <b>„dürfen“</b> und <b>„nicht dürfen“</b>.</div>
+<div class="kb-vn">ドイツには <b>子どもや青少年を守るための規則</b>があります。活動やメディアの内容、商品によっては年齢制限があり、条件は場合によって異なります。日常生活で許可と禁止を表すときによく使うのは <b>dürfen</b> と <b>nicht dürfen</b>。</div>
+</div>
+<!-- Freies Sprechen -->
+<div class="section-title">🃏 Freies Sprechen / 自由に話そう</div>
+<div class="tip-box">
+<div class="tip-de">Beantworte die Frage sofort und vollständig — du hast nur 30 Sekunden! Antworte zuerst selbst. Vergleiche danach mit den Beispielen auf Seite 6. Deine Antwort darf anders sein.</div>
+<div class="tip-vn">まず30秒以内に文で答えてから、6ページの解答例を見ましょう。内容は例と違ってもかまいません。</div>
+</div>
+<div class="karten-grid">
+<div class="sprech-karte">
+<div class="karte-num">Karte 1</div>
+<div class="wort-pill">wollen</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Was willst du in deinem Leben unbedingt noch machen?</div>
+<div class="anweisung-vn">これからの人生でぜひやってみたいことは何ですか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 2</div>
+<div class="wort-pill">dürfen</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Was darfst du zu Hause nicht machen?</div>
+<div class="anweisung-vn">家で禁止されていることは何ですか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 3</div>
+<div class="wort-pill">sollen</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Was sagt deine Familie oder dein Arzt, was du tun sollst?</div>
+<div class="anweisung-vn">家族や医師からどんな助言を受けていますか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 4</div>
+<div class="wort-pill">Regel</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Welche Regel in Deutschland findest du interessant oder ungewöhnlich?</div>
+<div class="anweisung-vn">ドイツのどの規則が面白い、あるいは珍しいと思いますか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 5</div>
+<div class="wort-pill">wollen + dürfen + sollen</div>
+<div class="prompt-row"><span class="prompt-tag satz">Satz</span></div>
+<div class="anweisung-de">Bilde je einen Satz mit „wollen", „dürfen" und „sollen".</div>
+<div class="anweisung-vn">wollen、dürfen、sollen を使って1文ずつ言いましょう。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 14</span>
+<span>Seite 5 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 6 (Hausaufgaben + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 14</h1>
+<h2>Abschlussaufgabe &amp; Antworten / 総合練習と解答</h2>
+</div>
+<div class="badge">A1 · Lektion 14</div>
+</div>
+<!-- Abschlussaufgabe -->
+<div class="section-title">🏁 ABSCHLUSSAUFGABE / 総合練習</div>
+<div class="ha-box">
+<h4>✏️ Meine Regeln und Pläne / 私のルールと計画</h4>
+<div class="ha-item">Schreibe <strong>5 Sätze</strong> über deine eigenen Regeln und Pläne. Benutze mindestens einmal <strong>wollen</strong>, einmal <strong>dürfen</strong> und einmal <strong>sollen</strong>.
+      <div class="ha-vn">自分のルールと計画について <strong>5文</strong> 書きましょう。次の3つをそれぞれ少なくとも1回使いましょう。 <strong>wollen</strong>、 <strong>dürfen</strong> と <strong>sollen</strong>.</div>
+</div>
+<div class="tip-box" style="margin-top:4px;">
+<div class="tip-de"><strong>Modell:</strong> Ich will nächstes Jahr besser Deutsch sprechen. Zu Hause darf ich am Wochenende länger schlafen. Ich darf in meinem Zimmer Musik hören. Meine Mutter sagt, ich soll mein Zimmer aufräumen. Ich soll auch mehr Sport machen.</div>
+<div class="tip-vn"><strong>解答例　</strong> 来年はもっと上手にドイツ語を話したいです。週末は家で朝寝坊してもいいです。自分の部屋で音楽を聴いてもかまいません。母に部屋を片付けるように言われています。もっと運動するようにも言われています。</div>
+</div>
+<div class="tip-box">
+<div class="tip-de"><strong>Selbstcheck:</strong> Habe ich 5 Sätze geschrieben? Habe ich <strong>wollen</strong>, <strong>dürfen</strong> und <strong>sollen</strong> benutzt? Steht das Vollverb nach dem Modalverb im Infinitiv am Satzende? Passt die Bedeutung des Modalverbs?</div>
+<div class="tip-vn"><strong>自己チェック　</strong> 5文書けましたか。次の3つを使いましたか。 <strong>wollen</strong>、<strong>dürfen</strong> と <strong>sollen</strong> 。平叙文で本動詞の不定形を文末に置きましたか。助動詞の意味は合っていますか。</div>
+</div>
+</div>
+<!-- Antworten -->
+<div class="antworten">
+<h4>✅ Antworten / 解答</h4>
+<p><strong>Wiederholung (Lektion 13):</strong> 1. kann ... schwimmen 2. Für die Vorliebe: „Ich höre gerne Musik.“ 3. Das Vollverb im Infinitiv / 本動詞の不定形</p>
+<p><strong>Übung 1 (Sandwich-Check, wollen):</strong> 1. ✅ richtig   2. falsch → „Du willst Fußball spielen."   3. falsch → „Er will ein Eis essen."   4. falsch → „Wir wollen zusammen kochen."   5. falsch → „Ihr wollt gerne tanzen."   6. falsch → „Sie will fernsehen."</p>
+<p><strong>Übung 1b (wollen):</strong> 1. will   2. willst   3. will   4. wollen   5. wollt   6. wollen</p>
+<p><strong>Übung 2 (dürfen — Erlaubnis/Verbot):</strong> 1. darf   2. Darf   3. dürfen   4. darfst   5. dürfen   6. Dürft</p>
+<p><strong>Übung 2b (Verbot oder keine Pflicht? / 禁止か、義務がないのか？):</strong> 1. darfst — Verbot / 禁止　2. musst — keine Pflicht / 義務なし</p>
+<p><strong>Übung 3 (nur sollen):</strong> 1. soll   2. sollst   3. sollen   4. Soll   5. sollt   6. sollen</p>
+<p><strong>Übung 4 (wollen/dürfen/sollen gemischt):</strong> 1. soll   2. will   3. darf   4. Willst   5. soll   6. Dürfen</p>
+<p><strong>Game (Schilder-Detektiv), Beispiele:</strong> 1. Man darf hier nicht rauchen.   2. Man darf hier parken.   3. Man darf hier keine Hunde mitbringen.   4. Man darf hier fotografieren.   5. Man darf ab 22 Uhr nicht laut sein.   6. Man darf hier kostenlos eintreten.</p>
+<p><strong>Leseverständnis:</strong> 1. b) in einer WG in Hamburg   2. c) laute Musik hören   3. a) die Küche putzen   4. b) ihre Freunde aus Japan   5. a) ihre Mitbewohner fragen   6. c) ein Praktikum</p>
+<p><strong>Freie Zusatzfrage:</strong> Individuelle Antwort. Vergleiche mit dem Modell bei der Aufgabe und prüfe Modalverb + Infinitiv am Satzende.</p>
+<p><strong>Abschlussaufgabe:</strong> Individuelle Lösung. Prüfe: 5 Sätze; mindestens einmal <strong>wollen</strong>, <strong>dürfen</strong> und <strong>sollen</strong>; Vollverb im Infinitiv am Satzende; Bedeutung passend.</p>
+<p><strong>Freies Sprechen / 解答例（ほかの答えも可能です）</strong> Karte 1: Ich will unbedingt einmal nach Deutschland reisen.   Karte 2: Ich darf zu Hause nicht spät aufbleiben.   Karte 3: Meine Mutter sagt, ich soll mehr Sport machen.   Karte 4: Ich finde die Ruhezeit ab 22 Uhr interessant.   Karte 5: Ich will Deutsch lernen. Ich darf jetzt eine Pause machen. Ich soll mehr üben.</p>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 14 · お疲れさまでした！</span>
+<span>Seite 6 / 6</span>
+</div>
+</div>
+</body>
+</html>

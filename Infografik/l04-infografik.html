@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch A1 — Infografik — Lektion 4</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.3; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 10mm 13mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #1e293b; padding-bottom: 4px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e293b; }
+.doc-header h2 { font-size: 10.5px; font-weight: 500; color: #475569; margin-top: 1px; }
+.doc-header .badge { font-size: 9.5px; font-weight: 600; background: #e2e8f0; color: #1e293b; padding: 2px 9px; border-radius: 20px; white-space: nowrap; }
+
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: white; padding: 3px 8px; border-radius: 4px 4px 0 0; margin-top: 6px; }
+.section-body { border: 1px solid; border-top: none; border-radius: 0 0 6px 6px; padding: 6px 9px; margin-bottom: 2px; }
+
+/* Blockfarben */
+.c-verben .section-title { background: #2563eb; }
+.c-verben .section-body { border-color: #93c5fd; background: #eff6ff; }
+
+.c-grammatik .section-title { background: #16a34a; }
+.c-grammatik .section-body { border-color: #86efac; background: #f0fdf4; }
+
+.c-satzbau .section-title { background: #ca8a04; }
+.c-satzbau .section-body { border-color: #fde68a; background: #fffbeb; }
+
+.c-woerter .section-title { background: #ea580c; }
+.c-woerter .section-body { border-color: #fed7aa; background: #fff7ed; }
+
+.c-achtung .section-title { background: #dc2626; }
+.c-achtung .section-body { border-color: #fecaca; background: #fef2f2; }
+
+.c-beispiele .section-title { background: #7c3aed; }
+.c-beispiele .section-body { border-color: #ddd6fe; background: #faf5ff; }
+
+table { width: 100%; border-collapse: collapse; }
+table.konj th { background: #374151; color: white; font-size: 9px; font-weight: 700; padding: 1.5px 3px; text-align: center; border: 0.5px solid #4b5563; }
+table.konj th.pronomen-col { background: #1e3a8a; text-align: left; width: 58px; }
+table.konj td { padding: 1.5px 3px; border: 0.5px solid #e2e8f0; font-size: 9.5px; text-align: center; background: white; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 9px; }
+table.konj tr:nth-child(even) td:not(.pronomen) { background: #f8fafc; }
+table.konj td.irregular { color: #b45309; font-weight: 700; }
+
+.verben-split { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.verb-block h4 { font-size: 10px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.verb-block .tag { display:inline-block; font-size: 8.5px; font-weight:700; padding: 1px 5px; border-radius: 10px; margin-left: 4px; }
+.tag.reg { background:#dcfce7; color:#14532d; }
+.tag.irr { background:#fef3c7; color:#92400e; }
+.weitere-verben { font-size: 9.5px; color: #1e3a8a; margin-top: 3px; }
+.weitere-verben .lbl { font-weight: 700; color: #64748b; text-transform: uppercase; font-size: 8.5px; }
+.irr-stack { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+
+.gram-rule { border-left: 3px solid #16a34a; background: white; border-radius: 0 6px 6px 0; padding: 3px 7px; margin-bottom: 3px; font-size: 10px; }
+.gram-rule strong { color: #15803d; }
+
+/* Satzbau-Legende */
+.satz-legende { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 5px; font-size: 9px; }
+.leg-item { display: flex; align-items: center; gap: 4px; }
+.leg-swatch { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.sw-subjekt { background: #60a5fa; }
+.sw-verb { background: #f87171; }
+.sw-frage { background: #a78bfa; }
+.sw-erg { background: #4ade80; }
+
+.satzbau-box { display: flex; flex-direction: column; gap: 3px; }
+.satz-row { display: flex; align-items: stretch; gap: 0; font-size: 10px; }
+.satz-row .cell { padding: 2px 7px; color: #1a1a1a; font-weight: 600; border: 1px solid rgba(0,0,0,0.08); }
+.satz-row .label { min-width: 82px; font-weight: 700; color: #78350f; background: #fef3c7; display:flex; align-items:center; padding: 2px 7px; border: 1px solid #fde68a; }
+.cell.subjekt { background: #bfdbfe; }
+.cell.verb { background: #fecaca; }
+.cell.frage { background: #ddd6fe; }
+.cell.erg { background: #bbf7d0; }
+
+.wort-groups { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-bottom: 5px; }
+.wort-group h4 { font-size: 9px; font-weight: 700; color: #9a3412; text-transform: uppercase; margin-bottom: 2px; }
+.wort-pills { display: flex; flex-wrap: wrap; gap: 3px; }
+.pill { background: white; border: 1px solid #fdba74; border-radius: 5px; padding: 1.5px 5px; font-size: 9px; }
+
+.zahlen-title { font-size: 9.5px; font-weight: 700; color: #9a3412; text-transform: uppercase; margin-bottom: 2px; }
+.zahlen-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px; margin-bottom: 3px; }
+.zahl-cell { background: white; border: 1px solid #fdba74; border-radius: 5px; padding: 2px 4px; text-align: center; font-size: 9.5px; }
+.zahl-cell .num { color: #9a3412; font-weight: 700; margin-right: 2px; }
+.zahl-cell.warn-cell { border-color: #f87171; background: #fff1f1; }
+.zahlen-beispiel { font-size: 9px; color: #78350f; }
+
+.achtung-item { border: 0.5px solid #fecaca; border-radius: 6px; padding: 3px 7px; margin-bottom: 3px; background: white; font-size: 10px; }
+.achtung-item .row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 1px; }
+.achtung-item .row:last-child { margin-bottom: 0; }
+.achtung-item .falsch { color: #b91c1c; }
+.achtung-item .richtig { color: #15803d; }
+
+.beispiele-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+.beispiel-box { border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; font-size: 10px; background: white; color: #4c1d95; font-weight: 600; }
+
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 8.5px; color: #94a3b8; display: flex; justify-content: space-between; }
+</style>
+<style>body{font-family:system-ui,"Yu Gothic","Meiryo",sans-serif}</style>
+<style>
+@media screen and (max-width: 820px) {
+  .page { width: 100%; max-width: 100%; min-height: 0; margin: 0 auto; padding: 14px; overflow-wrap: anywhere; }
+  .doc-header, .footer { flex-wrap: wrap; gap: 5px; }
+  .satz-row { flex-wrap: wrap; }
+}
+@media screen and (max-width: 540px) {
+  .verben-grid, .verben-split, .wort-gruppen, .wort-groups, .wort-row2,
+  .beispiele-grid, .grid2, .grid3 { grid-template-columns: minmax(0, 1fr); }
+  .alpha-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .zahlen-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Infografik</h1>
+      <h2>Lektion 4 — Kontaktdaten &amp; Wohnort / 連絡先と住まい</h2>
+    </div>
+    <div class="badge">A1 · Lektion 4</div>
+  </div>
+
+  <div class="c-verben">
+    <div class="section-title">🟦 Verben / 動詞</div>
+    <div class="section-body">
+      <div class="verben-split">
+        <div class="verb-block">
+          <h4>wohnen · 住む <span class="tag reg">regelmäßig / 規則変化</span></h4>
+          <table class="konj">
+            <thead><tr><th class="pronomen-col">Pronomen / 人称代名詞</th><th>wohnen</th></tr></thead>
+            <tbody>
+              <tr><td class="pronomen">ich</td><td>wohne</td></tr>
+              <tr><td class="pronomen">du</td><td>wohnst</td></tr>
+              <tr><td class="pronomen">er/sie/es</td><td>wohnt</td></tr>
+              <tr><td class="pronomen">wir</td><td>wohnen</td></tr>
+              <tr><td class="pronomen">ihr</td><td>wohnt</td></tr>
+              <tr><td class="pronomen">sie/Sie</td><td>wohnen</td></tr>
+            </tbody>
+          </table>
+          <div class="weitere-verben"><span class="lbl">Weitere Verben / その他の動詞：</span> schreiben · 書く（schreibe, schreibst, schreibt …）</div>
+        </div>
+        <div class="verb-block">
+          <h4>senden &amp; antworten <span class="tag irr">語尾の前に e を加える規則</span></h4>
+          <div class="irr-stack">
+            <table class="konj">
+              <thead><tr><th class="pronomen-col">Pronomen / 人称代名詞</th><th>senden · 送る</th></tr></thead>
+              <tbody>
+                <tr><td class="pronomen">ich</td><td>sende</td></tr>
+                <tr><td class="pronomen">du</td><td class="irregular">sendest</td></tr>
+                <tr><td class="pronomen">er/sie/es</td><td class="irregular">sendet</td></tr>
+                <tr><td class="pronomen">wir</td><td>senden</td></tr>
+                <tr><td class="pronomen">ihr</td><td class="irregular">sendet</td></tr>
+                <tr><td class="pronomen">sie/Sie</td><td>senden</td></tr>
+              </tbody>
+            </table>
+            <table class="konj">
+              <thead><tr><th class="pronomen-col">Pronomen / 人称代名詞</th><th>antworten · 答える・返信する</th></tr></thead>
+              <tbody>
+                <tr><td class="pronomen">ich</td><td>antworte</td></tr>
+                <tr><td class="pronomen">du</td><td class="irregular">antwortest</td></tr>
+                <tr><td class="pronomen">er/sie/es</td><td class="irregular">antwortet</td></tr>
+                <tr><td class="pronomen">wir</td><td>antworten</td></tr>
+                <tr><td class="pronomen">ihr</td><td class="irregular">antwortet</td></tr>
+                <tr><td class="pronomen">sie/Sie</td><td>antworten</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-grammatik">
+    <div class="section-title">🟩 Grammatik / 文法</div>
+    <div class="section-body">
+      <div class="gram-rule"><strong>21～99（10の倍数を除く）：</strong> 一の位＋und＋十の位の順に、1語で書きます。例：43＝dreiundvierzig。一の位が1のときは、eins ではなく ein を使います。例：21＝einundzwanzig。</div>
+      <div class="gram-rule"><strong>Hilfs-e / e を加える場合：</strong> senden と antworten の語幹は -d または -t で終わります。du、er・sie・es、ihr では -st・-t の前に e を入れます。</div>
+      <div class="gram-rule"><strong>個人情報を尋ねる：</strong> Wie ist ＋ dein/deine または Ihr/Ihre ＋ 名詞？</div>
+    </div>
+  </div>
+
+  <div class="c-satzbau">
+    <div class="section-title">🟨 Satzbau / 語順</div>
+    <div class="section-body">
+      <div class="satz-legende">
+        <div class="leg-item"><span class="leg-swatch sw-subjekt"></span>Subjekt / 主語</div>
+        <div class="leg-item"><span class="leg-swatch sw-verb"></span>Verb / 動詞</div>
+        <div class="leg-item"><span class="leg-swatch sw-frage"></span>Fragewort / 疑問詞</div>
+        <div class="leg-item"><span class="leg-swatch sw-erg"></span>Ergänzung / その他</div>
+      </div>
+      <div class="satzbau-box">
+        <div class="satz-row">
+          <div class="label">Aussage / 平叙文</div>
+          <div class="cell subjekt">Ich</div><div class="cell verb">wohne</div><div class="cell erg">in Berlin.</div>
+        </div>
+        <div class="satz-row">
+          <div class="label">Frage (du) / 親しい相手</div>
+          <div class="cell frage">Wie</div><div class="cell verb">ist</div><div class="cell subjekt">deine Adresse?</div>
+        </div>
+        <div class="satz-row">
+          <div class="label">Frage (Sie) / 丁寧な言い方</div>
+          <div class="cell frage">Wie</div><div class="cell verb">ist</div><div class="cell subjekt">Ihre Telefonnummer?</div>
+        </div>
+        <div class="satz-row">
+          <div class="label">Kommunikation / やり取り</div>
+          <div class="cell subjekt">Er</div><div class="cell verb">antwortet</div><div class="cell erg">sofort.</div>
+        </div>
+      </div>
+      <div style="font-size:9px; color:#78350f; font-style:italic; margin-top:4px;">※ Wie ist deine Adresse? の主語は deine Adresse で、ist の後に置きます。</div>
+    </div>
+  </div>
+
+  <div class="c-woerter">
+    <div class="section-title">🟧 Wichtige Wörter / 重要語句</div>
+    <div class="section-body">
+      <div class="wort-groups">
+        <div class="wort-group">
+          <h4>Adresse / 住所</h4>
+          <div class="wort-pills">
+            <span class="pill">die Adresse · 住所</span>
+            <span class="pill">die Straße · 通り</span>
+            <span class="pill">die Hausnummer · 番地</span>
+            <span class="pill">die Postleitzahl (PLZ) · 郵便番号</span>
+            <span class="pill">die Stadt · 市・町</span>
+            <span class="pill">das Land · 国</span>
+          </div>
+        </div>
+        <div class="wort-group">
+          <h4>Persönliche Daten / 個人情報</h4>
+          <div class="wort-pills">
+            <span class="pill">der Vorname · 下の名前</span>
+            <span class="pill">der Nachname · 姓</span>
+            <span class="pill">das Geburtsdatum · 生年月日</span>
+            <span class="pill">die Telefonnummer · 電話番号</span>
+            <span class="pill">die E-Mail-Adresse · メールアドレス</span>
+          </div>
+        </div>
+        <div class="wort-group">
+          <h4>E-Mail-Zeichen / メールの記号</h4>
+          <div class="wort-pills">
+            <span class="pill">@ = at · アットマーク</span>
+            <span class="pill">. = Punkt · ドット</span>
+            <span class="pill">- = Minus / Bindestrich · ハイフン</span>
+            <span class="pill">_ = Unterstrich · アンダースコア</span>
+          </div>
+        </div>
+      </div>
+      <div class="zahlen-title">Zahlen 20–100 / 10刻みの数</div>
+      <div class="zahlen-grid">
+        <div class="zahl-cell"><span class="num">20</span>zwanzig</div>
+        <div class="zahl-cell"><span class="num">30</span>dreißig</div>
+        <div class="zahl-cell"><span class="num">40</span>vierzig</div>
+        <div class="zahl-cell"><span class="num">50</span>fünfzig</div>
+        <div class="zahl-cell warn-cell"><span class="num">60</span>sechzig ⚠️</div>
+        <div class="zahl-cell warn-cell"><span class="num">70</span>siebzig ⚠️</div>
+        <div class="zahl-cell"><span class="num">80</span>achtzig</div>
+        <div class="zahl-cell"><span class="num">90</span>neunzig</div>
+        <div class="zahl-cell"><span class="num">100</span>hundert</div>
+      </div>
+      <div class="zahlen-beispiel">例：43＝drei<strong>und</strong>vierzig</div>
+    </div>
+  </div>
+
+  <div class="c-achtung">
+    <div class="section-title">🟥 Achtung / よくある間違い</div>
+    <div class="section-body">
+      <div class="achtung-item">
+        <div class="row"><span class="falsch">❌ 34 (bei „dreiundvierzig")</span><span class="richtig">✅ 43</span></div>
+      </div>
+      <div class="achtung-item">
+        <div class="row"><span class="falsch">❌ du antwortst</span><span class="richtig">✅ du antwortest</span></div>
+        <div class="row"><span class="falsch">❌ er sendt</span><span class="richtig">✅ er sendet</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-beispiele">
+    <div class="section-title">🟪 Beispiele / 例文</div>
+    <div class="section-body">
+      <div class="beispiele-grid">
+        <div class="beispiel-box">Ich wohne in Berlin. · ベルリンに住んでいます。</div>
+        <div class="beispiel-box">Wie ist deine E-Mail-Adresse? · メールアドレスを教えてくれる？</div>
+        <div class="beispiel-box">Er antwortet sofort auf die E-Mail. · 彼はメールにすぐ返信します。</div>
+        <div class="beispiel-box">Ich sende das Formular per Post. · 用紙を郵送します。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 4 · Infografik</span>
+    <span>全1ページ</span>
+  </div>
+</div>
+
+<style>@page{size:A4;margin:0}@media print{*{print-color-adjust:exact!important}body{padding:0!important;margin:0!important}.page{margin:0 auto!important;min-height:0!important;box-shadow:none!important}}</style></body>
+</html>

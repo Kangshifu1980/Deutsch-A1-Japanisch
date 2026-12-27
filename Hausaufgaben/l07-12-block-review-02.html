@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch A1 — Block-Review 2 — Lektion 7–12</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; line-height: 1.4; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #d97706; padding-bottom: 6px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 18px; font-weight: 700; color: #78350f; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11.5px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #fef3c7; color: #92400e; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.teil-title { font-size: 14px; font-weight: 800; letter-spacing: 0.4px; color: #78350f; margin: 2px 0 2px 0; }
+.teil-sub { font-size: 10.5px; color: #6b7280; margin-bottom: 10px; }
+.instr-de { font-size: 10.5px; color: #374151; font-style: italic; }
+.instr-ja { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 6px; }
+.ubung-header { background: #78350f; color: white; font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 6px 6px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 6px 6px; padding: 8px 10px; margin-bottom: 10px; }
+.fill-line { display: flex; align-items: baseline; gap: 5px; font-size: 11px; margin-bottom: 6px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 24px; font-weight: 700; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 70px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 320px; display: inline-block; height: 14px; }
+.ja-word { color: #0f766e; font-size: 9.5px; font-style: italic; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; }
+table.vocab { width: 100%; border-collapse: collapse; margin-bottom: 4px; table-layout: fixed; }
+table.vocab th { background: #78350f; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #92400e; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10px; vertical-align: top; line-height: 1.25; }
+table.vocab tr:nth-child(even) td { background: #fffbeb; }
+table.vocab.compact td, table.vocab.compact th { padding: 2px 6px; }
+.lesetext { background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 12px 14px; margin-bottom: 10px; font-size: 11.5px; line-height: 1.65; color: #292524; }
+.lesetext p { margin-bottom: 8px; }
+.lesetext p:last-child { margin-bottom: 0; }
+.mc-block { margin-bottom: 8px; }
+.mc-frage { font-size: 11px; font-weight: 700; color: #78350f; margin-bottom: 3px; }
+.mc-optionen { display: flex; gap: 16px; font-size: 11px; color: #1a1a1a; margin-bottom: 6px; padding-left: 4px; flex-wrap: wrap; }
+.mc-optionen span { display: flex; align-items: center; gap: 4px; }
+.mc-kreis { display: inline-block; width: 10px; height: 10px; border: 1.3px solid #64748b; border-radius: 50%; flex-shrink: 0; }
+.rf-row { display: flex; align-items: center; gap: 10px; font-size: 11px; margin-bottom: 6px; }
+.rf-row .satz { flex: 1; }
+.rf-optionen { display: flex; gap: 10px; }
+.rf-optionen span { display: flex; align-items: center; gap: 3px; font-size: 10px; color: #64748b; }
+.rf-kreis { display: inline-block; width: 10px; height: 10px; border: 1.3px solid #64748b; border-radius: 50%; }
+.dialog-box { border: 0.5px solid #fde68a; border-radius: 6px; background: #fffbeb; padding: 8px 10px; margin-bottom: 8px; }
+.dialog-sub { font-size: 10.5px; font-weight: 700; color: #92400e; margin: 2px 0 6px; text-transform: uppercase; letter-spacing: 0.4px; }
+.schreib-line { border-bottom: 1px solid #94a3b8; min-height: 20px; margin-bottom: 10px; font-size: 11px; padding-left: 4px; }
+.schreib-line .num { color: #64748b; font-weight: 700; }
+.formular { border: 1px solid #fde68a; border-radius: 8px; background: #fffbeb; padding: 10px 14px; margin-bottom: 10px; }
+.formular-zeile { display: flex; align-items: baseline; gap: 8px; font-size: 11px; margin-bottom: 8px; }
+.formular-label { min-width: 130px; font-weight: 700; color: #78350f; }
+.formular-ja { font-size: 9px; color: #0f766e; font-style: italic; margin-left: 4px; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 8px 12px; margin-top: 6px; }
+.antworten h4 { font-size: 11px; font-weight: 700; color: #14532d; margin-bottom: 4px; }
+.antworten p { font-size: 10.5px; color: #166534; margin-bottom: 5px; line-height: 1.5; }
+.footer { margin-top: 10px; padding-top: 5px; border-top: 0.5px solid #e2e8f0; font-size: 9.5px; color: #94a3b8; display: flex; justify-content: space-between; }
+.titelseite { text-align: center; padding-top: 45px; }
+.titelseite .flag { font-size: 40px; margin-bottom: 12px; }
+.titelseite h1 { font-size: 27px; color: #78350f; margin-bottom: 8px; }
+.titelseite h2 { font-size: 15px; color: #475569; font-weight: 500; margin-bottom: 4px; }
+.titelseite .ja { font-size: 13px; color: #0f766e; font-style: italic; margin-bottom: 22px; }
+.plan-table { width: 80%; margin: 0 auto; border-collapse: collapse; }
+.plan-table th { background: #78350f; color: white; font-size: 11px; padding: 7px 10px; text-align: left; }
+.plan-table td { padding: 7px 10px; font-size: 11px; border-bottom: 0.5px solid #e2e8f0; text-align: left; }
+.plan-table tr:nth-child(even) td { background: #fffbeb; }
+.lekt-tags { margin-top: 24px; font-size: 10.5px; color: #64748b; }
+.lekt-tag { display: inline-block; background: #fef3c7; color: #78350f; padding: 3px 10px; border-radius: 20px; margin: 3px 4px; font-weight: 600; }
+.block-banner { background: linear-gradient(90deg, #fef3c7, #fde68a); border: 1px solid #f59e0b; border-radius: 8px; padding: 10px 16px; margin-top: 22px; }
+.block-banner .titel { font-size: 13px; font-weight: 800; color: #78350f; margin-bottom: 3px; }
+.block-banner .text { font-size: 10.5px; color: #92400e; }
+
+@media screen and (max-width: 820px) {
+  body { margin: 0; font-size: 14px; overflow-wrap: anywhere; }
+  .page { width: auto; min-height: 0; margin: 8px; padding: 14px; }
+  .two-col, .two-cols, .formular-grid, .kat-grid, .dialog-grid { grid-template-columns: minmax(0, 1fr); }
+  .doc-header { flex-wrap: wrap; gap: 6px; }
+  .blank-long { min-width: 0; width: min(240px, 100%); }
+  .vocab-table { table-layout: fixed; }
+  table { max-width: 100%; }
+}
+</style>
+<style>body{font-family:"Segoe UI","Yu Gothic","Meiryo",sans-serif} [lang|="ja"]{line-break:strict}</style><style>@page{size:A4;margin:0}@media print{.page:nth-of-type(3) .ubung-body{padding:4px 8px;margin-bottom:5px}.page:nth-of-type(3) .fill-line{margin-bottom:3px}.page:nth-of-type(3) .instr-ja{margin-bottom:3px}.page:nth-of-type(3) .ubung-header{padding:3px 9px}}</style></head>
+<body>
+
+<!-- ═════════════════════════════ SEITE 1 / 5 — TITEL ═════════════════════════════ -->
+<div class="page">
+  <div class="titelseite">
+    <div class="flag">📗</div>
+    <h1>Deutsch A1 — Block-Review 2</h1>
+    <h2>Alltag &amp; Wohnen — Lektion 7–12</h2>
+    <div class="ja" lang="ja-JP">総復習②　日常生活と住まい（第7～12課）</div>
+
+    <table class="plan-table">
+      <tr><th>Teil</th><th>Inhalt</th></tr>
+      <tr><td><strong>A</strong> <span lang="ja">読解</span> — Leseverstehen</td><td>Lesetext · Richtig/Falsch · Multiple Choice · Informationen finden</td></tr>
+      <tr><td><strong>B</strong> <span lang="ja">文法</span> — Grammatik</td><td>gemischte Übungen aus Lektion 7–12, abwechslungsreiche Formate</td></tr>
+      <tr><td><strong>C</strong> <span lang="ja">作文</span> — Schreiben</td><td>Wohnung/Tagesablauf beschreiben · kurze Nachricht · Fragen beantworten</td></tr>
+      <tr><td><strong>D</strong> <span lang="ja">和文独訳・誤りの訂正</span> — Übersetzung &amp; Fehler</td><td>Übersetzungssätze · Fehler korrigieren</td></tr>
+    </table>
+
+    <div style="margin:12px 0;padding:10px 14px;background:#f1f5f9;color:#24364a;border-radius:7px;text-align:left;font-size:12px;line-height:1.55">Drucke das Arbeitsblatt aus oder notiere deine Antworten auf Papier oder in einem eigenen Dokument. Decke auf Seite 5 die Lösungen ab, bis du Teil D beendet hast. Markiere unsichere Antworten und versuche es später noch einmal.<br><span lang="ja">ブラウザーでは直接入力できません。印刷して解くか、ノートや自分の文書ファイルに答えを書きましょう。Dが終わるまで5ページの解答は隠しておきましょう。自信のない問題には印を付け、あとでもう一度解いてみましょう。</span></div><div class="lekt-tags">
+      <div>Themen aus Lektion 7–12:</div>
+      <span class="lekt-tag">🍽️ Essen &amp; Trinken</span>
+      <span class="lekt-tag">🛒 Einkaufen</span>
+      <span class="lekt-tag">👕 Kleidung</span>
+      <span class="lekt-tag">🏠 Wohnung &amp; Möbel</span>
+      <span class="lekt-tag">⏰ Tagesablauf / Uhrzeit</span>
+    </div>
+
+    <div class="block-banner">
+      <div class="titel">🎯 Fokus dieses Block-Reviews</div>
+      <div class="text">Eine Alltagssituation beschreiben: Wohnung, Tagesablauf und Einkaufen — mit Akkusativ, möchten, trennbaren Verben und Uhrzeit.<br><span lang="ja">住まい・一日の流れ・買い物について、4格、möchten、分離動詞、時刻の表現を使って説明しましょう。</span></div>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Deutsch A1 · Block-Review 2 · Lektion 7–12</span>
+    <span>Seite 1 / 5</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 2 / 5 — TEIL A ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>📗 Block-Review 2</h1>
+      <h2>Lektion 7–12 / 第7～12課</h2>
+    </div>
+    <div class="badge">Teil A — Leseverstehen</div>
+  </div>
+
+  <div class="teil-title">TEIL A — LESEVERSTEHEN</div>
+  <div class="teil-sub">読解</div>
+
+  <div class="ubung-header">📖 Lies den Text / 本文を読もう</div>
+  <div class="lesetext">
+    <p>Ich heiße Julia und wohne in einer kleinen Wohnung in München. Meine Wohnung hat zwei Zimmer: ein Schlafzimmer und ein Wohnzimmer. Das Bett steht im Schlafzimmer, und im Wohnzimmer steht ein großes Sofa. An der Wand hängt ein schönes Bild, und auf dem Boden liegt ein bunter Teppich. In der Küche steht ein kleiner Tisch mit zwei Stühlen.</p>
+    <p>Mein Tagesablauf ist immer ähnlich. Ich stehe um 6:30 Uhr auf und trinke einen Kaffee. Um 8 Uhr fängt meine Arbeit an. Ich arbeite bis 17 Uhr, dann kaufe ich oft noch schnell ein: Ich möchte frisches Brot, ein bisschen Käse und einen Apfel. Am Abend rufe ich manchmal meine Familie an, oder ich sehe fern.</p>
+    <p>Am Samstag gehe ich gern einkaufen. Ich habe nicht viel Geld, aber ich möchte eine neue Jacke kaufen. Die Jacke im Geschäft kostet 45 Euro — das finde ich okay. Am Sonntag habe ich frei und bleibe zu Hause. Ich koche gern und esse dann mit Freunden zusammen.</p>
+  </div>
+
+  <div class="ubung-header">✅ A1 — Richtig oder falsch? / 正誤問題</div>
+  <div class="ubung-body">
+    <div class="rf-row"><span class="num">1.</span><span class="satz">Julia wohnt in Berlin.</span><span class="rf-optionen"><span><span class="rf-kreis"></span>richtig</span><span><span class="rf-kreis"></span>falsch</span></span></div>
+    <div class="rf-row"><span class="num">2.</span><span class="satz">Julias Sofa steht im Wohnzimmer.</span><span class="rf-optionen"><span><span class="rf-kreis"></span>richtig</span><span><span class="rf-kreis"></span>falsch</span></span></div>
+    <div class="rf-row"><span class="num">3.</span><span class="satz">Julia steht um 7 Uhr auf.</span><span class="rf-optionen"><span><span class="rf-kreis"></span>richtig</span><span><span class="rf-kreis"></span>falsch</span></span></div>
+    <div class="rf-row"><span class="num">4.</span><span class="satz">Julia möchte eine neue Jacke kaufen.</span><span class="rf-optionen"><span><span class="rf-kreis"></span>richtig</span><span><span class="rf-kreis"></span>falsch</span></span></div>
+    <div class="rf-row"><span class="num">5.</span><span class="satz">Am Sonntag arbeitet Julia.</span><span class="rf-optionen"><span><span class="rf-kreis"></span>richtig</span><span><span class="rf-kreis"></span>falsch</span></span></div>
+  </div>
+
+  <div class="ubung-header">🔘 A2 — Multiple Choice / 選択問題</div>
+  <div class="ubung-body">
+    <div class="mc-block">
+      <div class="mc-frage">1. Wo liegt der Teppich?</div>
+      <div class="mc-optionen"><span><span class="mc-kreis"></span>a) an der Wand</span><span><span class="mc-kreis"></span>b) im Schlafzimmer</span><span><span class="mc-kreis"></span>c) auf dem Boden</span></div>
+    </div>
+    <div class="mc-block">
+      <div class="mc-frage">2. Wann fängt Julias Arbeit an?</div>
+      <div class="mc-optionen"><span><span class="mc-kreis"></span>a) um 6:30 Uhr</span><span><span class="mc-kreis"></span>b) um 8 Uhr</span><span><span class="mc-kreis"></span>c) um 17 Uhr</span></div>
+    </div>
+    <div class="mc-block">
+      <div class="mc-frage">3. Was möchte Julia nach der Arbeit kaufen?</div>
+      <div class="mc-optionen"><span><span class="mc-kreis"></span>a) Brot, Käse und einen Apfel</span><span><span class="mc-kreis"></span>b) nur Brot</span><span><span class="mc-kreis"></span>c) einen Tisch</span></div>
+    </div>
+  </div>
+
+  <div class="ubung-header">🔍 A3 — Informationen finden / 情報を探そう</div>
+  <div class="ubung-body">
+    <div class="instr-de">Beantworte die Fragen mit Informationen aus dem Text.</div>
+    <div class="instr-ja" lang="ja-JP">本文に基づいて質問に答えましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Wie viel kostet die Jacke im Geschäft? <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">2.</span> Was macht Julia am Sonntag? <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">3.</span> Wo steht der Tisch in Julias Wohnung? <span class="blank-long"></span></div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Block-Review 2 · Lektion 7–12</span>
+    <span>Seite 2 / 5</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 3 / 5 — TEIL B ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>📗 Block-Review 2</h1>
+      <h2>Lektion 7–12 / 第7～12課</h2>
+    </div>
+    <div class="badge">Teil B — Grammatik</div>
+  </div>
+
+  <div class="teil-title">TEIL B — GRAMMATIK</div>
+  <div class="teil-sub">Gemischte Übungen aus Lektion 7–12 — abwechslungsreiche Formate / いろいろな形式で文法を復習しよう</div>
+
+  <div class="ubung-header">🔧 B1 — Possessivartikel &amp; „haben" / 所有冠詞と haben</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze den Possessivartikel oder die richtige Form von „haben“.</div>
+    <div class="instr-ja" lang="ja-JP">括弧内のヒントをもとに、所有冠詞または haben を正しい形で入れましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Das ist <span class="blank"></span> Zimmer. <span class="ja-word" lang="de">(mein)</span></div>
+        <div class="fill-line"><span class="num">2.</span> Ist das <span class="blank"></span> Wohnung? <span class="ja-word" lang="de">(dein)</span></div>
+        <div class="fill-line"><span class="num">3.</span> Ich <span class="blank"></span> Hunger. <span class="ja-word" lang="de">(haben)</span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">4.</span> <span class="blank"></span> ihr Zeit? <span class="ja-word" lang="de">(haben)</span></div>
+        <div class="fill-line"><span class="num">5.</span> Er <span class="blank"></span> ein neues Sofa. <span class="ja-word" lang="de">(haben)</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ubung-header">🛒 B2 — Akkusativ-Artikel / 4格の冠詞</div>
+  <div class="ubung-body">
+    <div class="instr-de">Schreibe den korrekten Akkusativ-Artikel + Nomen.</div>
+    <div class="instr-ja" lang="ja-JP">定冠詞と名詞を4格で書きましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Kaffee (der) → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">2.</span> Milch (die) → <span class="blank"></span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">3.</span> Brot (das) → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">4.</span> Apfel (der) → <span class="blank"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ubung-header">👕 B3 — „möchten“ / ～が欲しい・～したい</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze die richtige Form von „möchten“.</div>
+    <div class="instr-ja" lang="ja-JP">möchten を主語に合う形で入れましょう。<br>＋名詞　Ich möchte die Jacke.（そのジャケットが欲しいです。）<br>＋不定詞　Ich möchte die Jacke kaufen.（そのジャケットを買いたいです。）</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> die Jacke. </div>
+        <div class="fill-line"><span class="num">2.</span> <span class="blank"></span> du den Pullover? </div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">3.</span> Wir <span class="blank"></span> die Schuhe. </div>
+        <div class="fill-line"><span class="num">4.</span> Was <span class="blank"></span> Sie? </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ubung-header">🏠 B4 — „stehen", „liegen" oder „hängen" + Präposition / 物の位置と前置詞</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze die passende Form von „stehen“, „liegen“ oder „hängen“ sowie die Ortsangabe mit Präposition und Artikel.</div>
+    <div class="instr-ja" lang="ja-JP">日本語をヒントに stehen・liegen・hängen を正しく活用し、場所を表す前置詞と冠詞も入れましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Der Tisch <span class="blank"></span> <span class="blank"></span> Küche.  <span class="ja-word" lang="ja-JP">テーブルは台所にあります。</span></div>
+    <div class="fill-line"><span class="num">2.</span> Die Lampe <span class="blank"></span> <span class="blank"></span> Wand.  <span class="ja-word" lang="ja-JP">照明が壁に掛かっています。</span></div>
+    <div class="fill-line"><span class="num">3.</span> Der Teppich <span class="blank"></span> <span class="blank"></span> Boden.  <span class="ja-word" lang="ja-JP">床にじゅうたんが敷いてあります。</span></div>
+    <div class="fill-line"><span class="num">4.</span> Das Sofa <span class="blank"></span> <span class="blank"></span> Wohnzimmer.  <span class="ja-word" lang="ja-JP">ソファは居間にあります。</span></div>
+  </div>
+
+  <div class="ubung-header">🔀 B5 — Trennbare Verben: Verbklammer / 分離動詞の語順</div>
+  <div class="ubung-body">
+    <div class="instr-de">Setze das Verb in der richtigen Form ein. Schreibe das trennbare Präfix ans Satzende.</div>
+    <div class="instr-ja" lang="ja-JP">括弧内の動詞を主語に合わせて活用し、分離する前つづりを文末に置きましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> um 7 Uhr <span class="blank"></span>. <span class="ja-word" lang="de">(aufstehen)</span></div>
+    <div class="fill-line"><span class="num">2.</span> Der Kurs <span class="blank"></span> um 9 Uhr <span class="blank"></span>. <span class="ja-word" lang="de">(anfangen)</span></div>
+    <div class="fill-line"><span class="num">3.</span> Wir <span class="blank"></span> am Samstag <span class="blank"></span>. <span class="ja-word" lang="de">(einkaufen)</span></div>
+  </div>
+
+  <div class="ubung-header">🕘 B6 — Uhrzeit informell schreiben / 会話での時刻の言い方</div>
+  <div class="ubung-body">
+    <div class="instr-de">Schreibe die Uhrzeiten so, wie man sie im Alltag sagt.</div>
+    <div class="instr-ja" lang="ja-JP">日常会話で使う言い方で時刻を書きましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> 8:00 → <span class="blank"></span></div>
+    <div class="fill-line"><span class="num">2.</span> 8:30 → <span class="blank"></span></div>
+    <div class="fill-line"><span class="num">3.</span> 8:45 → <span class="blank"></span></div>
+  </div>
+
+  <div class="ubung-header" id="B7">📅 B7 — „müssen“ und „am/im“ / 話法の助動詞 müssen と時間を表す前置詞</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze die richtige Form von „müssen“ und die passende Präposition „am“ oder „im“.</div>
+    <div class="instr-ja" lang="ja-JP">müssen を活用し、時間を表す am または im を入れましょう。</div>
+    <div class="two-col">
+<div>
+<div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> <span class="blank"></span> Montag arbeiten.</div>
+<div class="fill-line"><span class="num">2.</span> Du <span class="blank"></span> <span class="blank"></span> Dienstag früh aufstehen.</div>
+<div class="fill-line"><span class="num">3.</span> Wir <span class="blank"></span> <span class="blank"></span> Juli nach Berlin fahren.</div>
+</div>
+<div>
+<div class="fill-line"><span class="num">4.</span> Ihr <span class="blank"></span> <span class="blank"></span> Freitag einkaufen.</div>
+<div class="fill-line"><span class="num">5.</span> <span class="blank"></span> du <span class="blank"></span> Samstag arbeiten?</div>
+<div class="fill-line"><span class="num">6.</span> Sie (Plural) <span class="blank"></span> <span class="blank"></span> Dezember viel lernen.</div>
+</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Block-Review 2 · Lektion 7–12</span>
+    <span>Seite 3 / 5</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 4 / 5 — TEIL C ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>📗 Block-Review 2</h1>
+      <h2>Lektion 7–12 / 第7～12課</h2>
+    </div>
+    <div class="badge">Teil C — Schreiben</div>
+  </div>
+
+  <div class="teil-title">TEIL C — SCHREIBEN</div>
+  <div class="teil-sub">作文</div>
+
+  <div class="ubung-header">✏️ C1 — Beschreibe deine Wohnung ODER deinen Tagesablauf / 住まいまたは一日の流れ</div>
+  <div class="ubung-body">
+    <div class="instr-de">Wähle ein Thema und schreibe 5–6 vollständige Sätze. Benutze mindestens 2× „stehen/liegen/hängen" oder 2× ein trennbares Verb. Du kannst auch erfundene Daten benutzen.</div>
+    <div class="instr-ja" lang="ja-JP">テーマを1つ選び、5～6文書きましょう。stehen・liegen・hängen を合わせて2回以上、または分離動詞を2回以上使います。内容は架空でもかまいません。</div>
+    <div class="schreib-line"><span class="num">1.</span></div>
+    <div class="schreib-line"><span class="num">2.</span></div>
+    <div class="schreib-line"><span class="num">3.</span></div>
+    <div class="schreib-line"><span class="num">4.</span></div>
+    <div class="schreib-line"><span class="num">5.</span></div>
+    <div class="schreib-line"><span class="num">6.</span></div>
+  </div>
+
+  <div class="ubung-header">💌 C2 — Kurze Nachricht: Einkauf / 買い物のメッセージ</div>
+  <div class="ubung-body">
+    <div class="instr-de">Schreibe eine kurze Nachricht an einen Freund über deinen Einkauf. Was möchtest du kaufen? Benutze „möchten" und Akkusativ-Artikel.</div>
+    <div class="instr-ja" lang="ja-JP">買いたいものを友達に短いメッセージで伝えましょう。möchten と4格の冠詞を使ってください。</div>
+    <div class="schreib-line"><span class="num">1.</span></div>
+    <div class="schreib-line"><span class="num">2.</span></div>
+    <div class="schreib-line"><span class="num">3.</span></div>
+  </div>
+
+  <div class="ubung-header">💬 C3 — Einfache Fragen beantworten / 簡単な質問に答えよう</div>
+  <div class="ubung-body">
+    <div class="fill-line"><span class="num">1.</span> Wann stehst du normalerweise auf? <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">2.</span> Was möchtest du heute essen? <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">3.</span> Was steht in deinem Wohnzimmer? <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">4.</span> Gehst du gern einkaufen? <span class="blank-long"></span></div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Block-Review 2 · Lektion 7–12</span>
+    <span>Seite 4 / 5</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 5 / 5 — TEIL D & ANTWORTEN ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>📗 Block-Review 2</h1>
+      <h2>Lektion 7–12 / 第7～12課</h2>
+    </div>
+    <div class="badge">Teil D — Übersetzung &amp; Fehler</div>
+  </div>
+
+  <div class="teil-title">TEIL D — ÜBERSETZUNG / FEHLER FINDEN</div>
+  <div class="teil-sub">和文独訳と誤りの訂正</div>
+
+  <div class="ubung-header">🌐 D1 — Übersetze ins Deutsche / ドイツ語に訳そう</div>
+  <div class="ubung-body">
+    <div class="schreib-line"><span class="num">1.</span> 新しいジャケットを1着買いたいです。 </div>
+    <div class="schreib-line"><span class="num">2.</span> テーブルは台所にあります。 </div>
+    <div class="schreib-line"><span class="num">3.</span> 私は7時に起きます。 </div>
+    <div class="schreib-line"><span class="num">4.</span> 私たちは小さなアパートに住んでいます。（eine Wohnung haben＝住まいがある を使って） </div>
+  </div>
+
+  <div class="ubung-header">🔍 D2 — Fehler finden / 誤りを直そう</div>
+  <div class="ubung-body">
+    <div class="fill-line"><span class="num">1.</span> Ich möchte der Apfel. <span class="ja-word" lang="de">→</span> <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">2.</span> Die Lampe hängen an der Wand. <span class="ja-word" lang="de">→</span> <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">3.</span> Ich stehe auf um 7 Uhr. <span class="ja-word" lang="de">→</span> <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">4.</span> Er hat kein Zeit. <span class="ja-word" lang="de">→</span> <span class="blank-long"></span></div>
+  </div>
+
+  <div class="antworten">
+    <h4>✅ ANTWORTEN / 解答・解答例</h4>
+<p><b>Wortschatz und Aussprache / 語彙と発音</b><br>der Kaffee [deːɐ̯ ˈkafe] コーヒー · die Milch [diː mɪlç] 牛乳 · das Brot [das bʁoːt] パン · der Apfel [deːɐ̯ ˈap͡fl̩] りんご · stehen [ˈʃteːən] 立っている、置いてある · liegen [ˈliːɡn̩] 横たわっている · hängen [ˈhɛŋən] 掛かっている · möchten [ˈmœçtn̩] ＋名詞 ～が欲しい／＋不定詞 ～したい</p>
+    <p><strong>A1 (Richtig/Falsch):</strong> 1. falsch &nbsp; 2. richtig &nbsp; 3. falsch &nbsp; 4. richtig &nbsp; 5. falsch</p>
+    <p><strong>A2 (Multiple Choice):</strong> 1. c &nbsp; 2. b &nbsp; 3. a</p>
+    <p><strong>A3 (Informationen finden):</strong> 1. 45 Euro. &nbsp; 2. Sie hat frei und bleibt zu Hause / kocht und isst mit Freunden. &nbsp; 3. In der Küche.</p>
+    <p><strong>B1 (Possessivartikel/haben):</strong> 1. mein &nbsp; 2. deine &nbsp; 3. habe &nbsp; 4. Habt &nbsp; 5. hat</p>
+    <p><strong>B2 (Akkusativ-Artikel):</strong> 1. den Kaffee &nbsp; 2. die Milch &nbsp; 3. das Brot &nbsp; 4. den Apfel</p>
+    <p><strong>B3 (möchten):</strong> 1. möchte &nbsp; 2. Möchtest &nbsp; 3. möchten &nbsp; 4. möchten</p>
+    <p><strong>B4 (stehen/liegen/hängen):</strong> 1. steht / in der &nbsp; 2. hängt / an der &nbsp; 3. liegt / auf dem &nbsp; 4. steht / im</p>
+    <p><strong>B5 (Verbklammer):</strong> 1. stehe ... auf &nbsp; 2. fängt ... an &nbsp; 3. kaufen ... ein</p>
+    <p><strong>B6 (Uhrzeit informell):</strong> 1. acht Uhr / Punkt acht &nbsp; 2. halb neun &nbsp; 3. Viertel vor neun</p>
+    <p><strong>B7 (müssen und am/im):</strong> 1. muss / am &nbsp; 2. musst / am &nbsp; 3. müssen / im &nbsp; 4. müsst / am &nbsp; 5. Musst / am &nbsp; 6. müssen / im</p>
+    <p><strong>C1, C2 &amp; C3:</strong> <b>Beispielantwort / 作文例</b> <span lang="ja-JP">答えは一例です。</span><br>C1: Meine Wohnung ist klein. Im Wohnzimmer steht ein Sofa. Auf dem Boden liegt ein Teppich. An der Wand hängt ein Bild. In der Küche steht ein Tisch.<br>C1 (Tagesablauf): Ich stehe um sieben Uhr auf. Um acht Uhr fängt mein Deutschkurs an. Am Nachmittag kaufe ich ein. Am Abend rufe ich meine Familie an. Um elf Uhr gehe ich ins Bett.<br>C2: Hallo! Ich möchte eine blaue Jacke kaufen. Sie kostet 45 Euro.<br>C3: 1. Ich stehe um sieben Uhr auf. 2. Ich möchte heute Reis essen. 3. Im Wohnzimmer steht ein Sofa. 4. Ja, ich gehe gern einkaufen.<br><span lang="ja-JP">C1　私の住まいは小さいです。居間にはソファがあります。床にはじゅうたんが敷いてあります。壁には絵が掛かっています。台所にはテーブルがあります。<br>C1（一日の流れ）　7時に起きます。8時にドイツ語の授業が始まります。午後は買い物をします。夜は家族に電話します。11時に寝ます。<br>C2　こんにちは！ 青いジャケットを買いたいんだ。値段は45ユーロだよ。<br>C3　1. 7時に起きます。2. 今日はご飯を食べたいです。3. 居間にはソファがあります。4. はい、買い物に行くのが好きです。</span></p>
+    <p><strong>D1 (Übersetzung):</strong> 1. Ich möchte eine neue Jacke kaufen. &nbsp; 2. Der Tisch steht in der Küche. &nbsp; 3. Ich stehe um 7 Uhr auf. &nbsp; 4. Wir haben eine kleine Wohnung.</p>
+    <p><strong>D2 (Fehler finden):</strong> 1. Ich möchte den Apfel. &nbsp; 2. Die Lampe hängt an der Wand. &nbsp; 3. Ich stehe um 7 Uhr auf. &nbsp; 4. Er hat keine Zeit.</p>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Block-Review 2 · Viel Erfolg! / 頑張りましょう！</span>
+    <span>Seite 5 / 5</span>
+  </div>
+</div>
+
+</body>
+</html>

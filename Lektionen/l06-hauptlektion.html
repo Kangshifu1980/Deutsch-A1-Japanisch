@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch A1 — Lektion 6</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 8mm 13mm 4mm 13mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 4px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 90px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 5px 9px; margin-bottom: 4px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0 6px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 1px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 5px 8px; margin-bottom: 4px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 2px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 5px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 5px 9px; margin: 4px 0; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.2; font-size: 11px; }
+.compact .doc-header { padding-bottom: 3px; margin-bottom: 5px; }
+.compact .section-title { margin: 5px 0 3px 0; }
+.compact table { margin-bottom: 3px; }
+.compact table.vocab th, .compact table.vocab td { padding: 2px 5px; }
+.compact .gram-box { padding: 4px 8px; margin-bottom: 3px; }
+.compact .tip-box { padding: 3px 7px; margin: 2px 0; }
+.compact .warn-box { padding: 3px 7px; margin: 2px 0 5px 0; }
+.compact .ubung-header { padding: 2px 8px; }
+.compact .ubung-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .fill-line { margin-bottom: 1px; }
+.compact .footer { margin-top: 3px; padding-top: 2px; }
+.compact .phon-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .kultur-box { padding: 4px 9px; margin: 3px 0 5px 0; }
+.compact .dialog-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .lese-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .mc-block { margin-bottom: 3px; }
+.compact .mc-optionen { margin-bottom: 4px; }
+.compact .ha-box { padding: 4px 9px; }
+.compact .antworten { padding: 4px 9px; }
+.compact .wiederholung-box { padding: 4px 9px; margin-bottom: 5px; }
+.compact .karten-grid { margin-top: 3px; gap: 6px; }
+.compact .sprech-karte { padding: 5px 7px; }
+.compact .sprech-karte .karte-num { padding: 1px 7px; margin-bottom: 3px; }
+.compact .sprech-karte .wort-pill { font-size: 11.5px; padding: 2px 5px; margin-bottom: 3px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 3px; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 3px; }
+.compact .game-box { padding: 4px 9px; margin-bottom: 3px; }
+.compact .stammbaum-box { padding: 5px 10px; margin-bottom: 4px; }
+.compact .postkarte-body { padding: 6px 10px; }
+.compact .baukasten-box { padding: 4px 9px; margin-bottom: 4px; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .game-box: Gamification ===== */
+.game-box { background: linear-gradient(135deg, #fdf4ff 0%, #eff6ff 100%); border: 1.5px dashed #a78bfa; border-radius: 8px; padding: 6px 11px; margin-bottom: 4px; }
+.game-box .game-title { font-size: 10.5px; font-weight: 700; color: #6d28d9; margin-bottom: 2px; }
+.game-box .game-de { font-size: 10px; color: #1a1a1a; margin-bottom: 2px; }
+.game-box .game-vn { font-size: 9.5px; color: #7c3aed; font-style: italic; margin-bottom: 3px; }
+.raetsel-item { font-size: 10.5px; margin-bottom: 3px; color: #4c1d95; }
+.raetsel-item .rt-num { font-weight: 700; color: #6d28d9; margin-right: 3px; }
+
+/* ===== .stammbaum-box: Visueller Familienstammbaum (Übung 1) ===== */
+.stammbaum-box { border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 12px; background: #fafafa; margin-bottom: 5px; }
+.stammbaum-reihe { margin-bottom: 6px; }
+.stammbaum-reihe:last-child { margin-bottom: 0; }
+.stammbaum-reihe-label { font-size: 9px; text-transform: uppercase; letter-spacing: 0.4px; color: #94a3b8; font-weight: 700; margin-bottom: 3px; text-align: center; }
+.stammbaum-personen { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.person-card { background: white; border: 1.5px solid #93c5fd; border-radius: 8px; padding: 3px 10px; text-align: center; min-width: 68px; }
+.person-card .person-name { font-weight: 700; color: #1e3a8a; font-size: 10.5px; }
+.person-card .person-tag { font-size: 8.5px; color: #64748b; }
+.person-card.ich { border-color: #f9a8d4; background: #fdf2f8; }
+.person-card.ich .person-name { color: #9d174d; }
+
+/* ===== .postkarte-card: Schreib-Format "Urlaubspostkarte" ===== */
+.postkarte-card { border: 1.5px solid #0891b2; border-radius: 10px; overflow: hidden; }
+
+/* ===== .baukasten-box: Fertige Phrasen zum Copy-Paste für die Postkarte ===== */
+.baukasten-box { border: 1px solid #93c5fd; border-radius: 8px; padding: 6px 11px; background: #eff6ff; margin-bottom: 6px; }
+.baukasten-title { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 4px; }
+.baukasten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+.baukasten-kategorie-label { font-size: 9px; font-weight: 700; color: #1e40af; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 2px; border-bottom: 0.5px solid #bfdbfe; padding-bottom: 1px; }
+.baukasten-phrase { font-size: 9.5px; color: #1a1a1a; margin-bottom: 2px; line-height: 1.3; }
+.baukasten-phrase .bp-vn { color: #0f766e; font-size: 8.5px; display: block; }
+.postkarte-header { background: linear-gradient(135deg,#0891b2,#06b6d4); color: white; padding: 4px 10px; font-size: 10px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; }
+.postkarte-body { padding: 8px 12px; background: #f0fdff; font-size: 10.5px; line-height: 1.55; min-height: 90px; }
+.postkarte-body .pk-anrede { color: #0e7490; font-weight: 700; margin-bottom: 3px; }
+.postkarte-body .pk-gruss { color: #0e7490; font-weight: 700; margin-top: 4px; }
+.postkarte-lines { border-bottom: 1px solid #94a3b8; height: 13px; margin-bottom: 5px; }
+
+/* Zusatzvokabeln: reine Verständnishilfe, kein aktiver Lernwortschatz */
+.hilfe-vocab { margin: 2px 0 5px 0; border: 0.5px solid #dbe3ea; border-radius: 5px; overflow: hidden; }
+.hilfe-vocab .hilfe-title { background:#f8fafc; color:#64748b; font-size:9px; font-weight:700; padding:2px 6px; }
+.hilfe-vocab table { margin:0; table-layout:fixed; }
+.hilfe-vocab td { padding:1.5px 6px; border-top:0.5px solid #e2e8f0; font-size:9.5px; }
+.hilfe-vocab td:first-child { width:45%; font-weight:600; }
+.hilfe-vocab td:last-child { color:#0f766e; }
+
+/* ===== L6 Possessiv-Tabelle im visuellen System von L5 ===== */
+.poss-overview { table-layout: fixed; margin: 3px 0 5px 0; }
+.poss-overview th,
+.poss-overview td {
+  border: 0.5px solid #d1d5db;
+  padding: 3px 5px;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 9.6px;
+  line-height: 1.15;
+}
+.poss-overview th { font-weight:700; background:#f8fafc; }
+.poss-overview .row-label {
+  text-align:left;
+  font-weight:700;
+  background:#f8fafc;
+  color:#475569;
+}
+.poss-overview .col-m { background:#eff6ff; }
+.poss-overview .col-f { background:#fdf2f8; }
+.poss-overview .col-n { background:#f0fdf4; }
+.poss-overview .col-p { background:#faf5ff; }
+.poss-overview th.col-m, .poss-overview td.col-m strong { color:#1e40af; }
+.poss-overview th.col-f, .poss-overview td.col-f strong { color:#9d174d; }
+.poss-overview th.col-n, .poss-overview td.col-n strong { color:#14532d; }
+.poss-overview th.col-p, .poss-overview td.col-p strong { color:#6b21a8; }
+.poss-overview small {
+  display:block;
+  margin-top:1px;
+  font-size:7.7px;
+  line-height:1.05;
+  font-weight:500;
+  color:#64748b;
+}
+
+</style>
+<style>
+@media screen and (max-width: 800px) {
+  .page, .page.compact, .page.roomy {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 0 !important;
+    margin: 0 auto 12px !important;
+    padding: 14px 12px !important;
+  }
+  .doc-header { flex-wrap: wrap; gap: 4px 8px; }
+  .two-col, .three-col, .wiederholung-grid { grid-template-columns: minmax(0, 1fr); }
+  .karten-grid, .mathe-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fill-line { flex-wrap: wrap; }
+  .page .blank, .page .blank-long, .page .blank-xl {
+    min-width: 0;
+    width: min(100%, 12em);
+    max-width: 100%;
+  }
+  .page table { table-layout: fixed; max-width: 100%; }
+  .page table.konj col, .page table.konj th.pronomen-col { width: auto !important; }
+  .page table.konj th, .page table.konj td,
+  .page table.vocab th, .page table.vocab td {
+    padding: 4px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .page table .ipa, .hv-entry { white-space: normal; }
+  .hv-entry { max-width: 100%; overflow-wrap: anywhere; }
+  .travel-poster-img { max-width: 100%; height: auto; }
+}
+</style>
+<style>
+body { font-family: "Segoe UI", "Yu Gothic", Arial, sans-serif; }
+.ipa { color:#475569; font: 1.04em "Segoe UI", sans-serif; }
+.konj th .ipa { color:inherit; }
+.passiv-vocab td:nth-child(2), .hilfe table td:nth-child(2) { color:#475569; }
+.bp-ipa { display:block; }
+@media screen {
+  .page { max-width:100%; }
+  .page table th, .page table td { overflow-wrap:anywhere; }
+}
+@media screen and (max-width: 800px) {
+  .page .match-row, .page .familie-row, .page .tree-row, .page .baukasten-grid,
+  .page .postkarte-grid, .page .form-grid, .page .fehlersuche-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    flex-wrap:wrap;
+  }
+  .page table td, .page table th { white-space:normal !important; overflow-wrap:anywhere; }
+  .page .fs-antwort, .page .blank, .page .blank-xl, .page .blank-long { min-width:0 !important; max-width:100%; }
+  .page .spalten, .page .form-fields { grid-template-columns:minmax(0,1fr); }
+  .page .postkarte, .page .formular { min-width:0; }
+  .page .formular-titlebar { flex-wrap:wrap; gap:4px 8px; }
+  .page .formular-titlebar .fb-badge { white-space:normal; }
+}
+</style>
+<style>
+.family-tree { --line:#8295ad; }
+.family-pair { display:flex; justify-content:center; gap:8px; }
+.family-pair > .person-card { position:relative; }
+.family-pair > .person-card + .person-card::before {
+  content:""; position:absolute; top:50%; right:100%; width:10px; border-top:1px solid var(--line);
+}
+.family-branches { margin-top:9px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+.family-branch { position:relative; }
+.family-children { position:relative; padding-top:16px; display:grid; grid-template-columns:repeat(var(--children),minmax(0,1fr)); gap:3px; }
+.family-children::before { content:""; position:absolute; left:50%; top:0; height:8px; border-left:1px solid var(--line); }
+.family-children::after { content:""; position:absolute; left:calc(50% / var(--children)); right:calc(50% / var(--children)); top:8px; border-top:1px solid var(--line); }
+.family-children .person-card { position:relative; }
+.family-children .person-card::before { content:""; position:absolute; left:50%; top:-8px; height:8px; border-left:1px solid var(--line); }
+.family-tree .person-card { min-width:0; padding-inline:4px; overflow-wrap:anywhere; }
+.family-tree > .stammbaum-reihe-label { margin-top:5px; }
+@media screen and (max-width:440px) {
+  .family-tree { padding-inline:4px; }
+  .family-tree .person-card { padding-inline:2px; }
+}
+</style>
+<style>@page{size:A4;margin:0} @media print{html,body{margin:0!important;padding:0!important}.page{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;break-after:page!important}.page:last-of-type{break-after:auto!important}.page:nth-of-type(2){zoom:0.9}}</style></head>
+<body>
+
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Phonetik + Lernziele + Wortschatz Familie) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 6</h1>
+      <h2>Meine Familie</h2>
+      <h2>私の家族</h2>
+    </div>
+    <div class="badge">A1 · Lektion 6</div>
+  </div>
+
+  <!-- Wiederholung -->
+  <div class="section-title">⏱️ WIEDERHOLUNG LEKTION 5 / 第5課の復習</div>
+  <div class="wiederholung-box">
+    <div class="wh-title">Grammatik-Warm-up: Nullartikel &amp; kein / 文法の復習　無冠詞と kein</div>
+    <div class="wiederholung-grid">
+      <div class="wh-item">
+        <div class="wh-laut">Nullartikel</div>
+        <div class="wh-mund">Ergänze (falls nötig): Ich bin ___ Programmiererin.</div>
+        <div class="wh-beispiel">私はプログラマーです。（職業を言うとき、冠詞は必要ですか。）</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">kein</div>
+        <div class="wh-mund">Ergänze: Das ist ___ Computer.</div>
+        <div class="wh-beispiel">これはパソコンではありません。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">Beruf-Frage</div>
+        <div class="wh-mund">Wie fragt man auf Deutsch nach dem Beruf?</div>
+        <div class="wh-beispiel">親しい相手に職業を尋ねるとき、ドイツ語で何と言いますか。（du を使いましょう。）</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lernziele -->
+  <div class="section-title">🎯 Lernziele / 学習目標</div>
+  <div class="lernziele">
+    <p class="de">Nach dieser Stunde kannst du: / <span style="font-weight:400; color:#3b82f6;">この課でできるようになること</span></p>
+    <p class="de">✔ Familienmitglieder benennen — im Singular und Plural <span class="vn">— 家族の呼び方を単数形と複数形で言える。</span></p>
+    <p class="de">✔ Besitz ausdrücken mit „mein" und „dein" <span class="vn">— mein と dein を使って、誰のものかを表せる。</span></p>
+    <p class="de">✔ Wichtige Pluralformen von Familienwörtern kennen und verwenden <span class="vn">— 家族を表す名詞の複数形を見分けて使える。</span></p>
+    <p class="de">✔ Eine kurze Postkarte an die Familie schreiben <span class="vn">— 家族に短い絵はがきを書ける。</span></p>
+  </div>
+
+  <!-- Legende -->
+  <div class="section-title">🎨 Farbkodierung / 色分けの見方</div>
+  <div class="legend">
+    <div class="legend-item"><span class="der">der</span> maskulin / 男性</div>
+    <div class="legend-item"><span class="die">die</span> feminin / 女性</div>
+    <div class="legend-item"><span class="das">das</span> neutral / 中性</div>
+    <div class="legend-item"><span class="warn">⚠️</span> unregelmäßig / 不規則</div>
+  </div>
+
+  <!-- Phonetik -->
+  <div class="section-title">🔊 Aussprache-Minute / 発音練習</div>
+  <div class="phon-box">
+    <div class="phon-title">Der Diphthong ei / 二重母音 ei の復習</div>
+    <div class="phon-de">Den Diphthong [aɪ̯] kennst du aus Lektion 2. Du hörst ihn auch in mein und dein.</div>
+    <div class="phon-vn">第2課で学んだ ei [aɪ̯] は、日本語の「ア」と「イ」を別々に発音せず、一息で滑らかにつなげます。mein [maɪ̯n] と dein [daɪ̯n] で練習しましょう。</div>
+    <div class="phon-beispiele">Beispiele: m<strong>ei</strong>n · d<strong>ei</strong>n</div>
+  </div>
+  <div class="phon-box">
+    <div class="phon-title">NEU: Plural-Umlaute / 新しいポイント　複数形のウムラウト</div>
+    <div class="phon-de">Einige Familienwörter haben im Plural einen Umlaut. Lies die folgenden Wortpaare laut.</div>
+    <div class="phon-vn">複数形になると、語幹の母音が a → ä、o → ö、u → ü のように変わる名詞があります。次の例で単数形と複数形を交互に読みましょう。</div>
+    <div class="phon-beispiele">der Vater → die V<strong>ä</strong>ter &nbsp;|&nbsp; die Mutter → die M<strong>ü</strong>tter &nbsp;|&nbsp; der Bruder → die Br<strong>ü</strong>der &nbsp;|&nbsp; die Tochter → die T<strong>ö</strong>chter</div>
+  </div>
+
+  <!-- Wortschatz -->
+  <div class="section-title">📚 Wortschatz-Tabelle: Familienmitglieder (mit Plural) / 語彙表　家族と親戚（複数形付き）</div>
+  <table class="vocab">
+    <colgroup><col style="width:26%"><col style="width:26%"><col style="width:26%"><col style="width:22%"></colgroup>
+    <thead><tr><th>Singular</th><th>Plural</th><th>IPA</th><th>日本語の意味</th></tr></thead>
+    <tbody>
+      <tr><td><span class="die">die</span>Mutter</td><td>die Mütter <span class="warn">⚠️</span></td><td class="phonetik"><span class="ipa" lang="de">[diː ˈmʊtɐ] / [diː ˈmʏtɐ]</span></td><td class="vn-word">母、お母さん</td></tr>
+      <tr><td><span class="der">der</span>Vater</td><td>die Väter <span class="warn">⚠️</span></td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈfaːtɐ] / [diː ˈfɛːtɐ]</span></td><td class="vn-word">父、お父さん</td></tr>
+      <tr><td colspan="2"><span class="die">die</span>Eltern <span style="color:#94a3b8;font-size:9px;">(nur Plural)</span></td><td class="phonetik"><span class="ipa" lang="de">[diː ˈɛltɐn]</span></td><td class="vn-word">両親</td></tr>
+      <tr><td><span class="der">der</span>Bruder</td><td>die Brüder <span class="warn">⚠️</span></td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈbʁuːdɐ] / [diː ˈbʁyːdɐ]</span></td><td class="vn-word">兄、弟</td></tr>
+      <tr><td><span class="die">die</span>Schwester</td><td>die Schwestern</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈʃvɛstɐ] / [diː ˈʃvɛstɐn]</span></td><td class="vn-word">姉、妹</td></tr>
+      <tr><td colspan="2"><span class="die">die</span>Geschwister <span style="color:#94a3b8;font-size:9px;">(nur Plural)</span></td><td class="phonetik"><span class="ipa" lang="de">[diː ɡəˈʃvɪstɐ]</span></td><td class="vn-word">きょうだい</td></tr>
+      <tr><td><span class="das">das</span>Kind</td><td>die Kinder</td><td class="phonetik"><span class="ipa" lang="de">[das kɪnt] / [diː ˈkɪndɐ]</span></td><td class="vn-word">子ども</td></tr>
+      <tr><td><span class="der">der</span>Sohn</td><td>die Söhne <span class="warn">⚠️</span></td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ zoːn] / [diː ˈzøːnə]</span></td><td class="vn-word">息子</td></tr>
+      <tr><td><span class="die">die</span>Tochter</td><td>die Töchter <span class="warn">⚠️</span></td><td class="phonetik"><span class="ipa" lang="de">[diː ˈtɔxtɐ] / [diː ˈtœçtɐ]</span></td><td class="vn-word">娘</td></tr>
+      <tr><td><span class="der">der</span>Opa</td><td>die Opa<strong>s</strong></td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈoːpa] / [diː ˈoːpas]</span></td><td class="vn-word">祖父、おじいさん</td></tr>
+      <tr><td><span class="die">die</span>Oma</td><td>die Oma<strong>s</strong></td><td class="phonetik"><span class="ipa" lang="de">[diː ˈoːma] / [diː ˈoːmas]</span></td><td class="vn-word">祖母、おばあさん</td></tr>
+      <tr><td><span class="der">der</span>Onkel</td><td>die Onkel <span style="color:#94a3b8;font-size:9px;">(unverändert!)</span></td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈɔŋkl̩] / [diː ˈɔŋkl̩]</span></td><td class="vn-word">おじ</td></tr>
+      <tr><td><span class="die">die</span>Tante</td><td>die Tanten</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈtantə] / [diː ˈtantn̩]</span></td><td class="vn-word">おば</td></tr>
+      <tr><td><span class="der">der</span>Cousin</td><td>die Cousin<strong>s</strong></td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ kuˈzɛ̃ː] / [diː kuˈzɛ̃ːs]</span></td><td class="vn-word">いとこ（男性）</td></tr>
+      <tr><td><span class="die">die</span>Cousine</td><td>die Cousinen</td><td class="phonetik"><span class="ipa" lang="de">[diː kuˈziːnə] / [diː kuˈziːnən]</span></td><td class="vn-word">いとこ（女性）</td></tr>
+      <tr><td><span class="die">die</span>Generation</td><td>die Generationen</td><td class="phonetik"><span class="ipa" lang="de">[diː ɡeneʁaˈtsioːn] / [diː ɡeneʁaˈtsioːnən]</span></td><td class="vn-word">世代</td></tr>
+    </tbody>
+  </table>
+  <div class="tip-box">
+    <div class="tip-de">💡 Cousin und Cousine sind Lehnwörter aus dem Französischen. In Cousin kann der betonte Vokal nasal klingen [ɛ̃ː]. In Cousine hört man [iː], gefolgt von [n].</div>
+    <div class="tip-vn">💡 ドイツ語では、年上でも年下でも男のきょうだいは Bruder、女のきょうだいは Schwester と言います。年齢の違いを伝える必要がなければ、このままで十分です。<br>die Großeltern ＝ 祖父母（複数形）。Cousin と Cousine はフランス語に由来します。Cousin の強く読む母音は鼻に響かせて [ɛ̃ː] とも発音します。Cousine では [iː] を強く長く発音し、続けて [n] を出します。</div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 6</span>
+    <span>Seite 1 / 4</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 2 (Grammatik 1: Possessivartikel + Stammbaum-Übung + Kulturinfo 1) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 6</h1>
+      <h2>Besitzanzeige &amp; Pluralformen / 所有冠詞と名詞の複数形</h2>
+    </div>
+    <div class="badge">A1 · Lektion 6</div>
+  </div>
+
+  <!-- Grammatik 1 -->
+  <div class="section-title">📖 Grammatik 1 — Possessivartikel „mein" &amp; „dein" / 文法1　所有冠詞 mein と dein</div>
+  <div class="tip-box">
+    <div class="tip-de">Im Nominativ bekommen mein und dein im Singular dieselben Endungen wie ein. Im Plural heißt es meine oder deine, zum Beispiel meine Eltern.</div>
+    <div class="tip-vn">日本語の「私の」は後ろの名詞によって変わりませんが、ドイツ語では名詞の性と数に合わせます。1格の単数では mein、dein は ein と同じ語尾を取ります。複数では meine Eltern のように meine、deine を使います。</div>
+  </div>
+  <table class="poss-overview">
+    <colgroup>
+      <col style="width:17%">
+      <col style="width:20.75%">
+      <col style="width:20.75%">
+      <col style="width:20.75%">
+      <col style="width:20.75%">
+    </colgroup>
+    <thead>
+      <tr>
+        <th></th>
+        <th class="col-m"><span class="der">der</span> MASKULIN<small>男性</small></th>
+        <th class="col-f"><span class="die">die</span> FEMININ<small>女性</small></th>
+        <th class="col-n"><span class="das">das</span> NEUTRAL<small>中性</small></th>
+        <th class="col-p">PLURAL<small>複数</small></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="row-label">Artikel L5<small>第5課の復習</small></td>
+        <td class="col-m"><strong>der → ein</strong><br>Vater</td>
+        <td class="col-f"><strong>die → eine</strong><br>Mutter</td>
+        <td class="col-n"><strong>das → ein</strong><br>Kind</td>
+        <td class="col-p"><strong>die → —</strong><br>Eltern</td>
+      </tr>
+      <tr>
+        <td class="row-label">mein<small>私の</small></td>
+        <td class="col-m"><strong>mein</strong> Vater</td>
+        <td class="col-f"><strong>meine</strong> Mutter</td>
+        <td class="col-n"><strong>mein</strong> Kind</td>
+        <td class="col-p"><strong>meine</strong> Eltern</td>
+      </tr>
+      <tr>
+        <td class="row-label">dein<small>あなたの（du に対応）</small></td>
+        <td class="col-m"><strong>dein</strong> Vater</td>
+        <td class="col-f"><strong>deine</strong> Mutter</td>
+        <td class="col-n"><strong>dein</strong> Kind</td>
+        <td class="col-p"><strong>deine</strong> Eltern</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Mein Mutter ist nett."</span> → <span class="wb-ok">✅ „Meine Mutter ist nett."</span> — bei femininen Nomen (die-Wörter) fehlt sonst das Endungs-„e"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Mein Mutter ist nett."</span> → <span class="wb-ok">✅ „Meine Mutter ist nett."</span> — 1格の女性名詞には meine を使います。例：meine Mutter</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Meine Vater arbeitet viel."</span> → <span class="wb-ok">✅ „Mein Vater arbeitet viel."</span> — bei maskulinen Nomen (der-Wörter) steht KEIN „-e"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Meine Vater arbeitet viel."</span> → <span class="wb-ok">✅ „Mein Vater arbeitet viel."</span> — 1格の男性名詞には mein を使います。例：mein Vater</div>
+  </div>
+
+  <!-- Übung 1: Stammbaum -->
+  <div class="ubung-header">Übung 1 — Mein und dein im Stammbaum / 練習1　家系図で mein と dein を使い分けよう</div>
+  <div class="ubung-body">
+    <div class="instr-de">Schau dir den Stammbaum an. Bilde zu den Einträgen 1–8 einen Satz mit mein oder meine. Sprich aus der Perspektive von Max.</div>
+    <div class="instr-vn">マックスになったつもりで、下の1～8について、mein または meine を使って家族を紹介しましょう。</div>
+    <div class="stammbaum-box family-tree" aria-label="Stammbaum / 家系図"><div class="family-pair"><div class="person-card"><div class="person-name">Herbert</div><div class="person-tag">Opa</div></div><div class="person-card"><div class="person-name">Erika</div><div class="person-tag">Oma</div></div></div><div class="family-branches"><div class="family-branch"><div class="family-pair"><div class="person-card"><div class="person-name">Klaus</div><div class="person-tag">Vater</div></div><div class="person-card"><div class="person-name">Sabine</div><div class="person-tag">Mutter</div></div></div><div class="family-children" style="--children:3"><div class="person-card ich"><div class="person-name">Max</div><div class="person-tag">Ich</div></div><div class="person-card"><div class="person-name">Tom</div><div class="person-tag">Bruder</div></div><div class="person-card"><div class="person-name">Lena</div><div class="person-tag">Schwester</div></div></div></div><div class="family-branch"><div class="family-pair"><div class="person-card"><div class="person-name">Peter</div><div class="person-tag">Onkel</div></div><div class="person-card"><div class="person-name">Julia</div><div class="person-tag">Tante</div></div></div><div class="family-children" style="--children:2"><div class="person-card"><div class="person-name">Felix</div><div class="person-tag">Cousin</div></div><div class="person-card"><div class="person-name">Mia</div><div class="person-tag">Cousine</div></div></div></div></div><div class="stammbaum-reihe-label">💡 Tom + Lena = meine Geschwister</div></div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Klaus → <span class="blank-xl"></span></div>
+        <div class="fill-line"><span class="num">2.</span> Sabine → <span class="blank-xl"></span></div>
+        <div class="fill-line"><span class="num">3.</span> Tom → <span class="blank-xl"></span></div>
+        <div class="fill-line"><span class="num">4.</span> Lena → <span class="blank-xl"></span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">5.</span> Tom + Lena (zusammen) → <span class="blank-xl"></span></div>
+        <div class="fill-line"><span class="num">6.</span> Peter → <span class="blank-xl"></span></div>
+        <div class="fill-line"><span class="num">7.</span> Julia → <span class="blank-xl"></span></div>
+        <div class="fill-line"><span class="num">8.</span> Felix → <span class="blank-xl"></span></div>
+      </div>
+    </div><div class="instr-de">9–10. Frage Max und ergänze seine Antworten. / マックスへの質問と答えに mein・meine・dein・deine を入れましょう。</div><div class="fill-line">9. Ist das ______ Vater? – Ja, das ist ______ Vater.</div><div class="fill-line">10. Sind das ______ Geschwister? – Ja, das sind ______ Geschwister.</div>
+  </div>
+
+  <!-- Kulturinfo 1 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 KULTURINFO #1 — Deutsche Familienstrukturen / 文化メモ1　ドイツのさまざまな家族の形</div>
+    <div class="kb-de">In Deutschland gibt es verschiedene Familienformen. Manche Eltern leben mit ihren Kindern zusammen, manche Familien mit mehreren Generationen. Junge Erwachsene ziehen zum Beispiel für eine Ausbildung oder ein Studium aus. In einer Patchworkfamilie bringen ein Elternteil oder beide Kinder aus früheren Beziehungen mit.</div>
+    <div class="kb-vn">ドイツには親子で暮らす家庭も、何世代かが同居する家庭もあります。職業訓練や進学を機に実家を離れる若者もいます。親の一方または両方に以前のパートナーとの子どもがいる家族を Patchworkfamilie と呼びます。</div>
+  </div>
+
+  <!-- Grammatik 2 -->
+  <div class="section-title">📖 Grammatik 2 — Orientierung: Plural-Muster / 文法2　複数形の主なパターン</div>
+  <div class="tip-box">
+    <div class="tip-de">💡 Der Plural hat verschiedene Muster. Diese lernst du Schritt für Schritt. Lerne die Pluralform am besten immer zusammen mit dem Nomen.</div>
+    <div class="tip-vn">ドイツ語の名詞には複数形の作り方がいくつかあります。新しい名詞は冠詞と複数形も一緒に覚えましょう。</div>
+  </div>
+  <table class="vocab">
+    <colgroup><col style="width:34%"><col style="width:33%"><col style="width:33%"></colgroup>
+    <thead><tr><th>Muster</th><th>Beispiel</th><th>Tipp</th></tr></thead>
+    <tbody>
+      <tr><td><strong>-e</strong> (oft + Umlaut)</td><td>der Sohn → die Söhne <span class="ipa" lang="de">[deːɐ̯ zoːn] / [diː ˈzøːnə]</span></td><td class="small">häufig bei maskulinen Wörtern</td></tr>
+      <tr><td><strong>-er</strong> (oft + Umlaut)</td><td>das Kin<strong>d</strong> → die Kinder <span class="ipa" lang="de">[das kɪnt] / [diː ˈkɪndɐ]</span></td><td class="small">häufig bei neutralen Wörtern</td></tr>
+      <tr><td><strong>-(e)n</strong> (kein Umlaut)</td><td>die Schwester → die Schwestern <span class="ipa" lang="de">[diː ˈʃvɛstɐ] / [diː ˈʃvɛstɐn]</span></td><td class="small">häufig bei femininen Wörtern</td></tr>
+      <tr><td><strong>-s</strong></td><td>der Cousin → die Cousin<strong>s</strong> <span class="ipa" lang="de">[deːɐ̯ kuˈzɛ̃ː] / [diː kuˈzɛ̃ːs]</span></td><td class="small">typisch bei Fremdwörtern</td></tr>
+      <tr><td><strong>Nullplural</strong> (nur Umlaut oder gar nichts)</td><td>der Vater → die Väter <span class="ipa" lang="de">[deːɐ̯ ˈfaːtɐ] / [diː ˈfɛːtɐ]</span> &nbsp;|&nbsp; der Onkel → die Onkel <span class="ipa" lang="de">[deːɐ̯ ˈɔŋkl̩] / [diː ˈɔŋkl̩]</span></td><td class="small">häufig bei -er/-el-Wörtern</td></tr>
+    </tbody>
+  </table>
+
+  <!-- Übung 2 -->
+  <div class="ubung-header">Übung 2 — Singular → Plural: Umformung / 練習2　単数形から複数形へ</div>
+  <div class="ubung-body">
+    <div class="instr-de">Setze das Nomen in den Plural. Die letzten beiden Sätze übersetzt du direkt ins Deutsche.</div>
+    <div class="instr-vn">名詞を複数形に直し、最後の2文をドイツ語に訳しましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> ein Sohn → zwei <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">2.</span> eine Tochter → drei <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">3.</span> ein Bruder → vier <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">4.</span> eine Schwester → zwei <span class="blank"></span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">5.</span> ein Kind → viele <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">6.</span> ein Onkel → zwei <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">7.</span> 私には男性のいとこが2人います。（Ich habe … ＝ 私には～がいます。） → <span class="blank-xl"></span></div>
+        <div class="fill-line"><span class="num">8.</span> この人たちは私のおばたちです。（ヒント：Das sind …） → <span class="blank-xl"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 6</span>
+    <span>Seite 2 / 4</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 3 (Grammatik 2: Pluralformen + Übung 2 + Gamification + Kulturinfo 2) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 6</h1>
+      <h2>Spiel, Kultur &amp; Lesetext / ゲーム・文化・読解</h2>
+    </div>
+    <div class="badge">A1 · Lektion 6</div>
+  </div>
+
+  <!-- Gamification -->
+  <div class="section-title">🎮 Spiel / ゲーム</div>
+  <div class="game-box">
+    <div class="game-title">🧩 Wer ist wer? / 家族の関係を当てよう</div>
+    <div class="game-de">Lies die vier Rätsel und finde die passende Familienbezeichnung. Sprich die Lösung zuerst laut und schreibe sie dann auf!</div>
+    <div class="game-vn">4つのなぞなぞを読み、誰のことか考えましょう。まず答えを声に出し、それから書きましょう。 von meinem Vater（父の）、von meiner Mutter（母の）、von meinen Eltern（両親の）は今はひとまとまりで覚えましょう。</div>
+    <div class="raetsel-item"><span class="rt-num">1.</span> Der Bruder von meinem Vater ist mein ___. <span class="blank"></span></div>
+    <div class="raetsel-item"><span class="rt-num">2.</span> Die Schwester von meiner Mutter ist meine ___. <span class="blank"></span></div>
+    <div class="raetsel-item"><span class="rt-num">3.</span> Die Tochter von meinem Onkel ist meine ___. <span class="blank"></span></div>
+    <div class="raetsel-item"><span class="rt-num">4.</span> Ein anderer Sohn von meinen Eltern ist mein ___. <span class="blank"></span></div>
+  </div>
+
+  <!-- Kulturinfo 2 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 KULTURINFO #2 — Urlaub und Postkarten / 文化メモ2　休暇と絵はがき</div>
+    <div class="kb-de">In Deutschland entspricht der gesetzliche Mindesturlaub vier Wochen. Bei einer Fünftagewoche sind das 20 Urlaubstage. Manche Menschen schicken aus dem Urlaub eine Postkarte an ihre Familie. Das Wort Fernweh beschreibt die Sehnsucht nach fernen Orten.</div>
+    <div class="kb-vn">ドイツでは、年次有給休暇の法定最低日数は4週間分です。週5日勤務なら年20日です。旅先から家族に絵はがきを送る人もいます。遠くへ旅に出たいという思いを Fernweh と言います。</div>
+  </div>
+
+  <!-- Dialog -->
+  <div class="section-title">💬 Beispieldialog / 会話例</div>
+  <div class="dialog-box">
+    <div class="dialog-line"><span class="speaker">Anna:</span>Ist das deine Familie auf dem Foto?</div>
+    <div class="dialog-line"><span class="speaker">Max:</span>Ja! Das ist mein Vater, und das ist meine Mutter.</div>
+    <div class="dialog-line"><span class="speaker">Anna:</span>Und wer sind die zwei Kinder?</div>
+    <div class="dialog-line"><span class="speaker">Max:</span>Das sind meine Geschwister — mein Bruder Tom und meine Schwester Lena.</div>
+    <div class="dialog-line"><span class="speaker">Anna:</span>Hast du auch Cousin<strong>s</strong> oder Cousinen?</div>
+    <div class="dialog-line"><span class="speaker">Max:</span>Ja, ich habe einen Cousin und eine Cousine. Sie sind die Kinder von meinem Onkel und meiner Tante.</div>
+  </div>
+  <div class="hilfe-vocab">
+    <div class="hilfe-title">🔎 Verständnishilfe / 会話のための語彙</div>
+    <table><tbody>
+      <tr><td>auf dem Foto</td><td><span class="ipa" lang="de">[aʊ̯f deːm ˈfoːto]</span></td><td lang="ja">写真に写っている</td></tr>
+      <tr><td>wer</td><td><span class="ipa" lang="de">[veːɐ̯]</span></td><td lang="ja">誰</td></tr>
+      <tr><td>Hast du ...? / ich habe ...</td><td><span class="ipa" lang="de">[hast duː] / [ɪç ˈhaːbə]</span></td><td lang="ja">～はいる？／私には～がいます</td></tr>
+      <tr><td>die Kinder von ...</td><td><span class="ipa" lang="de">[diː ˈkɪndɐ fɔn]</span></td><td lang="ja">～の子ども</td></tr>
+    </tbody></table>
+  </div>
+
+  <!-- Lesetext -->
+  <div class="section-title">📄 Lesetext / 読解</div><div class="rule-vn">まず質問を読み、場所や家族の呼び方に注目して答えを探しましょう。</div>
+  <div class="lese-box">
+    Familie Meier macht Urlaub am Meer. Der Vater, Klaus, und die Mutter, Sabine, liegen am Stran<strong>d</strong>. Die Kinder, Tom und Lena, schwimmen im Meer. Die Großeltern, Opa Herber<strong>t</strong> und Oma Erika, sitzen im Café und trinken Kaffee. Am Aben<strong>d</strong> schreibt Lena eine Postkarte an ihre Cousine Mia: „Liebe Mia, wir sind am Meer! Das Wetter ist super, und wir haben viel Spa<strong>ß</strong>. Ich vermisse di<strong>ch</strong>! Bis bal<strong>d</strong>, deine Lena."
+  </div>
+  <div class="hilfe-vocab">
+    <div class="hilfe-title">🔎 Verständnishilfe / 読解のための語彙</div>
+    <table><tbody>
+      <tr><td>Urlaub machen</td><td><span class="ipa" lang="de">[ˈuːɐ̯laʊ̯p ˈmaxn̩]</span></td><td lang="ja">休暇を過ごす</td></tr><tr><td colspan="3">Familie Meier macht Urlaub am Meer.（マイヤーさん一家は海辺で休暇を過ごしています。）</td></tr>
+      <tr><td>am Meer</td><td><span class="ipa" lang="de">[am meːɐ̯]</span></td><td lang="ja">海辺で</td></tr>
+      <tr><td>der Strand</td><td><span class="ipa" lang="de">[deːɐ̯ ʃtʁant]</span></td><td lang="ja">砂浜</td></tr>
+      <tr><td>schwimmen</td><td><span class="ipa" lang="de">[ˈʃvɪmən]</span></td><td lang="ja">泳ぐ</td></tr>
+      <tr><td>am Abend</td><td><span class="ipa" lang="de">[am ˈaːbn̩t]</span></td><td lang="ja">夕方に、夜に</td></tr>
+      <tr><td>die Postkarte</td><td><span class="ipa" lang="de">[diː ˈpɔstˌkaʁtə]</span></td><td lang="ja">絵はがき</td></tr>
+      <tr><td>viel Spaß haben</td><td><span class="ipa" lang="de">[fiːl ʃpaːs ˈhaːbn̩]</span></td><td lang="ja">とても楽しく過ごす</td></tr>
+      <tr><td>jemanden vermissen</td><td><span class="ipa" lang="de">[ˈjeːmandn̩ fɛɐ̯ˈmɪsn̩]</span></td><td lang="ja">～に会いたいと思う</td></tr>
+    </tbody></table>
+  </div>
+  <div class="mc-block">
+    <div class="mc-frage">1. Wo macht Familie Meier Urlaub?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) in den Bergen</span>
+      <span><span class="mc-kreis"></span> b) am Meer</span>
+      <span><span class="mc-kreis"></span> c) in der Stadt</span>
+    </div>
+    <div class="mc-frage">2. Was machen die Kinder?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) sie schwimmen</span>
+      <span><span class="mc-kreis"></span> b) sie lesen</span>
+      <span><span class="mc-kreis"></span> c) sie kochen</span>
+    </div>
+    <div class="mc-frage">3. Wo sind die Großeltern?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) am Strand</span>
+      <span><span class="mc-kreis"></span> b) im Café</span>
+      <span><span class="mc-kreis"></span> c) im Hotel</span>
+    </div>
+    <div class="mc-frage">4. An wen schreibt Lena eine Postkarte?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) an ihren Bruder</span>
+      <span><span class="mc-kreis"></span> b) an ihre Cousine Mia</span>
+      <span><span class="mc-kreis"></span> c) an ihre Mutter</span>
+    </div>
+    <div class="mc-frage">5. Wie ist das Wetter laut der Postkarte?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) schlecht</span>
+      <span><span class="mc-kreis"></span> b) super</span>
+      <span><span class="mc-kreis"></span> c) kalt</span>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 6</span>
+    <span>Seite 3 / 4</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 4 (Schreib-Format Postkarte + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 6</h1>
+      <h2>Schreiben &amp; Finale / 作文とまとめ</h2>
+    </div>
+    <div class="badge">A1 · Lektion 6</div>
+  </div>
+
+  <!-- Freies Sprechen -->
+  <div class="section-title">🃏 Freies Sprechen / 自由に話そう</div>
+  <div class="tip-box">
+    <div class="tip-de">Selbstlern-Routine: 1. Lies die Karte. 2. Antworte laut in maximal 30 Sekunden. 3. Vergleiche mit dem Modell unten. 4. Sprich noch einmal ohne Hilfe.</div>
+    <div class="tip-vn">1. カードを見ましょう。2. 30秒以内に声に出して答えましょう。3. 下の解答例と比べましょう。4. 何も見ずにもう一度言いましょう。</div>
+  </div>
+  <div class="karten-grid">
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 1</div>
+      <div class="wort-pill">Geschwister</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Hast du Geschwister?</div>
+<div class="anweisung-vn">きょうだいはいますか。次の文はそのまま覚えましょう。Ich habe einen Bruder.（兄か弟が1人います。）／ Ich habe eine Schwester.（姉か妹が1人います。）／ Nein, ich habe keine Geschwister.（いいえ、いません。）</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 2</div>
+      <div class="wort-pill">Familie</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Beschreibe deine Familie in 2–3 Sätzen.</div>
+      <div class="anweisung-vn">家族を2～3文で紹介しましょう。実在しない家族でもかまいません。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 3</div>
+      <div class="wort-pill">mein/e</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Satz</span></div>
+      <div class="anweisung-de">Beschreibe ein Familienmitglied mit „mein"/"meine"!</div>
+      <div class="anweisung-vn">mein または meine を使って家族を1人紹介しましょう。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+  </div>
+
+
+  <!-- Schreib-Format: Urlaubspostkarte -->
+  <div class="section-title">✍️ SCHREIB-FORMAT — Die Urlaubspostkarte (Schreib-Stufe 2) / 作文練習　旅先から絵はがきを書こう</div>
+
+  <!-- Baukasten: fertige Phrasen zum Copy-Paste -->
+  <div class="baukasten-box">
+    <div class="baukasten-title">🧱 Der Phrasen-Baukasten — kopiere einfach, was passt! / 使いたい表現を選ぼう</div>
+    <div class="baukasten-grid">
+      <div>
+        <div class="baukasten-kategorie-label">Der Ort / 場所</div>
+        <div class="baukasten-phrase">Ich bin in Berlin.<span class="bp-ipa"><span class="ipa" lang="de">[ɪç bɪn ɪn bɛʁˈliːn]</span></span><span class="bp-vn">ベルリンにいます。</span></div>
+        <div class="baukasten-phrase">Ich bin in Pari<strong>s</strong>.<span class="bp-ipa"><span class="ipa" lang="de">[ɪç bɪn ɪn paˈʁiːs]</span></span><span class="bp-vn">パリにいます。</span></div>
+        <div class="baukasten-phrase">Ich bin am Stran<strong>d</strong>.<span class="bp-ipa"><span class="ipa" lang="de">[ɪç bɪn am ʃtʁant]</span></span><span class="bp-vn">砂浜にいます。</span></div>
+      </div>
+      <div>
+        <div class="baukasten-kategorie-label">Das Wetter / 天気</div>
+        <div class="baukasten-phrase">Das Wetter ist super!<span class="bp-ipa"><span class="ipa" lang="de">[das ˈvɛtɐ ɪst ˈzuːpɐ]</span></span><span class="bp-vn">最高の天気です！</span></div>
+        <div class="baukasten-phrase">Es ist sehr warm und sonnig.<span class="bp-ipa"><span class="ipa" lang="de">[ɛs ɪst zeːɐ̯ vaʁm ʊnt ˈzɔnɪç]</span></span><span class="bp-vn">暖かくてよく晴れています。</span></div>
+      </div>
+      <div>
+        <div class="baukasten-kategorie-label">Die Aktivität / 活動</div>
+        <div class="baukasten-phrase">Ich lerne Deut<strong>sch</strong>.<span class="bp-ipa"><span class="ipa" lang="de">[ɪç ˈlɛʁnə dɔʏ̯tʃ]</span></span><span class="bp-vn">ドイツ語を勉強しています。</span></div>
+        <div class="baukasten-phrase">Ich koche und trinke Wein.<span class="bp-ipa"><span class="ipa" lang="de">[ɪç ˈkɔxə ʊnt ˈtʁɪŋkə vaɪ̯n]</span></span><span class="bp-vn">料理をして、ワインも飲みます。</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ha-box">
+    <h4>✍️ Schreib-Transfer / 作文に挑戦</h4>
+    <div class="ha-item">✍️ Schreiben / 作文　Schreibe unten deine eigene Postkarte. Wähle vier bis fünf Sätze oder Wendungen aus dem Baukasten. Du kannst sie ändern oder eigene Sätze ergänzen. Vergleiche deine Karte mit dem Beispiel im Lösungsteil.
+      <div class="ha-vn">下の欄に絵はがきを書きましょう。上から文や表現を4～5つ選び、書き換えたり自分の文を加えたりしてみましょう。最後に解答例と比べましょう。 署名は名前だけでもかまいません。差出人が男性なら Dein Ken、女性なら Deine Yui とも書けます。</div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div class="postkarte-card">
+      <div class="postkarte-header"><span>📮 Muster</span><span>Beispiel</span></div>
+      <div class="postkarte-body">
+        <div class="pk-anrede">Liebe Familie,</div>
+        ich bin in Berlin.<br>Das Wetter ist super!<br>Die Stad<strong>t</strong> ist sehr schön.
+        <div class="pk-gruss">Viele Grüße<br>[Name]</div>
+      </div>
+    </div>
+    <div class="postkarte-card">
+      <div class="postkarte-header"><span>📝 Deine Postkarte</span><span>Transfer</span></div>
+      <div class="postkarte-body">
+        <div class="postkarte-lines"></div>
+        <div class="postkarte-lines"></div>
+        <div class="postkarte-lines"></div>
+        <div class="postkarte-lines"></div>
+        <div class="postkarte-lines" style="min-width:60%;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-title">✅ Selbstcheck / 自己チェック</div>
+  <div class="lernziele">
+    <p class="de">□ Ich kann wichtige Familienmitglieder benennen und passende Pluralformen verwenden.</p>
+    <p class="de">□ Ich kann mein/meine und dein/deine bei Familienwörtern verwenden.</p>
+    <p class="de">□ Ich kann 2–3 einfache Sätze über meine Familie sprechen.</p>
+    <p class="de">□ Ich kann mit einem Baukasten eine kurze Postkarte schreiben und eigene Sätze ergänzen.</p>
+    <p class="vn">□ 家族を表す名詞の複数形と mein、dein を使える。家族を2～3文で紹介し、短い絵はがきを書ける。</p>
+  </div>
+
+  <!-- Antworten -->
+  <div class="antworten">
+    <h4>✅ Antworten / 解答・解答例</h4>
+    <p><strong>Wiederholung (Lektion 5):</strong> 1. (kein Artikel / leer) &nbsp; 2. kein &nbsp; 3. Was bist du von Beruf?</p>
+    <p><strong>Übung 1 (Stammbaum):</strong> 1. Das ist mein Vater. &nbsp; 2. Das ist meine Mutter. &nbsp; 3. Das ist mein Bruder. &nbsp; 4. Das ist meine Schwester. &nbsp; 5. Das sind meine Geschwister. &nbsp; 6. Das ist mein Onkel. &nbsp; 7. Das ist meine Tante. &nbsp; 8. Das ist mein Cousin.<br>9. Ist das dein Vater? – Ja, das ist mein Vater. &nbsp; 10. Sind das deine Geschwister? – Ja, das sind meine Geschwister.</p>
+    <p><strong>Übung 2 (Plural):</strong> 1. Söhne &nbsp; 2. Töchter &nbsp; 3. Brüder &nbsp; 4. Schwestern &nbsp; 5. Kinder &nbsp; 6. Onkel &nbsp; 7. Ich habe zwei Cousins. &nbsp; 8. Das sind meine Tanten. / Sie sind meine Tanten.</p>
+    <p><strong>Spiel „Wer ist wer?":</strong> 1. Onkel &nbsp; 2. Tante &nbsp; 3. Cousine &nbsp; 4. Bruder</p>
+    <p><strong>Leseverständnis:</strong> 1. b) am Meer &nbsp; 2. a) sie schwimmen &nbsp; 3. b) im Café &nbsp; 4. b) an ihre Cousine Mia &nbsp; 5. b) super</p>
+    <p><strong>Freies Sprechen / 解答例（ほかの表現も可能です）</strong> Karte 1: Ja, ich habe einen Bruder. / Nein, ich habe keine Geschwister. &nbsp; Karte 2: Meine Familie ist klein. Ich habe einen Bruder. Meine Mutter ist Ärztin. &nbsp; Karte 3: Mein Vater ist Lehrer.</p>
+    <p><strong>Schreib-Transfer (Modell):</strong> Liebe Familie,<br>ich bin in Paris. Das Wetter ist super und es ist sonnig. Ich lerne Deutsch und koche gerne.<br>Viele Grüße<br>Ken</p>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 6 · Viel Erfolg! / お疲れさまでした！</span>
+    <span>Seite 4 / 4</span>
+  </div>
+</div>
+
+</body>
+</html>

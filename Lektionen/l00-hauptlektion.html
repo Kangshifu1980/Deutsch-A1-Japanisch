@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Deutsch A1 — Lektion 0 · 発音とアルファベット（音声付き）</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 9mm 14mm 4mm 14mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+  .phon-card, .pair-card, .phon-card-top, .pair-top, .sprech-karte { page-break-inside: avoid !important; break-inside: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .ja { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9px; font-weight: 700; padding: 2px 4px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2px 4px; border: 0.5px solid #e2e8f0; font-size: 9.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9px; }
+.ja-word { color: #0f766e; font-size: 9.5px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 6px 10px; margin-bottom: 6px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-ja { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 4px; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 5px 9px; margin: 4px 0 8px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 3px; }
+.fehler-item { margin-bottom: 4px; padding-bottom: 4px; border-bottom: 1px dashed #fed7aa; }
+.fehler-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+.fehler-item .falsch { color: #b91c1c; font-weight: 700; }
+.fehler-item .richtig { color: #15803d; font-weight: 700; }
+.fehler-item .erkl-de { color: #7c2d12; margin-top: 1px; }
+.fehler-item .erkl-ja { color: #c2410c; font-style: italic; }
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-ja { font-size: 10px; color: #0891b2; font-style: italic; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 3px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 6px 8px; margin-bottom: 6px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-ja { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 4px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 90px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 6px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 10px; color: #166534; margin-bottom: 2px; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 6px 10px; margin-top: 6px; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10.5px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-ja { color: #7e22ce; font-size: 10px; }
+.footer { margin-top: 8px; padding-top: 4px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.22; font-size: 11.2px; }
+.compact .doc-header { padding-bottom: 4px; margin-bottom: 6px; }
+.compact .section-title { margin: 6px 0 3px 0; }
+.compact table { margin-bottom: 4px; }
+.compact .gram-box { padding: 5px 9px; margin-bottom: 3px; }
+.compact .warn-box { padding: 3px 7px; margin: 2px 0 8px 0; }
+.compact .kultur-box { padding: 5px 9px; margin: 4px 0 8px 0; }
+.compact .ubung-header { padding: 2px 8px; }
+.compact .ubung-body { padding: 5px 8px; margin-bottom: 4px; }
+.compact .ubung-body .instr-ja { margin-bottom: 2px; }
+.compact .fill-line { margin-bottom: 1px; }
+.compact .footer { margin-top: 4px; padding-top: 3px; }
+
+.roomy { font-size: 12.5px; line-height: 1.55; }
+.roomy .doc-header { margin-bottom: 12px; padding-bottom: 7px; }
+.roomy .section-title { font-size: 12px; margin: 14px 0 7px 0; }
+.roomy .ha-box { padding: 9px 15px; margin-top: 8px; }
+.roomy .ha-box h4 { font-size: 12.5px; margin-bottom: 7px; }
+.roomy .ha-item { font-size: 12px; margin-bottom: 9px; }
+.roomy .ha-item .ha-ja { font-size: 11px; }
+.roomy .antworten { padding: 9px 15px; margin-top: 10px; }
+.roomy .antworten h4 { font-size: 12.5px; margin-bottom: 6px; }
+.roomy .antworten p { font-size: 11.5px; margin-bottom: 5px; line-height: 1.5; }
+.roomy .footer { margin-top: 14px; padding-top: 7px; }
+
+.mc-block { margin-bottom: 6px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; flex-direction: column; gap: 1px; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; padding-left: 4px; }
+.mc-optionen span { display: flex; align-items: center; gap: 4px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; flex-shrink: 0; }
+
+/* ===== Alphabet: einspaltige Tabelle (nutzt die Seitenhöhe besser aus) ===== */
+
+/* ===== Aussprache-Karten (übersetzt aus dem Japanesisch-Original, jetzt Chinesisch) ===== */
+.phon-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 8px; }
+.phon-card { border: 0.5px solid #e2e8f0; border-radius: 6px; overflow: hidden; }
+.phon-card.schwer { border: 1.5px solid #dc2626; }
+.phon-card-top { display: flex; }
+.phon-letter-box { min-width: 60px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 9px 7px; gap: 2px; }
+.lb-blue { background: #1e40af; }
+.lb-purple { background: #7c3aed; }
+.lb-orange { background: #d97706; }
+.lb-red { background: #A32D2D; }
+.lb-green { background: #166534; }
+.phon-letter { font-size: 24px; font-weight: 700; color: #fff; line-height: 1; }
+.phon-ipa { font-size: 10px; color: rgba(255,255,255,0.85); margin-top: 3px; }
+.phon-body { flex: 1; padding: 7px 9px; background: #fff; }
+.tag-de { display:inline-block; font-size:9px; font-weight:600; padding:1px 6px; border-radius:4px; background:#eff6ff; color:#1e40af; margin-bottom:3px; }
+.tag-ja { display:inline-block; font-size:9px; font-weight:600; padding:1px 6px; border-radius:4px; background:#fef2f2; color:#991b1b; margin-bottom:3px; margin-top:3px; }
+.phon-expl-de { font-size: 10px; color: #1e40af; font-weight: 500; margin-bottom: 3px; line-height: 1.35; }
+.phon-expl-ja { font-size: 10px; color: #7f1d1d; line-height: 1.35; margin-bottom: 3px; }
+.phon-note { font-size: 9.5px; padding: 3px 6px; border-radius: 4px; line-height: 1.35; }
+.note-ok { background: #f0fdf4; color: #166534; }
+.note-warn { background: #fff9f9; color: #A32D2D; }
+.note-info { background: #fffbeb; color: #92400e; }
+.phon-words { background: #f9fafb; border-top: 0.5px solid #f0f0f0; padding: 4px 9px; display: flex; gap: 5px; flex-wrap: wrap; }
+.phon-word { display: inline-flex; flex-direction: column; background: #fff; border: 0.5px solid #e5e7eb; border-radius: 5px; padding: 2px 6px; }
+.phon-word-de { font-size: 11px; font-weight: 600; color: #111; }
+.phon-word-ja { font-size: 9px; color: #888; }
+
+/* ===== Konsonantenpaar-Karten (Auslautverhärtung) ===== */
+.pair-card { border: 0.5px solid #e2e8f0; border-radius: 6px; overflow: hidden; margin-bottom: 7px; }
+.pair-top { display: grid; grid-template-columns: 1fr 1fr; }
+.pair-half { padding: 8px 10px; background: #fff; }
+.pair-half:first-child { border-right: 0.5px solid #f0f0f0; }
+.pair-letter { font-size: 19px; font-weight: 700; margin-bottom: 2px; }
+.pl-green { color: #166534; }
+.pl-red { color: #A32D2D; }
+.pair-expl-de { font-size: 10px; color: #333; line-height: 1.35; margin-bottom: 2px; }
+.pair-expl-ja { font-size: 10px; color: #166534; line-height: 1.35; }
+.pair-note { font-size: 9px; padding: 2px 6px; border-radius: 4px; margin-top: 4px; line-height: 1.35; }
+.pair-words { background: #f9fafb; border-top: 0.5px solid #f0f0f0; padding: 4px 9px; display: flex; gap: 5px; flex-wrap: wrap; }
+.rule-box { background: #eff6ff; color: #1e3a8a; font-size: 10px; padding: 5px 9px; border-radius: 5px; margin-bottom: 6px; line-height: 1.45; }
+
+
+/* ===== Drucklayout: exakt fünf A4-Seiten ===== */
+@media print {
+  @page { size: A4; margin: 0; }
+  html, body { margin: 0 !important; padding: 0 !important; background: #fff !important; }
+  .page {
+    position: relative !important;
+    width: 210mm !important;
+    height: 297mm !important;
+    min-height: 297mm !important;
+    margin: 0 !important;
+    padding: 9mm 14mm 14mm 14mm !important;
+    box-shadow: none !important;
+    overflow: hidden !important;
+    page-break-after: always !important;
+    break-after: page !important;
+  }
+  .page:last-child { page-break-after: auto !important; break-after: auto !important; }
+  .footer {
+    position: absolute !important;
+    left: 14mm !important;
+    right: 14mm !important;
+    bottom: 5mm !important;
+    margin: 0 !important;
+    padding-top: 3px !important;
+  }
+  .exercise-block, .phon-card, .pair-card, .kultur-box, .dialog-box,
+  .gram-box, .warn-box, table, .lernziele {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+}
+
+
+/* Seite 3 kompakter, damit sie nicht ungewollt auf zwei PDF-Seiten zerfällt. */
+.page3-tight { font-size: 9px; line-height: 1.08; }
+.page3-tight .doc-header { margin-bottom: 4px; padding-bottom: 3px; }
+.page3-tight .doc-header h1 { font-size: 14px; }
+.page3-tight .doc-header h2 { font-size: 9px; }
+.page3-tight .section-title { font-size: 8.7px; margin: 3px 0 2px; padding-bottom: 1px; }
+.page3-tight .rule-box { font-size: 8px; line-height: 1.18; padding: 3px 6px; margin-bottom: 3px; }
+.page3-tight .pair-card { margin-bottom: 3px; }
+.page3-tight .pair-half { padding: 3px 6px; }
+.page3-tight .pair-letter { font-size: 14px; margin-bottom: 0; }
+.page3-tight .pair-expl-de, .page3-tight .pair-expl-ja { font-size: 7.8px; line-height: 1.13; margin-bottom: 1px !important; margin-top: 1px !important; }
+.page3-tight .pair-note { font-size: 7.2px; line-height: 1.12; padding: 1px 4px; margin-top: 2px; }
+.page3-tight .pair-words { padding: 2px 6px; gap: 3px; }
+.page3-tight .phon-grid { grid-template-columns: repeat(3, 1fr); gap: 4px; margin-bottom: 3px; }
+.page3-tight .phon-letter-box { min-width: 45px; padding: 4px 3px; }
+.page3-tight .phon-letter { font-size: 17px; }
+.page3-tight .phon-ipa { font-size: 7px; margin-top: 1px; }
+.page3-tight .phon-body { padding: 3px 5px; }
+.page3-tight .tag-de, .page3-tight .tag-ja { font-size: 6.8px; padding: 0 3px; margin-bottom: 1px; margin-top: 1px; }
+.page3-tight .phon-expl-de, .page3-tight .phon-expl-ja { font-size: 7.3px; line-height: 1.12; margin-bottom: 1px; }
+.page3-tight .phon-note { font-size: 7px; line-height: 1.1; padding: 1px 3px; }
+.page3-tight .phon-words { padding: 2px 5px; gap: 2px; }
+.page3-tight .phon-word { padding: 1px 3px; }
+.page3-tight .phon-word-de { font-size: 8px; }
+.page3-tight .phon-word-ja { font-size: 6.5px; }
+.page3-tight table.vocab th { font-size: 7px; padding: 1px 3px; }
+.page3-tight table.vocab td { font-size: 7.5px; padding: 1px 3px; }
+</style>
+<style>.phonetik{font-family:"Segoe UI","Arial",sans-serif;font-style:normal!important}.der,.die,.das{margin-right:.25em} .page3-tight .pair-expl-ja,.page3-tight .pair-expl-de,.page3-tight .phon-expl-ja,.page3-tight .phon-expl-de,.page3-tight .phon-note,.page3-tight .phon-word-ja,.page3-tight .pair-note{font-size:10px;line-height:1.35} .page3-tight table.vocab td{font-size:10px;padding:3px} .page3-tight .pair-half{padding:6px} @media screen{.page{max-width:100%;overflow:auto}}</style></head>
+<body>
+<!-- ═════════════════════════════ SEITE 1 / 4 ═════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 0</h1>
+<h2>Phonetik &amp; Alphabet / 発音とアルファベット</h2>
+</div>
+<div class="badge">A1 · Lektion 0 · Seite 1 / 5</div>
+</div>
+<div class="section-title">🎯 LERNZIELE / 学習目標</div>
+<div class="lernziele">
+<p class="de">✓ Das deutsche Alphabet flüssig aufsagen können. <span class="ja">— ドイツ語のアルファベットをすらすら言える。</span></p>
+<p class="de">✓ Umlaute (ä, ö, ü) und schwierige Laute (ch, r, z) präzise aussprechen können. <span class="ja">— ä・ö・ü や ch・r・z の音を正しく発音できる。</span></p>
+<p class="de">✓ Die Auslautverhärtung am Wortende anwenden. <span class="ja">— 語末の無声化の規則を使える。</span></p>
+<p class="de">✓ Den eigenen Namen fehlerfrei buchstabieren können. <span class="ja">— 自分の名前のつづりを正しく言える。</span></p>
+</div>
+<div class="section-title">📚 WORTSCHATZ / アルファベット</div>
+<table class="vocab">
+<colgroup><col style="width:12%"/><col style="width:14%"/><col style="width:28%"/><col style="width:20%"/><col style="width:26%"/></colgroup>
+<thead><tr><th>文字</th><th>文字名（IPA）</th><th>例語</th><th>単語の発音（IPA）</th><th>日本語</th></tr></thead>
+<tbody>
+<tr><td>A a</td><td class="phonetik">[aː]</td><td><span class="der">der</span>Arm</td><td class="phonetik">[aʁm]</td><td class="ja-word">腕</td></tr>
+<tr><td>B b</td><td class="phonetik">[beː]</td><td><span class="das">das</span>Bein</td><td class="phonetik">[baɪ̯n]</td><td class="ja-word">脚</td></tr>
+<tr><td>C c</td><td class="phonetik">[t͡seː]</td><td><span class="das">das</span>Café</td><td class="phonetik">[kaˈfeː]</td><td class="ja-word">カフェ</td></tr>
+<tr><td>D d</td><td class="phonetik">[deː]</td><td>dan<strong>k</strong>e</td><td class="phonetik">[ˈdaŋkə]</td><td class="ja-word">ありがとう</td></tr>
+<tr><td>E e</td><td class="phonetik">[eː]</td><td><span class="der">der</span>Esel</td><td class="phonetik">[ˈeːzl̩]</td><td class="ja-word">ロバ</td></tr>
+<tr><td>F f</td><td class="phonetik">[ɛf]</td><td>fün<strong>f</strong></td><td class="phonetik">[fʏnf]</td><td class="ja-word">5</td></tr>
+<tr><td>G g</td><td class="phonetik">[ɡeː]</td><td>gu<strong>t</strong></td><td class="phonetik">[ɡuːt]</td><td class="ja-word">よい</td></tr>
+<tr><td>H h</td><td class="phonetik">[haː]</td><td>haben</td><td class="phonetik">[ˈhaːbn̩]</td><td class="ja-word">～を持っている</td></tr>
+<tr><td>I i</td><td class="phonetik">[iː]</td><td><span class="die">die</span>Liebe</td><td class="phonetik">[ˈliːbə]</td><td class="ja-word">愛</td></tr>
+<tr><td>J j</td><td class="phonetik">[jɔt]</td><td>ja</td><td class="phonetik">[jaː]</td><td class="ja-word">はい</td></tr>
+<tr><td>K k</td><td class="phonetik">[kaː]</td><td>kal<strong>t</strong></td><td class="phonetik">[kalt]</td><td class="ja-word">寒い</td></tr>
+<tr><td>L l</td><td class="phonetik">[ɛl]</td><td>lesen</td><td class="phonetik">[ˈleːzn̩]</td><td class="ja-word">読む ⚠</td></tr>
+<tr><td>M m</td><td class="phonetik">[ɛm]</td><td>morgen</td><td class="phonetik">[ˈmɔʁɡn̩]</td><td class="ja-word">明日</td></tr>
+<tr><td>N n</td><td class="phonetik">[ɛn]</td><td><span class="der">der</span>Name</td><td class="phonetik">[ˈnaːmə]</td><td class="ja-word">名前</td></tr>
+<tr><td>O o</td><td class="phonetik">[oː]</td><td><span class="das">das</span>Obs<strong>t</strong></td><td class="phonetik">[oːpst]</td><td class="ja-word">果物</td></tr>
+<tr><td>P p</td><td class="phonetik">[peː]</td><td><span class="die">die</span>Party</td><td class="phonetik">[ˈpaʁti]</td><td class="ja-word">パーティー</td></tr>
+<tr><td>Q q</td><td class="phonetik">[kuː]</td><td><span class="die">die</span>Quelle</td><td class="phonetik">[ˈkvɛlə]</td><td class="ja-word">泉</td></tr>
+<tr><td>R r</td><td class="phonetik">[ɛʁ]</td><td>ro<strong>t</strong></td><td class="phonetik">[ʁoːt]</td><td class="ja-word">赤い ⚠</td></tr>
+<tr><td>S s</td><td class="phonetik">[ɛs]</td><td>sein</td><td class="phonetik">[zaɪ̯n]</td><td class="ja-word">～である</td></tr>
+<tr><td>T t</td><td class="phonetik">[teː]</td><td><span class="die">die</span>Tür</td><td class="phonetik">[tyːɐ̯]</td><td class="ja-word">ドア</td></tr>
+<tr><td>U u</td><td class="phonetik">[uː]</td><td><span class="die">die</span>Uhr</td><td class="phonetik">[uːɐ̯]</td><td class="ja-word">時計</td></tr>
+<tr><td>V v</td><td class="phonetik">[faʊ̯]</td><td><span class="der">der</span>Vater</td><td class="phonetik">[ˈfaːtɐ]</td><td class="ja-word">父 ⚠</td></tr>
+<tr><td>W w</td><td class="phonetik">[veː]</td><td><span class="die">die</span>Wohnung</td><td class="phonetik">[ˈvoːnʊŋ]</td><td class="ja-word">住まい ⚠</td></tr>
+<tr><td>X x</td><td class="phonetik">[ɪks]</td><td><span class="das">das</span>Taxi</td><td class="phonetik">[ˈtaksi]</td><td class="ja-word">タクシー</td></tr>
+<tr><td>Y y</td><td class="phonetik">[ˈʏpsilɔn]</td><td><span class="der">der</span>Typ</td><td class="phonetik">[tyːp]</td><td class="ja-word">タイプ</td></tr>
+<tr><td>Z z</td><td class="phonetik">[t͡sɛt]</td><td><span class="der">der</span>Zu<strong>g</strong></td><td class="phonetik">[t͡suːk]</td><td class="ja-word">列車 ⚠</td></tr>
+<tr><td>Ä ä</td><td class="phonetik">[ɛː]</td><td><span class="die">die</span>Äpfel</td><td class="phonetik">[ˈɛpfl̩]</td><td class="ja-word">りんご（複数形） ⚠</td></tr>
+<tr><td>Ö ö</td><td class="phonetik">[øː]</td><td>schön</td><td class="phonetik">[ʃøːn]</td><td class="ja-word">美しい ⚠</td></tr>
+<tr><td>Ü ü</td><td class="phonetik">[yː]</td><td><span class="die">die</span>Übung</td><td class="phonetik">[ˈyːbʊŋ]</td><td class="ja-word">練習 ⚠</td></tr>
+<tr><td>ß</td><td class="phonetik">[ɛsˈt͡sɛt]</td><td>hei<strong>ß</strong></td><td class="phonetik">[haɪ̯s]</td><td class="ja-word">熱い ⚠</td></tr>
+</tbody>
+</table>
+<div class="small" style="color:#64748b; font-style:italic;">⚠ は特に注意したい音です。［ ］内は国際音声記号（IPA）です。例語の発音は冠詞を除いて示します。ː は長い音、ˈ は強く読む音節の直前の印です。<br>Vater の V は [f]、Wohnung の W は [v] です。上の前歯を下唇に軽く当て、[f] では息だけを出し、[v] では声を加えます。<br>語末の子音に「ウ」や「オ」を足さないようにしましょう。</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 0</span>
+<span>Seite 1 / 5</span>
+</div>
+</div>
+<!-- ═════════════════════════════ SEITE 2 / 4 ═════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 0</h1>
+<h2>Aussprache-Vertiefung 1: Vokale &amp; Umlaute / 発音練習① 母音とウムラウト</h2>
+</div>
+<div class="badge">A1 · Lektion 0 · Seite 2 / 5</div>
+</div>
+<div class="section-title">🔵 VOKALE / 母音 A・E・I・O・U</div>
+<div class="rule-box">🇩🇪 <strong>Wichtig:</strong> Die Vokalbuchstaben A, E, I, O, U können in deutschen Wörtern lang oder kurz gesprochen werden. Die Karten zeigen zuerst typische Grundformen; achte immer auch auf das konkrete Wort.<br/>🇯🇵 A・E・I・O・U には長い音と短い音があります。長さだけでなく音色も変わります。単語ごとに覚えましょう。</div>
+<div class="phon-grid">
+<div class="phon-card">
+<div class="phon-card-top">
+<div class="phon-letter-box lb-blue"><div class="phon-letter">A a</div><div class="phon-ipa">[aː]・[a]</div></div>
+<div class="phon-body">
+<div class="phon-expl-de"><span class="tag-de">🇩🇪 Deutsch</span> Mund weit öffnen, Zunge flach — tiefer Vokal aus der Kehle. Lang halten!</div>
+<div class="phon-expl-ja"><span class="tag-ja">🇯🇵</span> 「ア」のように口を開き、舌を低くします。Abend の最初の母音を長く伸ばしましょう。</div>
+<div class="phon-note note-ok">短い例は kalt [kalt]。</div>
+</div>
+</div>
+<div class="phon-words">
+<div class="phon-word"><span class="phon-word-de">der Arm</span><span class="phon-word-ja">腕</span></div>
+<div class="phon-word"><span class="phon-word-de">der Abend</span><span class="phon-word-ja">夕方・晩</span></div>
+</div>
+</div>
+<div class="phon-card">
+<div class="phon-card-top">
+<div class="phon-letter-box lb-blue"><div class="phon-letter">E e</div><div class="phon-ipa">[eː]・[ɛ]</div></div>
+<div class="phon-body">
+<div class="phon-expl-de"><span class="tag-de">🇩🇪 Deutsch</span> Zunge flach, Mundwinkel leicht nach außen — wie beim Lächeln. Lippen nicht runden!</div>
+<div class="phon-expl-ja"><span class="tag-ja">🇯🇵</span> 長い [eː] は「エ」より口を少し狭くし、唇を丸めずに発音します。</div>
+<div class="phon-note note-ok">Tee [teː] と Bett [bɛt] を比べましょう。</div>
+</div>
+</div>
+<div class="phon-words">
+<div class="phon-word"><span class="phon-word-de">der Esel</span><span class="phon-word-ja">ロバ</span></div>
+<div class="phon-word"><span class="phon-word-de">der Tee</span><span class="phon-word-ja">お茶</span></div>
+</div>
+</div>
+<div class="phon-card">
+<div class="phon-card-top">
+<div class="phon-letter-box lb-blue"><div class="phon-letter">I i</div><div class="phon-ipa">[iː]・[ɪ]</div></div>
+<div class="phon-body">
+<div class="phon-expl-de"><span class="tag-de">🇩🇪 Deutsch</span> Langer hoher Vokal — Mundwinkel stark nach außen, Zunge hoch vorne im Mund.</div>
+<div class="phon-expl-ja"><span class="tag-ja">🇯🇵</span> 「イ」のように舌の前の部分を高くし、唇を横に引きます。</div>
+<div class="phon-note note-ok">Liebe [ˈliːbə] と bitte [ˈbɪtə] を比べましょう。</div>
+</div>
+</div>
+<div class="phon-words">
+<div class="phon-word"><span class="phon-word-de">die Liebe</span><span class="phon-word-ja">愛</span></div>
+<div class="phon-word"><span class="phon-word-de">vier</span><span class="phon-word-ja">4</span></div>
+</div>
+</div>
+<div class="phon-card">
+<div class="phon-card-top">
+<div class="phon-letter-box lb-blue"><div class="phon-letter">O · U</div><div class="phon-ipa">[oː]・[uː]</div></div>
+<div class="phon-body">
+<div class="phon-expl-de"><span class="tag-de">🇩🇪 O — Lippen rund wie ein Kreis!</span> Lippen weit nach vorne, kreisrund formen — wie ein rundes „O".</div>
+<span class="tag-de" style="margin-top:3px;">🇩🇪 U — Lippen extrem spitz!</span>
+<div class="phon-expl-de" style="margin-bottom:0;">Lippen wie beim Pfeifen formen, sehr eng.</div>
+<div class="phon-note note-ok" style="margin-top:4px;">日本語の「ウ」より唇を丸め、舌を後ろに引いて [uː] を出しましょう。</div>
+</div>
+</div>
+<div class="phon-words">
+<div class="phon-word"><span class="phon-word-de">rot</span><span class="phon-word-ja">赤い</span></div>
+<div class="phon-word"><span class="phon-word-de">die Uhr</span><span class="phon-word-ja">時計</span></div>
+</div>
+</div>
+</div>
+<div class="section-title">🟣 UMLAUTE / ウムラウト Ä・Ö・Ü と特殊文字 ß</div>
+<div class="phon-grid">
+<div class="phon-card">
+<div class="phon-card-top">
+<div class="phon-letter-box lb-purple"><div class="phon-letter">Ä ä</div><div class="phon-ipa">[ɛː] / [ɛ]</div></div>
+<div class="phon-body">
+<div class="phon-expl-de"><span class="tag-de">🇩🇪 Deutsch</span> Ä klingt wie ein offenes E. Es kann lang sein (<strong>spät</strong> [ɛː]) oder kurz (<strong>Äpfel</strong> [ɛ]).</div>
+<div class="phon-expl-ja"><span class="tag-ja">🇯🇵</span> 「エ」より口を広めに開きます。spät は長く、Äpfel は短く発音します。</div>
+<div class="phon-note note-ok">長い spät と短い Äpfel を比べましょう。</div>
+</div>
+</div>
+<div class="phon-words">
+<div class="phon-word"><span class="phon-word-de">die Äpfel</span><span class="phon-word-ja">りんご（複数形）</span></div>
+<div class="phon-word"><span class="phon-word-de">spä<strong>t</strong></span><span class="phon-word-ja">遅い</span></div>
+</div>
+</div>
+<div class="phon-card schwer">
+<div class="phon-card-top">
+<div class="phon-letter-box lb-purple"><div class="phon-letter">Ö ö</div><div class="phon-ipa">[øː]・[œ]</div></div>
+<div class="phon-body">
+<div class="phon-expl-de"><span class="tag-de">🇩🇪 Deutsch</span> Lippen rund wie „O" + gleichzeitig „E" sprechen — Mund rund, Zunge vorne!</div>
+<div class="phon-expl-ja"><span class="tag-ja">🇯🇵</span> 舌は「エ」の位置に保ち、唇だけを「オ」のように丸めて前に出します。</div>
+<div class="phon-note note-warn">練習　[eː] → [øː]　唇だけを丸めます。</div>
+</div>
+</div>
+<div class="phon-words">
+<div class="phon-word"><span class="phon-word-de">schön</span><span class="phon-word-ja">美しい</span></div>
+<div class="phon-word"><span class="phon-word-de">das Öl</span><span class="phon-word-ja">油</span></div>
+</div>
+</div>
+<div class="phon-card schwer">
+<div class="phon-card-top">
+<div class="phon-letter-box lb-purple"><div class="phon-letter">Ü ü</div><div class="phon-ipa">[yː]・[ʏ]</div></div>
+<div class="phon-body">
+<div class="phon-expl-de"><span class="tag-de">🇩🇪 Geheimtipp!</span> Langes „I" sprechen, dann Lippen rund nach vorne schieben — Zunge bleibt oben vorne!</div>
+<div class="phon-expl-ja"><span class="tag-ja">🇯🇵</span> 「イ」を伸ばしながら、舌を動かさずに唇を丸めます。日本語の「ウ」とは舌の位置が異なります。</div>
+<div class="phon-note note-warn">練習　[iː] → [yː]　舌は前のままです。</div>
+</div>
+</div>
+<div class="phon-words">
+<div class="phon-word"><span class="phon-word-de">müde</span><span class="phon-word-ja">疲れた</span></div>
+<div class="phon-word"><span class="phon-word-de">die Übung</span><span class="phon-word-ja">練習</span></div>
+</div>
+</div>
+<div class="phon-card">
+<div class="phon-card-top">
+<div class="phon-letter-box lb-orange"><div class="phon-letter">ß</div><div class="phon-ipa">[s]</div></div>
+<div class="phon-body">
+<div class="phon-expl-de"><span class="tag-de">🇩🇪 Sonderzeichen</span> Wie ein stimmloses [s] aussprechen — niemals summen! ß steht in der Regel nach langen Vokalen und Diphthongen.</div>
+<div class="phon-expl-ja"><span class="tag-ja">🇯🇵</span> ß は声帯を震わせずに [s] と発音します。長母音や二重母音の後に現れます。</div>
+<div class="phon-note note-info">ß と ss は同じ [s] の音です。ß の大文字は ẞ です。</div>
+</div>
+</div>
+<div class="phon-words">
+<div class="phon-word"><span class="phon-word-de">gro<strong>ß</strong></span><span class="phon-word-ja">大きい</span></div>
+<div class="phon-word"><span class="phon-word-de">hei<strong>ß</strong></span><span class="phon-word-ja">熱い</span></div>
+</div>
+</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 0</span>
+<span>Seite 2 / 5</span>
+</div>
+</div>
+<!-- ═════════════════════════════ SEITE 3 / 4 (Aussprache + Grammatik) ═════════════════════════════ -->
+<div class="page compact page3-tight">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 0</h1>
+<h2>Aussprache-Vertiefung 2 &amp; Grammatik / 発音練習② 子音と発音の規則</h2>
+</div>
+<div class="badge">A1 · Lektion 0 · Seite 3 / 5</div>
+</div>
+<div class="section-title">🟢 KONSONANTENPAARE (AUSLAUTVERHÄRTUNG) / 子音のペアと語末の無声化</div>
+<div class="rule-box">
+    🇩🇪 <strong>Auslautverhärtung:</strong> Am Wort- oder Silbenende werden B, D und G stimmlos wie P, T und K gesprochen. Die Schreibweise bleibt unverändert. Der Endlaut muss dabei nicht so stark behaucht sein wie P, T oder K am Wortanfang.<br/>
+🇯🇵 語末や音節末の b・d・g は通常 [p]・[t]・[k] と発音します。つづりは変わりません。語頭ほど強く息を出す必要はありません。
+  </div>
+<div class="pair-card">
+<div class="pair-top">
+<div class="pair-half">
+<div class="pair-letter pl-green">B b <span style="font-size:11px;font-weight:400;color:#888">[b]</span></div>
+<div class="pair-expl-de" style="margin-top:2px;"><span class="tag-de">🇩🇪</span> Lippen schließen, sanft loslassen — kein Luftstoß! Stimmbänder vibrieren.</div>
+<div class="pair-expl-ja" style="margin-top:2px;"><span class="tag-ja">🇯🇵</span> 両唇を閉じ、息を強く出さずに開きます。</div>
+<div class="pair-note note-warn">⚠ 🇩🇪 Am Wortende: B → [p], z. B. Gra<strong>b</strong> → „Grap".<br/>🇯🇵 語末の b は [p]。例　Grab [ɡʁaːp]</div>
+</div>
+<div class="pair-half">
+<div class="pair-letter pl-red">P p <span style="font-size:11px;font-weight:400;color:#888">[p]</span></div>
+<div class="pair-expl-de" style="margin-top:2px;"><span class="tag-de">🇩🇪</span> Lippen fest schließen, dann mit starkem Luftstoß — Hand vorhalten: Luft spüren!</div>
+<div class="pair-expl-ja" style="margin-top:2px;"><span class="tag-ja">🇯🇵</span> 両唇を閉じ、語頭では息をはっきり出します。手のひらで息を感じましょう。</div>
+<div class="pair-note note-warn">⚠ 🇩🇪 Am Wortanfang mit deutlichem Luftstoß sprechen.<br/>🇯🇵 語頭の p は b より強く息を出します。</div>
+</div>
+</div>
+<div class="pair-words">
+<div class="phon-word"><span class="phon-word-de">das Bein</span><span class="phon-word-ja">脚</span></div>
+<div class="phon-word"><span class="phon-word-de">bitte</span><span class="phon-word-ja">どうぞ・お願いします</span></div>
+<div class="phon-word"><span class="phon-word-de">die Party</span><span class="phon-word-ja">パーティー</span></div>
+<div class="phon-word"><span class="phon-word-de">der Pas<strong>s</strong></span><span class="phon-word-ja">パスポート</span></div>
+</div>
+</div>
+<div class="pair-card">
+<div class="pair-top">
+<div class="pair-half">
+<div class="pair-letter pl-green">G g <span style="font-size:11px;font-weight:400;color:#888">[ɡ]</span></div>
+<div class="pair-expl-de" style="margin-top:2px;"><span class="tag-de">🇩🇪</span> Laut entsteht hinten im Mund — weich, kein Luftstoß. Stimmbänder vibrieren.</div>
+<div class="pair-expl-ja" style="margin-top:2px;"><span class="tag-ja">🇯🇵</span> 舌の奥を上あごの奥に付け、息を強く出さずに離します。</div>
+<div class="pair-note note-warn">⚠ 🇩🇪 Am Wortende: G → [k], z. B. Ta<strong>g</strong> → „Tak".<br/>🇯🇵 語末の g は通常 [k]。例　Tag [taːk]</div>
+</div>
+<div class="pair-half">
+<div class="pair-letter pl-red">K k <span style="font-size:11px;font-weight:400;color:#888">[k]</span></div>
+<div class="pair-expl-de" style="margin-top:2px;"><span class="tag-de">🇩🇪</span> Der Laut entsteht hinten im Mund. Am Wortanfang hört man meist einen deutlichen Luftstoß; am Wortende kann er schwächer sein.</div>
+<div class="pair-expl-ja" style="margin-top:2px;"><span class="tag-ja">🇯🇵</span> 舌の奥で息を止めてから離します。語頭では息が強く、語末では弱くなることがあります。</div>
+<div class="pair-note note-warn">⚠ 🇩🇪 Am Wortanfang meist mit hörbarem Luftstoß.<br/>🇯🇵 語頭では息をはっきり出します。</div>
+</div>
+</div>
+<div class="pair-words">
+<div class="phon-word"><span class="phon-word-de">gu<strong>t</strong></span><span class="phon-word-ja">よい</span></div>
+<div class="phon-word"><span class="phon-word-de">der Ta<strong>g</strong></span><span class="phon-word-ja">日</span></div>
+<div class="phon-word"><span class="phon-word-de">kaufen</span><span class="phon-word-ja">買う</span></div>
+<div class="phon-word"><span class="phon-word-de">kal<strong>t</strong></span><span class="phon-word-ja">寒い</span></div>
+</div>
+</div>
+<div class="pair-card">
+<div class="pair-top">
+<div class="pair-half">
+<div class="pair-letter pl-green">D d <span style="font-size:11px;font-weight:400;color:#888">[d]</span></div>
+<div class="pair-expl-de" style="margin-top:2px;"><span class="tag-de">🇩🇪</span> Zungenspitze kurz an den Zahndamm — weich lösen, kein Luftstoß.</div>
+<div class="pair-expl-ja" style="margin-top:2px;"><span class="tag-ja">🇯🇵</span> 舌先を上の歯のすぐ後ろに当て、軽く離します。</div>
+<div class="pair-note note-warn">⚠ 🇩🇪 Am Wortende: D → [t], z. B. un<strong>d</strong> → „unt", Aben<strong>d</strong> → „Abent".<br/>🇯🇵 語末の d は [t]。例　und [ʊnt]、Abend [ˈaːbn̩t]</div>
+</div>
+<div class="pair-half">
+<div class="pair-letter pl-red">T t <span style="font-size:11px;font-weight:400;color:#888">[t]</span></div>
+<div class="pair-expl-de" style="margin-top:2px;"><span class="tag-de">🇩🇪</span> Die Zungenspitze berührt den Zahndamm. Am Wortanfang hört man meist einen deutlichen Luftstoß; am Wortende kann er schwächer sein.</div>
+<div class="pair-expl-ja" style="margin-top:2px;"><span class="tag-ja">🇯🇵</span> 舌先を上の歯ぐきに付けます。語頭では息をはっきり出します。</div>
+<div class="pair-note note-warn">⚠ 🇩🇪 Am Wortanfang meist deutlich behaucht.<br/>🇯🇵 語頭では息をはっきり出します。</div>
+</div>
+</div>
+<div class="pair-words">
+<div class="phon-word"><span class="phon-word-de">danke</span><span class="phon-word-ja">ありがとう</span></div>
+<div class="phon-word"><span class="phon-word-de">die Tür</span><span class="phon-word-ja">ドア</span></div>
+<div class="phon-word"><span class="phon-word-de">trinken</span><span class="phon-word-ja">飲む</span></div>
+</div>
+</div>
+<div class="section-title">🟣 SONDERLAUTE (DIE SCHWIERIGSTEN!) / 注意したい音</div>
+<div class="phon-grid">
+<div class="phon-card schwer">
+<div class="phon-card-top">
+<div class="phon-letter-box lb-purple"><div class="phon-letter">ch</div><div class="phon-ipa">[ç]・[x]</div></div>
+<div class="phon-body">
+<div class="phon-expl-de"><span class="tag-de">🇩🇪 Grundregel!</span> Nach <strong>i/e/ä/ö/ü/ei/eu</strong> und häufig nach Konsonanten hört man den ich-Laut [ç]. Nach <strong>a/o/u/au</strong> hört man meist den ach-Laut [x]. Übe die Wörter immer als Ganzes.</div>
+<div class="phon-expl-ja"><span class="tag-ja">🇯🇵</span> i・e・ä・ö・ü・ei・eu や多くの子音の後は「ヒ」の子音に近い [ç]、a・o・u・au の後は舌の奥と上あごの間に息を通す [x] が基本です。</div>
+<div class="phon-note note-warn">ich・Milch [ç] と Bach・Buch [x] を比べましょう。</div>
+</div>
+</div>
+<div class="phon-words">
+<div class="phon-word"><span class="phon-word-de">i<strong>ch</strong> ([ç])</span><span class="phon-word-ja">私</span></div>
+<div class="phon-word"><span class="phon-word-de">der Ba<strong>ch</strong> ([x])</span><span class="phon-word-ja">小川</span></div>
+<div class="phon-word"><span class="phon-word-de">au<strong>ch</strong> ([x])</span><span class="phon-word-ja">～も</span></div>
+<div class="phon-word"><span class="phon-word-de">re<strong>chts</strong> ([ç])</span><span class="phon-word-ja">右に</span></div>
+</div>
+</div>
+<div class="phon-card">
+<div class="phon-card-top">
+<div class="phon-letter-box lb-purple"><div class="phon-letter">sch</div><div class="phon-ipa">[ʃ]</div></div>
+<div class="phon-body">
+<div class="phon-expl-de"><span class="tag-de">🇩🇪 Kussmund!</span> Lippen runden (Kussmund!), Zähne leicht zusammen, Luft scharf ausströmen.</div>
+<div class="phon-expl-ja"><span class="tag-ja">🇯🇵</span> 「シ」の子音より舌を少し後ろに引き、唇を丸めて息を出します。</div>
+<div class="phon-note note-warn">語末の sch に母音を足さないようにします。</div>
+</div>
+</div>
+<div class="phon-words">
+<div class="phon-word"><span class="phon-word-de">schön</span><span class="phon-word-ja">美しい</span></div>
+<div class="phon-word"><span class="phon-word-de">schreiben</span><span class="phon-word-ja">書く</span></div>
+</div>
+</div>
+<div class="phon-card">
+<div class="phon-card-top">
+<div class="phon-letter-box lb-purple"><div class="phon-letter">st · sp</div><div class="phon-ipa">[ʃt]・[ʃp]</div></div>
+<div class="phon-body">
+<div class="phon-expl-de"><span class="tag-de">🇩🇪 „Scht/Schp"!</span> Am Wortanfang und am Anfang einer betonten Silbe spricht man st/sp wie „scht"/„schp".</div>
+<div class="phon-expl-ja"><span class="tag-ja">🇯🇵</span> 語頭の st・sp はふつう [ʃt]・[ʃp] です。Straße と spielen で練習しましょう。</div>
+<div class="phon-note note-warn">子音の間に母音を入れないようにしましょう。</div>
+</div>
+</div>
+<div class="phon-words">
+<div class="phon-word"><span class="phon-word-de">die Straße</span><span class="phon-word-ja">通り</span></div>
+<div class="phon-word"><span class="phon-word-de">spielen</span><span class="phon-word-ja">遊ぶ</span></div>
+</div>
+</div>
+<div class="phon-card schwer">
+<div class="phon-card-top">
+<div class="phon-letter-box lb-red"><div class="phon-letter">Z z</div><div class="phon-ipa">[t͡s]</div></div>
+<div class="phon-body">
+<div class="phon-expl-de"><span class="tag-de">🇩🇪 Immer „ts"!</span> Kurzes „t" + sofortiges scharfes „s" — zusammen: „ts". Nie „s" allein!</div>
+<div class="phon-expl-ja"><span class="tag-ja">🇯🇵</span> 「ツ」の子音だけを取り出し、すぐ次の母音につなげます。Zug は [t͡suːk] です。</div>
+<div class="phon-note note-warn">Z は日本語の「ザ」の子音とは異なります。</div>
+</div>
+</div>
+<div class="phon-words">
+<div class="phon-word"><span class="phon-word-de">der Zu<strong>g</strong></span><span class="phon-word-ja">列車</span></div>
+<div class="phon-word"><span class="phon-word-de">bezahlen</span><span class="phon-word-ja">支払う</span></div>
+</div>
+</div>
+<div class="phon-card schwer">
+<div class="phon-card-top">
+<div class="phon-letter-box lb-red"><div class="phon-letter">R r</div><div class="phon-ipa">mehrere Varianten</div></div>
+<div class="phon-body">
+<div class="phon-expl-de"><span class="tag-de">🇩🇪 Mehrere Varianten!</span> Das R kann im Rachen oder mit der Zungenspitze gesprochen werden. Beide Varianten sind korrekt. Wichtig: nicht wie das englische R sprechen.</div>
+<div class="phon-expl-ja"><span class="tag-ja">🇯🇵</span> のどの奥で出す音と舌先を震わせる音があります。どちらも使われます。</div>
+<div class="phon-note note-warn">語末の -er は Vater [ˈfaːtɐ] のように弱い母音になることが多いです。</div>
+</div>
+</div>
+<div class="phon-words">
+<div class="phon-word"><span class="phon-word-de">rot</span><span class="phon-word-ja">赤い</span></div>
+<div class="phon-word"><span class="phon-word-de">der Bruder</span><span class="phon-word-ja">兄・弟</span></div>
+</div>
+</div>
+</div>
+<div class="section-title">🔧 WICHTIGE PHRASEN / 大切な表現</div>
+<table class="vocab">
+<colgroup><col style="width:34%"/><col style="width:32%"/><col style="width:34%"/></colgroup>
+<thead><tr><th>Deutsch</th><th>発音（IPA）</th><th>日本語</th></tr></thead>
+<tbody>
+<tr><td>Wie heiß<strong>t</strong> du?</td><td class="phonetik">[viː haɪ̯st duː]</td><td class="ja-word">名前は何ていうの？</td></tr>
+<tr><td>Ich heiße …</td><td class="phonetik">[ɪç ˈhaɪ̯sə …]</td><td class="ja-word">私は～といいます。</td></tr>
+<tr><td>Können Sie das bitte buchstabieren?</td><td class="phonetik">[ˈkœnən ziː das ˈbɪtə buːxʃtaˈbiːʁən]</td><td class="ja-word">つづりを一文字ずつ言っていただけますか。</td></tr>
+</tbody>
+</table>
+<div class="footer">
+<span>Deutsch A1 · Lektion 0</span>
+<span>Seite 3 / 5</span>
+</div>
+</div>
+<!-- ═════════════════════════════ SEITE 4 / 4 ═════════════════════════════ -->
+<div class="page compact"><div class="doc-header"><div><h1>🇩🇪 Deutsch A1 — Lektion 0</h1><h2>Grammatik, Übungen &amp; Dialog / 文法・練習・会話</h2></div><div class="badge">A1 · Lektion 0 · Seite 4 / 5</div></div><div class="section-title">📖 GRAMMATIK 1: Die Umlaute (Ä, Ö, Ü) — Zusammenfassung / ウムラウトのまとめ</div><div class="gram-box">
+<div class="rule-de">Ä, Ö und Ü sind eigene Vokallaute. Ein fehlender oder falscher Umlaut kann die Schreibweise oder die Bedeutung eines Wortes verändern. Ö und Ü haben keine direkte Entsprechung im Japanischen und sind deshalb für viele japanischsprachige Lernende ungewohnt (siehe Aussprache-Vertiefung, Seite 2).</div>
+<div class="rule-ja">ä・ö・ü の点を忘れたり、付ける位置を間違えたりすると、つづりや意味が変わります。ö・ü は日本語にはない音です。2ページで唇と舌の位置を復習しましょう。</div>
+</div><div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="fehler-item">
+<div><span class="falsch">❌ Falsch:</span> Ich bin mude.</div>
+<div><span class="richtig">✅ Richtig:</span> Ich bin müde.</div>
+<div class="erkl-de">Erklärung: „mude" existiert nicht. Ohne Umlaut ist das Wort falsch.</div>
+<div class="erkl-ja">「疲れた」は müde です。ü の点を忘れないようにしましょう。</div>
+</div>
+<div class="fehler-item">
+<div><span class="falsch">❌ Falsch:</span> Das Wetter ist schon.</div>
+<div><span class="richtig">✅ Richtig:</span> Das Wetter ist schön.</div>
+<div class="erkl-de">Erklärung: „schon“ bedeutet „もう“, „schön“ bedeutet „美しい“.</div>
+<div class="erkl-ja">schon は「もう、すでに」、schön は「美しい、すてきな」。天気については「よい」という意味です。</div>
+</div>
+</div><div class="exercise-block"><div class="ubung-header">📝 Übung 1: Umlaut oder Vokal? / 練習1　意味に合う語を選ぼう</div><div class="ubung-body">
+<div class="instr-de">Bitte wähle das richtige Wort basierend auf der Bedeutung.</div>
+<div class="instr-ja">文の意味に合う単語を選びましょう。</div>
+<div class="fill-line"><span class="num">1.</span> Ich muss schlafen. Ich bin (mude / müde): <span class="blank"></span></div>
+<div class="fill-line"><span class="num">2.</span> Die Blume ist sehr (schon / schön): <span class="blank"></span></div>
+<div class="fill-line"><span class="num">3.</span> Wir machen jetzt eine (Ubung / Übung): <span class="blank"></span></div>
+</div></div><div class="kultur-box">
+<div class="kb-title">🌍 KULTURINFO #1: Das geheimnisvolle „ß" / エスツェットの使い方</div>
+<div class="kb-de">Das „ß" (Eszett) ist ein besonderes Zeichen der deutschen Rechtschreibung und wird wie ein scharfes „ss" gesprochen. Es steht in der Regel nach langen Vokalen und Diphthongen. In der Schweiz schreibt man stattdessen immer „ss". Als Großbuchstabe gibt es auch ẞ.</div>
+<div class="kb-ja">ß（エスツェット）は ss と同じ [s] の音を表します。通常、長母音や二重母音の後に書きます。スイスでは代わりに ss と書きます。大文字の ẞ もあります。</div>
+</div><div class="section-title">📖 GRAMMATIK 2: Die Auslautverhärtung — Zusammenfassung / 語末の無声化のまとめ</div><div class="gram-box">
+<div class="rule-de">Am Silben- oder Wortende werden die weichen Konsonanten B, D, G automatisch hart wie P, T, K ausgesprochen (siehe Aussprache-Vertiefung, Seite 3).</div>
+<div class="rule-ja">語末や音節末では b・d・g がふつう [p]・[t]・[k] になります（3ページ参照）。</div>
+</div><div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="fehler-item">
+<div><span class="falsch">❌ Falsch:</span> Guten Abend (mit weichem D am Ende gesprochen).</div>
+<div><span class="richtig">✅ Richtig:</span> Guten Aben<strong>d</strong> (gesprochen wie „Abent").</div>
+<div class="erkl-de">Erklärung: Das D am Ende verliert seine Stimmhaftigkeit.</div>
+<div class="erkl-ja">Abend の最後の d は無声の [t] です。後ろに母音を付けません。</div>
+</div>
+</div><div class="exercise-block"><div class="ubung-header">📝 Übung 2: Wie klingt das Wort? / 練習2　語末はどんな音？</div><div class="ubung-body">
+<div class="instr-de">Schreibe die gesprochene Endung auf (p, t oder k).</div>
+<div class="instr-ja">最後に聞こえる子音を p・t・k から選びましょう。ここでは音を表すためにつづりを変えています。</div>
+<div class="fill-line"><span class="num">1.</span> un<strong>d</strong>  →  un<span class="blank" style="min-width:30px;"></span></div>
+<div class="fill-line"><span class="num">2.</span> der Ta<strong>g</strong>  →  Ta<span class="blank" style="min-width:30px;"></span></div>
+<div class="fill-line"><span class="num">3.</span> das Kin<strong>d</strong>  →  Kin<span class="blank" style="min-width:30px;"></span></div>
+<div class="fill-line"><span class="num">4.</span> gel<strong>b</strong>  →  gel<span class="blank" style="min-width:30px;"></span></div>
+</div></div><div class="section-title">💬 BEISPIELDIALOG / 会話例</div><div class="dialog-box">
+<div class="dialog-line"><span class="speaker">A:</span>Guten Tag! Wie heißen Sie?</div>
+<div class="dialog-line"><span class="speaker">B:</span>Guten Tag! Ich heiße Ren.</div>
+<div class="dialog-line"><span class="speaker">A:</span>Können Sie das bitte buchstabieren?</div>
+<div class="dialog-line"><span class="speaker">B:</span>Ja, natürlich: <b>R – E – N</b>.</div>
+<div class="dialog-line"><span class="speaker">A:</span>Danke schön!</div><div class="rule-box">会話の意味　A「こんにちは。お名前は？」 B「レンです。」 A「つづりを一文字ずつお願いできますか。」 B「はい。R・E・N です。」 A「ありがとうございます。」</div>
+</div><div class="footer"><span>Deutsch A1 · Lektion 0</span><span>Seite 4 / 5</span></div></div><div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 0</h1>
+<h2>Lesetext, Hausaufgaben &amp; Antworten / 読解・宿題・解答</h2>
+</div>
+<div class="badge">A1 · Lektion 0 · Seite 5 / 5</div>
+</div>
+<div class="section-title">📖 LESETEXT / 読解</div><div class="rule-box">読解のヒント　aus … kommen＝～出身である ／ buchstabieren＝つづりを一文字ずつ言う ／ Spaß machen＝楽しい</div>
+<div class="lese-box">
+    Im Deutschkurs sind zwei Studenten. Sie heißen Max und Ren. Max kommt aus Deutschland. Ren kommt aus Japan, aus Tokio. Der Lehrer fragt: „Wie schreibt man Ihren Namen?" Ren buchstabiert seinen Namen: „R – E – N". Beiden macht der Kurs viel Spaß.
+  </div>
+<div class="mc-block">
+<div class="mc-frage">1. Wer kommt aus Tokio?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) Max</span>
+<span><span class="mc-kreis"></span> b) Ren</span>
+<span><span class="mc-kreis"></span> c) Der Lehrer</span>
+</div>
+<div class="mc-frage">2. Wie finden die Studenten den Kurs?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) Er ist langweilig.</span>
+<span><span class="mc-kreis"></span> b) Er macht Spaß.</span>
+<span><span class="mc-kreis"></span> c) Er ist zu schwer.</span>
+</div>
+<div class="mc-frage">3. Was fragt der Lehrer?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) Wie alt bist du?</span>
+<span><span class="mc-kreis"></span> b) Wo wohnst du?</span>
+<span><span class="mc-kreis"></span> c) Wie schreibt man Ihren Namen?</span>
+</div>
+<div class="mc-frage">4. Wer kommt aus Deutschland?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) Max</span>
+<span><span class="mc-kreis"></span> b) Ren</span>
+<span><span class="mc-kreis"></span> c) Niemand</span>
+</div>
+<div class="mc-frage">5. Wie buchstabiert Ren seinen Namen?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) R – E – I</span>
+<span><span class="mc-kreis"></span> b) M – A – X</span>
+<span><span class="mc-kreis"></span> c) R – E – N</span>
+</div>
+<div class="mc-frage" style="margin-top:4px;">✍️ Freie Zusatzfrage / 応用</div>
+<div class="small" style="color:#374151;">Wie buchstabiert man dein Heimatland auf Deutsch?（出身国のドイツ語名を一文字ずつ言いましょう。）</div>
+</div>
+<div class="kultur-box">
+<div class="kb-title">🌍 KULTURINFO #2: Buchstabieren im Alltag / 日常でつづりを伝えるとき</div>
+<div class="kb-de">Für die deutsche Aussprache gibt es viele Regeln, aber ein Buchstabe kann je nach Wort unterschiedlich klingen. Am Telefon helfen beim Buchstabieren oft zusätzliche Wörter, zum Beispiel „A wie Aachen", damit Namen und Adressen sicher verstanden werden.</div>
+<div class="kb-ja">ドイツ語の発音には規則がありますが、同じ文字でも単語によって音が変わります。電話で名前や住所を伝えるときは、A wie Aachen（アーヘンのA）のように例を添えると伝わりやすくなります。</div>
+</div>
+<div class="ha-box">
+<h4>🏠 HAUSAUFGABEN / 宿題　少しずつ練習しよう</h4>
+<div class="ha-item">1. 🔊 <strong>Sprechen / 話す:</strong> Sprich das Alphabet (A–Z) dreimal laut vor einem Spiegel durch.
+      <div class="ha-ja">鏡の前で A から Z まで3回声に出して読みましょう。</div>
+</div>
+<div class="ha-item">2. ✏️ <strong>Schreiben / 書く:</strong> Schreib deinen eigenen Vor- und Nachnamen auf ein Blatt Papier und buchstabiere ihn laut auf Deutsch. <span class="ha-ja">名前と名字をローマ字で紙に書き、ドイツ語で一文字ずつ声に出して読みましょう。</span>
+</div>
+<div class="ha-item">3. 👂 <strong>Hören / 聞き比べる:</strong> Sprich schon und schön direkt nacheinander. Achte auf die Zungenstellung. <span class="ha-ja">schon（もう）と schön（美しい）を続けて発音しましょう。唇はどちらも丸め、schön では舌を前に出します。</span>
+</div>
+<div class="ha-item">4. 🔁 <strong>Wiederholen / 復習:</strong> Übe fünf besonders wichtige bzw. ungewohnte Laute auf Seite 2–3 noch einmal laut: Ö, Ü, ch, Z, R.
+      <div class="ha-ja">2～3ページの Ö・Ü・ch・Z・R をもう一度声に出して練習しましょう。</div>
+</div>
+</div>
+<div class="antworten">
+<h4>✅ ANTWORTEN / 解答</h4>
+<p><strong>Übung 1:</strong> 1. müde   2. schön   3. Übung</p>
+<p><strong>Übung 2:</strong> 1. t (un<strong>t</strong>)   2. k (Ta<strong>k</strong>)   3. t (Kin<strong>t</strong>)   4. p (gel<strong>p</strong>)</p>
+<p><strong>Lesetext-MC:</strong> 1. b   2. b   3. c   4. a   5. c</p>
+<p><strong>Freie Zusatzfrage:</strong> Beispiel: <em>Japan = J – A – P – A – N.</em> Wenn dein Heimatland anders heißt, buchstabiere den deutschen Namen selbst und vergleiche anschließend Buchstabe für Buchstabe.</p>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 0 · Viel Erfolg! / この調子で頑張りましょう！</span>
+<span>Seite 5 / 5</span>
+</div>
+</div>
+<script>(() => {
+  'use strict';
+  const panel = document.createElement('section');
+  panel.id = 'audio-test';
+  panel.innerHTML = `<h2>Lektion 0 · Alphabet hören und nachsprechen</h2>
+  <p><strong>So öffnest du die Audioübung:</strong> Lade diese HTML-Datei aus Google Drive herunter und öffne sie in Chrome oder Edge. Die Hörbuttons funktionieren nicht direkt in der Drive-Vorschau.</p><p lang="ja">ファイルを保存し、Chrome または Edge で開いてください。プレビューでは音が出ない場合があります。</p>
+  <p><strong>Buchstabenname ≠ Laut im Wort.</strong> „B“ heißt „Be“. Im Wort „Bein“ hörst du /b/ ohne zusätzliches „e“. Die Namensbuttons sprechen den Buchstaben in einem kurzen Satz.</p>
+  <p lang="ja">「文字名」では短い文の中で文字の名前を、「例語」では単語を聞けます。B の名前は [beː] ですが、Bein の最初の音は [b] です。聞いた後に声に出しましょう。</p>
+  <div class="audio-controls"><label>Deutsche Stimme / ドイツ語音声 <select id="audio-voice"></select></label>
+  <label>Tempo / 速度 <select id="audio-rate"><option value="1">Normal</option><option value="0.8">Langsam</option></select></label>
+  <label>Nachsprechpause / 練習の間隔 <select id="audio-gap"><option value="2000">2 Sekunden</option><option value="4000">4 Sekunden</option></select></label></div>
+  <div class="audio-controls"><button id="audio-all" data-audio>▶ A–Z mit Beispielwörtern</button><button id="audio-special" data-audio>▶ Ä · Ö · Ü · ß mit Wörtern</button><button id="audio-stop">■ Stopp / 停止</button></div>
+  <p id="audio-status" role="status" aria-live="polite">Deutsche Stimmen werden geladen …</p>
+  <details><summary>Anleitung / 使い方</summary><p>1. Oben eine deutsche Stimme auswählen. 2. Neben einem Buchstaben oder Beispielwort auf den Hörbutton klicken. 3. Zuhören und laut nachsprechen. Mit „Langsam“ das Tempo reduzieren. Für die ganze Reihe „A–Z mit Beispielwörtern“ wählen. „Stopp“ beendet die Wiedergabe.</p><p lang="ja">ドイツ語の音声を選び、ボタンを押します。ゆっくり聞くには Langsam を選びます。A–Z は全26文字と例語、Ä・Ö・Ü・ß は特殊文字と例語です。Stopp で停止します。</p><p>Die verfügbaren Stimmen hängen von deinem Gerät und Browser ab. Manche Stimmen benötigen Internet.</p><p lang="ja">利用できる音声は端末とブラウザーによって異なります。インターネット接続が必要な場合があります。</p></details>`;
+  document.body.prepend(panel);
+  const style = document.createElement('style');
+  style.textContent = `#audio-test{max-width:1000px;margin:20px auto;padding:24px;background:#edf5ff;border:1px solid #bbd0eb;border-radius:16px;font:15px/1.5 'Segoe UI',sans-serif;color:#163657}#audio-test h2{font-size:25px;margin:0 0 10px}#audio-test p{margin:8px 0}#audio-test details{margin-top:12px}.audio-controls{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px;align-items:end}.audio-controls label{display:flex;flex-direction:column;gap:4px}#audio-test select,#audio-test button,.audio-button{padding:8px 12px;border:1px solid #a7bed8;border-radius:7px;background:white;color:#153754;font:14px 'Segoe UI',sans-serif;cursor:pointer}#audio-test select{max-width:100%}.audio-button{margin:4px 2px;display:inline-block;font-size:12px}button[data-audio]:disabled{opacity:.45;cursor:not-allowed}.audio-playing{outline:3px solid #f1ad30!important;background:#fff2cd!important}#audio-status{font-weight:600;min-height:24px}button:focus-visible,select:focus-visible{outline:3px solid #e09d30;outline-offset:2px}@media screen{.page{width:min(1000px,calc(100% - 24px));min-height:0;padding:28px;margin:16px auto}.alphabet-table td{font-size:14px!important;padding:8px!important}.alphabet-table th{font-size:12px!important}.alphabet-table td:first-child{min-width:125px}.alphabet-table td:nth-child(3){min-width:145px}}@media(max-width:650px){#audio-test{margin:12px;padding:16px}.page{overflow-x:auto;padding:14px}.alphabet-table{min-width:720px}.audio-controls{display:block}.audio-controls label,.audio-controls button{margin:8px 0}}@media print{#audio-test,.audio-button{display:none!important}.audio-playing{outline:0!important}}`;
+  document.head.append(style);
+  const status = document.getElementById('audio-status');
+  const select = document.getElementById('audio-voice');
+  const synth = window.speechSynthesis;
+  const supported = !!synth && typeof window.SpeechSynthesisUtterance === 'function';
+  let voices = [], generation = 0, timer = null, watchdog = null, active = null, retained = null;
+  const rows = Array.from(document.querySelectorAll('table')).find(t => t.textContent.includes('文字名（IPA）'));
+  if (!rows) { status.textContent = 'Alphabet-Tabelle nicht gefunden.'; return; }
+  rows.classList.add('alphabet-table');
+  function reset(message) {
+    generation++; clearTimeout(timer); clearTimeout(watchdog);
+    if (supported) synth.cancel();
+    active?.classList.remove('audio-playing'); active = null; retained = null;
+    if (message) status.textContent = message;
+  }
+  function play(items) {
+    reset();
+    const voice = voices.find(v => v.voiceURI === select.value);
+    if (!supported || !voice) { status.textContent = 'Keine deutsche Stimme verfügbar. Öffne die Datei in Chrome oder Edge mit einer deutschen Sprachstimme.'; return; }
+    const token = generation;
+    const rate = Number(document.getElementById('audio-rate').value);
+    const gap = Number(document.getElementById('audio-gap').value);
+    let i = 0;
+    function next() {
+      if (token !== generation) return;
+      active?.classList.remove('audio-playing');
+      if (i >= items.length) { active = null; retained = null; status.textContent = '終了しました。もう一度聞きたい単語を選べます。'; return; }
+      const item = items[i++]; active = item.el; active?.classList.add('audio-playing');
+      status.textContent = `Hören (${i}/${items.length}): ${item.label}`;
+      const u = new SpeechSynthesisUtterance(item.text); retained = u;
+      u.voice = voice; u.lang = voice.lang; u.rate = rate;
+      u.onend = () => { if (token !== generation) return; clearTimeout(watchdog); status.textContent = '声に出しましょう：' + item.label; timer = setTimeout(next, gap); };
+      u.onerror = event => { if (token !== generation) return; reset('Wiedergabe fehlgeschlagen (' + event.error + '). 別のドイツ語音声を選んでください。'); };
+      watchdog = setTimeout(() => { if (token === generation) reset('応答がありません。別のドイツ語音声でやり直してください。'); }, 20000);
+      synth.speak(u);
+    }
+    next();
+  }
+  function button(parent, label, text, readable) {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'audio-button'; b.dataset.audio = '';
+    b.textContent = label; b.setAttribute('aria-label', readable); b.onclick = () => play([{text, label:readable, el:b}]); parent.append(b); return b;
+  }
+  const entries = [];
+  for (const row of rows.querySelectorAll('tbody tr')) {
+    const cells = row.querySelectorAll('td'); if (cells.length < 3) continue;
+    const letter = cells[0].textContent.trim().split(/\s/)[0];
+    const wordCopy = cells[2].cloneNode(true);
+    wordCopy.querySelectorAll('span.der,span.die,span.das').forEach(el => el.after(document.createTextNode(' ')));
+    const word = wordCopy.textContent.trim().replace(/\s+/g,' ');
+    const letterText = letter === 'ß' ? 'Dieser Buchstabe heißt Eszett.' : `Der Buchstabe ${letter}.`;
+    const lb = button(cells[0], '🔊 文字名', letterText, 'Buchstabenname: ' + letter);
+    const wb = button(cells[2], '🔊 例語', word, 'Beispielwort: ' + word);
+    entries.push([{text:letterText,label:'Buchstabenname: '+letter,el:lb},{text:word,label:word,el:wb}]);
+  }
+  document.querySelectorAll('.phon-word-de').forEach(el => { const word = el.textContent.replace(/\([^)]*\)/g, "").replace(/\s+/g, " ").trim(); button(el.parentElement, '🔊 聞く', word, word); });
+  document.getElementById('audio-all').onclick = () => play(entries.slice(0,26).flat());
+  document.getElementById('audio-special').onclick = () => play(entries.slice(26).flat());
+  document.getElementById('audio-stop').onclick = () => reset('停止しました。');
+  function populate() {
+    const previous = select.value;
+    voices = supported ? synth.getVoices().filter(v => /^de(?:[-_]|$)/i.test(v.lang)) : [];
+    select.replaceChildren();
+    voices.forEach(v => { const o = document.createElement('option'); o.value = v.voiceURI; o.textContent = v.name + ' · ' + v.lang; select.append(o); });
+    if (voices.some(v => v.voiceURI === previous)) select.value = previous;
+    else if (voices.length) select.value = (voices.find(v => /^de[-_]DE$/i.test(v.lang)) || voices[0]).voiceURI;
+    document.querySelectorAll('[data-audio]').forEach(b => b.disabled = !voices.length);
+    if (!voices.length) { if (active) reset(); status.textContent = supported ? 'ドイツ語音声が見つかりません。Chrome または Edge で開き、端末のドイツ語音声を確認してください。' : '音声合成に対応した Chrome または Edge で開いてください。'; }
+    else if (!active) status.textContent = '準備ができました。文字名または例語を選んでください。';
+  }
+  select.onchange = () => reset('音声を変更しました。再生ボタンを選びましょう。');
+  if (supported) synth.addEventListener('voiceschanged', populate);
+  populate(); window.addEventListener('pagehide', () => reset());
+})();
+</script></body>
+</html>

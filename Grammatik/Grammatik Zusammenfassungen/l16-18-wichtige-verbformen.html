@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wichtige Verbformen – Lektion 16–18</title>
+<style>
+  @page { size: A4 landscape; margin: 6mm; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; padding:0; }
+  body {
+    background:#eef2f5; color:#24323d;
+    font-family:Inter,"Segoe UI",Arial,sans-serif;
+  }
+  .page {
+    width:297mm; min-height:210mm; margin:18px auto; background:#fff;
+    padding:7mm 9mm 6mm; box-shadow:0 8px 28px rgba(30,50,65,.14);
+  }
+  header { display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:3mm; }
+  h1 { margin:0; font-size:19.5pt; letter-spacing:-.4px; color:#173f55; line-height:1.04; }
+  h1 .vi { font-size:13pt; font-weight:650; color:#6d7e89; }
+  .subtitle { margin-top:1.3mm; color:#6d7e89; font-size:9pt; }
+  .badge {
+    background:#e8f4f2; color:#23766d; border:1px solid #b9ddd8;
+    border-radius:999px; padding:2mm 3.4mm; font-weight:700; font-size:8.4pt;
+  }
+  .section-title {
+    display:flex; align-items:center; gap:2.2mm; margin:0 0 1.15mm;
+    color:#173f55; font-size:10.7pt; font-weight:800;
+  }
+  .section-title span {
+    width:6mm; height:2.2mm; border-radius:3mm; background:#54a79e; display:inline-block;
+  }
+  .grid-top { display:grid; grid-template-columns:1.55fr .95fr; gap:3mm; margin-bottom:2.4mm; }
+  .grid-bottom { display:grid; grid-template-columns:1.08fr .92fr; gap:3mm; }
+  table {
+    width:100%; border-collapse:separate; border-spacing:0; table-layout:fixed;
+    border:1px solid #dbe4e9; border-radius:8px; overflow:hidden;
+    font-size:8pt; margin-bottom:1.8mm;
+  }
+  th,td {
+    padding:1.3mm 1mm; text-align:center;
+    border-right:1px solid #e2e9ed; border-bottom:1px solid #e2e9ed;
+  }
+  th:last-child,td:last-child { border-right:0; }
+  tr:last-child td { border-bottom:0; }
+  thead th { background:#173f55; color:#fff; font-size:8.35pt; font-weight:750; }
+  tbody td:first-child { background:#f1f5f7; font-weight:800; color:#36505f; }
+  tbody tr:nth-child(even) td:not(:first-child) { background:#fafcfd; }
+
+  .special { color:#b34338; font-weight:850; background:#fff4f1 !important; }
+  .split { color:#26796f; font-weight:850; }
+  .structure { color:#173f55; font-weight:850; background:#eef6fa !important; }
+
+  .box {
+    border:1px solid #dbe4e9; border-radius:8px; background:#f8fafb;
+    padding:2mm 2.4mm; font-size:7.75pt; line-height:1.25;
+  }
+  .box strong { color:#173f55; }
+  .box .vi { color:#6d7e89; }
+  .rules {
+    display:grid; grid-template-columns:1fr 1fr 1fr; gap:1.8mm;
+    margin-top:.5mm;
+  }
+  .rule {
+    border:1px solid #e1e8ec; border-radius:7px; padding:1.5mm 1.7mm;
+    background:#f5f8fa; font-size:7.3pt; line-height:1.18;
+  }
+  .rule b { color:#173f55; }
+
+  .weather-stack { display:grid; gap:1.8mm; }
+  .weather-mini {
+    border:1px solid #dbe4e9; border-radius:8px; overflow:hidden;
+    background:#fff;
+  }
+  .weather-mini .row {
+    display:grid; grid-template-columns:43% 57%;
+    border-bottom:1px solid #e2e9ed; font-size:7.75pt;
+  }
+  .weather-mini .row:last-child { border-bottom:0; }
+  .weather-mini .row div { padding:1.45mm 1.7mm; }
+  .weather-mini .row div:first-child { background:#f1f5f7; font-weight:800; color:#36505f; }
+  .weather-note {
+    border-radius:7px; padding:1.7mm 2mm; background:#eef6fa;
+    border:1px solid #dceaf1; font-size:7.4pt; line-height:1.25;
+  }
+
+  .health-table td:first-child { width:38%; }
+  .doctor-table td:first-child { width:34%; }
+
+  .legend {
+    display:grid; grid-template-columns:1fr 1fr 1fr; gap:3mm; margin-top:2.2mm;
+  }
+  .legend div {
+    border-radius:7px; padding:1.55mm 2mm; background:#f5f8fa;
+    border:1px solid #e1e8ec; font-size:7.25pt; line-height:1.16;
+  }
+  .legend strong { color:#173f55; }
+  .dot {
+    display:inline-block; width:2.2mm; height:2.2mm; border-radius:50%;
+    margin-right:1.3mm; vertical-align:-.2mm; background:#b34338;
+  }
+  .dot.green { background:#26796f; }
+  .dot.blue { background:#173f55; }
+
+  footer { margin-top:1mm; text-align:right; color:#8a98a1; font-size:7.2pt; }
+
+  @media print {
+    html,body { width:100%; height:auto; overflow:visible; background:#fff; }
+    .page {
+      width:auto; min-height:0; height:auto; margin:0; padding:0;
+      box-shadow:none; overflow:visible;
+    }
+    table,.box,.rules,.legend,.grid-top,.grid-bottom { break-inside:avoid; page-break-inside:avoid; }
+  }
+
+/* Japanese font fallback and expandable HTML pages. */
+body{font-family:Arial,"Yu Gothic","Meiryo","Noto Sans CJK JP",sans-serif;}
+.page{height:auto!important;overflow:visible!important;}
+@media screen{.page{max-width:100%;}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div>
+      <h1>Wichtige Verbformen · Lektion 16–18 <span class="vi" lang="ja">· 重要な動詞の形・第16〜18課</span></h1>
+      <div class="subtitle">Imperativ · Wetter · Gesundheit · 命令形・天気・健康</div>
+    </div>
+    <div class="badge">DEUTSCH A1</div>
+  </header>
+
+  <div class="grid-top">
+    <section>
+      <div class="section-title"><span></span>L16 · Imperativ · 命令形</div>
+      <table>
+        <thead>
+          <tr><th>Infinitiv</th><th>du</th><th>ihr</th><th>Sie</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>gehen</td><td>Geh!</td><td>Geht!</td><td>Gehen Sie!</td></tr>
+          <tr><td>fahren</td><td>Fahr!</td><td>Fahrt!</td><td>Fahren Sie!</td></tr>
+          <tr><td>abbiegen ↔</td><td class="split">Bieg ab!</td><td class="split">Biegt ab!</td><td class="split">Biegen Sie ab!</td></tr>
+          <tr><td>nehmen</td><td class="special">Nimm!</td><td>Nehmt!</td><td>Nehmen Sie!</td></tr>
+          <tr><td>bleiben</td><td>Bleib!</td><td>Bleibt!</td><td>Bleiben Sie!</td></tr>
+        </tbody>
+      </table>
+
+      <div class="rules">
+        <div class="rule"><b>du</b> → Verbstamm, kein Pronomen<br><b>gehen → Geh!</b><br><span style="color:#6d7e89">語幹を使い、代名詞を付けません。</span></div>
+        <div class="rule"><b>ihr</b> → ihr-Form ohne Pronomen<br><b>ihr geht → Geht!</b><br><span style="color:#6d7e89">ihr の活用形から代名詞を除きます。</span></div>
+        <div class="rule"><b>Sie</b> → Infinitiv + Sie<br><b>Gehen Sie!</b><br><span style="color:#6d7e89">不定詞＋Sie。</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title"><span></span>L17 · Wetter · 天気</div>
+      <div class="weather-stack">
+        <div class="weather-mini">
+          <div class="row"><div>es regnet</div><div>Heute <b>regnet es</b>.</div></div>
+          <div class="row"><div>es schneit</div><div>Heute <b>schneit es</b>.</div></div>
+          <div class="row"><div>es donnert</div><div>Heute <b>donnert es</b>.</div></div>
+        </div>
+
+        <div class="weather-mini">
+          <div class="row"><div>es ist + Adjektiv</div><div>Es ist sonnig / windig / kalt / warm.</div></div>
+          <div class="row"><div>es sind + Grad</div><div>Es sind 20 Grad.</div></div>
+        </div>
+
+        <div class="weather-note">
+          <b>🌧 Verb:</b> Es regnet. / Es schneit.<br>
+          <b>☀ Adjektiv:</b> Es ist sonnig. / Es ist kalt.<br>
+          <b>🌡 Temperatur:</b> Es sind 20 Grad.<br>
+          <span style="color:#6d7e89">ドイツ語で天気を表す3つの重要なパターン。</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="grid-bottom">
+    <section>
+      <div class="section-title"><span></span>L18 · Gesundheit · 健康</div>
+      <table class="health-table">
+        <thead><tr><th>Muster</th><th>Beispiel</th></tr></thead>
+        <tbody>
+          <tr><td class="split">wehtun ↔</td><td>Mein Kopf <b class="split">tut weh</b>.</td></tr>
+          <tr><td class="split">wehtun ↔</td><td>Meine Hand <b class="split">tut weh</b>.</td></tr>
+          <tr><td>haben + Schmerzen</td><td>Ich <b>habe Kopfschmerzen</b>.</td></tr>
+          <tr><td>haben + Schmerzen</td><td>Ich <b>habe Halsschmerzen</b>.</td></tr>
+          <tr><td>haben + Symptom</td><td>Ich <b>habe Fieber</b>.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <div class="section-title"><span></span>Beim Arzt · 診察時</div>
+      <table class="doctor-table">
+        <thead><tr><th>Infinitiv</th><th>Arzt sagt</th></tr></thead>
+        <tbody>
+          <tr><td>öffnen</td><td><b>Öffnen Sie</b> den Mund!</td></tr>
+          <tr><td>nehmen</td><td><b>Nehmen Sie</b> diese Tabletten!</td></tr>
+          <tr><td>trinken</td><td><b>Trinken Sie</b> viel Wasser!</td></tr>
+          <tr><td>bleiben</td><td><b>Bleiben Sie</b> im Bett!</td></tr>
+        </tbody>
+      </table>
+      <div class="box">
+        <strong>Gleiche Grammatik, anderer Kontext · 同じ文法、異なる場面</strong><br>
+        L16: <b>Gehen Sie geradeaus!</b> &nbsp;→&nbsp;
+        L18: <b>Öffnen Sie den Mund!</b>
+      </div>
+    </section>
+  </div>
+
+  <div class="legend">
+    <div><span class="dot"></span><strong>Achtung · 注意</strong><br>Besondere Form: <b>Nimm!</b><br><span style="color:#6d7e89">特殊な形。</span></div>
+    <div><span class="dot green"></span><strong>↔ Trennbar · 分離動詞</strong><br><b>Bieg ... ab</b>, <b>tut ... weh</b>.<br><span style="color:#6d7e89">分離部分は最後に置きます。</span></div>
+    <div><span class="dot blue"></span><strong>Feste Struktur · 定型表現</strong><br><b>es regnet</b>, <b>es ist ...</b>, <b>es sind ... Grad</b>.<br><span style="color:#6d7e89">覚えておきたい文のパターン。</span></div>
+  </div>
+
+  <footer>Übersichtsblatt · Lektion 16–18</footer>
+</div>
+</body>
+</html>

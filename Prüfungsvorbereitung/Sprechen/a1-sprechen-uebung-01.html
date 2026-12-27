@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ドイツ語 A1・会話練習</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#18332e;background:#f2f6f3}*{box-sizing:border-box}body{margin:0}header{background:#173e35;color:white;padding:36px max(20px,calc((100vw - 960px)/2))}header p{color:#d4e9df;max-width:700px}h1{font-size:clamp(28px,5vw,42px);margin:8px 0}main{max-width:960px;margin:auto;padding:24px 18px}nav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}button,input,select{font:inherit}button{cursor:pointer;border:1px solid #b3cbc0;border-radius:10px;padding:12px 18px;background:white;color:#173e35}button.active,.primary{background:#23664f;color:white;border-color:#23664f}button:focus-visible,input:focus-visible{outline:3px solid #df9b31;outline-offset:3px}.panel{background:white;border:1px solid #dce6df;border-radius:20px;padding:clamp(20px,4vw,36px);box-shadow:0 8px 30px #173e3508}.muted{color:#536c62}.badge{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#477b65}.card{text-align:center;background:#f3f7f1;border:2px solid #cdddcc;border-radius:16px;padding:32px 15px;margin:24px 0}.word{font-size:36px;font-weight:750;margin:12px 0}.picture{font-size:80px;line-height:1.3}.actions{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}.answer{background:#eaf4ef;border-left:4px solid #368466;padding:18px;border-radius:8px;margin-top:20px}.answer p{margin:9px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{display:block;font-size:14px;font-weight:650}input{width:100%;padding:11px;border:1px solid #b6c9bf;border-radius:8px;margin-top:5px}details{margin:18px 0;line-height:1.6}summary{cursor:pointer;font-weight:650}.checklist label{font-weight:400;margin:10px 0}.checklist input{width:auto;margin-right:8px}.footer{font-size:13px;line-height:1.6;margin-top:24px}a{color:#23664f}.hidden{display:none}@media(max-width:550px){.grid{grid-template-columns:1fr}nav button{flex:1;padding:10px}.word{font-size:29px}}
+</style>
+</head>
+<body>
+<header><div class="badge" style="color:#aad5ba">話す・確認する・繰り返す</div><h1>ドイツ語 A1・会話練習</h1><p>自分のペースで3つのパートを練習しましょう。まず声に出して答え、それから解答例と比べましょう。</p></header>
+<main>
+<nav aria-label="会話練習のパート"><button class="active" data-part="1">1 · 自己紹介</button><button data-part="2">2 · 質問と応答</button><button data-part="3">3 · お願いする</button></nav>
+<section class="panel" id="content" aria-live="polite"></section>
+<details><summary>一人で練習する方法</summary><ol><li>まず、例を見ずに声に出して答えましょう。</li><li>解答例と比べましょう。場面に合っていれば、言い方が違っても大丈夫です。</li><li>一人で両方の役を演じるか、二人で交代しましょう。</li><li>例を閉じて、もう一度話しましょう。</li></ol><p>音声は自動採点されません。スマートフォンで録音して聞き直してみましょう。</p></details>
+<div class="footer">成人向けの Goethe-Zertifikat A1 と telc Deutsch A1 に合わせて作成した独自の練習問題です。公式の試験問題ではありません。試験の詳細は <a href="https://www.goethe.de/resources/files/pdf38/start_deutsch_1_modellsatz_geaendert11.pdf" target="_blank" rel="noopener">Goethe の模擬試験</a>と<a href="https://www.telc.net/en/language-examinations/certificate-exams/german/start-german1-telc-german-a1/" target="_blank" rel="noopener">telc の試験案内</a>をご覧ください。入力内容はページを閉じたり再読み込みしたりすると消えます。</div>
+</main>
+<script>
+const questions=[
+['Essen und Trinken','Frühstück','Was essen Sie zum Frühstück?','Ich esse Brot und Eier.'],
+['Essen und Trinken','Kaffee','Trinken Sie gern Kaffee?','Ja, ich trinke gern Kaffee.'],
+['Essen und Trinken','Lieblingsessen','Was ist Ihr Lieblingsessen?','Mein Lieblingsessen ist Pizza.'],
+['Essen und Trinken','Restaurant','Gehen Sie gern ins Restaurant?','Ja, am Wochenende.'],
+['Essen und Trinken','Wasser','Trinken Sie viel Wasser?','Ja, jeden Tag.'],
+['Einkaufen','Supermarkt','Wo kaufen Sie Lebensmittel?','Ich kaufe im Supermarkt ein.'],
+['Einkaufen','Brot','Wo kaufen Sie Brot?','Beim Bäcker.'],
+['Einkaufen','Preis','Wie viel kostet ein Brot?','Ein Brot kostet drei Euro.'],
+['Einkaufen','Samstag','Kaufen Sie am Samstag ein?','Ja, am Samstagmorgen.'],
+['Einkaufen','Obst','Welches Obst kaufen Sie gern?','Ich kaufe gern Äpfel.'],
+['Freizeit','Musik','Welche Musik hören Sie gern?','Ich höre gern Popmusik.'],
+['Freizeit','Sport','Machen Sie gern Sport?','Ja, ich spiele Fußball.'],
+['Freizeit','Kino','Gehen Sie gern ins Kino?','Ja, sehr gern.'],
+['Freizeit','Wochenende','Was machen Sie am Wochenende?','Ich treffe Freunde.'],
+['Freizeit','Buch','Lesen Sie gern Bücher?','Ja, ich lese gern.'],
+['Arbeit','Beruf','Was sind Sie von Beruf?','Ich bin Lehrer.'],
+['Arbeit','Arbeitszeit','Wann arbeiten Sie?','Ich arbeite von neun bis fünf Uhr.'],
+['Arbeit','Pause','Wann machen Sie Pause?','Um zwölf Uhr.'],
+['Arbeit','Computer','Arbeiten Sie am Computer?','Ja, jeden Tag.'],
+['Arbeit','Arbeitsplatz','Wo arbeiten Sie?','Ich arbeite in einem Büro.'],
+['Wohnen','Wohnung','Ist Ihre Wohnung groß?','Nein, meine Wohnung ist klein.'],
+['Wohnen','Zimmer','Wie viele Zimmer hat Ihre Wohnung?','Meine Wohnung hat drei Zimmer.'],
+['Wohnen','Balkon','Haben Sie einen Balkon?','Ja, ich habe einen Balkon.'],
+['Wohnen','Stadt','In welcher Stadt wohnen Sie?','Ich wohne in Berlin.'],
+['Wohnen','Küche','Ist Ihre Küche groß?','Ja, sie ist groß.'],
+['Reisen','Urlaub','Wo machen Sie Urlaub?','Ich mache Urlaub in Italien.'],
+['Reisen','Zug','Fahren Sie gern mit dem Zug?','Ja, sehr gern.'],
+['Reisen','Hotel','Wo schlafen Sie im Urlaub?','Ich schlafe in einem Hotel.'],
+['Reisen','Fahrkarte','Wo kaufen Sie Ihre Fahrkarte?','Am Bahnhof.'],
+['Reisen','Auto','Reisen Sie mit dem Auto?','Ja, manchmal.']
+];
+const requests=[["💧", "水を一杯もらう", "Geben Sie mir bitte ein Glas Wasser.", "Ja, gern."], ["☕", "コーヒーを一杯頼む", "Bringen Sie mir bitte einen Kaffee.", "Ja, gern."], ["🖊️", "ペンをもらう", "Geben Sie mir bitte einen Stift.", "Ja, hier bitte."], ["📖", "本を取ってもらう", "Geben Sie mir bitte das Buch.", "Ja, gern."], ["📱", "携帯電話を借りる", "Kann ich bitte Ihr Handy benutzen?", "Ja, natürlich."], ["🪟", "開いている窓を閉めてもらう", "Machen Sie bitte das Fenster zu.", "Ja, gern."], ["🚪", "閉まっているドアを開けてもらう", "Machen Sie bitte die Tür auf.", "Ja, gern."], ["💡", "照明をつけてもらう", "Machen Sie bitte das Licht an.", "Ja, natürlich."], ["🪑", "椅子を借りる", "Kann ich bitte den Stuhl haben?", "Ja, hier bitte."], ["🧂", "塩を取ってもらう", "Geben Sie mir bitte das Salz.", "Ja, gern."], ["🍞", "パンを取ってもらう", "Geben Sie mir bitte das Brot.", "Ja, hier bitte."], ["🍎", "りんごを一つもらう", "Geben Sie mir bitte einen Apfel.", "Ja, gern."], ["🗺️", "地図を見せてもらう", "Zeigen Sie mir bitte die Karte.", "Ja, gern."], ["📷", "写真を撮ってもらう", "Machen Sie bitte ein Foto.", "Ja, gern."], ["🧳", "スーツケースを運ぶのを手伝ってもらう", "Helfen Sie mir bitte mit dem Koffer.", "Ja, natürlich."], ["🧾", "会計をお願いする", "Bringen Sie mir bitte die Rechnung.", "Ja, gern."], ["⌚", "時刻を尋ねる", "Sagen Sie mir bitte, wie spät es ist.", "Es ist zehn Uhr."], ["🔇", "ラジオの音量を下げてもらう", "Machen Sie bitte das Radio leiser.", "Ja, gern."], ["🚭", "ここではたばこを吸わないようにお願いする", "Rauchen Sie hier bitte nicht.", "Ja, natürlich. Entschuldigung."], ["🍽️", "お皿を一枚もらう", "Geben Sie mir bitte einen Teller.", "Ja, hier bitte."]];
+let part=1,indexes={2:0,3:0},introduction='',profile={};
+const el=document.getElementById('content');
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function checks(){return '<div class="checklist"><p><strong>自己チェック</strong></p><label><input type="checkbox">課題に沿って話せた。</label><label><input type="checkbox">相手に伝わるようにはっきり話せた。</label><label><input type="checkbox">例を見ずにもう一度言える。</label></div>';}
+function render(){document.querySelectorAll('[data-part]').forEach(b=>b.classList.toggle('active',+b.dataset.part===part));
+if(part===1){el.innerHTML='<div class="badge">Teil 1 · Sich vorstellen</div><h2>自己紹介</h2><p class="muted">自分のことをドイツ語で話しましょう。入力せずに項目を見て話すだけでも練習できます。</p><div class="grid">'+[['name','Name','Ren Sato'],['age','Alter · 年齢','25'],['country','Land · 出身国','Japan'],['city','Wohnort · 居住地','Tokio'],['languages','Sprachen · 話せる言語','Japanisch, Englisch und ein bisschen Deutsch'],['job','Beruf · 職業','Lehrer'],['hobby','Hobby · 趣味（文で入力）','Ich höre gerne Musik']].map(([id,label,ph])=>'<label>'+label+'<input id="'+id+'" placeholder="'+ph+'" value="'+escapeHtml(profile[id]||'')+'"></label>').join('')+'</div><div class="actions"><button class="primary" id="reveal">自己紹介の例を見る</button></div><div id="answer" class="answer hidden"></div><details><summary>追加練習・つづりと数字</summary><p><strong>試験官：</strong> Buchstabieren Sie bitte Ihren Familiennamen.<br><strong>解答例：</strong> Sato: S – A – T – O.</p><p><strong>試験官：</strong> Wie ist Ihre Telefonnummer?<br><strong>解答例：</strong> Null eins sieben sechs, zwei drei vier fünf sechs sieben acht.</p><p>自分の姓のつづりと架空の電話番号を声に出して練習しましょう。</p></details>'+checks();
+el.querySelectorAll('input[id]').forEach(i=>i.addEventListener('input',()=>{profile[i.id]=i.value;document.getElementById('answer').classList.add('hidden');}));
+document.getElementById('reveal').onclick=()=>{const v=(id,def)=>profile[id]?.trim()||def;introduction=`Ich heiße ${v('name','Ren Sato')}. Ich bin ${v('age','25')} Jahre alt. Ich komme aus ${v('country','Japan')}. Ich wohne in ${v('city','Tokio')}. Ich spreche ${v('languages','Japanisch, Englisch und ein bisschen Deutsch')}. Ich bin ${v('job','Lehrer')} von Beruf. ${v('hobby','Ich höre gerne Musik').replace(/[.!?]+$/, '')}.`;document.getElementById('answer').innerHTML='<strong>自己紹介の例</strong><p lang="de">'+escapeHtml(introduction)+'</p><p class="muted">空欄には例が入ります。文法の自動チェックはありません。冠詞が必要な国名は、国名欄に der Türkei や den USA のように入力してください。</p>';document.getElementById('answer').classList.remove('hidden');};return;}
+const data=part===2?questions:requests,i=indexes[part],c=data[i];
+el.innerHTML='<div class="badge">Teil '+part+' · '+(part===2?'Informationen erfragen und geben':'Bitten formulieren und darauf reagieren')+'</div><h2>'+(part===2?'質問してから答えましょう':'お願いする, then respond')+'</h2><p class="muted">'+(part===2?'テーマとドイツ語のキーワードを使って質問しましょう。次に短く答えましょう。':'絵と状況に合わせて丁寧にお願いしましょう。次に相手の立場で答えましょう。')+'</p><div class="card"><div class="badge">カード '+(i+1)+' / '+data.length+'</div>'+(part===2?'<p>Thema: <strong lang="de">'+c[0]+'</strong></p><div class="word" lang="de">'+c[1]+'</div>':'<div class="picture" role="img" aria-label="'+c[1]+'">'+c[0]+'</div><p>'+c[1]+'</p>')+'</div><div class="actions"><button class="primary" id="reveal">解答例を開く・閉じる</button><button id="previous">← 前へ</button><button id="next">次へ →</button><button id="random">ランダムに選ぶ</button></div><div id="answer" class="answer hidden"><strong>解答例</strong><p lang="de"><b>A:</b> '+c[2]+'</p><p lang="de"><b>B:</b> '+c[3]+'</p><p class="muted">場面に合い、相手に伝われば、ほかの答え方でも大丈夫です。</p></div>'+checks();
+document.getElementById('reveal').onclick=()=>document.getElementById('answer').classList.toggle('hidden');
+for(const [id,step] of [['previous',-1],['next',1]])document.getElementById(id).onclick=()=>{indexes[part]=(i+step+data.length)%data.length;render();};
+document.getElementById('random').onclick=()=>{indexes[part]=(i+1+Math.floor(Math.random()*(data.length-1)))%data.length;render();};
+}
+document.querySelectorAll('[data-part]').forEach(b=>b.onclick=()=>{part=+b.dataset.part;render();});render();
+</script>
+</body>
+</html>
+

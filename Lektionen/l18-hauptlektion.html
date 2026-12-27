@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Deutsch A1 — Lektion 18</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 8mm 13mm 4mm 13mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.plural { display:inline-block; background:#fef9c3; color:#854d0e; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 4px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 90px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 5px 9px; margin-bottom: 4px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0 6px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 1px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 5px 8px; margin-bottom: 4px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 2px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 5px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 5px 9px; margin: 4px 0; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.2; font-size: 11px; }
+.compact .doc-header { padding-bottom: 3px; margin-bottom: 5px; }
+.compact .section-title { margin: 5px 0 3px 0; }
+.compact table { margin-bottom: 3px; }
+.compact table.vocab th, .compact table.vocab td { padding: 2px 5px; }
+.compact .gram-box { padding: 4px 8px; margin-bottom: 3px; }
+.compact .tip-box { padding: 3px 7px; margin: 2px 0; }
+.compact .warn-box { padding: 3px 7px; margin: 2px 0 5px 0; }
+.compact .ubung-header { padding: 2px 8px; }
+.compact .ubung-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .fill-line { margin-bottom: 1px; }
+.compact .footer { margin-top: 3px; padding-top: 2px; }
+.compact .phon-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .kultur-box { padding: 4px 9px; margin: 3px 0 5px 0; }
+.compact .dialog-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .lese-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .mc-block { margin-bottom: 3px; }
+.compact .mc-optionen { margin-bottom: 4px; }
+.compact .ha-box { padding: 4px 9px; }
+.compact .antworten { padding: 4px 9px; }
+.compact .wiederholung-box { padding: 4px 9px; margin-bottom: 5px; }
+.compact .karten-grid { margin-top: 3px; gap: 6px; }
+.compact .sprech-karte { padding: 5px 7px; }
+.compact .sprech-karte .karte-num { padding: 1px 7px; margin-bottom: 3px; }
+.compact .sprech-karte .wort-pill { font-size: 11.5px; padding: 2px 5px; margin-bottom: 3px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 3px; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 3px; }
+.compact .game-header { padding: 2px 8px; }
+.compact .game-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .wuerfel-grid { margin: 3px 0 4px 0; gap: 6px; }
+.compact .wuerfel-spalte { padding: 4px 6px; }
+.compact .baukasten-box { padding: 5px 10px; margin-bottom: 4px; }
+.compact .brief-karte { padding: 6px 9px; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .prompt-tag.satz { background: #fef3c7; color: #92400e; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .baukasten-box & .brief-karte: Schreib-Format (wiederverwendet aus L6/L12/L13/L15) ===== */
+.baukasten-box { border: 1px solid #fde68a; border-radius: 8px; padding: 7px 12px; background: #fffbeb; margin-bottom: 6px; }
+.baukasten-title { font-size: 10.5px; font-weight: 700; color: #92400e; margin-bottom: 4px; }
+.baukasten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px 10px; }
+.baukasten-kategorie-label { font-size: 9px; font-weight: 700; text-transform: uppercase; color: #b45309; margin-bottom: 3px; border-bottom: 1px solid #fde68a; padding-bottom: 2px; }
+.baukasten-phrase { font-size: 10px; color: #1a1a1a; margin-bottom: 4px; background: white; border: 1px solid #fde68a; border-radius: 5px; padding: 3px 6px; }
+.baukasten-phrase .bp-vn { display: block; color: #0f766e; font-size: 9px; font-style: italic; margin-top: 1px; }
+.brief-karte { border: 1.5px dashed #94a3b8; border-radius: 8px; padding: 8px 12px; background: #fafafa; min-height: 145px; }
+.brief-karte .bk-header { font-size: 10px; font-weight: 700; color: #475569; margin-bottom: 6px; display: flex; justify-content: space-between; }
+.brief-lines { border-bottom: 1px solid #cbd5e1; height: 16px; margin-bottom: 6px; }
+
+/* ===== .koerper-tabelle: farbcodierte Symptom-Struktur (neu in L18) ===== */
+table.koerper-struktur th, table.koerper-struktur td { font-size: 11px; padding: 5px 8px; line-height: 1.5; }
+table.koerper-struktur th.col-teil { background: #bfdbfe; color: #1e3a8a; }
+table.koerper-struktur td.col-teil { background: #eff6ff; }
+table.koerper-struktur th.col-satz { background: #fecaca; color: #7f1d1d; }
+table.koerper-struktur td.col-satz { background: #fef2f2; }
+.compact table.koerper-struktur th, .compact table.koerper-struktur td { padding: 4px 7px; }
+
+/* Kompakte passive Verständnishilfe: nur Wort + Japanisch */
+.vok-hilfe{border:.5px solid #cbd5e1;border-radius:4px;overflow:hidden;margin:1px 0 3px;background:#fff;break-inside:avoid}
+.vok-hilfe-title{background:#f8fafc;color:#64748b;font-size:8.3px;font-weight:700;padding:1px 5px;border-bottom:.5px solid #e2e8f0}
+.vok-hilfe-grid{display:grid;grid-template-columns:1fr 1fr}
+.vok-hilfe-item{display:grid;grid-template-columns:48% 52%;gap:2px;padding:1px 5px;font-size:8.7px;line-height:1.15;border-bottom:.5px solid #eef2f7}
+.vok-hilfe-item:nth-child(odd){border-right:.5px solid #eef2f7}
+.vok-hilfe-item:nth-last-child(-n+2){border-bottom:none}
+.vok-hilfe .vw{font-weight:600;color:#374151}.vok-hilfe .vv{color:#0f766e}
+</style>
+<style>body{font-family:"Segoe UI","Yu Gothic",sans-serif}.ipa,.phonetik{text-transform:none}table.vocab th{white-space:normal}@media screen and (max-width:820px){.page,.page.compact{width:100%;max-width:100%;min-height:0;padding:18px 12px}table{max-width:100%;overflow-wrap:anywhere}table.vocab colgroup col{width:auto!important}.karten-grid,.two-col,.wiederholung-grid,.wuerfel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}img,svg{max-width:100%}.fill-line{flex-wrap:wrap}.blank,.blank-long,.blank-xl{max-width:100%}}</style><style>@page{size:A4;margin:0}@media print{html,body{margin:0!important;padding:0!important}.page{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;break-after:page!important}.page:last-of-type{break-after:auto!important}}</style><style>@media print{.page:nth-of-type(1){zoom:0.90}}</style></head>
+<body>
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Aussprache + Lernziele + Wortschatz Körperteile + Wortschatz Krankheiten) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 18</h1>
+<h2>Körper &amp; Gesundheit</h2>
+<h2>体と健康</h2>
+</div>
+<div class="badge">A1 · Lektion 18</div>
+</div>
+<!-- Wiederholung -->
+<div class="section-title">⏱️ WIEDERHOLUNG LEKTION 17 / 第17課の復習</div>
+<div class="wiederholung-box">
+<div class="wh-title">Grammatik-Warm-up: Wetter-es &amp; Adjektive / 文法の復習　天気を表す es と形容詞</div>
+<div class="wiederholung-grid">
+<div class="wh-item">
+<div class="wh-laut">es regnet</div>
+<div class="wh-mund">Ergänze: Im Winter ___ es oft. (schneien)</div>
+<div class="wh-beispiel">天気を表す動詞を正しい形で入れましょう。</div>
+</div>
+<div class="wh-item">
+<div class="wh-laut">Adjektiv-Endung?</div>
+<div class="wh-mund">„Es ist heute sonniges." — ist das richtig?</div>
+<div class="wh-beispiel">この文は正しいですか。間違いを直しましょう。</div>
+</div>
+<div class="wh-item">
+<div class="wh-laut">Position 2</div>
+<div class="wh-mund">Ordne: heute / ist / es / kalt</div>
+<div class="wh-beispiel">語句を並べ替えて文を作りましょう。</div>
+</div>
+</div>
+</div>
+<!-- Aussprache-Minute -->
+<div class="section-title">🔊 Aussprache / 発音練習</div>
+<div class="phon-box">
+<div class="phon-title">Vokalisches -er am Wortende / 語尾 -er の発音</div>
+<div class="phon-de">Am Ende eines Wortes wird „er" im Deutschen meistens nicht als richtiges „r" gesprochen, sondern als kurzer, weicher Vokal — ähnlich wie ein ganz kurzes „a". Diese Lektion ist voll davon!</div>
+<div class="phon-vn">アクセントのない語尾 -er は、Körper や Fieber のように短く軽い母音 [ɐ] になることがよくあります。<br/>[ɐ] は舌の力を抜いて発音します。Doktor の語尾 -or はよく [oːɐ̯] と発音します。</div>
+<div class="phon-beispiele">der Körper [deːɐ̯ ˈkœʁpɐ] · das Fieber [das ˈfiːbɐ] · der Doktor [deːɐ̯ ˈdɔktoːɐ̯] · das Pflaster [das ˈpflastɐ] · außer [ˈaʊ̯sɐ]</div>
+</div>
+<!-- Lernziele -->
+<div class="section-title">🎯 Lernziele / 学習目標</div>
+<div class="lernziele">
+<p class="de">Nach dieser Stunde kannst du: / <span style="font-weight:400; color:#3b82f6;">この課でできるようになること</span></p>
+<p class="de">✔ Körperteile benennen <span class="vn">— 体の各部の名前を言える。</span></p>
+<p class="de">✔ Schmerzen und Beschwerden beschreiben (Mein Kopf tut weh / Ich habe Halsschmerzen) <span class="vn">— 痛みや体調の悪さを伝えられる。</span></p>
+<p class="de">✔ Beim Arzt einen Termin machen und über Symptome sprechen <span class="vn">— 診察の予約を取り、症状を説明できる。</span></p>
+<p class="de">✔ Ratschläge im Imperativ verstehen und geben <span class="vn">— 命令形の助言を聞いて理解し、自分でも言える。</span></p>
+</div>
+<!-- Wortschatz Körperteile -->
+<div class="section-title">📚 Körperteile / 体の各部</div>
+<table class="vocab">
+<colgroup><col style="width:22%"/><col style="width:20%"/><col style="width:33%"/><col style="width:25%"/></colgroup>
+<thead><tr><th>Wort</th><th>発音記号・単数形と複数形</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>🧠 <span class="der">der</span>Kopf</td><td class="phonetik">[deːɐ̯ kɔpf]<br>die Köpfe [diː ˈkœpfə]</td><td>Mein Kopf tu<strong>t</strong> weh. <span class="vn-word">頭が痛いです。</span></td><td class="vn-word">頭</td></tr>
+<tr><td>👁️ <span class="das">das</span>Auge <span class="plural">die Augen</span></td><td class="phonetik">[das ˈaʊ̯ɡə]<br>die Augen [diː ˈaʊ̯ɡn̩]</td><td>Meine Augen sin<strong>d</strong> müde. <span class="vn-word">目が疲れています。</span></td><td class="vn-word">目</td></tr>
+<tr><td>👃 <span class="die">die</span>Nase</td><td class="phonetik">[diː ˈnaːzə]<br>die Nasen [diː ˈnaːzn̩]</td><td>Meine Nase läuft. <span class="vn-word">鼻水が出ます。</span></td><td class="vn-word">鼻</td></tr>
+<tr><td>👄 <span class="der">der</span>Mun<strong>d</strong></td><td class="phonetik">[deːɐ̯ mʊnt]<br>die Münder [diː ˈmʏndɐ]</td><td>Öffnen Sie den Mun<strong>d</strong>, bitte. <span class="vn-word">口を開けてください。</span></td><td class="vn-word">口</td></tr>
+<tr><td>👂 <span class="das">das</span>Ohr <span class="plural">die Ohren</span></td><td class="phonetik">[das oːɐ̯]<br>die Ohren [diː ˈoːʁən]</td><td>Mein Ohr tu<strong>t</strong> weh. <span class="vn-word">耳が痛いです。</span></td><td class="vn-word">耳</td></tr>
+<tr><td>💆 <span class="der">der</span>Hal<strong>s</strong></td><td class="phonetik">[deːɐ̯ hals]<br>die Hälse [diː ˈhɛlzə]</td><td>Mein Hals tu<strong>t</strong> weh. <span class="vn-word">喉が痛いです。</span></td><td class="vn-word">首、喉</td></tr>
+<tr><td>💪 <span class="der">der</span>Arm <span class="plural">die Arme</span></td><td class="phonetik">[deːɐ̯ aʁm]<br>die Arme [diː ˈaʁmə]</td><td>Mein Arm is<strong>t</strong> stark. <span class="vn-word">腕の力が強いです。</span></td><td class="vn-word">腕</td></tr>
+<tr><td>✋ <span class="die">die</span>Han<strong>d</strong> <span class="plural">die Hände</span></td><td class="phonetik">[diː hant]<br>die Hände [diː ˈhɛndə]</td><td>Meine Hand is<strong>t</strong> kal<strong>t</strong>. <span class="vn-word">手が冷たいです。</span></td><td class="vn-word">手</td></tr>
+<tr><td>🤰 <span class="der">der</span>Bau<strong>ch</strong></td><td class="phonetik">[deːɐ̯ baʊ̯x]<br>die Bäuche [diː ˈbɔʏ̯çə]</td><td>Mein Bauch tu<strong>t</strong> weh. <span class="vn-word">おなかが痛いです。</span></td><td class="vn-word">おなか</td></tr>
+<tr><td>🔙 <span class="der">der</span>Rücken</td><td class="phonetik">[deːɐ̯ ˈʁʏkn̩]<br>die Rücken [diː ˈʁʏkn̩]</td><td>Mein Rücken tu<strong>t</strong> weh. <span class="vn-word">背中が痛いです。</span></td><td class="vn-word">背中</td></tr>
+<tr><td>🦵 <span class="das">das</span>Bein <span class="plural">die Beine</span></td><td class="phonetik">[das baɪ̯n]<br>die Beine [diː ˈbaɪ̯nə]</td><td>Meine Beine tun weh. <span class="vn-word">両脚が痛いです。</span></td><td class="vn-word">脚</td></tr>
+<tr><td>🦶 <span class="der">der</span>Fu<strong>ß</strong> <span class="plural">die Füße</span></td><td class="phonetik">[deːɐ̯ fuːs]<br>die Füße [diː ˈfyːsə]</td><td>Mein Fuß tu<strong>t</strong> weh. <span class="vn-word">足が痛いです。</span></td><td class="vn-word">足（足首から先）</td></tr>
+</tbody>
+</table>
+<!-- Wortschatz Krankheiten -->
+<div class="section-title">📚 Krankheiten &amp; Symptome / 病気と症状</div>
+<table class="vocab">
+<colgroup><col style="width:22%"/><col style="width:20%"/><col style="width:33%"/><col style="width:25%"/></colgroup>
+<thead><tr><th>Wort</th><th>発音記号・単数形と複数形</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>🤕 <span class="plural">die</span>Kopfschmerzen</td><td class="phonetik">[diː ˈkɔpfˌʃmɛʁt͡sn̩]（複数形）</td><td>Ich habe starke Kopfschmerzen. <span class="vn-word">ひどい頭痛がします。</span></td><td class="vn-word">頭痛</td></tr>
+<tr><td>🤢 <span class="plural">die</span>Bauchschmerzen</td><td class="phonetik">[diː ˈbaʊ̯xˌʃmɛʁt͡sn̩]（複数形）</td><td>Ich habe Bauchschmerzen. <span class="vn-word">おなかが痛いです。</span></td><td class="vn-word">腹痛</td></tr>
+<tr><td>🌡️ <span class="das">das</span>Fieber</td><td class="phonetik">[das ˈfiːbɐ]</td><td>Ich habe Fieber. <span class="vn-word">熱があります。</span></td><td class="vn-word">発熱</td></tr>
+<tr><td>😷 <span class="der">der</span>Husten</td><td class="phonetik">[deːɐ̯ ˈhuːstn̩]</td><td>Ich habe seit gestern Husten. <span class="vn-word">昨日からせきが出ます。</span></td><td class="vn-word">せき</td></tr>
+<tr><td>🤧 <span class="der">der</span>Schnupfen</td><td class="phonetik">[deːɐ̯ ˈʃnʊpfn̩]</td><td>Ich habe einen Schnupfen. <span class="vn-word">鼻水が出ます。</span></td><td class="vn-word">鼻かぜ、鼻水・鼻づまり</td></tr>
+<tr><td>🥶 <span class="die">die</span>Erkältung</td><td class="phonetik">[diː ɛɐ̯ˈkɛltʊŋ]<br>die Erkältungen [diː ɛɐ̯ˈkɛltʊŋən]</td><td>Ich habe eine Erkältung. <span class="vn-word">かぜをひきました。</span></td><td class="vn-word">かぜ</td></tr>
+<tr><td>🤒 <span class="die">die</span>Grippe</td><td class="phonetik">[diː ˈɡʁɪpə]</td><td>Er hat die Grippe. <span class="vn-word">彼はインフルエンザにかかっています。</span></td><td class="vn-word">インフルエンザ</td></tr>
+<tr><td>😖 <span class="der">der</span>Schmerz <span class="plural">die Schmerzen</span></td><td class="phonetik">[deːɐ̯ ʃmɛʁt͡s]<br>die Schmerzen [diː ˈʃmɛʁt͡sn̩]</td><td>Wo genau is<strong>t</strong> der Schmerz? <span class="vn-word">具体的にどこが痛みますか。</span></td><td class="vn-word">痛み</td></tr>
+<tr><td>🤧 krank</td><td class="phonetik">[kʁaŋk]</td><td>Ich bin heute krank. <span class="vn-word">今日は体調が悪いです。</span></td><td class="vn-word">病気の</td></tr>
+<tr><td>💪 gesun<strong>d</strong></td><td class="phonetik">[ɡəˈzʊnt]</td><td>Zum Glück bin ich wieder gesun<strong>d</strong>. <span class="vn-word">幸い、もう元気になりました。</span></td><td class="vn-word">健康な</td></tr>
+</tbody>
+</table>
+<div class="footer">
+<span>Deutsch A1 · Lektion 18</span>
+<span>Seite 1 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 2 (Verben/Phrasen-Tabelle + Grammatik 1: Schmerzen-Struktur + Häufige Fehler + Übung 1) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 18</h1>
+<h2>Wie sagt man, dass etwas weh tut? / 痛む場所の伝え方</h2>
+</div>
+<div class="badge">A1 · Lektion 18</div>
+</div>
+<!-- Verben/Phrasen-Tabelle -->
+<div class="section-title">🔧 Beim Arzt / 診察で使う動詞と表現</div>
+<table class="vocab">
+<colgroup><col style="width:30%"/><col style="width:35%"/><col style="width:35%"/></colgroup>
+<thead><tr><th>Verb / Phrase</th><th>Beispiel</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>weh tun [veː tuːn]</td><td>Mein Bein tu<strong>t</strong> weh.</td><td class="vn-word">痛む</td></tr>
+<tr><td>sich fühlen [zɪç ˈfyːlən]</td><td>Wie fühl<strong>st</strong> du dich heute?</td><td class="vn-word">～な気分だ（例文：今日の体調はどう？）</td></tr>
+<tr><td>Fieber messen [ˈfiːbɐ ˈmɛsn̩]</td><td>Die Ärztin mi<strong>ss</strong>t mein Fieber.</td><td class="vn-word">体温を測る</td></tr>
+<tr><td>einen Termin vereinbaren [ˈaɪ̯nən tɛʁˈmiːn fɛɐ̯ˈʔaɪ̯nbaːʁən]</td><td>Ich möchte einen Termin vereinbaren.</td><td class="vn-word">予約を取る</td></tr>
+<tr><td>zum Ar<strong>zt</strong> gehen [t͡sʊm aːɐ̯t͡st ˈɡeːən]</td><td>Ich mu<strong>ss</strong> morgen zum Arzt gehen.</td><td class="vn-word">医師の診察を受ける</td></tr>
+<tr><td>ein Reze<strong>pt</strong> bekommen [aɪ̯n ʁeˈt͡sɛpt bəˈkɔmən]</td><td>Ich bekomme ein Rezept für Tabletten.</td><td class="vn-word">処方箋をもらう</td></tr>
+<tr><td>sich ausruhen [zɪç ˈaʊ̯sˌʁuːən]</td><td>Ruh dich zu Hause aus!</td><td class="vn-word">休む</td></tr>
+<tr><td>sich krankschreiben lassen [zɪç ˈkʁaŋkˌʃʁaɪ̯bn̩ ˈlasn̩]</td><td>Ich lasse mich krankschreiben.</td><td class="vn-word">病気で仕事を休む必要があることを医師に証明してもらう</td></tr>
+</tbody>
+</table>
+<!-- Grammatik 1 -->
+<div class="section-title">📖 Grammatik 1 — weh tun &amp; Schmerzen haben / 体調の悪さを伝えよう</div>
+<div class="tip-box">
+<div class="tip-de">💡 Für Beschwerden gibt es zwei einfache Satzmuster: Bei „Mein Kopf tut weh.“ ist der Körperteil das Subjekt im Nominativ. Bei „Ich habe Kopfschmerzen.“ steht die Beschwerde nach „haben“ als Objekt im Akkusativ. Bei vielen Schmerz-Wörtern sieht man die Form äußerlich nicht.</div>
+<div class="tip-vn">💡 Mein Kopf tut weh. では痛む部位が主語で1格（Nominativ）です。Ich habe Kopfschmerzen. では症状が haben の目的語で4格（Akkusativ）です。Kopfschmerzen などはここでは複数形で使います。</div>
+</div>
+<table class="vocab koerper-struktur">
+<colgroup><col style="width:20%"/><col style="width:40%"/><col style="width:40%"/></colgroup>
+<thead><tr><th class="col-teil">Muster</th><th class="col-satz">Beispiel</th><th class="col-satz">日本語の意味</th></tr></thead>
+<tbody>
+<tr><td class="col-teil">① mein/meine + Körperteil + tut/tun weh</td><td class="col-satz"><strong>Mein Kopf tut weh.</strong> / <strong>Meine Beine tun weh.</strong></td><td class="col-satz">頭が痛いです。／脚が痛いです。</td></tr>
+<tr><td class="col-teil">② Ich habe + Körperteil + -schmerzen</td><td class="col-satz"><strong>Ich habe Kopfschmerzen.</strong> / <strong>Ich habe Halsschmerzen.</strong></td><td class="col-satz">頭が痛いです。／喉が痛いです。</td></tr>
+</tbody>
+</table>
+<div class="gram-box">
+<h4>🔁 mein und meine im Nominativ / 所有冠詞の1格</h4>
+<div class="rule-de"><span class="der">der</span>Kopf → <strong>mein</strong> Kopf  |  <span class="die">die</span>Hand → <strong>meine</strong> Hand  |  <span class="das">das</span>Bein → <strong>mein</strong> Bein  |  Plural (<span class="plural">die</span>Beine) → <strong>meine</strong> Beine, und das Verb wird <strong>tun</strong> (nicht tut)!</div>
+<div class="rule-vn">単数では der → mein、die → meine、das → mein です。複数では meine を使い、動詞は tun になります。</div>
+</div>
+<div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="wb-de"><span class="wb-err">❌ „Ich habe Kopfschmerz."</span> → <span class="wb-ok">✅ „Ich habe Kopfschmerzen."</span> — Für Beschwerden üben wir hier die üblichen Pluralformen Kopfschmerzen, Bauchschmerzen und Halsschmerzen.</div>
+<div class="wb-vn"><span class="wb-err">❌ „Ich habe Kopfschmerz."</span> → <span class="wb-ok">✅ „Ich habe Kopfschmerzen."</span> — この課の Kopfschmerzen などは複数形です。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Meine Kopf tut weh."</span> → <span class="wb-ok">✅ „Mein Kopf tut weh."</span> — „der Kopf" ist maskulin, also „mein", nicht „meine"!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Meine Kopf tut weh."</span> → <span class="wb-ok">✅ „Mein Kopf tut weh."</span> — Kopf は男性名詞です。1格は mein Kopf です。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Meine Beine tut weh."</span> → <span class="wb-ok">✅ „Meine Beine tun weh."</span> — bei Plural (die Beine) muss auch das Verb im Plural stehen: tun, nicht tut!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Meine Beine tut weh."</span> → <span class="wb-ok">✅ „Meine Beine tun weh."</span> — Beine は複数形なので動詞は tun です。</div>
+</div>
+<!-- Übung 1 -->
+<div class="ubung-header">Übung 1 — Was tut weh? / 練習1　どこが痛みますか。</div>
+<div class="ubung-body">
+<div class="instr-de">Ergänze die Sätze mit dem passenden Possessivartikel, dem passenden Verb oder dem passenden Schmerzen-Wort.</div>
+<div class="instr-vn">所有冠詞、動詞、痛みを表す語のうち、文に合うものを入れましょう。</div><div class="instr-vn">体の部分を表す語と Schmerzen は続けて一語で書きます。</div>
+<div class="fill-line"><span class="num">1.</span> <span class="blank"></span> Bauch tut weh. <span class="vn-word">（おなかが痛いです。）— der Bauch</span></div>
+<div class="fill-line"><span class="num">2.</span> Meine Ohren <span class="blank"></span> weh. <span class="vn-word">（耳が痛いです。）</span></div>
+<div class="fill-line"><span class="num">3.</span> Ich habe Hals<span class="blank"></span>. <span class="vn-word">（喉が痛いです。）</span></div>
+<div class="fill-line"><span class="num">4.</span> <span class="blank"></span> Hand tut weh. <span class="vn-word">（手が痛いです。）— die Hand</span></div>
+<div class="fill-line"><span class="num">5.</span> Ich habe Kopf<span class="blank"></span>, ich muss mich ausruhen. <span class="vn-word">（頭が痛いので休まなければなりません。）</span></div>
+<div class="fill-line"><span class="num">6.</span> Meine Beine <span class="blank"></span> weh. <span class="vn-word">（脚が痛いです。）</span></div>
+</div>
+<!-- Übung 1b -->
+<div class="ubung-header">Übung 1b — Ganze Sätze bilden / 練習1b　文型①と②で文を作ろう</div>
+<div class="ubung-body">
+<div class="instr-de">Bilde für jeden Körperteil einen vollständigen Satz — benutze abwechselnd Muster ① (mein/meine + tut/tun weh) und Muster ② (Ich habe + -schmerzen).</div>
+<div class="instr-vn">各部位について1文ずつ書きましょう。① Mein／Meine … tut／tun weh. と② Ich habe＋痛みを表す名詞を交互に使います。</div>
+<div class="fill-line"><span class="num">1.</span> der Rücken (①) <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">2.</span> der Bauch (②) <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">3.</span> die Augen (①) <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">4.</span> der Kopf (②) <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">5.</span> die Füße (①) <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">6.</span> der Hals (②) <span class="blank-xl"></span></div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 18</span>
+<span>Seite 2 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 3 (Kulturinfo 1 + Grammatik 2: Imperativ-Wiederholung + Häufige Fehler + Übung 2) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 18</h1>
+<h2>Ratschläge beim Arzt / 診察での助言　命令形の復習</h2>
+</div>
+<div class="badge">A1 · Lektion 18</div>
+</div>
+<!-- Kulturinfo 1 -->
+<div class="kultur-box">
+<div class="kb-title">🌍 Das deutsche Gesundheitssystem / ドイツで受診するとき</div>
+<div class="kb-de">In Deutschland ist die Hausarztpraxis für viele Beschwerden eine häufige erste Anlaufstelle. Je nach Problem kann auch eine Facharztpraxis zuständig sein oder eine Überweisung nötig sein. Die meisten Menschen sind gesetzlich oder privat krankenversichert. Außerhalb der üblichen Praxiszeiten hilft bei dringenden, aber nicht lebensbedrohlichen Beschwerden der ärztliche Bereitschaftsdienst unter 116117; bei lebensbedrohlichen Notfällen gilt die 112.</div>
+<div class="kb-vn">ドイツではまずかかりつけ医に相談し、必要に応じて専門医を受診したり紹介状をもらったりします。健康保険には公的保険と民間保険があります。診療時間外に次の診療まで待てず、命に別状がない場合は当番医サービス（116117）に連絡できます。命の危険や重大な後遺症のおそれがあるときは112番です。<a href="https://www.116117.de/de/englisch.php">116117の公式案内</a></div>
+</div>
+<!-- Grammatik 2 -->
+<div class="section-title">📖 Grammatik 2 — Imperativ / 命令形で助言しよう</div>
+<div class="tip-box">
+<div class="tip-de">🔁 Erinnerst du dich an Lektion 16 (Wegbeschreibung)? Dort hast du den Imperativ (du/ihr/Sie) schon gelernt. Heute wenden wir ihn im neuen Kontext an: Ratschläge und Anweisungen beim Arzt.</div>
+<div class="tip-vn">🔁 第16課の du、ihr、Sie の命令形を復習し、診察での指示や助言を練習しましょう。</div>
+</div>
+<table class="konj">
+<colgroup><col style="width:100px"/><col style="width:*"/><col style="width:*"/></colgroup>
+<thead><tr><th class="pronomen-col">Form</th><th>Beispiel (Imperativ)</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td class="pronomen">du</td><td><strong>Trink</strong> viel Wasser!</td><td class="vn-word">水をたくさん飲んでね。</td></tr>
+<tr><td class="pronomen">du</td><td><strong>Ruh</strong> dich aus!</td><td class="vn-word">少し休んでね。</td></tr>
+<tr><td class="pronomen">du</td><td><strong>Nimm</strong> die Tabletten dreimal täglich!</td><td class="vn-word">薬を1日3回飲んでね。</td></tr>
+<tr><td class="pronomen">ihr</td><td><strong>Bleibt</strong> heute zu Hause!</td><td class="vn-word">みんな、今日は家にいてね。</td></tr>
+<tr><td class="pronomen">Sie</td><td><strong>Öffnen Sie</strong> den Mund, bitte!</td><td class="vn-word">口を開けてください。</td></tr>
+<tr><td class="pronomen">Sie</td><td><strong>Atmen Sie</strong> tief ein!</td><td class="vn-word">深く息を吸ってください。</td></tr>
+</tbody>
+</table>
+<div class="gram-box">
+<h4>🔁 Kurz-Wiederholung / おさらい</h4>
+<div class="rule-de">du-Form: Verbstamm ohne „-st"-Endung, kein Pronomen (Trink!).  |  ihr-Form: normale ihr-Form, kein Pronomen (Bleibt!).  |  Sie-Form: Verb + „Sie", Pronomen bleibt Pflicht (Öffnen Sie!).</div>
+<div class="rule-vn">du では普通は語幹を使い、du を省きます（Trink!）。ihr では現在形から ihr を省きます（Bleibt!）。敬称の Sie は残します（Öffnen Sie!）。</div>
+</div>
+<div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="wb-de"><span class="wb-err">❌ „Öffnen den Mund!"</span> → <span class="wb-ok">✅ „Öffnen Sie den Mund!"</span> — bei der Sie-Form ist das Pronomen „Sie" Pflicht!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Öffnen den Mund!"</span> → <span class="wb-ok">✅ „Öffnen Sie den Mund!"</span> — 敬称の命令文では Sie を省きません。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Trinkst viel Wasser!"</span> → <span class="wb-ok">✅ „Trink viel Wasser!"</span> — bei der du-Form fällt die „-st"-Endung weg!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Trinkst viel Wasser!"</span> → <span class="wb-ok">✅ „Trink viel Wasser!"</span> — du の命令形には -st を付けません。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Du ruh dich aus!"</span> → <span class="wb-ok">✅ „Ruh dich aus!"</span> — bei der du-Form steht kein Pronomen vor dem Verb!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Du ruh dich aus!"</span> → <span class="wb-ok">✅ „Ruh dich aus!"</span> — ここでは主語の du を省きます。</div>
+</div>
+<!-- Übung 2 -->
+<div class="ubung-header">Übung 2 — Ratschläge im Imperativ / 練習2　命令形で助言しよう</div>
+<div class="ubung-body">
+<div class="instr-de">Bilde den Imperativ in der angegebenen Form (du/ihr/Sie).</div>
+<div class="instr-vn">指定された相手（du、ihr、Sie）に合わせて命令文を書きましょう。</div><div class="instr-vn">sich ausruhen は相手に合わせて dich・euch・sich を使い分け、aus は文末に置きます。<br>du　Ruh dich aus!（少し休んでね。）<br>ihr　Ruht euch aus!（みんな、少し休んでね。）<br>Sie　Ruhen Sie sich aus!（少しお休みください。）</div>
+<div class="fill-line"><span class="num">1.</span> <span class="blank-long"></span> (Sie / den Mund öffnen) <span class="vn-word">（口を開けてください。）</span></div>
+<div class="fill-line"><span class="num">2.</span> <span class="blank-long"></span> (du / viel Wasser trinken) <span class="vn-word">（水をたくさん飲んでね。）</span></div>
+<div class="fill-line"><span class="num">3.</span> <span class="blank-long"></span> (du / dich ausruhen) <span class="vn-word">（少し休んでね。）</span></div>
+<div class="fill-line"><span class="num">4.</span> <span class="blank-long"></span> (ihr / zu Hause bleiben) <span class="vn-word">（みんな、家にいてね。）</span></div>
+<div class="fill-line"><span class="num">5.</span> <span class="blank-long"></span> (Sie / tief einatmen) <span class="vn-word">（深く息を吸ってください。）</span></div>
+<div class="fill-line"><span class="num">6.</span> <span class="blank-long"></span> (du / die Tabletten nehmen) <span class="vn-word">（薬を飲んでね。）</span></div>
+</div>
+<!-- Übung 2b -->
+<div class="ubung-header">Übung 2b — Gib vier Ratschläge / 練習2b　du の命令形で助言を4つ書こう</div>
+<div class="ubung-body">
+<div class="instr-de">Dein Freund Tim hat Kopfschmerzen, Husten und Fieber. Schreibe ihm 4 Ratschläge im Imperativ — benutze die vorgegebenen Verben.</div>
+<div class="instr-vn">友達のティムは頭痛、せき、発熱があります。次の動詞を使い、du の命令形で助言を4つ書きましょう。</div>
+<div class="fill-line"><span class="num">1.</span> (Wasser trinken) <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">2.</span> (sich ausruhen) <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">3.</span> (zum Arzt gehen) <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">4.</span> (zu Hause bleiben) <span class="blank-xl"></span></div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 18</span>
+<span>Seite 3 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 4 (Dialog + Lesetext + MC) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 18</h1>
+<h2>Dialog &amp; Lesetext / 会話と読解</h2>
+</div>
+<div class="badge">A1 · Lektion 18</div>
+</div>
+<!-- Dialog -->
+<div class="section-title">💬 Beispieldialog / 会話例</div>
+<div class="dialog-box">
+<div class="dialog-line"><span class="speaker">Ärztin:</span>Guten Tag! Was fehlt Ihnen denn?</div>
+<div class="dialog-line"><span class="speaker">Herr Weber:</span>Guten Tag, Frau Doktor. Mein Hals tut weh, und ich habe seit gestern Husten.</div>
+<div class="dialog-line"><span class="speaker">Ärztin:</span>Haben Sie auch Fieber?</div>
+<div class="dialog-line"><span class="speaker">Herr Weber:</span>Ja, heute Morgen hatte ich 38,5 Grad.</div>
+<div class="dialog-line"><span class="speaker">Ärztin:</span>Öffnen Sie bitte den Mund und sagen Sie „Aaah"... Das sieht nach einer Erkältung aus.</div>
+<div class="dialog-line"><span class="speaker">Herr Weber:</span>Was soll ich tun?</div>
+<div class="dialog-line"><span class="speaker">Ärztin:</span>Ruhen Sie sich zu Hause aus.</div>
+<div class="dialog-line"><span class="speaker">Herr Weber:</span>Können Sie mich krankschreiben?</div>
+<div class="dialog-line"><span class="speaker">Ärztin:</span>Ich schreibe Sie für drei Tage krank.</div>
+<div class="dialog-line"><span class="speaker">Herr Weber:</span>Vielen Dank, Frau Doktor. Auf Wiedersehen!</div>
+</div><div class="vok-hilfe"><div class="vok-hilfe-title">🔎 Verständnishilfe / 会話のための語彙</div><div class="vok-hilfe-grid"><div class="vok-hilfe-item"><span class="vw">Was fehlt Ihnen? [vas feːlt ˈiːnən]</span><span class="vv">今日はどうされましたか。</span></div><div class="vok-hilfe-item"><span class="vw">krankschreiben [ˈkʁaŋkˌʃʁaɪ̯bn̩]</span><span class="vv">休業が必要だと医師が証明する（会話では「仕事を3日間休む必要があるという証明書を出します」）</span></div></div></div>
+<!-- Lesetext -->
+<div class="section-title">📄 Lesetext / 読解</div>
+<div class="lese-box">
+    Lena wacht am Montagmorgen auf und fühlt sich nicht gut. Ihr Kopf tut weh, ihr Hals tut weh, und sie hat ein bisschen Fieber. Sie misst ihre Temperatur: 38 Grad. „Das ist nicht gut", denkt sie, „ich kann heute nicht zur Arbeit gehen." Zuerst ruft sie im Büro an und sagt ihrem Chef, dass sie krank ist. Dann ruft sie in der Arztpraxis an und vereinbart einen Termin für 11 Uhr. In der Praxis wartet sie nicht lange. Die Ärztin hört ihre Lunge ab, schaut in ihren Hals und misst noch einmal das Fieber. Die Ärztin sagt zu Lena: „Sie haben eine leichte Grippe. Ruhen Sie sich bitte aus.“ Sie gibt Lena ein Rezept für Tabletten und schreibt sie für vier Tage krank. „Gute Besserung!“, sagt die Ärztin zum Abschied. Lena kauft die Tabletten in der Apotheke und geht direkt nach Hause ins Bett. Am Donnerstag fühlt sie sich schon viel besser, und am Freitag geht sie wieder zur Arbeit — zum Glück ohne Fieber und ohne Kopfschmerzen.
+  </div><div class="vok-hilfe"><div class="vok-hilfe-title">🔎 Verständnishilfe / 読解のための語彙</div><div class="vok-hilfe-grid"><div class="vok-hilfe-item"><span class="vw">die Arztpraxis [diː ˈaːɐ̯t͡stˌpʁaksɪs] · die Arztpraxen [diː ˈaːɐ̯t͡stˌpʁaksn̩]</span><span class="vv">診療所</span></div><div class="vok-hilfe-item"><span class="vw">die Lunge [diː ˈlʊŋə] · die Lungen [diː ˈlʊŋən]</span><span class="vv">肺</span></div><div class="vok-hilfe-item"><span class="vw">die Grippe [diː ˈɡʁɪpə]</span><span class="vv">インフルエンザ</span></div><div class="vok-hilfe-item"><span class="vw">Gute Besserung!</span><span class="vv">お大事に。</span></div></div></div>
+<div class="mc-block">
+<div class="mc-frage">1. Wie fühlt sich Lena am Montagmorgen?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) sehr gut und fit</span>
+<span><span class="mc-kreis"></span> b) nicht gut, mit Kopf- und Halsschmerzen</span>
+<span><span class="mc-kreis"></span> c) müde, aber ohne Schmerzen</span>
+</div>
+<div class="mc-frage">2. Was macht Lena zuerst?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) sie ruft im Büro an</span>
+<span><span class="mc-kreis"></span> b) sie geht sofort zur Arbeit</span>
+<span><span class="mc-kreis"></span> c) sie kauft Tabletten in der Apotheke</span>
+</div>
+<div class="mc-frage">3. Um wie viel Uhr ist Lenas Termin bei der Ärztin?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) um 9 Uhr</span>
+<span><span class="mc-kreis"></span> b) um 14 Uhr</span>
+<span><span class="mc-kreis"></span> c) um 11 Uhr</span>
+</div>
+<div class="mc-frage">4. Was sagt die Ärztin über die Krankheit?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) Lena hat laut Ärztin eine leichte Grippe.</span>
+<span><span class="mc-kreis"></span> b) es ist eine sehr ernste Krankheit</span>
+<span><span class="mc-kreis"></span> c) Lena ist gar nicht krank</span>
+</div>
+<div class="mc-frage">5. Für wie viele Tage schreibt die Ärztin Lena krank?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) für zwei Tage</span>
+<span><span class="mc-kreis"></span> b) für eine Woche</span>
+<span><span class="mc-kreis"></span> c) für vier Tage</span>
+</div>
+<div class="mc-frage">6. Wie geht es Lena am Freitag?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) sie ist immer noch krank</span>
+<span><span class="mc-kreis"></span> b) sie fühlt sich viel besser und geht wieder zur Arbeit</span>
+<span><span class="mc-kreis"></span> c) sie muss noch einmal zur Ärztin</span>
+</div>
+<div class="freie-frage">
+<div class="ff-de">➕ Freie Zusatzfrage: Du bist krank. Was machst du? Nenne 2–3 einfache Sätze.</div>
+<div class="ff-vn">➕ 自由回答　病気のときはどうしますか。簡単な文で2～3文答えましょう。</div>
+<div class="ff-de" style="margin-top:4px;"><strong>Modell:</strong> Ich ruhe mich zu Hause aus. Ich trinke viel Tee. Bei starken Beschwerden gehe ich zum Arzt.</div>
+<div class="ff-vn"><strong>解答例　</strong> 家で休み、お茶をたくさん飲みます。症状が重いときは医師に診てもらいます。</div>
+<div class="ff-de" style="margin-top:3px;"><strong>Selbstcheck:</strong> Habe ich 2–3 vollständige Sätze gesagt? Habe ich Wörter aus der Lektion benutzt?</div>
+<div class="ff-vn"><strong>自己チェック　</strong> 2～3文で答えましたか。この課の語彙を使いましたか。</div>
+</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 18</span>
+<span>Seite 4 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 5 (Kulturinfo 2 + Schreib-Meilenstein: Formelle E-Mail – Arzttermin verschieben) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 18</h1>
+<h2>Formelle E-Mail an die Arztpraxis / 診療所への丁寧なメール</h2>
+</div>
+<div class="badge">A1 · Lektion 18</div>
+</div>
+<!-- Kulturinfo 2 -->
+<div class="kultur-box">
+<div class="kb-title">🌍 Hausmittel bei Erkältung / ドイツの家庭でのかぜのときの過ごし方</div>
+<div class="kb-de">Bei Erkältungen sprechen viele Menschen in Deutschland auch über traditionelle Hausmittel, zum Beispiel Tee mit Honig oder Zitrone. Solche Hausmittel gehören zum Alltagswissen vieler Familien, ersetzen aber keine medizinische Beratung, wenn Beschwerden stark sind oder sich verschlechtern.</div>
+<div class="kb-vn">ドイツではかぜをひいたとき、はちみつやレモンを入れたお茶を飲む家庭もあります。症状が重い場合や悪化した場合は医療機関に相談しましょう。</div>
+</div>
+<div class="section-title">✍️ Arzttermin verschieben / メールで診察の予約を変更しよう</div>
+<div class="gram-box">
+<h4>🔁 Formell und informell / 第15課の復習　改まった相手と親しい相手</h4>
+<div class="rule-de">Informell (an Freunde): „Liebe Yui,“ / „Viele Grüße“ / du-Form. |  <strong>Formell (an Praxis/Firma):</strong> „Sehr geehrte Frau Dr. [Name]," / „Mit freundlichen Grüßen" / <strong>Sie</strong>-Form!</div>
+<div class="rule-vn">友達には Liebe Yui, で始め、Viele Grüße で結び、du を使います。｜  <strong>診療所や会社に書く場合、</strong> 女性医師宛てなら Sehr geehrte Frau Dr. [姓], で始め、Mit freundlichen Grüßen で結びます。相手には敬称を使います。 <strong>„Sie"</strong>!</div>
+</div>
+<div class="gram-box">
+<h4>📋 Die Aufgabe / 作文課題</h4>
+<div class="rule-de">Du bist krank und kannst deinen Arzttermin nicht wahrnehmen. Schreibe eine formelle E-Mail an die Praxis und beantworte genau diese 3 Punkte:</div>
+<div class="rule-vn">体調が悪く、予約した日時に受診できません。診療所に次の3点を含む丁寧なメールを書きましょう。</div>
+<div class="rule-de" style="margin-top:3px;">1. Warum kannst du nicht kommen?   2. Bitte um einen neuen Termin (Tag/Uhrzeit)   3. Bitte um eine kurze Bestätigung.</div>
+<div class="rule-vn">1. 行けない理由を伝える。2. 新しい日時を提案する。3. 確認の返事をお願いする。</div>
+</div>
+<!-- Baukasten -->
+<div class="baukasten-box">
+<div class="baukasten-title">🧱 Phrasen-Baukasten / よく使う表現</div>
+<div class="baukasten-grid">
+<div>
+<div class="baukasten-kategorie-label">Anrede &amp; Grund / 呼びかけと理由</div>
+<div class="baukasten-phrase">Sehr geehrte Frau Dr. [Name], / Sehr geehrter Herr Dr. [Name],<span class="bp-vn">［姓］先生</span></div>
+<div class="baukasten-phrase">ich bin krank und muss zu Hause bleiben.<span class="bp-vn">病気のため自宅で休まなければなりません。</span></div>
+</div>
+<div>
+<div class="baukasten-kategorie-label">Wunsch &amp; neuer Termin / お願いと新しい日時</div>
+<div class="baukasten-phrase">Deshalb kann ich meinen Termin am [Datum] leider nicht wahrnehmen.<span class="bp-vn">そのため、残念ながら［日付］の予約に伺えません。</span></div>
+<div class="baukasten-phrase">Kann ich den Termin am [Wochentag] um [Uhrzeit] haben?<span class="bp-vn">［曜日］の［時刻］に変更していただけますか。</span></div>
+</div>
+<div>
+<div class="baukasten-kategorie-label">Schluss / 結び</div>
+<div class="baukasten-phrase">Ich bitte um eine kurze Rückmeldung.<span class="bp-vn">お返事を一言いただければ幸いです。</span></div>
+<div class="baukasten-phrase">Mit freundlichen Grüßen<br/>[Ihr Name]<span class="bp-vn">どうぞよろしくお願いいたします。</span></div>
+</div>
+</div>
+</div>
+<div class="ha-box">
+<h4>✏️ Jetzt bist du dran! / 自分で書いてみよう</h4>
+<div class="ha-item">Schreibe deine eigene E-Mail zur Terminverschiebung in die Karte unten. Beantworte alle 3 Punkte aus der Aufgabe. Schreibe zuerst selbst und vergleiche danach mit dem Modell auf Seite 6.
+      <div class="ha-vn">下に3点すべてを含む予約変更のメールを書きましょう。書き終えてから6ページの解答例と比べましょう。</div>
+</div>
+</div>
+<div class="brief-karte">
+<div class="bk-header"><span>📧 Deine Terminverschiebung</span><span>Abschlussaufgabe</span></div>
+<div class="brief-lines" style="min-width:60%;"></div>
+<div class="brief-lines"></div>
+<div class="brief-lines"></div>
+<div class="brief-lines"></div>
+<div class="brief-lines"></div>
+<div class="brief-lines" style="min-width:50%;"></div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 18</span>
+<span>Seite 5 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 6 (Freies Sprechen + Hausaufgaben + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 18</h1>
+<h2>Freies Sprechen, Modell &amp; Antworten / 会話・解答例・解答</h2>
+</div>
+<div class="badge">A1 · Lektion 18</div>
+</div>
+<!-- Freies Sprechen -->
+<div class="section-title">🃏 Freies Sprechen / 自由に話そう</div>
+<div class="tip-box">
+<div class="tip-de">Antworte zuerst selbst — du hast 30 Sekunden. Vergleiche danach mit den Beispielen unten. Deine Antwort darf anders sein.</div>
+<div class="tip-vn">まず30秒以内に答え、解答例と比べましょう。内容は違ってもかまいません。</div>
+</div>
+<div class="karten-grid">
+<div class="sprech-karte">
+<div class="karte-num">Karte 1</div>
+<div class="wort-pill">weh tun [veː tuːn]</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Was tut dir manchmal weh?</div>
+<div class="anweisung-vn">ときどき体のどこが痛くなりますか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 2</div>
+<div class="wort-pill">krank sein</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Du bist krank. Was machst du?</div>
+<div class="anweisung-vn">病気のときはどうしますか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 3</div>
+<div class="wort-pill">Imperativ</div>
+<div class="prompt-row"><span class="prompt-tag satz">Satz</span></div>
+<div class="anweisung-de">Gib einem kranken Freund einen Ratschlag im Imperativ (du-Form).</div>
+<div class="anweisung-vn">体調の悪い友達に du の命令形で助言を1つ伝えましょう。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 4</div>
+<div class="wort-pill">zum Arzt gehen</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Ruf in der Praxis an. Bitte um einen Termin und nenne deine Beschwerden.</div>
+<div class="anweisung-vn">診療所に電話して診察の予約を取り、症状を説明しましょう。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+</div>
+<!-- Modell zur Abschlussaufgabe -->
+<div class="ha-box">
+<h4>✅ Modell zur Abschlussaufgabe / 総合練習の解答例</h4>
+<div class="ha-item"><strong>Deutsch:</strong><br/>
+      Sehr geehrte Frau Dr. Müller,<br/>
+      ich bin krank und kann meinen Termin am Montag leider nicht wahrnehmen. Kann ich einen neuen Termin am Mittwoch um 10 Uhr haben? Können Sie mir den neuen Termin bitte kurz bestätigen?<br/>
+      Mit freundlichen Grüßen<br/>
+      Aoi Suzuki
+    </div>
+<div class="ha-item"><strong>日本語訳　</strong><br/>
+      ミュラー先生　体調が悪く、残念ながら月曜日の予約に伺えません。水曜日の午前10時に変更していただけますか。新しい日時のご確認をお願いいたします。どうぞよろしくお願いいたします。鈴木 葵
+    </div>
+<div class="ha-item"><strong>Selbstcheck:</strong> Formelle Anrede mit Komma? Grund genannt? Neuer Tag und Uhrzeit genannt? Um Bestätigung gebeten? Formeller Schluss?
+      <div class="ha-vn"><strong>自己チェック　</strong> □ 呼びかけの後にコンマ　□ 理由　□ 新しい日時　□ 確認のお願い　□ 丁寧な結びのあいさつ</div>
+</div>
+</div>
+<!-- Antworten -->
+<div class="antworten">
+<h4>✅ Antworten / 解答</h4>
+<p><strong>Wiederholung (Lektion 17):</strong> 1. schneit   2. Falsch — richtig ist „Es ist heute sonnig." (kein -es!)   3. Heute ist es kalt.</p>
+<p><strong>Übung 1 (mein/meine, tut/tun, Schmerzen):</strong> 1. Mein   2. tun   3. Halsschmerzen   4. Meine   5. Kopfschmerzen   6. tun</p>
+<p><strong>Übung 1b (ganze Sätze):</strong> 1. Mein Rücken tut weh.   2. Ich habe Bauchschmerzen.   3. Meine Augen tun weh.   4. Ich habe Kopfschmerzen.   5. Meine Füße tun weh.   6. Ich habe Halsschmerzen.</p>
+<p><strong>Übung 2 (Imperativ):</strong> 1. Öffnen Sie den Mund!   2. Trink viel Wasser!   3. Ruh dich aus!   4. Bleibt zu Hause!   5. Atmen Sie tief ein!   6. Nimm die Tabletten!</p>
+<p><strong>Übung 2b (Ratschläge für Tim, Beispiele):</strong> 1. Trink viel Wasser!   2. Ruh dich aus!   3. Geh zum Arzt!   4. Bleib zu Hause!（家で休んでね。） <span style="font-style:italic;">(andere korrekte Formulierungen sind möglich)</span></p>
+<p><strong>Leseverständnis:</strong> 1. b) nicht gut, mit Kopf- und Halsschmerzen   2. a) sie ruft im Büro an   3. c) um 11 Uhr   4. a) Lena hat laut Ärztin eine leichte Grippe.   5. c) für vier Tage   6. b) sie fühlt sich viel besser und geht wieder zur Arbeit</p>
+<p><strong>Freie Zusatzfrage:</strong> Individuelle Antwort. Vergleiche mit dem Modell bei der Aufgabe und prüfe, ob du 2–3 vollständige Sätze mit Wortschatz aus Lektion 18 gebildet hast.</p>
+<p><strong>Freies Sprechen (Beispiele):</strong> Karte 1: Manchmal tut mir der Kopf weh.   Karte 2: Ich ruhe mich aus und trinke viel Tee.   Karte 3: Trink viel Wasser und ruh dich aus!   Karte 4: Guten Tag, ich hätte gern einen Termin. Ich habe Halsschmerzen und Husten.</p>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 18 · お疲れさまでした！</span>
+<span>Seite 6 / 6</span>
+</div>
+</div>
+</body>
+</html>

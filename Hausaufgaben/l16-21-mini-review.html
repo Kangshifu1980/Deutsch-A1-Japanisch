@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch A1 — Mini-Review — Lektion 16–21</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; line-height: 1.4; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #dc2626; padding-bottom: 6px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 18px; font-weight: 700; color: #7f1d1d; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11.5px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #fee2e2; color: #b91c1c; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.teil-title { font-size: 14px; font-weight: 800; letter-spacing: 0.4px; color: #7f1d1d; margin: 2px 0 2px 0; }
+.teil-sub { font-size: 10.5px; color: #6b7280; margin-bottom: 10px; }
+.section-title { font-size: 12px; font-weight: 700; letter-spacing: 0.6px; color: #7f1d1d; margin: 14px 0 6px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 3px; }
+.instr-de { font-size: 10.5px; color: #374151; font-style: italic; }
+.instr-ja { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 6px; }
+.ubung-header { background: #7f1d1d; color: white; font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 6px 6px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 6px 6px; padding: 8px 10px; margin-bottom: 10px; }
+.fill-line { display: flex; align-items: baseline; gap: 5px; font-size: 11px; margin-bottom: 6px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 24px; font-weight: 700; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 70px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 340px; display: inline-block; height: 14px; }
+.ja-word { color: #0f766e; font-size: 9.5px; font-style: italic; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; }
+.wortsalat-block { margin-bottom: 10px; }
+.wortsalat { background: #fef2f2; border: 0.5px dashed #94a3b8; border-radius: 5px; padding: 4px 9px; font-size: 10.5px; color: #374151; margin-bottom: 3px; font-style: italic; }
+.wortsalat .ja-word { display: block; margin-top: 1px; }
+table.vocab { width: 100%; border-collapse: collapse; margin-bottom: 4px; table-layout: fixed; }
+table.vocab th { background: #7f1d1d; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #b91c1c; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10px; vertical-align: top; line-height: 1.25; }
+table.vocab tr:nth-child(even) td { background: #fef2f2; }
+table.vocab.compact td, table.vocab.compact th { padding: 2px 6px; }
+.hinweis { font-size: 10px; color: #374151; font-style: italic; margin-top: 4px; }
+.hinweis .ja-word { display: block; }
+.dialog-box { border: 0.5px solid #fecaca; border-radius: 6px; background: #fef2f2; padding: 8px 10px; margin-bottom: 8px; }
+.dialog-sub { font-size: 10.5px; font-weight: 700; color: #b91c1c; margin: 2px 0 6px; text-transform: uppercase; letter-spacing: 0.4px; }
+.dialog-line { font-size: 11px; margin-bottom: 5px; }
+.dialog-line .speaker { font-weight: 700; color: #991b1b; margin-right: 4px; }
+.schreib-line { border-bottom: 1px solid #94a3b8; min-height: 22px; margin-bottom: 12px; font-size: 11px; padding-left: 4px; }
+.schreib-line .num { color: #64748b; font-weight: 700; }
+.mc-block { margin-bottom: 10px; }
+.mc-frage { font-size: 11px; font-weight: 700; color: #7f1d1d; margin-bottom: 3px; }
+.mc-ja { font-size: 10px; color: #0f766e; font-style: italic; font-weight: 400; margin-bottom: 3px; }
+.mc-optionen { display: flex; gap: 16px; font-size: 11px; color: #1a1a1a; margin-bottom: 8px; padding-left: 4px; }
+.mc-optionen span { display: flex; align-items: center; gap: 4px; }
+.mc-kreis { display: inline-block; width: 10px; height: 10px; border: 1.3px solid #64748b; border-radius: 50%; flex-shrink: 0; }
+.kat-box { border: 0.5px solid #cbd5e1; border-radius: 6px; padding: 8px 10px; min-height: 40px; margin-bottom: 4px; }
+.kat-label { font-size: 10.5px; font-weight: 700; color: #7f1d1d; margin-bottom: 4px; }
+.wortbank { background: #fef2f2; border: 0.5px dashed #b91c1c; border-radius: 6px; padding: 8px 10px; font-size: 11px; color: #374151; margin-bottom: 10px; line-height: 1.7; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 8px 12px; margin-top: 6px; }
+.antworten h4 { font-size: 11px; font-weight: 700; color: #14532d; margin-bottom: 4px; }
+.antworten p { font-size: 10.5px; color: #166534; margin-bottom: 5px; line-height: 1.5; }
+.footer { margin-top: 10px; padding-top: 5px; border-top: 0.5px solid #e2e8f0; font-size: 9.5px; color: #94a3b8; display: flex; justify-content: space-between; }
+.titelseite { text-align: center; padding-top: 50px; }
+.titelseite .flag { font-size: 40px; margin-bottom: 12px; }
+.titelseite h1 { font-size: 28px; color: #7f1d1d; margin-bottom: 8px; }
+.titelseite h2 { font-size: 15px; color: #475569; font-weight: 500; margin-bottom: 4px; }
+.titelseite .ja { font-size: 13px; color: #0f766e; font-style: italic; margin-bottom: 26px; }
+.plan-table { width: 78%; margin: 0 auto; border-collapse: collapse; }
+.plan-table th { background: #7f1d1d; color: white; font-size: 11px; padding: 7px 10px; text-align: left; }
+.plan-table td { padding: 7px 10px; font-size: 11px; border-bottom: 0.5px solid #e2e8f0; text-align: left; }
+.plan-table tr:nth-child(even) td { background: #fef2f2; }
+.lekt-tags { margin-top: 30px; font-size: 10.5px; color: #64748b; }
+.lekt-tag { display: inline-block; background: #fee2e2; color: #7f1d1d; padding: 3px 10px; border-radius: 20px; margin: 3px 4px; font-weight: 600; }
+
+@media screen and (max-width: 820px) {
+  body { margin: 0; font-size: 14px; overflow-wrap: anywhere; }
+  .page { width: auto; min-height: 0; margin: 8px; padding: 14px; }
+  .two-col, .two-cols, .formular-grid, .kat-grid, .dialog-grid { grid-template-columns: minmax(0, 1fr); }
+  .doc-header { flex-wrap: wrap; gap: 6px; }
+  .blank-long { min-width: 0; width: min(240px, 100%); }
+  .vocab-table { table-layout: fixed; }
+  table { max-width: 100%; }
+}
+</style>
+<style>@page{size:A4;margin:0}body{font-family:"Segoe UI","Yu Gothic","Meiryo",sans-serif}[lang|="ja"]{font-style:normal;line-break:strict}@media print{.page{padding:8mm 11mm 7mm!important}.ubung-body{padding:4px 8px;margin-bottom:5px}.fill-line{margin-bottom:3px;gap:3px}.wortsalat-block{margin-bottom:4px}.wortsalat{padding:2px 7px;margin-bottom:1px}.wortsalat-situation{margin-bottom:1px}.schreib-line{margin-bottom:6px}.dialog-box{padding:5px 8px;margin-bottom:4px}.antworten p{margin-bottom:3px;line-height:1.35}.dialog-line{margin-bottom:3px}}</style><style>.print-script{display:none}.listening-transcript{padding:8px;line-height:1.5}.listening-transcript summary{cursor:pointer;color:#174368;font-weight:bold}@media print{.print-script{display:block}.listening-transcript{display:none}span[data-print]{font-size:0!important}span[data-print]::after{content:attr(data-print);font-size:11px}}</style></head>
+<body>
+
+<!-- ═════════════════════════════ SEITE 1 / 8 — TITEL ═════════════════════════════ -->
+<div class="page">
+  <div class="titelseite">
+    <div class="flag">🇩🇪</div>
+    <h1>Deutsch A1 — Mini-Review</h1>
+    <h2>Wiederholung: Lektion 16–21</h2>
+    <div class="ja" lang="ja-JP">第16～21課の総復習</div>
+
+    <table class="plan-table">
+      <tr><th>Teil</th><th>Inhalt</th></tr>
+      <tr><td><strong>A</strong> — Wortschatz</td><td>Zuordnen · Übersetzen · Synonyme · Kategorien</td></tr>
+      <tr><td><strong>B</strong> — Grammatik</td><td>gemischte Übungen aus allen 6 Lektionen</td></tr>
+      <tr><td><strong>C</strong> — Satzbau</td><td>Sätze bilden · umformen · Fehler finden</td></tr>
+      <tr><td><strong>D</strong> — Dialoge</td><td>Lücken · Antworten formulieren</td></tr>
+      <tr><td><strong>E</strong> — Lesen</td><td>Leseverstehen · Multiple Choice</td></tr>
+      <tr><td><strong>F</strong> — Hören</td><td>Hörverstehen · Multiple Choice</td></tr>
+      <tr><td><strong>G</strong> — Übersetzung</td><td>Japanisch → Deutsch</td></tr>
+    </table>
+
+    <div class="lekt-tags">
+      <div>Diese Wiederholung kombiniert Inhalte aus:</div>
+      <span class="lekt-tag">L16 · Wegbeschreibung / Imperativ</span>
+      <span class="lekt-tag">L17 · Wetter / unpersönliches „es"</span>
+      <span class="lekt-tag">L18 · Körper &amp; Gesundheit</span>
+      <span class="lekt-tag">L19 · Perfekt mit „haben"</span>
+      <span class="lekt-tag">L20 · Perfekt: „sein" oder „haben"</span>
+      <span class="lekt-tag">L21 · Unregelmäßige &amp; trennbare Partizipien</span>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Deutsch A1 · Mini-Review · Lektion 16–21</span>
+    <span data-print="Seite 1 / 11">Seite 1 / 10</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 2 / 8 — TEIL A ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+      <h2>Wiederholung: Lektion 16–21 / 第16～21課の復習</h2>
+    </div>
+    <div class="badge">Mini-Review · Teil A–G</div>
+  </div>
+
+  <div class="teil-title">TEIL A — WORTSCHATZ</div>
+  <div class="teil-sub">第16～21課の語彙</div>
+
+  <div style="font-size:10px;line-height:1.4;padding:4px 7px;margin-bottom:5px;color:#174368;background:#edf6ff" lang="ja">印刷して解くか、ノートに答えを書きましょう。すべての問題を解き終えるまで、解答欄は見ないようにしましょう。</div><div class="ubung-header">🔗 A1 — Zuordnen / 単語と意味</div>
+  <div class="ubung-body">
+    <div class="instr-de">Schreibe den passenden Buchstaben in die mittlere Spalte. (Wörter aus mehreren Lektionen!)</div>
+    <div class="instr-ja" lang="ja-JP">各課で学んだ単語です。意味の合うものを選び、中央の欄に記号を書きましょう。</div>
+    <table class="vocab compact">
+      <tr><th style="width:34%;">Deutsch</th><th style="width:10%;">Antwort</th><th style="width:56%;">日本語</th></tr>
+      <tr><td>1. das Rathaus</td><td></td><td rowspan="8" style="vertical-align:top; border-left:0.5px solid #e2e8f0; padding-top:3px; line-height:1.5;">
+        a) 薬局 · b) 春 · c) 鼻かぜ · d) 雷雨 · e) 市役所 · f) 駅 · g) かぜ · h) 霧
+      </td></tr>
+      <tr><td>2. der Schnupfen</td><td></td></tr>
+      <tr><td>3. der Nebel</td><td></td></tr>
+      <tr><td>4. die Apotheke</td><td></td></tr>
+      <tr><td>5. das Gewitter</td><td></td></tr>
+      <tr><td>6. die Erkältung</td><td></td></tr>
+      <tr><td>7. der Bahnhof</td><td></td></tr>
+      <tr><td>8. der Frühling</td><td></td></tr>
+    </table>
+  </div>
+
+  <div class="ubung-header">🌐 A2 — Übersetzen / 単語の訳</div>
+  <div class="ubung-body">
+    <div class="instr-de">Übersetze die Wörter in die jeweils andere Sprache.</div>
+    <div class="instr-ja" lang="ja-JP">ドイツ語は日本語に、日本語はドイツ語に訳しましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> die Kirche → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">2.</span> wolkig → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">3.</span> der Husten → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">4.</span> das Fieber → <span class="blank"></span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">5.</span> 腹痛 → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">6.</span> 晴れた → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">7.</span> まっすぐに → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">8.</span> 博物館 → <span class="blank"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ubung-header">🔄 A3 — Synonyme: zwei Muster, eine Bedeutung</div>
+  <div class="ubung-body">
+<div class="instr-de">Ordne jedem Satz mit „tut weh“ oder „tun weh“ den passenden Satz mit „-schmerzen“ zu.</div>
+    <div class="instr-ja" lang="ja-JP">tut weh または tun weh を使った文と同じ意味になるように、-schmerzen を使った文を選びましょう。</div>
+    <table class="vocab compact">
+      <tr><th style="width:40%;">Satz</th><th style="width:10%;">Antwort</th><th style="width:50%;">Gleiche Bedeutung</th></tr>
+      <tr><td>1. Mein Bauch tut weh.</td><td></td><td rowspan="5" style="vertical-align:top; border-left:0.5px solid #e2e8f0; padding-top:3px; line-height:1.5;">
+        a) Ich habe Rückenschmerzen. &nbsp;·&nbsp; b) Ich habe Halsschmerzen. &nbsp;·&nbsp; c) Ich habe Kopfschmerzen. &nbsp;·&nbsp; d) Ich habe Bauchschmerzen. &nbsp;·&nbsp; e) Ich habe Beinschmerzen.
+      </td></tr>
+      <tr><td>2. Mein Kopf tut weh.</td><td></td></tr>
+      <tr><td>3. Meine Beine tun weh.</td><td></td></tr>
+      <tr><td>4. Mein Rücken tut weh.</td><td></td></tr>
+      <tr><td>5. Mein Hals tut weh.</td><td></td></tr>
+    </table>
+  </div>
+
+  <div class="ubung-header">🗂️ A4 — Kategorien / 単語の分類</div>
+  <div class="ubung-body">
+    <div class="instr-de">Sortiere die Wörter aus der Wortbank in die richtige Kategorie.</div>
+    <div class="instr-ja" lang="ja-JP">語群の単語を種類ごとに分けましょう。</div>
+    <div class="wortbank">
+      das Museum &nbsp;·&nbsp; stürmisch &nbsp;·&nbsp; der Husten &nbsp;·&nbsp; gestern &nbsp;·&nbsp; die Kirche &nbsp;·&nbsp; neblig &nbsp;·&nbsp; das Fieber &nbsp;·&nbsp; letzte Woche &nbsp;·&nbsp; der Bahnhof &nbsp;·&nbsp; windig &nbsp;·&nbsp; der Schnupfen &nbsp;·&nbsp; vorgestern
+    </div>
+    <div class="two-col">
+      <div>
+        <div class="kat-box"><div class="kat-label">Gebäude <span class="ja-word" lang="ja-JP">（建物と場所）</span></div></div>
+        <div class="kat-box"><div class="kat-label">Wetter <span class="ja-word" lang="ja-JP">（天気）</span></div></div>
+      </div>
+      <div>
+        <div class="kat-box"><div class="kat-label">Krankheiten &amp; Körper <span class="ja-word" lang="ja-JP">（病気と体）</span></div></div>
+        <div class="kat-box"><div class="kat-label">Zeitausdrücke (Perfekt) <span class="ja-word" lang="ja-JP">（時間の表現）</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Mini-Review · Lektion 16–21</span>
+    <span data-print="Seite 2 / 11">Seite 2 / 10</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 3 / 8 — TEIL B ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+      <h2>Wiederholung: Lektion 16–21 / 第16～21課の復習</h2>
+    </div>
+    <div class="badge">Mini-Review · Teil A–G</div>
+  </div>
+
+  <div class="teil-title">TEIL B — GRAMMATIK</div>
+  <div class="teil-sub">Gemischte Übungen aus allen 6 Lektionen — bewusst <u>nicht</u> nach Lektionen sortiert! / 各課の文法を、課の順番に <u>関係なく</u> 復習しましょう。</div>
+
+  <div class="ubung-header">🔀 B1 — Imperativ-Mix (du, ihr, Sie)</div>
+  <div class="ubung-body">
+    <div class="instr-de">Bilde den Imperativ mit dem Verb und der Form in Klammern.</div>
+    <div class="instr-ja" lang="ja-JP">かっこ内の動詞を、指定された相手に対する命令形にしましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> <span class="blank"></span> geradeaus! <span class="ja-word" lang="ja-JP">(gehen, du)</span></div>
+        <div class="fill-line"><span class="num">2.</span> <span class="blank"></span> die zweite Straße rechts! <span class="ja-word" lang="ja-JP">(nehmen, Sie)</span></div>
+        <div class="fill-line"><span class="num">3.</span> <span class="blank"></span> viel Wasser! <span class="ja-word" lang="ja-JP">(trinken, du)</span></div>
+        <div class="fill-line"><span class="num">4.</span> <span class="blank"></span> im Bett! <span class="ja-word" lang="ja-JP">(bleiben, ihr)</span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">5.</span> <span class="blank"></span> eine Suppe! <span class="ja-word" lang="ja-JP">(essen, Sie)</span></div>
+        <div class="fill-line"><span class="num">6.</span> <span class="blank"></span> den Arzt <span class="blank"></span>! <span class="ja-word" lang="ja-JP">(anrufen, du)</span></div>
+        <div class="fill-line"><span class="num">7.</span> <span class="blank"></span> bis zur Ampel! <span class="ja-word" lang="ja-JP">(fahren, ihr)</span></div>
+        <div class="fill-line"><span class="num">8.</span> <span class="blank"></span> der Straße! <span class="ja-word" lang="ja-JP">(folgen, Sie)</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ubung-header">🗺️ B2 — Präpositionen: Wegbeschreibung</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze die passende Präposition oder Präpositionsgruppe: an … vorbei, gegenüber (von), zwischen oder bis.</div>
+    <div class="instr-ja" lang="ja-JP">an … vorbei、gegenüber (von)、zwischen、bis から選び、空欄を埋めましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Die Post ist <span class="blank"></span> dem Rathaus.</div>
+        <div class="fill-line"><span class="num">2.</span> Gehen Sie <span class="blank"></span> der Schule <span class="blank"></span>.</div>
+        <div class="fill-line"><span class="num">3.</span> Das Café liegt <span class="blank"></span> der Bank und der Apotheke.</div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">4.</span> Fahren Sie <span class="blank"></span> zur Kreuzung.</div>
+        <div class="fill-line"><span class="num">5.</span> Der Park liegt <span class="blank"></span> dem Museum und dem Bahnhof.</div>
+        <div class="fill-line"><span class="num">6.</span> Die Kirche ist <span class="blank"></span> dem Krankenhaus.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Mini-Review · Lektion 16–21</span>
+    <span data-print="Seite 3 / 11">Seite 3 / 10</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 4 / 8 — TEIL B Forts. ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+      <h2>Wiederholung: Lektion 16–21 / 第16～21課の復習</h2>
+    </div>
+    <div class="badge">Mini-Review · Teil A–G</div>
+  </div>
+
+  <div class="ubung-header">🌦️ B3 — Unpersönliches „es" &amp; Wetterverben</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze je nach Lücke „es" oder die richtige Verbform.</div>
+    <div class="instr-ja" lang="ja-JP">es または天気を表す動詞の活用形を入れましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> <span class="blank"></span> regnet heute den ganzen Tag.</div>
+        <div class="fill-line"><span class="num">2.</span> Im Winter <span class="blank"></span> es oft. <span class="ja-word" lang="ja-JP">(schneien)</span></div>
+        <div class="fill-line"><span class="num">3.</span> Morgen <span class="blank"></span> es einen Sturm. <span class="ja-word" lang="ja-JP">(geben)</span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">4.</span> Draußen <span class="blank"></span> es gerade. <span class="ja-word" lang="ja-JP">(donnern)</span></div>
+        <div class="fill-line"><span class="num">5.</span> <span class="blank"></span> ist heute neblig.</div>
+        <div class="fill-line"><span class="num">6.</span> Am Nachmittag <span class="blank"></span> es sehr kalt. <span class="ja-word" lang="ja-JP">(sein)</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ubung-header">🩺 B4 — „mein/meine" + „tut/tun weh"</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze den passenden Possessivartikel, die richtige Verbform oder den Wortteil „-schmerzen“.</div>
+    <div class="instr-ja" lang="ja-JP">所有冠詞、動詞の活用形、または複合語の後半の -schmerzen を補いましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> <span class="blank"></span> Kopf tut weh. <span class="ja-word" lang="ja-JP">(der Kopf)</span></div>
+        <div class="fill-line"><span class="num">2.</span> Meine Ohren <span class="blank"></span> weh.</div>
+        <div class="fill-line"><span class="num">3.</span> <span class="blank"></span> Nase tut weh. <span class="ja-word" lang="ja-JP">(die Nase)</span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">4.</span> Ich habe Rücken<span class="blank"></span>, ich muss mich ausruhen.</div>
+        <div class="fill-line"><span class="num">5.</span> Meine Füße <span class="blank"></span> weh.</div>
+        <div class="fill-line"><span class="num">6.</span> <span class="blank"></span> Auge tut weh. <span class="ja-word" lang="ja-JP">(das Auge)</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Mini-Review · Lektion 16–21</span>
+    <span data-print="Seite 4 / 11">Seite 4 / 10</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 5 / 8 — TEIL B Forts. 2 ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+      <h2>Wiederholung: Lektion 16–21 / 第16～21課の復習</h2>
+    </div>
+    <div class="badge">Mini-Review · Teil A–G</div>
+  </div>
+
+  <div class="ubung-header">🔧 B5 — Perfekt mit „haben"</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze „haben" UND das richtige Partizip Perfekt.</div>
+    <div class="instr-ja" lang="ja-JP">haben の活用形と過去分詞を入れましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> gestern <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(kochen)</span></div>
+        <div class="fill-line"><span class="num">2.</span> Du <span class="blank"></span> die Wohnung <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(putzen)</span></div>
+        <div class="fill-line"><span class="num">3.</span> Er <span class="blank"></span> lange <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(telefonieren)</span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">4.</span> Wir <span class="blank"></span> viel <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(lachen)</span></div>
+        <div class="fill-line"><span class="num">5.</span> Ihr <span class="blank"></span> Musik <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(hören)</span></div>
+        <div class="fill-line"><span class="num">6.</span> Sie (Pl.) <span class="blank"></span> eine Pizza <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(kaufen)</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ubung-header">✈️ B6 — Perfekt: „sein" oder „haben"?</div>
+  <div class="ubung-body">
+    <div class="instr-de">Entscheide, ob „sein" oder „haben" richtig ist, und ergänze das Partizip.</div>
+    <div class="instr-ja" lang="ja-JP">sein と haben のどちらを使うか考え、助動詞の活用形と過去分詞を入れましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> gestern nach Berlin <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(fahren)</span></div>
+        <div class="fill-line"><span class="num">2.</span> Wir <span class="blank"></span> den ganzen Tag <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(arbeiten)</span></div>
+        <div class="fill-line"><span class="num">3.</span> Du <span class="blank"></span> letzte Woche nach Rom <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(fliegen)</span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">4.</span> Er <span class="blank"></span> lange <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(telefonieren)</span></div>
+        <div class="fill-line"><span class="num">5.</span> Ihr <span class="blank"></span> am Wochenende <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(wandern)</span></div>
+        <div class="fill-line"><span class="num">6.</span> Ich <span class="blank"></span> gestern im Hotel <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(bleiben)</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ubung-header">🧩 B7 — Unregelmäßige &amp; trennbare Partizipien</div>
+  <div class="ubung-body">
+    <div class="instr-de">Bilde das passende Partizip Perfekt.</div>
+    <div class="instr-ja" lang="ja-JP">正しい過去分詞を書きましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Ich habe ein Sandwich <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(essen)</span></div>
+        <div class="fill-line"><span class="num">2.</span> Du hast eine SMS <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(schreiben)</span></div>
+        <div class="fill-line"><span class="num">3.</span> Ich bin heute spät <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(aufstehen)</span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">4.</span> Wir haben am Freitag <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(einkaufen)</span></div>
+        <div class="fill-line"><span class="num">5.</span> Er hat einen Film <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(sehen)</span></div>
+        <div class="fill-line"><span class="num">6.</span> Die Kinder haben den ganzen Abend <span class="blank"></span>. <span class="ja-word" lang="ja-JP">(fernsehen)</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Mini-Review · Lektion 16–21</span>
+    <span data-print="Seite 5 / 11">Seite 5 / 10</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 6 / 8 — TEIL C ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+      <h2>Wiederholung: Lektion 16–21 / 第16～21課の復習</h2>
+    </div>
+    <div class="badge">Mini-Review · Teil A–G</div>
+  </div>
+
+  <div class="teil-title">TEIL C — SATZBAU</div>
+  <div class="teil-sub">文の組み立て</div>
+
+  <div class="ubung-header">🔀 C1 — Sätze bilden (Wortsalat)</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ordne die Wörter zu einem grammatisch korrekten Satz.</div>
+    <div class="instr-ja" lang="ja-JP">語句を並べ替えて正しい文を作りましょう。</div>
+    <div class="wortsalat-block"><div class="wortsalat">1. links / geh / nach<span class="ja-word" lang="ja-JP">左へ行ってね！（du）</span></div></div>
+    <div class="wortsalat-block"><div class="wortsalat">2. gestern / ich / gekocht / habe<span class="ja-word" lang="ja-JP">昨日、料理をしました。（ich）</span></div></div>
+    <div class="wortsalat-block"><div class="wortsalat">3. weh / mein / tut / Kopf<span class="ja-word" lang="ja-JP">頭が痛いです。</span></div></div>
+    <div class="wortsalat-block"><div class="wortsalat">4. geflogen / bist / du / nach Rom<span class="ja-word" lang="ja-JP">飛行機でローマへ行ったの？（du）</span></div></div>
+    <div class="wortsalat-block"><div class="wortsalat">5. es / heute / regnet<span class="ja-word" lang="ja-JP">今日は雨が降っています。</span></div></div>
+  </div>
+
+  <div class="ubung-header">🔁 C2 — Umformen</div>
+  <div class="ubung-body">
+    <div class="instr-de">Forme die Sätze wie angegeben um.</div>
+    <div class="instr-ja" lang="ja-JP">指示に従って文を書き換えましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Du gehst nach rechts. <span class="ja-word" lang="ja-JP">→ Imperativ (du)</span> <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">2.</span> Ich habe Kopfschmerzen. <span class="ja-word" lang="ja-JP">→ Muster mit „tut weh"</span> <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">3.</span> Ich koche. <span class="ja-word" lang="ja-JP">→ Perfekt</span> <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">4.</span> Ich fahre nach Berlin. <span class="ja-word" lang="ja-JP">→ Perfekt</span> <span class="blank-long"></span></div>
+  </div>
+
+  <div class="ubung-header">🔍 C3 — Fehler finden</div>
+  <div class="ubung-body">
+    <div class="instr-de">Jeder Satz hat einen Fehler. Finde ihn und schreibe den Satz richtig.</div>
+    <div class="instr-ja" lang="ja-JP">各文の間違いを1つ見つけて直しましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Ich habe die Wohnung geputzen. <span class="ja-word" lang="ja-JP">→</span> <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">2.</span> Ich bin gestern gearbeitet. <span class="ja-word" lang="ja-JP">→</span> <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">3.</span> Er hat den Film geseht. <span class="ja-word" lang="ja-JP">→</span> <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">4.</span> Wir sind heute eingekauft. <span class="ja-word" lang="ja-JP">→</span> <span class="blank-long"></span></div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Mini-Review · Lektion 16–21</span>
+    <span data-print="Seite 6 / 11">Seite 6 / 10</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 7 / 8 — TEIL D ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+      <h2>Wiederholung: Lektion 16–21 / 第16～21課の復習</h2>
+    </div>
+    <div class="badge">Mini-Review · Teil A–G</div>
+  </div>
+
+  <div class="teil-title">TEIL D — DIALOGE</div>
+  <div class="teil-sub">会話</div>
+
+  <div class="ubung-header">💬 D1 — Lücken ergänzen</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze den Dialog mit „haben"/„sein" und dem richtigen Partizip Perfekt.</div>
+    <div class="instr-ja" lang="ja-JP">haben または sein の活用形と過去分詞を補いましょう。</div>
+    <div class="dialog-box">
+      <div class="dialog-sub">Ein Ausflug am Wochenende / 週末の小旅行</div>
+      <div class="dialog-line"><span class="speaker">Lea:</span>Hallo Tom! Wie war dein Wochenende? <span class="blank"></span> du etwas Besonderes <span class="blank"></span>? <span class="ja-word" lang="ja-JP">週末はどうだった？ 何か特別なことをした？</span></div>
+      <div class="dialog-line"><span class="speaker">Tom:</span>Ja! Ich <span class="blank"></span> nach Hamburg <span class="blank"></span>. <span class="ja-word" lang="ja-JP">うん！ ハンブルクへ行ったよ。</span></div>
+      <div class="dialog-line"><span class="speaker">Lea:</span>Und wie war das Wetter dort? <span class="ja-word" lang="ja-JP">向こうの天気はどうだった？</span></div>
+      <div class="dialog-line"><span class="speaker">Tom:</span>Es <span class="blank"></span> leider den ganzen Tag <span class="blank"></span>. Aber ich <span class="blank"></span> trotzdem viel <span class="blank"></span>. <span class="ja-word" lang="ja-JP">残念ながら一日中雨だったよ。それでも写真をたくさん撮ったんだ。</span></div>
+      <div class="dialog-line"><span class="speaker">Lea:</span>Klingt schön! Und danach? <span class="ja-word" lang="ja-JP">いいね！ その後は？</span></div>
+      <div class="dialog-line"><span class="speaker">Tom:</span>Danach <span class="blank"></span> ich im Hotel <span class="blank"></span>. Ich war sehr müde. <span class="ja-word" lang="ja-JP">その後はホテルから出ずに過ごしたよ。とても疲れていたんだ。</span></div>
+    </div>
+  </div>
+
+  <div class="ubung-header">✍️ D2 — Antworten formulieren</div>
+  <div class="ubung-body">
+    <div class="instr-de">Beantworte die Fragen mit vollständigen Sätzen.</div>
+    <div class="instr-ja" lang="ja-JP">文で答えましょう。</div>
+    <div class="schreib-line"><span class="num">1.</span> Was hast du gestern gemacht? </div>
+    <div class="schreib-line"><span class="num">2.</span> Bist du dieses Jahr schon gereist? Wohin? </div>
+    <div class="schreib-line"><span class="num">3.</span> Wie ist das Wetter heute bei dir? </div>
+    <div class="schreib-line"><span class="num">4.</span> Was tut dir manchmal weh? </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Mini-Review · Lektion 16–21</span>
+    <span data-print="Seite 7 / 11">Seite 7 / 10</span>
+  </div>
+</div>
+
+
+<!-- ═════════════════════════════ SEITE 8 / 10 — TEIL E: LESEN ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+      <h2>Wiederholung: Lektion 16–21 / 第16～21課の復習</h2>
+    </div>
+    <div class="badge">Mini-Review · Teil A–G</div>
+  </div>
+
+  <div class="teil-title">TEIL E — LESEVERSTEHEN</div>
+  <div class="teil-sub">読解</div>
+
+  <div class="ubung-header">📖 E1 — Lesen: Ein Wochenende in Dresden</div>
+  <div class="ubung-body">
+    <div class="instr-de">Lies den Text zuerst einmal ganz. Lies ihn dann noch einmal und kreuze die richtige Antwort an.</div>
+    <div class="instr-ja" lang="ja-JP">まず文章を通して読み、もう一度読んで正しい答えを選びましょう。</div>
+
+    <div class="dialog-box" style="background:#f8fafc; border-color:#cbd5e1;">
+      <div class="dialog-sub">Ein Wochenende in Dresden / ドレスデンで過ごす週末</div>
+      <div class="dialog-line">
+        Am Samstag sind Ren und seine Schwester Hina mit dem Zug nach Dresden gefahren.
+        Ihr Hotel liegt gegenüber von einer Apotheke und nicht weit vom Bahnhof.
+        Vom Bahnhof sind sie zuerst geradeaus bis zu einer Ampel gegangen und dann rechts.
+      </div>
+      <div class="dialog-line">
+        Am Mittag haben sie in einem Café Suppe gegessen und Tee getrunken.
+        Danach haben sie ein Museum besucht.
+        Später hat Hina gesagt: „Mein Kopf tut weh.“
+        Ren hat geantwortet: „Trink viel Wasser und ruh dich aus.“
+      </div>
+      <div class="dialog-line">
+        Am Sonntag war es sonnig.
+        Ren und Hina sind in einem großen Park gewandert.
+        Am Abend sind sie müde, aber zufrieden nach Hause gefahren.
+      </div>
+    </div>
+
+    <div class="mc-block"><div class="mc-frage">1. Wie sind Ren und Hina nach Dresden gefahren?</div><div class="mc-optionen"><span><span class="mc-kreis"></span>A mit dem Auto</span><span><span class="mc-kreis"></span>B mit dem Zug</span><span><span class="mc-kreis"></span>C mit dem Flugzeug</span></div></div>
+    <div class="mc-block"><div class="mc-frage">2. Wo liegt das Hotel?</div><div class="mc-optionen"><span><span class="mc-kreis"></span>A gegenüber von einer Apotheke</span><span><span class="mc-kreis"></span>B zwischen dem Bahnhof und dem Museum</span><span><span class="mc-kreis"></span>C neben einem Krankenhaus</span></div></div>
+    <div class="mc-block"><div class="mc-frage">3. Was haben sie im Café gegessen?</div><div class="mc-optionen"><span><span class="mc-kreis"></span>A Kuchen</span><span><span class="mc-kreis"></span>B Suppe</span><span><span class="mc-kreis"></span>C Nudeln</span></div></div>
+    <div class="mc-block"><div class="mc-frage">4. Was hat Hina gesagt?</div><div class="mc-optionen"><span><span class="mc-kreis"></span>A „Mein Kopf tut weh.“</span><span><span class="mc-kreis"></span>B „Ich habe Husten.“</span><span><span class="mc-kreis"></span>C „Mein Rücken tut weh.“</span></div></div>
+    <div class="mc-block"><div class="mc-frage">5. Wie war das Wetter am Sonntag?</div><div class="mc-optionen"><span><span class="mc-kreis"></span>A neblig</span><span><span class="mc-kreis"></span>B sonnig</span><span><span class="mc-kreis"></span>C stürmisch</span></div></div>
+    <div class="mc-block"><div class="mc-frage">6. Was haben Ren und Hina am Abend gemacht?</div><div class="mc-optionen"><span><span class="mc-kreis"></span>A Sie sind nach Hause gefahren.</span><span><span class="mc-kreis"></span>B Sie haben ferngesehen.</span><span><span class="mc-kreis"></span>C Sie haben eingekauft.</span></div></div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Mini-Review · Lektion 16–21</span>
+    <span data-print="Seite 8 / 11">Seite 8 / 10</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 9 / 10 — TEIL F: HÖREN ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+      <h2>Wiederholung: Lektion 16–21 / 第16～21課の復習</h2>
+    </div>
+    <div class="badge">Mini-Review · Teil A–G</div>
+  </div>
+
+  <div class="teil-title">TEIL F — HÖRVERSTEHEN</div>
+  <div class="teil-sub">聞き取り</div>
+
+  <div class="ubung-header">🎧 F1 — Hören: Ein Ausflug am Sonntag</div>
+  <div class="ubung-body">
+<div class="instr-de">Lass dir den Text zweimal vorlesen. Nutze dafür die Vorlesefunktion deines Geräts oder bitte jemanden um Hilfe. Lies beim Hören nicht mit. Kreuze pro Frage eine Antwort an.</div>
+<div class="instr-ja" lang="ja">問題の下にある台本を、端末の読み上げ機能で再生するか、ほかの人に読んでもらいましょう。台本を見ずに2回聞いて、各問の正しい答えを1つ選びましょう。印刷版の台本は11ページにあります。</div>
+
+    <div class="mc-block"><div class="mc-frage">1. Mit wem ist Ren nach Potsdam gefahren?</div><div class="mc-optionen"><span><span class="mc-kreis"></span>A mit seiner Schwester Hina</span><span><span class="mc-kreis"></span>B mit seiner Freundin Yui</span><span><span class="mc-kreis"></span>C allein</span></div></div>
+    <div class="mc-block"><div class="mc-frage">2. Wie sind Ren und Yui nach Potsdam gefahren?</div><div class="mc-optionen"><span><span class="mc-kreis"></span>A mit dem Zug</span><span><span class="mc-kreis"></span>B mit dem Bus</span><span><span class="mc-kreis"></span>C mit dem Auto</span></div></div>
+    <div class="mc-block"><div class="mc-frage">3. Was haben sie zuerst gemacht?</div><div class="mc-optionen"><span><span class="mc-kreis"></span>A Sie sind ins Café gegangen.</span><span><span class="mc-kreis"></span>B Sie haben ein Museum besucht.</span><span><span class="mc-kreis"></span>C Sie sind in den Park gegangen.</span></div></div>
+    <div class="mc-block"><div class="mc-frage">4. Was hat Yui im Café gegessen und getrunken?</div><div class="mc-optionen"><span><span class="mc-kreis"></span>A Kuchen und Tee</span><span><span class="mc-kreis"></span>B Suppe und Wasser</span><span><span class="mc-kreis"></span>C ein Sandwich und Kaffee</span></div></div>
+    <div class="mc-block"><div class="mc-frage">5. Wer hat Ren und Yui den Weg erklärt?</div><div class="mc-optionen"><span><span class="mc-kreis"></span>A eine Frau</span><span><span class="mc-kreis"></span>B ein Arzt</span><span><span class="mc-kreis"></span>C ein Mann</span></div></div>
+    <div class="mc-block"><div class="mc-frage">6. Warum sind sie nur kurz im Park geblieben?</div><div class="mc-optionen"><span><span class="mc-kreis"></span>A Das Wetter war schlecht.</span><span><span class="mc-kreis"></span>B Yuis Füße haben wehgetan.</span><span><span class="mc-kreis"></span>C Der Bus ist früh gefahren.</span></div></div>
+  </div>
+
+  <details class="listening-transcript"><summary>F1 · Hörtext zum Vorlesen / 読み上げ用の台本</summary><p lang="de">Am Sonntag ist Ren mit seiner Freundin Yui nach Potsdam gefahren. Sie sind mit dem Bus gefahren. Zuerst haben sie ein Museum besucht. Danach sind sie in ein Café gegangen. Yui hat Kuchen gegessen und Tee getrunken. Dann haben sie einen Mann nach dem Weg zum Park gefragt. Er hat gesagt: „Gehen Sie geradeaus und biegen Sie dann rechts ab.“ Im Park sind sie nur kurz geblieben, denn Yuis Füße haben wehgetan.</p></details><div class="footer">
+    <span>Deutsch A1 · Mini-Review · Lektion 16–21</span>
+    <span data-print="Seite 9 / 11">Seite 9 / 10</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 10 / 10 — TEIL G & ANTWORTEN ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+      <h2>Wiederholung: Lektion 16–21 / 第16～21課の復習</h2>
+    </div>
+    <div class="badge">Mini-Review · Teil A–G</div>
+  </div>
+
+  <div class="teil-title">TEIL G — ÜBERSETZUNG</div>
+  <div class="teil-sub">日本語からドイツ語へ</div>
+
+  <div class="ubung-header">🌐 G1 — Übersetze ins Deutsche</div>
+  <div class="ubung-body">
+    <div class="schreib-line"><span class="num">1.</span> まっすぐ進んでね！（du） </div>
+    <div class="schreib-line"><span class="num">2.</span> 今日は雨が降っています。 </div>
+    <div class="schreib-line"><span class="num">3.</span> 頭が痛いです。 </div>
+    <div class="schreib-line"><span class="num">4.</span> 昨日、料理をしました。（ich） </div>
+    <div class="schreib-line"><span class="num">5.</span> 飛行機でイタリアへ行ったの？（du） </div>
+    <div class="schreib-line"><span class="num">6.</span> 私たちは早く起きました。 </div>
+  </div>
+
+  <div class="antworten">
+    <h4>✅ ANTWORTEN / 解答例</h4>
+<p><b>Wortschatz und Aussprache / 語彙と発音</b><br>das Rathaus [das ˈʁaːtˌhaʊ̯s] 市役所 · die Apotheke [diː apoˈteːkə] 薬局 · der Bahnhof [deːɐ̯ ˈbaːnˌhoːf] 駅 · die Kirche [diː ˈkɪʁçə] 教会 · das Museum [das muˈzeːʊm] 博物館 · der Frühling [deːɐ̯ ˈfʁyːlɪŋ] 春 · der Nebel [deːɐ̯ ˈneːbl̩] 霧 · das Gewitter [das ɡəˈvɪtɐ] 雷雨 · die Erkältung [diː ɛɐ̯ˈkɛltʊŋ] かぜ · der Schnupfen [deːɐ̯ ˈʃnʊp͡fn̩] 鼻かぜ（鼻水・鼻づまり） · der Husten [deːɐ̯ ˈhuːstn̩] せき · das Fieber [das ˈfiːbɐ] 発熱 · die Bauchschmerzen [diː ˈbaʊ̯xˌʃmɛʁt͡sn̩] 腹痛 · sonnig [ˈzɔnɪç] 晴れた · wolkig [ˈvɔlkɪç] 雲の多い · geradeaus [ɡəˌʁaːdəˈʔaʊ̯s] まっすぐに</p>
+    <p><strong>A1 (Zuordnen):</strong> 1. e &nbsp; 2. c &nbsp; 3. h &nbsp; 4. a &nbsp; 5. d &nbsp; 6. g &nbsp; 7. f &nbsp; 8. b</p>
+    <p><strong>A2 (Übersetzen):</strong> 1. 教会　2. 雲の多い　3. せき　4. 発熱　5. Bauchschmerzen　6. sonnig　7. geradeaus　8. das Museum</p>
+    <p><strong>A3 (Synonyme):</strong> 1. d &nbsp; 2. c &nbsp; 3. e &nbsp; 4. a &nbsp; 5. b</p>
+    <p><strong>A4 (Kategorien):</strong> Gebäude: das Museum, die Kirche, der Bahnhof &nbsp;·&nbsp; Wetter: stürmisch, neblig, windig &nbsp;·&nbsp; Krankheiten &amp; Körper: der Husten, das Fieber, der Schnupfen &nbsp;·&nbsp; Zeitausdrücke: gestern, letzte Woche, vorgestern</p>
+    <p><strong>B1 (Imperativ-Mix):</strong> 1. Geh oder Gehe &nbsp; 2. Nehmen Sie &nbsp; 3. Trink oder Trinke &nbsp; 4. Bleibt &nbsp; 5. Essen Sie &nbsp; 6. Ruf … an oder Rufe … an &nbsp; 7. Fahrt &nbsp; 8. Folgen Sie</p>
+    <p><strong>B2 (Präpositionen):</strong> 1. gegenüber (von) &nbsp; 2. an ... vorbei &nbsp; 3. zwischen &nbsp; 4. bis &nbsp; 5. zwischen &nbsp; 6. gegenüber (von)</p>
+    <p><strong>B3 (es &amp; Wetterverben):</strong> 1. Es &nbsp; 2. schneit &nbsp; 3. gibt &nbsp; 4. donnert &nbsp; 5. Es &nbsp; 6. ist</p>
+    <p><strong>B4 (mein/tut weh):</strong> 1. Mein &nbsp; 2. tun &nbsp; 3. Meine &nbsp; 4. schmerzen &nbsp; 5. tun &nbsp; 6. Mein</p>
+    <p><strong>B5 (Perfekt mit haben):</strong> 1. habe / gekocht &nbsp; 2. hast / geputzt &nbsp; 3. hat / telefoniert &nbsp; 4. haben / gelacht &nbsp; 5. habt / gehört &nbsp; 6. haben / gekauft</p>
+    <p><strong>B6 (sein oder haben):</strong> 1. bin / gefahren &nbsp; 2. haben / gearbeitet &nbsp; 3. bist / geflogen &nbsp; 4. hat / telefoniert &nbsp; 5. seid / gewandert &nbsp; 6. bin / geblieben</p>
+    <p><strong>B7 (unregelmäßig/trennbar):</strong> 1. gegessen &nbsp; 2. geschrieben &nbsp; 3. aufgestanden &nbsp; 4. eingekauft &nbsp; 5. gesehen &nbsp; 6. ferngesehen</p>
+    <p><strong>C1 (Wortsalat):</strong> 1. Geh nach links! &nbsp; 2. Ich habe gestern gekocht. &nbsp; 3. Mein Kopf tut weh. &nbsp; 4. Bist du nach Rom geflogen? &nbsp; 5. Es regnet heute.</p>
+    <p><strong>C2 (Umformen):</strong> 1. Geh nach rechts! / Gehe nach rechts! &nbsp; 2. Mein Kopf tut weh. &nbsp; 3. Ich habe gekocht. &nbsp; 4. Ich bin nach Berlin gefahren.</p>
+    <p><strong>C3 (Fehler finden):</strong> 1. Ich habe die Wohnung geputzt. &nbsp; 2. Ich habe gestern gearbeitet. &nbsp; 3. Er hat den Film gesehen. &nbsp; 4. Wir haben heute eingekauft.</p>
+    <p><strong>D1 (Dialog):</strong> Hast / gemacht, bin / gefahren (auch: bin / gereist), hat / geregnet / habe / fotografiert, bin / geblieben</p>
+    <p><strong>D2:</strong> <b>Beispielantwort / 解答例</b> <span lang="ja-JP">ほかの答えも考えられます。</span><br>1. Ich habe gestern gekocht. 2. Ja, ich bin nach Italien gereist. 3. Heute ist es sonnig. 4. Mein Kopf tut mir manchmal weh.<br><span lang="ja-JP">1. 昨日、料理をしました。2. はい、イタリアへ旅行しました。3. 今日は晴れています。4. ときどき頭が痛くなります。</span></p>
+    <p><strong>E1 (Lesen):</strong> 1. B &nbsp; 2. A &nbsp; 3. B &nbsp; 4. A &nbsp; 5. B &nbsp; 6. A</p>
+    <p><strong>F1 (Hören):</strong> 1. B &nbsp; 2. B &nbsp; 3. B &nbsp; 4. A &nbsp; 5. C &nbsp; 6. B</p>
+
+    <p><strong>G1 (Übersetzung):</strong> 1. Geh geradeaus! / Gehe geradeaus! &nbsp; 2. Es regnet heute. &nbsp; 3. Mein Kopf tut weh. / Ich habe Kopfschmerzen. &nbsp; 4. Ich habe gestern gekocht. &nbsp; 5. Bist du nach Italien geflogen? &nbsp; 6. Wir sind früh aufgestanden.</p>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Mini-Review · Viel Erfolg! / がんばりましょう！</span>
+    <span data-print="Seite 10 / 11">Seite 10 / 10</span>
+  </div>
+</div>
+
+<div class="page print-script"><div class="ubung-header">F1 · Hörtext zum Vorlesen / 読み上げ用の台本</div><div class="dialog-box" style="font-size:16px;line-height:2"><p lang="de">Am Sonntag ist Ren mit seiner Freundin Yui nach Potsdam gefahren. Sie sind mit dem Bus gefahren. Zuerst haben sie ein Museum besucht. Danach sind sie in ein Café gegangen. Yui hat Kuchen gegessen und Tee getrunken. Dann haben sie einen Mann nach dem Weg zum Park gefragt. Er hat gesagt: „Gehen Sie geradeaus und biegen Sie dann rechts ab.“ Im Park sind sie nur kurz geblieben, denn Yuis Füße haben wehgetan.</p></div><div class="footer"><span>Deutsch A1 · Lektion16-21</span><span>Seite 11 / 11</span></div></div></body>
+</html>

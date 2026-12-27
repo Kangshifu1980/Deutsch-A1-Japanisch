@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Deutsch A1 — Lektion 17</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 8mm 13mm 4mm 13mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.plural { display:inline-block; background:#fef9c3; color:#854d0e; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 4px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 90px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 5px 9px; margin-bottom: 4px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0 6px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 1px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 5px 8px; margin-bottom: 4px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 2px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 5px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 5px 9px; margin: 4px 0; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.2; font-size: 11px; }
+.compact .doc-header { padding-bottom: 3px; margin-bottom: 5px; }
+.compact .section-title { margin: 5px 0 3px 0; }
+.compact table { margin-bottom: 3px; }
+.compact table.vocab th, .compact table.vocab td { padding: 2px 5px; }
+.compact .gram-box { padding: 4px 8px; margin-bottom: 3px; }
+.compact .tip-box { padding: 3px 7px; margin: 2px 0; }
+.compact .warn-box { padding: 3px 7px; margin: 2px 0 5px 0; }
+.compact .ubung-header { padding: 2px 8px; }
+.compact .ubung-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .fill-line { margin-bottom: 1px; }
+.compact .footer { margin-top: 3px; padding-top: 2px; }
+.compact .phon-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .kultur-box { padding: 4px 9px; margin: 3px 0 5px 0; }
+.compact .dialog-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .lese-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .mc-block { margin-bottom: 3px; }
+.compact .mc-optionen { margin-bottom: 4px; }
+.compact .ha-box { padding: 4px 9px; }
+.compact .antworten { padding: 4px 9px; }
+.compact .wiederholung-box { padding: 4px 9px; margin-bottom: 5px; }
+.compact .karten-grid { margin-top: 3px; gap: 6px; }
+.compact .sprech-karte { padding: 5px 7px; }
+.compact .sprech-karte .karte-num { padding: 1px 7px; margin-bottom: 3px; }
+.compact .sprech-karte .wort-pill { font-size: 11.5px; padding: 2px 5px; margin-bottom: 3px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 3px; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 3px; }
+.compact .game-header { padding: 2px 8px; }
+.compact .game-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .wuerfel-grid { margin: 3px 0 4px 0; gap: 6px; }
+.compact .wuerfel-spalte { padding: 4px 6px; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .prompt-tag.satz { background: #fef3c7; color: #92400e; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .game-header: Spielelement (wiederverwendet aus L13-L16) ===== */
+.game-header { background: #ea580c; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.game-body { border: 0.5px solid #fdba74; border-top: none; border-radius: 0 0 5px 5px; padding: 6px 8px; margin-bottom: 4px; background: #fff7ed; }
+.game-body .instr-de { font-size: 10px; color: #7c2d12; font-style: italic; }
+.game-body .instr-vn { font-size: 9.5px; color: #c2410c; font-style: italic; margin-bottom: 4px; }
+
+/* ===== .wuerfel-box: Würfel-Legende (wiederverwendet aus L12/L13/L15) ===== */
+.wuerfel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 4px 0 6px 0; }
+.wuerfel-spalte { background: white; border: 1px solid #fdba74; border-radius: 8px; padding: 6px 8px; }
+.wuerfel-spalte .ws-title { font-size: 9.5px; font-weight: 700; color: #9a3412; text-align: center; margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.3px; }
+.wuerfel-zeile { display: flex; align-items: center; gap: 5px; font-size: 10px; margin-bottom: 2px; }
+.wuerfel-zahl { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; background: #ea580c; color: white; font-weight: 700; font-size: 9px; border-radius: 4px; flex-shrink: 0; }
+.wuerfel-kombi { display: flex; align-items: center; gap: 6px; font-size: 10.5px; margin-bottom: 3px; flex-wrap: wrap; }
+.wuerfel-kombi .wk-num { font-weight: 700; color: #64748b; min-width: 14px; }
+.wuerfel-kombi .wk-set { display: inline-flex; gap: 3px; }
+.wortsalat-arrow { color: #94a3b8; font-weight: 700; }
+
+/* ===== .wetter-vergleich: farbcodierte 3-Spalten-Vergleichstabelle (neu in L17) ===== */
+table.wetter-vergleich th, table.wetter-vergleich td { font-size: 11px; padding: 5px 8px; line-height: 1.5; }
+table.wetter-vergleich th.col-verb { background: #bfdbfe; color: #1e3a8a; }
+table.wetter-vergleich td.col-verb { background: #eff6ff; }
+table.wetter-vergleich th.col-adj { background: #fde68a; color: #92400e; }
+table.wetter-vergleich td.col-adj { background: #fffbeb; }
+table.wetter-vergleich th.col-nomen { background: #bbf7d0; color: #14532d; }
+table.wetter-vergleich td.col-nomen { background: #f0fdf4; }
+.compact table.wetter-vergleich th, .compact table.wetter-vergleich td { padding: 4px 7px; }
+
+/* Kompakte passive Verständnishilfe: nur Wort + Japanisch */
+.vok-hilfe{border:.5px solid #cbd5e1;border-radius:4px;overflow:hidden;margin:1px 0 3px;background:#fff;break-inside:avoid}
+.vok-hilfe-title{background:#f8fafc;color:#64748b;font-size:8.3px;font-weight:700;padding:1px 5px;border-bottom:.5px solid #e2e8f0}
+.vok-hilfe-grid{display:grid;grid-template-columns:1fr 1fr}
+.vok-hilfe-item{display:grid;grid-template-columns:48% 52%;gap:2px;padding:1px 5px;font-size:8.7px;line-height:1.15;border-bottom:.5px solid #eef2f7}
+.vok-hilfe-item:nth-child(odd){border-right:.5px solid #eef2f7}
+.vok-hilfe-item:nth-last-child(-n+2){border-bottom:none}
+.vok-hilfe .vw{font-weight:600;color:#374151}.vok-hilfe .vv{color:#0f766e}
+</style>
+<style>body{font-family:"Segoe UI","Yu Gothic",sans-serif}.ipa,.phonetik{text-transform:none}table.vocab th{white-space:normal}@media screen and (max-width:820px){.page,.page.compact{width:100%;max-width:100%;min-height:0;padding:18px 12px}table{max-width:100%;overflow-wrap:anywhere}table.vocab colgroup col{width:auto!important}.karten-grid,.two-col,.wiederholung-grid,.wuerfel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}img,svg{max-width:100%}.fill-line{flex-wrap:wrap}.blank,.blank-long,.blank-xl{max-width:100%}}</style><style>@page{size:A4;margin:0}@media print{html,body{margin:0!important;padding:0!important}.page{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;break-after:page!important}.page:last-of-type{break-after:auto!important}}</style></head>
+<body>
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Aussprache + Lernziele + Wortschatz Wetter + Wortschatz Jahreszeiten) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 17</h1>
+<h2>Das Wetter</h2>
+<h2>天気</h2>
+</div>
+<div class="badge">A1 · Lektion 17</div>
+</div>
+<!-- Wiederholung -->
+<div class="section-title">⏱️ WIEDERHOLUNG LEKTION 16 / 第16課の復習</div>
+<div class="wiederholung-box">
+<div class="wh-title">Grammatik-Warm-up: Imperativ &amp; lokale Präpositionen / 文法の復習　命令形と場所の前置詞</div>
+<div class="wiederholung-grid">
+<div class="wh-item">
+<div class="wh-laut">Imperativ</div>
+<div class="wh-mund">Ergänze (du-Form): ___ geradeaus! (gehen)</div>
+<div class="wh-beispiel">du の命令形を入れましょう。</div>
+</div>
+<div class="wh-item">
+<div class="wh-laut">gegenüber</div>
+<div class="wh-mund">„Die Bank ist ___ der Post." — welche Präposition passt?</div>
+<div class="wh-beispiel">どの前置詞が合いますか。</div>
+</div>
+<div class="wh-item">
+<div class="wh-laut">Richtig?</div>
+<div class="wh-mund">„Gehen Sie an das Rathaus vorbei." — ist das richtig?</div>
+<div class="wh-beispiel">この文は正しいですか。間違いを直しましょう。</div>
+</div>
+</div>
+</div>
+<!-- Aussprache-Minute -->
+<div class="section-title">🔊 Aussprache / 発音練習</div>
+<div class="phon-box">
+<div class="phon-title">Der Diphthong ei / 二重母音 ei</div>
+<div class="phon-de">Der Diphthong „ei" wird im Deutschen immer gleich gesprochen — wie das englische „eye". Diese Lektion ist voll davon!</div>
+<div class="phon-vn">ei [aɪ̯] は [a] から舌の位置を少し上げながら滑らかに発音します。<br/>2つの音を1音節にまとめ、語末の子音もはっきり発音しましょう。</div>
+<div class="phon-beispiele">es schnei<strong>t</strong> [ɛs ʃnaɪ̯t] · hei<strong>ß</strong> [haɪ̯s] · der Mai [deːɐ̯ maɪ̯] · wei<strong>ß</strong> [vaɪ̯s]</div>
+</div>
+<!-- Lernziele -->
+<div class="section-title">🎯 Lernziele / 学習目標</div>
+<div class="lernziele">
+<p class="de">Nach dieser Stunde kannst du: / <span style="font-weight:400; color:#3b82f6;">この課でできるようになること</span></p>
+<p class="de">✔ Das Wetter beschreiben mit dem unpersönlichen „es" <span class="vn">— 非人称の es で天気を表せる。</span></p>
+<p class="de">✔ Wetter-Adjektive prädikativ verwenden (es ist sonnig/windig ...) <span class="vn">— 形容詞を述語として使って天気を説明できる。</span></p>
+<p class="de">✔ Über Jahreszeiten und Temperaturen sprechen <span class="vn">— 季節や気温について話せる。</span></p>
+<p class="de">✔ Urlaubspläne je nach Wetter machen <span class="vn">— 天気に合わせて休暇の予定を立てられる。</span></p>
+</div>
+<!-- Wortschatz Wetter -->
+<div class="section-title">📚 Wetter / 天気の語彙</div>
+<table class="vocab">
+<colgroup><col style="width:22%"/><col style="width:20%"/><col style="width:33%"/><col style="width:25%"/></colgroup>
+<thead><tr><th>Wort</th><th>発音記号・単数形と複数形</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>☀️ <span class="die">die</span>Sonne</td><td class="phonetik">[diː ˈzɔnə]</td><td>Die Sonne schein<strong>t</strong> heute. <span class="vn-word">今日は日が照っています。</span></td><td class="vn-word">太陽</td></tr>
+<tr><td>🌧️ <span class="der">der</span>Regen</td><td class="phonetik">[deːɐ̯ ˈʁeːɡn̩]</td><td>Der Regen hör<strong>t</strong> bald auf. <span class="vn-word">もうすぐ雨がやみます。</span></td><td class="vn-word">雨</td></tr>
+<tr><td>💨 <span class="der">der</span>Win<strong>d</strong></td><td class="phonetik">[deːɐ̯ vɪnt]<br>die Winde [diː ˈvɪndə]</td><td>Der Wind is<strong>t</strong> heute stark. <span class="vn-word">今日は風が強いです。</span></td><td class="vn-word">風</td></tr>
+<tr><td>❄️ <span class="der">der</span>Schnee</td><td class="phonetik">[deːɐ̯ ʃneː]</td><td>Der Schnee lieg<strong>t</strong> schon hoch. <span class="vn-word">もう雪が深く積もっています。</span></td><td class="vn-word">雪</td></tr>
+<tr><td>⛈️ <span class="das">das</span>Gewitter</td><td class="phonetik">[das ɡəˈvɪtɐ]<br>die Gewitter [diː ɡəˈvɪtɐ]</td><td>Ein Gewitter zieh<strong>t</strong> auf. <span class="vn-word">もうすぐ雷雨になりそうです。</span></td><td class="vn-word">雷雨</td></tr>
+<tr><td>☁️ <span class="die">die</span>Wolke</td><td class="phonetik">[diː ˈvɔlkə]<br>die Wolken [diː ˈvɔlkn̩]</td><td>Der Himmel is<strong>t</strong> voller Wolken. <span class="vn-word">空一面に雲が広がっています。</span></td><td class="vn-word">雲</td></tr>
+<tr><td>🌫️ <span class="der">der</span>Nebel</td><td class="phonetik">[deːɐ̯ ˈneːbl̩]</td><td>Heute Morgen war dichter Nebel. <span class="vn-word">今朝は霧が濃いです。</span></td><td class="vn-word">霧</td></tr>
+<tr><td>💥 <span class="der">der</span>Donner</td><td class="phonetik">[deːɐ̯ ˈdɔnɐ]</td><td>Der Donner is<strong>t</strong> sehr laut. <span class="vn-word">雷の音が大きいです。</span></td><td class="vn-word">雷鳴</td></tr>
+<tr><td>⚡ <span class="der">der</span>Bli<strong>tz</strong></td><td class="phonetik">[deːɐ̯ blɪt͡s]<br>die Blitze [diː ˈblɪt͡sə]</td><td>Der Blitz war ganz nah. <span class="vn-word">今の稲妻はすぐ近くでした。</span></td><td class="vn-word">稲妻</td></tr>
+<tr><td>🌪️ <span class="der">der</span>Sturm</td><td class="phonetik">[deːɐ̯ ʃtʊʁm]<br>die Stürme [diː ˈʃtʏʁmə]</td><td>Ein starker Sturm zieh<strong>t</strong> auf. <span class="vn-word">強い嵐が近づいています。</span></td><td class="vn-word">嵐</td></tr>
+</tbody>
+</table>
+<!-- Wortschatz Jahreszeiten & Temperatur -->
+<div class="section-title">📚 Jahreszeiten &amp; Temperatur / 季節と気温</div>
+<table class="vocab">
+<colgroup><col style="width:22%"/><col style="width:20%"/><col style="width:33%"/><col style="width:25%"/></colgroup>
+<thead><tr><th>Wort</th><th>発音記号・単数形と複数形</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>🌸 <span class="der">der</span>Frühling</td><td class="phonetik">[deːɐ̯ ˈfʁyːlɪŋ]<br>die Frühlinge [diː ˈfʁyːlɪŋə]</td><td>Im Frühling blühen die Blumen. <span class="vn-word">春には花が咲きます。</span></td><td class="vn-word">春</td></tr>
+<tr><td>☀️ <span class="der">der</span>Sommer</td><td class="phonetik">[deːɐ̯ ˈzɔmɐ]<br>die Sommer [diː ˈzɔmɐ]</td><td>Der Sommer is<strong>t</strong> meine Lieblingsjahreszeit. <span class="vn-word">いちばん好きな季節は夏です。</span></td><td class="vn-word">夏</td></tr>
+<tr><td>🍂 <span class="der">der</span>Herb<strong>st</strong></td><td class="phonetik">[deːɐ̯ hɛʁpst]<br>die Herbste [diː ˈhɛʁpstə]</td><td>Im Herbst fallen die Blätter. <span class="vn-word">秋には木の葉が落ちます。</span></td><td class="vn-word">秋</td></tr>
+<tr><td>⛄ <span class="der">der</span>Winter</td><td class="phonetik">[deːɐ̯ ˈvɪntɐ]<br>die Winter [diː ˈvɪntɐ]</td><td>Im Winter schnei<strong>t</strong> es oft. <span class="vn-word">冬はよく雪が降ります。</span></td><td class="vn-word">冬</td></tr>
+<tr><td>🔥 warm</td><td class="phonetik">[vaʁm]</td><td>Heute is<strong>t</strong> es sehr warm. <span class="vn-word">今日は暖かいです。</span></td><td class="vn-word">暖かい</td></tr>
+<tr><td>🧊 kal<strong>t</strong></td><td class="phonetik">[kalt]</td><td>Im Winter is<strong>t</strong> es kal<strong>t</strong>. <span class="vn-word">冬は寒いです。</span></td><td class="vn-word">寒い</td></tr>
+<tr><td>🌡️ <span class="der">der</span>Gra<strong>d</strong> (Celsius)</td><td class="phonetik">[deːɐ̯ ɡʁaːt] · Grad [ɡʁaːt]（温度の数字の後）</td><td>Es sind heute 20 Grad. <span class="vn-word">今日は20度です。</span></td><td class="vn-word">度（温度の単位）</td></tr>
+</tbody>
+</table>
+<div class="footer">
+<span>Deutsch A1 · Lektion 17</span>
+<span>Seite 1 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 2 (Grammatik 1: Das unpersönliche „es" + Häufige Fehler + Übung 1) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 17</h1>
+<h2>Das unpersönliche es / 非人称の es</h2>
+</div>
+<div class="badge">A1 · Lektion 17</div>
+</div>
+<!-- Grammatik 1 -->
+<div class="section-title">📖 Grammatik 1 — Das Wetter-es / 天気を表す es</div>
+<div class="tip-box">
+<div class="tip-de">💡 Ganz neues Konzept: Bei Wetterausdrücken gibt es <strong>kein echtes Subjekt</strong> — „es" ist hier nur ein grammatischer Platzhalter, der die Position 1 (oder 2) füllt: „<strong style="color:#1e40af;">Es</strong> regnet." „<strong style="color:#1e40af;">Es</strong> ist kalt."</div>
+<div class="tip-vn">💡 日本語では「雨が降る」と言いますが、ドイツ語の次の天気表現では <strong>es が形式上の主語です。</strong> 特定の人や物を指しません。時を表す語を先頭に置くと Heute regnet es. となります。例：<strong style="color:#1e40af;">Es</strong> regnet.（雨が降っています。）<strong style="color:#1e40af;">Es</strong> ist kalt.（寒いです。）</div>
+</div>
+<div class="gram-box">
+<h4>🔁 Zwei Verwendungen von es / es の2つの使い方</h4>
+<div class="rule-de"><strong>Wetter-Es (kein Bezug):</strong> „Es regnet." (es = nichts Konkretes)  |  <strong>Pronomen-Es (mit Bezug):</strong> „Das Kind spielt. Es ist müde." (es = das Kind)</div>
+<div class="rule-vn"><strong>天気を表す es</strong> Es regnet.（es は具体的なものを指しません。） <strong>前に出た名詞を指す es</strong> Das Kind spielt. Es ist müde.（es は das Kind を指します。）</div>
+</div>
+<div class="tip-box">
+<div class="tip-de">💡 Es gibt drei verschiedene Arten, das Wetter auszudrücken — vergleiche genau, damit du sie nicht verwechselst!</div>
+<div class="tip-vn">💡 よく使う3つの天気表現を比べましょう。</div>
+</div>
+<!-- Wetterverb-Liste -->
+<div class="section-title">🔧 Fünf Wetterverben / 天気を表す5つの動詞</div>
+<div class="tip-box">
+<div class="tip-de">⚠️ Nicht jedes Wetter-Wort ist automatisch ein Verb! „der Regen“ ist ein Nomen und „regnen“ ein Verb. Für den Satz „Es regnet“ brauchst du die Verbform „regnet“.</div>
+<div class="tip-vn">⚠️ der Regen（雨）は名詞、regnen（雨が降る）は動詞です。「雨が降っています」は Es regnet. と言います。</div>
+</div>
+<table class="konj">
+<colgroup><col style="width:100px"/><col style="width:*"/><col style="width:*"/></colgroup>
+<thead><tr><th class="pronomen-col">Infinitiv</th><th>es-Form</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td class="pronomen">regnen [ˈʁeːɡnən]</td><td><strong>es regnet</strong> [ɛs ˈʁeːɡnət]</td><td class="vn-word">雨が降る</td></tr>
+<tr><td class="pronomen">schneien [ˈʃnaɪ̯ən]</td><td><strong>es schneit</strong> [ɛs ʃnaɪ̯t]</td><td class="vn-word">雪が降る</td></tr>
+<tr><td class="pronomen">donnern [ˈdɔnɐn]</td><td><strong>es donnert</strong> [ɛs ˈdɔnɐt]</td><td class="vn-word">雷が鳴る</td></tr>
+<tr><td class="pronomen">blitzen [ˈblɪt͡sn̩]</td><td><strong>es blitzt</strong> [ɛs blɪt͡st]</td><td class="vn-word">稲妻が光る</td></tr>
+<tr><td class="pronomen">stürmen [ˈʃtʏʁmən]</td><td><strong>es stürmt</strong> [ɛs ʃtʏʁmt]</td><td class="vn-word">激しい風が吹く</td></tr>
+</tbody>
+</table>
+<div class="section-title">📊 Verb, Adjektiv oder Nomen? / 動詞・形容詞・名詞の使い分け</div>
+<table class="vocab wetter-vergleich">
+<colgroup><col style="width:33%"/><col style="width:33%"/><col style="width:34%"/></colgroup>
+<thead><tr><th class="col-verb">① Wetterverb (es + Verb)</th><th class="col-adj">② es ist + Adjektiv</th><th class="col-nomen">③ es gibt + Nomen (Akk.)</th></tr></thead>
+<tbody>
+<tr><td class="col-verb">Es <strong>regnet</strong>. <span class="vn-word">雨が降っています。</span></td><td class="col-adj">Es ist <strong>sonnig</strong>. <span class="vn-word">晴れています。</span></td><td class="col-nomen">Es gibt <strong>Regen</strong>. <span class="vn-word">雨です。</span></td></tr>
+<tr><td class="col-verb">Es <strong>schneit</strong>. <span class="vn-word">雪が降っています。</span></td><td class="col-adj">Es ist <strong>neblig</strong>. <span class="vn-word">霧が出ています。</span></td><td class="col-nomen">Es gibt <strong>Schnee</strong>. <span class="vn-word">雪があります。</span></td></tr>
+<tr><td class="col-verb">Es <strong>donnert</strong>. <span class="vn-word">雷が鳴っています。</span></td><td class="col-adj">Es ist <strong>windig</strong>. <span class="vn-word">風が吹いています。</span></td><td class="col-nomen">Es gibt <strong>ein Gewitter</strong>. <span class="vn-word">雷雨です。</span></td></tr>
+<tr><td class="col-verb">Es <strong>blitzt</strong>. <span class="vn-word">稲妻が光っています。</span></td><td class="col-adj">Es ist <strong>stürmisch</strong>. <span class="vn-word">強い風が吹いています。</span></td><td class="col-nomen">Es gibt <strong>Sturm</strong>. <span class="vn-word">嵐です。</span></td></tr>
+</tbody>
+</table>
+<div class="gram-box">
+<h4>🔁 Drei Satzmuster / 3つの文型</h4>
+<div class="rule-de"><span style="background:#bfdbfe; color:#1e3a8a; font-weight:700; padding:1px 6px; border-radius:4px;">① Wetterverb</span> „regnen/schneien/donnern/blitzen/stürmen" bilden das Prädikat. Beginnt der Satz mit „es“, folgt das Verb: „Es regnet.“ Steht eine Zeitangabe zuerst, folgt „es“ dem Verb: „Heute regnet es.“   <span style="background:#fde68a; color:#92400e; font-weight:700; padding:1px 6px; border-radius:4px;">② es ist + Adjektiv</span> beschreibt einen Zustand.   <span style="background:#bbf7d0; color:#14532d; font-weight:700; padding:1px 6px; border-radius:4px;">③ es gibt + Nomen</span> braucht ein Nomen im Akkusativ, NIE ein Adjektiv!</div>
+<div class="rule-vn"><span style="background:#bfdbfe; color:#1e3a8a; font-weight:700; padding:1px 6px; border-radius:4px;">① es＋天気を表す動詞</span> regnen や schneien は活用させてそのまま使います。例：Es regnet.  <span style="background:#fde68a; color:#92400e; font-weight:700; padding:1px 6px; border-radius:4px;">② es ist＋形容詞</span> 天気がどんな状態かを表します。  <span style="background:#bbf7d0; color:#14532d; font-weight:700; padding:1px 6px; border-radius:4px;">③ es gibt＋名詞</span> どんな気象現象が起こるかを表します。名詞は4格です。</div><div class="instr-vn">Jetzt regnet es.（今、雨が降っています。）／ Morgen gibt es Regen.（明日は雨の予報です。）</div>
+</div>
+<div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="wb-de"><span class="wb-err">❌ „Der Regen regnet."</span> → <span class="wb-ok">✅ „Es regnet."</span> — Wetterausdrücke benutzen „es", nicht das Wetterphänomen selbst als Subjekt!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Der Regen regnet."</span> → <span class="wb-ok">✅ „Es regnet."</span> — 雨が降っているときは Es regnet. と言います。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Es ist regnet."</span> → <span class="wb-ok">✅ „Es regnet."</span> — „regnen" ist ein Vollverb, kein „sein" nötig!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Es ist regnet."</span> → <span class="wb-ok">✅ „Es regnet."</span> — regnet がすでに述語動詞なので ist は不要です。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Heute es ist kalt."</span> → <span class="wb-ok">✅ „Heute ist es kalt."</span> — Position-2-Regel: Wenn „heute" am Satzanfang steht, rutscht „es" hinter das Verb!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Heute es ist kalt."</span> → <span class="wb-ok">✅ „Heute ist es kalt."</span> — Heute が文頭でも活用した動詞は2番目で、es はその後です。</div>
+</div>
+<!-- Übung 1 -->
+<div class="ubung-header">Übung 1 — Wetter-Sätze / 練習1　es または動詞を入れよう</div>
+<div class="ubung-body">
+<div class="instr-de">Ergänze je nach Lücke entweder „es" oder die richtige Verbform.</div>
+<div class="instr-vn">意味に合うように、es または正しく活用した動詞を入れましょう。</div>
+<div class="fill-line"><span class="num">1.</span> <span class="blank"></span> regnet heute den ganzen Tag. <span class="vn-word">（今日は一日中雨が降っています。）</span></div>
+<div class="fill-line"><span class="num">2.</span> Im Winter <span class="blank"></span> es oft. (schneien) <span class="vn-word">（冬はよく雪が降ります。）</span></div>
+<div class="fill-line"><span class="num">3.</span> Heute <span class="blank"></span> es sehr warm. (sein) <span class="vn-word">（今日は暖かいです。）</span></div>
+<div class="fill-line"><span class="num">4.</span> Am Wochenende <span class="blank"></span> es ein Gewitter. (geben) <span class="vn-word">（週末は雷雨の予報です。）</span></div>
+<div class="fill-line"><span class="num">5.</span> <span class="blank"></span> ist heute stürmisch. <span class="vn-word">（今日は強い風が吹いています。）</span></div>
+<div class="fill-line"><span class="num">6.</span> Im Frühling <span class="blank"></span> es oft. (regnen) <span class="vn-word">（春にはよく雨が降ります。）</span></div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 17</span>
+<span>Seite 2 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 3 (Grammatik 2: Adjektive nach sein + Häufige Fehler + Übung 2) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 17</h1>
+<h2>Wetter-Adjektive nach sein / sein に続く天気の形容詞</h2>
+</div>
+<div class="badge">A1 · Lektion 17</div>
+</div>
+<!-- Grammatik 2 -->
+<div class="section-title">📖 Grammatik 2 — Prädikative Adjektive / 述語として使う形容詞（第7課の復習）</div>
+<div class="tip-box">
+<div class="tip-de">💡 Erinnerst du dich an Lektion 7? Nach „sein" bekommen Adjektive <strong>KEINE Endung</strong> — egal ob Singular oder Plural! Das gilt genauso für Wetter-Adjektive: „Es ist sonnig." nicht „Es ist sonniges."</div>
+<div class="tip-vn">💡 第7課の復習　述語として使う形容詞には <strong>語尾を付けません</strong> 。例：Es ist sonnig.</div>
+</div>
+<table class="vocab">
+<colgroup><col style="width:22%"/><col style="width:26%"/><col style="width:52%"/></colgroup>
+<thead><tr><th>Adjektiv</th><th>日本語の意味</th><th>Beispiel</th></tr></thead>
+<tbody>
+<tr><td>sonnig <span class="ipa">[ˈzɔnɪç]</span></td><td class="vn-word">晴れた</td><td>Es is<strong>t</strong> heute sonnig. <span class="vn-word">今日は晴れています。</span></td></tr>
+<tr><td>wolkig <span class="ipa">[ˈvɔlkɪç]</span></td><td class="vn-word">曇った</td><td>Der Himmel is<strong>t</strong> wolkig. <span class="vn-word">空は曇っています。</span></td></tr>
+<tr><td>windig <span class="ipa">[ˈvɪndɪç]</span></td><td class="vn-word">風がある</td><td>Draußen is<strong>t</strong> es windig. <span class="vn-word">外は風が吹いています。</span></td></tr>
+<tr><td>neblig <span class="ipa">[ˈneːblɪç]</span></td><td class="vn-word">霧のかかった</td><td>Am Morgen is<strong>t</strong> es oft neblig. <span class="vn-word">朝はよく霧が出ます。</span></td></tr>
+<tr><td>stürmi<strong>sch</strong> <span class="ipa">[ˈʃtʏʁmɪʃ]</span></td><td class="vn-word">風が非常に強い</td><td>Im Winter is<strong>t</strong> es manchmal stürmisch. <span class="vn-word">冬にはときどき強い風が吹きます。</span></td></tr>
+<tr><td>regneri<strong>sch</strong> <span class="ipa">[ˈʁeːɡnəʁɪʃ]</span></td><td class="vn-word">雨の多い</td><td>Der Herb<strong>st</strong> is<strong>t</strong> oft regnerisch. <span class="vn-word">秋は雨の日が多いです。</span></td></tr>
+<tr><td>schön <span class="ipa">[ʃøːn]</span></td><td class="vn-word">天気がよい、快適な</td><td>Das Wetter is<strong>t</strong> heute schön! <span class="vn-word">今日は本当にいい天気ですね！</span></td></tr>
+</tbody>
+</table>
+<!-- Gegenteile-Tabelle -->
+<div class="section-title">↔️ Gegenteile / 対照的な天気の表現</div>
+<table class="vocab">
+<colgroup><col style="width:28%"/><col style="width:10%"/><col style="width:28%"/><col style="width:34%"/></colgroup>
+<thead><tr><th>Adjektiv</th><th></th><th>Gegenteil</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>sonnig <span class="ipa">[ˈzɔnɪç]</span></td><td style="text-align:center;">↔️</td><td>bewölk<strong>t</strong> <span class="ipa">[bəˈvœlkt]</span></td><td class="vn-word">晴れ ↔ 曇り</td></tr>
+<tr><td>warm <span class="ipa">[vaʁm]</span></td><td style="text-align:center;">↔️</td><td>kalt <span class="ipa">[kalt]</span></td><td class="vn-word">暖かい ↔ 寒い</td></tr>
+<tr><td>trocken <span class="ipa">[ˈtʁɔkn̩]</span></td><td style="text-align:center;">↔️</td><td>regneri<strong>sch</strong> <span class="ipa">[ˈʁeːɡnəʁɪʃ]</span></td><td class="vn-word">乾燥した ↔ 雨の多い</td></tr>
+<tr><td>windig <span class="ipa">[ˈvɪndɪç]</span></td><td style="text-align:center;">↔️</td><td>windstill <span class="ipa">[ˈvɪntˌʃtɪl]</span></td><td class="vn-word">風がある ↔ 風がない</td></tr>
+<tr><td>heiß <span class="ipa">[haɪ̯s]</span></td><td style="text-align:center;">↔️</td><td>kühl <span class="ipa">[kyːl]</span></td><td class="vn-word">暑い ↔ 涼しい</td></tr>
+</tbody>
+</table>
+<div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="wb-de"><span class="wb-err">❌ „Es ist sonniges heute."</span> → <span class="wb-ok">✅ „Es ist heute sonnig."</span> — prädikative Adjektive (nach „sein") bekommen keine Endung!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Es ist sonniges heute."</span> → <span class="wb-ok">✅ „Es ist heute sonnig."</span> — 述語の形容詞に語尾は付きません。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Das Wetter ist heute schönes."</span> → <span class="wb-ok">✅ „Das Wetter ist heute schön."</span> — auch bei „das Wetter" bleibt das Adjektiv ohne Endung!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Das Wetter ist heute schönes."</span> → <span class="wb-ok">✅ „Das Wetter ist heute schön."</span> — 主語が das Wetter でも述語の形容詞に語尾は付きません。</div>
+<div class="wb-de" style="margin-top:2px;"><strong>Beschreibe das Wetter ohne Vergleich.</strong> Beispiel: „Der Himmel ist heute wolkig.“</div>
+<div class="wb-vn"><strong>形容詞の基本形で天気を説明しましょう。</strong> 例：Der Himmel ist heute wolkig.</div>
+</div>
+<!-- Übung 2 -->
+<div class="ubung-header">Übung 2 — Wie ist das Wetter? / 練習2　天気を表す形容詞</div>
+<div class="ubung-body">
+<div class="instr-de">Ergänze das passende Wetter-Adjektiv aus der Tabelle oben — denk daran: keine Endung!</div>
+<div class="instr-vn">上の表から意味に合う形容詞を選び、語尾を付けずに入れましょう。</div>
+<div class="fill-line"><span class="num">1.</span> Im Sommer ist es oft <span class="blank"></span>. <span class="vn-word">（夏はよく晴れます。）</span></div>
+<div class="fill-line"><span class="num">2.</span> Heute ist der Himmel sehr <span class="blank"></span>. <span class="vn-word">（今日は雲が多いです。）</span></div>
+<div class="fill-line"><span class="num">3.</span> Im Herbst ist es oft <span class="blank"></span>. <span class="vn-word">（秋はよく風が吹きます。）</span></div>
+<div class="fill-line"><span class="num">4.</span> Heute Morgen ist es <span class="blank"></span>. Man sieht fast nichts. <span class="vn-word">（今朝は霧が出ていて、ほとんど何も見えません。）</span></div>
+<div class="fill-line"><span class="num">5.</span> Das Wetter ist heute wirklich <span class="blank"></span>! <span class="vn-word">（今日は本当にいい天気ですね！）</span></div>
+<div class="fill-line"><span class="num">6.</span> Im Winter kann es sehr <span class="blank"></span> sein. <span class="vn-word">（冬には風がとても強く吹くことがあります。）</span></div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 17</span>
+<span>Seite 3 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 4 (GAME: Wettervorhersage-Rad + Kulturinfo 2) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 17</h1>
+<h2>Wettervorhersage mit Würfeln / 天気予報ゲーム</h2>
+</div>
+<div class="badge">A1 · Lektion 17</div>
+</div>
+<!-- GAME -->
+<div class="game-header">🎲 Wettervorhersage mit Würfeln / サイコロで天気予報</div>
+<div class="game-body">
+<div class="instr-de">Spielregel: Würfle zweimal (oder wähle zwei Zahlen 1–6) und kombiniere Stadt + Wetter zu einer kleinen Wettervorhersage — genau wie im Fernsehen! Benutze „es" und ein Wetter-Adjektiv oder -Verb.</div>
+<div class="instr-vn">サイコロを2回振るか、1～6の数字を2つ選びましょう。都市と天気を組み合わせて短い予報を伝えましょう。es と天気を表す動詞または ist＋形容詞を使います。</div>
+<div class="wuerfel-grid">
+<div class="wuerfel-spalte">
+<div class="ws-title">Würfel A: Stadt</div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">1</span> Berlin</div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">2</span> Hamburg</div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">3</span> München</div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">4</span> Köln</div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">5</span> Frankfurt</div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">6</span> Dresden</div>
+</div>
+<div class="wuerfel-spalte">
+<div class="ws-title">Würfel B: Wetter</div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">1</span><span>sonnig <span class="ipa">[ˈzɔnɪç]</span><br><span lang="ja">晴れ</span> · 25 °C</span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">2</span><span>regnerisch <span class="ipa">[ˈʁeːɡnəʁɪʃ]</span><br><span lang="ja">雨模様</span> · 12 °C</span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">3</span><span>windig <span class="ipa">[ˈvɪndɪç]</span><br><span lang="ja">風がある</span> · 15 °C</span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">4</span><span>es schneit <span class="ipa">[ɛs ʃnaɪ̯t]</span><br><span lang="ja">雪が降る</span> · −2 °C</span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">5</span><span>wolkig <span class="ipa">[ˈvɔlkɪç]</span><br><span lang="ja">曇り</span> · 18 °C</span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">6</span><span>stürmisch <span class="ipa">[ˈʃtʏʁmɪʃ]</span><br><span lang="ja">風が非常に強い</span> · 10 °C</span></div>
+</div>
+</div>
+<div class="instr-de" style="margin-bottom:3px;">Vorgegebene Würfe — bilde die Wettervorhersage: <span class="vn-word" style="font-style:normal;">次の数字の組み合わせで天気を伝えましょう。</span></div>
+<div class="wuerfel-kombi"><span class="wk-num">1.</span><span class="wk-set"><span class="wuerfel-zahl">3</span><span class="wuerfel-zahl">4</span></span><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+<div class="wuerfel-kombi"><span class="wk-num">2.</span><span class="wk-set"><span class="wuerfel-zahl">1</span><span class="wuerfel-zahl">1</span></span><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+<div class="wuerfel-kombi"><span class="wk-num">3.</span><span class="wk-set"><span class="wuerfel-zahl">5</span><span class="wuerfel-zahl">3</span></span><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+<div class="wuerfel-kombi"><span class="wk-num">4.</span><span class="wk-set" style="color:#9a3412; font-weight:700; font-size:9.5px;">🎲 Freie Runde — würfle selbst!</span><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+<div class="instr-de" style="margin-top:4px;">🪞 Selbsteinschätzung (kein Partner nötig!): <span class="vn-word" style="font-style:normal;">一人で練習した後の確認</span></div>
+<div class="fill-line">Heute bei mir: Es ist <span class="blank-long"></span> und ungefähr <span class="blank"></span> Grad.</div>
+</div>
+<!-- Kulturinfo 1 -->
+<div class="kultur-box">
+<div class="kb-title">🌍 Wetter-Small-Talk in Deutschland / ドイツでの天気の話題</div>
+<div class="kb-de">In Deutschland ist das Wetter eines der beliebtesten Gesprächsthemen im Small Talk — besonders wenn man sich kaum kennt (z. B. an der Bushaltestelle oder im Aufzug). Sätze wie „Schönes Wetter heute, oder?" sind eine höfliche, unverfängliche Art, ein Gespräch zu beginnen. Das liegt vielleicht auch daran, dass sich das Wetter in Deutschland oft sehr schnell ändert!</div>
+<div class="kb-vn">天気はちょっとした会話のきっかけになります。バス停なら Schönes Wetter heute, oder?（今日はいい天気ですね。）と話しかけられます。</div>
+</div>
+<!-- Kulturinfo 2 -->
+<div class="kultur-box">
+<div class="kb-title">🌍 Die vier Jahreszeiten / ドイツの四季</div>
+<div class="kb-de">In Deutschland unterscheidet man vier Jahreszeiten: Frühling, Sommer, Herbst und Winter. Temperatur, Regen und Schnee können je nach Region und Jahr deutlich unterschiedlich sein.</div>
+<div class="kb-vn">ドイツには春夏秋冬があり、気温や雨、雪の量は地域や年によって大きく異なります。</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 17</span>
+<span>Seite 4 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 5 (Dialog + Lesetext + MC) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 17</h1>
+<h2>Dialog &amp; Lesetext / 会話と読解</h2>
+</div>
+<div class="badge">A1 · Lektion 17</div>
+</div>
+<!-- Dialog -->
+<div class="section-title">💬 Beispieldialog / 会話例</div>
+<div class="dialog-box">
+<div class="dialog-line"><span class="speaker">Anna:</span>Was machen wir am Wochenende? Wie wird das Wetter?</div>
+<div class="dialog-line"><span class="speaker">Ben:</span>Laut Wettervorhersage regnet es am Samstag, aber am Sonntag soll es sonnig werden.</div><div class="instr-vn">天気予報の sollen は、ここでは「～だそうです」と、聞いた情報を伝えます。Am Sonntag soll es sonnig werden.（日曜日は晴れるそうです。）</div>
+<div class="dialog-line"><span class="speaker">Anna:</span>Dann machen wir doch am Sonntag einen Ausflug in die Berge!</div>
+<div class="dialog-line"><span class="speaker">Ben:</span>Gute Idee! Ist es dort auch warm?</div>
+<div class="dialog-line"><span class="speaker">Anna:</span>Es sind ungefähr 20 Grad, also nicht zu heiß und nicht zu kalt.</div>
+<div class="dialog-line"><span class="speaker">Ben:</span>Perfekt. Und am Samstag, wenn es regnet?</div>
+<div class="dialog-line"><span class="speaker">Anna:</span>Dann bleiben wir zu Hause und spielen Karten, oder wir gehen ins Museum.</div>
+<div class="dialog-line"><span class="speaker">Ben:</span>Klingt gut! Ich hoffe nur, dass es am Sonntag nicht doch noch windig wird.</div>
+<div class="dialog-line"><span class="speaker">Anna:</span>Keine Sorge, laut Vorhersage ist es ruhig und sonnig!</div>
+</div><div class="vok-hilfe"><div class="vok-hilfe-title">🔎 Verständnishilfe / 会話のための語彙</div><div class="vok-hilfe-grid"><div class="vok-hilfe-item"><span class="vw">laut [laʊ̯t]</span><span class="vv">～によると</span></div><div class="vok-hilfe-item"><span class="vw">ungefähr [ʊnɡəˈfɛːɐ̯]</span><span class="vv">およそ</span></div><div class="vok-hilfe-item"><span class="vw">Karten spielen [ˈkaʁtn̩ ˈʃpiːlən]</span><span class="vv">トランプをする</span></div><div class="vok-hilfe-item"><span class="vw">keine Sorge [ˈkaɪ̯nə ˈzɔʁɡə]</span><span class="vv">心配しないで</span></div></div></div>
+<!-- Lesetext -->
+<div class="section-title">📄 Lesetext / 読解</div>
+<div class="lese-box">
+    Familie Schmidt plant ihren Sommerurlaub und schaut sich die Wettervorhersage für verschiedene Reiseziele an. In Spanien ist es im August meistens sehr heiß — oft über 35 Grad und fast immer sonnig. Das ist Herrn Schmidt zu warm, denn er mag lieber mildes Wetter. Frau Schmidt schlägt deshalb einen Urlaub in Norwegen vor: Dort ist es im Sommer angenehm kühl, zwischen 15 und 20 Grad, und es regnet nur ab und zu. Die Kinder wollen aber lieber ans Meer, wo sie schwimmen können. Nach langer Diskussion einigt sich die Familie auf Italien: Dort ist es warm, aber nicht zu heiß, und es gibt sowohl Strände als auch Berge. Laut Wetterbericht soll es in der geplanten Reisewoche meistens sonnig sein, nur an einem Tag wird ein kurzes Gewitter erwartet. „Ein bisschen Regen macht nichts", sagt Frau Schmidt, „dann besuchen wir einfach ein Museum." Die Familie freut sich schon sehr auf den Urlaub — vor allem, weil das Wetter perfekt für Strand UND Kultur ist.
+  </div><div class="vok-hilfe"><div class="vok-hilfe-title">🔎 Verständnishilfe / 読解のための語彙</div><div class="vok-hilfe-grid"><div class="vok-hilfe-item"><span class="vw">das Reiseziel [das ˈʁaɪ̯zəˌt͡siːl] · die Reiseziele [diː ˈʁaɪ̯zəˌt͡siːlə]</span><span class="vv">旅行先</span></div><div class="vok-hilfe-item"><span class="vw">mild [mɪlt]</span><span class="vv">穏やかな</span></div><div class="vok-hilfe-item"><span class="vw">vorschlagen [ˈfoːɐ̯ˌʃlaːɡn̩]</span><span class="vv">提案する</span></div><div class="vok-hilfe-item"><span class="vw">sich einigen auf [zɪç ˈaɪ̯nɪɡn̩ aʊ̯f]</span><span class="vv">～で意見が一致する</span></div></div></div>
+<div class="mc-block">
+<div class="mc-frage">1. Wie ist das Wetter in Spanien im August meistens?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) kalt und regnerisch</span>
+<span><span class="mc-kreis"></span> b) windig und wolkig</span>
+<span><span class="mc-kreis"></span> c) sehr heiß und sonnig</span>
+</div>
+<div class="mc-frage">2. Warum ist Spanien Herrn Schmidt zu warm?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) er mag lieber mildes Wetter</span>
+<span><span class="mc-kreis"></span> b) er hat keinen Sonnenschutz</span>
+<span><span class="mc-kreis"></span> c) er kann nicht schwimmen</span>
+</div>
+<div class="mc-frage">3. Wie ist das Wetter in Norwegen im Sommer?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) sehr heiß</span>
+<span><span class="mc-kreis"></span> b) angenehm kühl</span>
+<span><span class="mc-kreis"></span> c) sehr stürmisch</span>
+</div>
+<div class="mc-frage">4. Was möchten die Kinder lieber?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) in die Berge</span>
+<span><span class="mc-kreis"></span> b) ans Meer</span>
+<span><span class="mc-kreis"></span> c) in eine Großstadt</span>
+</div>
+<div class="mc-frage">5. Für welches Land entscheidet sich die Familie?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) Spanien</span>
+<span><span class="mc-kreis"></span> b) Norwegen</span>
+<span><span class="mc-kreis"></span> c) Italien</span>
+</div>
+<div class="mc-frage">6. Was wird an einem Tag der Reise erwartet?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) ein kurzes Gewitter</span>
+<span><span class="mc-kreis"></span> b) Schnee</span>
+<span><span class="mc-kreis"></span> c) starker Wind</span>
+</div>
+<div class="freie-frage">
+<div class="ff-de">➕ Freie Zusatzfrage: Wie ist das Wetter heute bei dir? Welche Jahreszeit magst du am liebsten? Nenne einen einfachen Grund.</div>
+<div class="ff-vn">➕ 自由回答　今いる場所の今日の天気はどうですか。どの季節がいちばん好きですか。理由も一言添えましょう。</div>
+<div class="ff-de" style="margin-top:4px;"><strong>Modell:</strong> Heute ist es sonnig und warm. Ich mag den Sommer am liebsten. Ich schwimme gerne.</div>
+<div class="ff-vn"><strong>解答例　</strong> 今日は晴れて暖かいです。夏がいちばん好きです。泳ぐのが好きだからです。</div>
+<div class="ff-de" style="margin-top:3px;"><strong>Selbstcheck:</strong> Habe ich das Wetter mit „es“ beschrieben? Habe ich eine Jahreszeit genannt? Habe ich einen einfachen Grund genannt?</div>
+<div class="ff-vn"><strong>自己チェック　</strong> es で天気を表し、好きな季節と簡単な理由を言えましたか。</div>
+</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 17</span>
+<span>Seite 5 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 6 (Freies Sprechen + Hausaufgaben + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 17</h1>
+<h2>Freies Sprechen, Abschlussaufgabe &amp; Antworten / 会話・総合練習・解答</h2>
+</div>
+<div class="badge">A1 · Lektion 17</div>
+</div>
+<!-- Freies Sprechen -->
+<div class="section-title">🃏 Freies Sprechen / 自由に話そう</div>
+<div class="tip-box">
+<div class="tip-de">Beantworte die Frage zuerst selbst — du hast 30 Sekunden. Vergleiche danach mit den Beispielen unten auf dieser Seite. Deine Antwort darf anders sein.</div>
+<div class="tip-vn">まず30秒以内に答え、このページの解答例と比べましょう。答えは例と違ってもかまいません。</div>
+</div>
+<div class="karten-grid">
+<div class="sprech-karte">
+<div class="karte-num">Karte 1</div>
+<div class="wort-pill">Wetter heute</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Wie ist das Wetter heute bei dir?</div>
+<div class="anweisung-vn">そちらの今日の天気はどうですか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 2</div>
+<div class="wort-pill">Jahreszeit</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Welche Jahreszeit magst du am liebsten? Nenne einen einfachen Grund.</div>
+<div class="anweisung-vn">いちばん好きな季節と理由を簡単に言いましょう。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 3</div>
+<div class="wort-pill">Urlaub</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Wohin möchtest du bei schönem Wetter reisen?</div>
+<div class="anweisung-vn">天気がよければどこへ旅行したいですか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 4</div>
+<div class="wort-pill">es + Adjektiv</div>
+<div class="prompt-row"><span class="prompt-tag satz">Satz</span></div>
+<div class="anweisung-de">Bilde einen Satz mit dem unpersönlichen „es" und einem Wetter-Adjektiv.</div>
+<div class="anweisung-vn">非人称の es と天気を表す形容詞を使って一文作りましょう。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+</div>
+<!-- Abschlussaufgabe -->
+<div class="ha-box">
+<h4>🏁 Mein Wetterbericht / 天気予報を書こう</h4>
+<div class="ha-item"><strong>Schreibe einen Wetterbericht mit 5 Sätzen.</strong> Benutze mindestens <strong>2× das unpersönliche „es“</strong>, mindestens <strong>2 Wetter-Adjektive</strong> und nenne <strong>eine Temperatur</strong>. Schreibe zuerst selbst und vergleiche danach mit dem Modell.
+      <div class="ha-vn">天気予報を5文で書きましょう。使うのは <strong>天気を表す es を2回以上</strong>、 <strong>天気の形容詞を2つ以上</strong>、それに<strong>気温を示す数字を1つ以上</strong>です。書き終えてから解答例と比べましょう。</div>
+</div>
+<div class="tip-box">
+<div class="tip-de"><strong>Modell:</strong> Heute ist es sonnig und warm. Es sind ungefähr 28 Grad. Am Nachmittag ist es etwas windig. Am Abend ist es wolkig. Morgen regnet es vielleicht.</div>
+<div class="tip-vn"><strong>解答例　</strong> 今日は晴れて暖かく、気温は28度ぐらいです。午後は少し風が吹きます。夜は曇りです。明日は雨が降るかもしれません。</div>
+</div>
+<div class="tip-box">
+<div class="tip-de"><strong>Selbstcheck:</strong> 5 Sätze? Mindestens 2× Wetter-„es“? Mindestens 2 Wetter-Adjektive? Eine Temperatur genannt? Wetterverb korrekt ohne „ist“?</div>
+<div class="tip-vn"><strong>自己チェック　</strong> □ 5文　□ 天気の es を2回以上　□ 形容詞を2つ以上　□ 気温の数字　□ 天気を表す動詞の活用が正しい</div>
+</div>
+</div>
+<!-- Antworten -->
+<div class="antworten">
+<h4>✅ Antworten / 解答</h4>
+<p><strong>Wiederholung (Lektion 16):</strong> 1. Geh   2. gegenüber   3. Falsch — richtig ist „Gehen Sie an dem/am Rathaus vorbei." (Dativ)</p>
+<p><strong>Übung 1 (unpersönliches es):</strong> 1. Es   2. schneit   3. ist   4. gibt   5. Es   6. regnet</p>
+<p><strong>Übung 2 (Wetter-Adjektive):</strong> 1. sonnig   2. wolkig   3. windig   4. neblig   5. schön   6. stürmisch</p>
+<p><strong>Spiel (Wettervorhersage mit Würfeln), Beispiele:</strong> 1. (3,4) In München schneit es heute, es sind minus 2 Grad.   2. (1,1) In Berlin ist es heute sonnig. Es sind 25 Grad.   3. (5,3) In Frankfurt ist es heute windig. Es sind 15 Grad.</p>
+<p><strong>Leseverständnis:</strong> 1. c) sehr heiß und sonnig   2. a) er mag lieber mildes Wetter   3. b) angenehm kühl   4. b) ans Meer   5. c) Italien   6. a) ein kurzes Gewitter</p>
+<p><strong>Freie Zusatzfrage:</strong> Individuelle Antwort. Vergleiche mit dem Modell bei der Aufgabe und prüfe Wetter-„es“, Jahreszeit und einfachen Grund.</p>
+<p><strong>Freies Sprechen (Beispiele):</strong> Karte 1: Heute ist es bei mir sonnig und warm.   Karte 2: Ich mag den Sommer am liebsten. Ich schwimme gerne.   Karte 3: Bei schönem Wetter möchte ich ans Meer reisen.   Karte 4: Es ist heute windig.</p>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 17 · お疲れさまでした！</span>
+<span>Seite 6 / 6</span>
+</div>
+</div>
+</body>
+</html>

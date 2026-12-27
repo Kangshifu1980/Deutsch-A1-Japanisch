@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch A1 — Lektion 9</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 8mm 13mm 4mm 13mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.plural { display:inline-block; background:#fef9c3; color:#854d0e; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 4px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 90px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 5px 9px; margin-bottom: 4px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0 6px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 1px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 5px 8px; margin-bottom: 4px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 2px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 5px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 5px 9px; margin: 4px 0; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.2; font-size: 11px; }
+.compact .doc-header { padding-bottom: 3px; margin-bottom: 5px; }
+.compact .section-title { margin: 5px 0 3px 0; }
+.compact table { margin-bottom: 3px; }
+.compact table.vocab th, .compact table.vocab td { padding: 2px 5px; }
+.compact .gram-box { padding: 4px 8px; margin-bottom: 3px; }
+.compact .tip-box { padding: 3px 7px; margin: 2px 0; }
+.compact .warn-box { padding: 3px 7px; margin: 2px 0 5px 0; }
+.compact .ubung-header { padding: 2px 8px; }
+.compact .ubung-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .fill-line { margin-bottom: 1px; }
+.compact .footer { margin-top: 3px; padding-top: 2px; }
+.compact .phon-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .kultur-box { padding: 4px 9px; margin: 3px 0 5px 0; }
+.compact .dialog-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .lese-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .mc-block { margin-bottom: 3px; }
+.compact .mc-optionen { margin-bottom: 4px; }
+.compact .ha-box { padding: 4px 9px; }
+.compact .antworten { padding: 4px 9px; }
+.compact .wiederholung-box { padding: 4px 9px; margin-bottom: 5px; }
+.compact .karten-grid { margin-top: 3px; gap: 6px; }
+.compact .sprech-karte { padding: 5px 7px; }
+.compact .sprech-karte .karte-num { padding: 1px 7px; margin-bottom: 3px; }
+.compact .sprech-karte .wort-pill { font-size: 11.5px; padding: 2px 5px; margin-bottom: 3px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 3px; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 3px; }
+.compact .game-box { padding: 4px 9px; margin-bottom: 3px; }
+.compact .gegenteile-box { padding: 5px 10px; margin-bottom: 4px; }
+.compact .warenkorb-box { padding: 5px 10px; margin-bottom: 4px; }
+.compact .wortsalat-item { margin-bottom: 4px; }
+.compact .baukasten-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .postkarte-body { padding: 6px 10px; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .warenkorb-box: Singular/Plural-Sortierspiel ===== */
+.warenkorb-box { border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 12px; background: #fafafa; margin-bottom: 5px; }
+.warenkorb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 18px; }
+.warenkorb-spalte-label { font-size: 9px; text-transform: uppercase; letter-spacing: 0.4px; color: #94a3b8; font-weight: 700; margin-bottom: 3px; }
+.wk-item { display: flex; align-items: center; gap: 6px; font-size: 10.5px; margin-bottom: 3px; }
+.wk-chip { display: inline-block; background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; font-weight: 700; font-size: 10px; padding: 2px 8px; border-radius: 6px; min-width: 18px; text-align: center; }
+.wk-blank { border-bottom: 1px solid #94a3b8; min-width: 110px; display: inline-block; text-align: center; }
+
+/* ===== .gegenteile-box: Zuordnungsspiel (wiederverwendet für Frage-Antwort-Paare) ===== */
+.gegenteile-box { border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 12px; background: #fafafa; margin-bottom: 5px; }
+.gegenteile-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 18px; }
+.gegenteile-spalte-label { font-size: 9px; text-transform: uppercase; letter-spacing: 0.4px; color: #94a3b8; font-weight: 700; margin-bottom: 3px; }
+.gt-item { display: flex; align-items: center; gap: 6px; font-size: 10.5px; margin-bottom: 3px; }
+.gt-chip { display: inline-block; background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; font-weight: 700; font-size: 10px; padding: 2px 8px; border-radius: 6px; min-width: 18px; text-align: center; }
+.gt-letter { display: inline-block; background: #fce7f3; border: 1px solid #f9a8d4; color: #9d174d; font-weight: 700; font-size: 10px; padding: 2px 8px; border-radius: 6px; min-width: 18px; text-align: center; }
+.gt-blank { border-bottom: 1px solid #94a3b8; min-width: 26px; display: inline-block; text-align: center; }
+
+/* ===== .wortsalat: Satzbau-Scramble ===== */
+.wortsalat-item { margin-bottom: 6px; }
+.wortsalat-num { font-weight: 700; color: #64748b; margin-right: 4px; font-size: 10.5px; }
+.wortsalat-situation { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 2px; margin-left: 20px; }
+.wortsalat-woerter { display: inline-flex; gap: 4px; flex-wrap: wrap; vertical-align: middle; }
+.wort-chip { display: inline-block; background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; font-size: 10px; font-weight: 600; padding: 2px 7px; border-radius: 6px; }
+.wortsalat-answer-row { display: flex; align-items: center; gap: 6px; margin-top: 2px; margin-left: 20px; }
+.wortsalat-arrow { color: #94a3b8; font-weight: 700; }
+
+/* ===== .baukasten-box: Fertige Phrasen zum Copy-Paste für die Einkaufs-Notiz ===== */
+.baukasten-box { border: 1px solid #93c5fd; border-radius: 8px; padding: 6px 11px; background: #eff6ff; margin-bottom: 6px; }
+.baukasten-title { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 4px; }
+.baukasten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+.baukasten-kategorie-label { font-size: 9px; font-weight: 700; color: #1e40af; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 2px; border-bottom: 0.5px solid #bfdbfe; padding-bottom: 1px; }
+.baukasten-phrase { font-size: 9.5px; color: #1a1a1a; margin-bottom: 2px; line-height: 1.3; }
+.baukasten-phrase .bp-vn { color: #0f766e; font-size: 8.5px; display: block; }
+
+/* ===== .postkarte-card: Schreib-Format „Einkaufs-Notiz" ===== */
+.postkarte-card { border: 1.5px solid #0891b2; border-radius: 10px; overflow: hidden; }
+.postkarte-header { background: linear-gradient(135deg,#0891b2,#06b6d4); color: white; padding: 4px 10px; font-size: 10px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; }
+.postkarte-body { padding: 8px 12px; background: #f0fdff; font-size: 10.5px; line-height: 1.55; min-height: 90px; }
+.postkarte-body .pk-anrede { color: #0e7490; font-weight: 700; margin-bottom: 3px; }
+.postkarte-body .pk-gruss { color: #0e7490; font-weight: 700; margin-top: 4px; }
+.postkarte-lines { border-bottom: 1px solid #94a3b8; height: 13px; margin-bottom: 5px; }
+
+/* Kompakte passive Verständnishilfe – sonstiges Original-Layout unverändert */
+.passiv-hilfe{border:.5px solid #cbd5e1;border-radius:5px;overflow:hidden;margin:2px 0 4px;font-size:9.2px;background:#fff}
+.passiv-hilfe-title{background:#f8fafc;color:#64748b;font-size:8.8px;font-weight:700;padding:2px 6px;border-bottom:.5px solid #e2e8f0}
+.passiv-hilfe-grid{display:grid;grid-template-columns:1fr 1fr}
+.passiv-hilfe-item{display:grid;grid-template-columns:46% 54%;gap:4px;padding:1.5px 6px;border-bottom:.5px solid #eef2f7}
+.passiv-hilfe-item:nth-child(odd){border-right:.5px solid #eef2f7}
+.passiv-hilfe .pw{font-weight:600;color:#374151}.passiv-hilfe .pv{color:#0f766e}
+
+</style>
+<style>
+@media screen and (max-width: 800px) {
+  .page, .page.compact, .page.roomy {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 0 !important;
+    margin: 0 auto 12px !important;
+    padding: 14px 12px !important;
+  }
+  .doc-header { flex-wrap: wrap; gap: 4px 8px; }
+  .two-col, .three-col, .wiederholung-grid { grid-template-columns: minmax(0, 1fr); }
+  .karten-grid, .mathe-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fill-line { flex-wrap: wrap; }
+  .page .blank, .page .blank-long, .page .blank-xl {
+    min-width: 0;
+    width: min(100%, 12em);
+    max-width: 100%;
+  }
+  .page table { table-layout: fixed; max-width: 100%; }
+  .page table.konj col, .page table.konj th.pronomen-col { width: auto !important; }
+  .page table.konj th, .page table.konj td,
+  .page table.vocab th, .page table.vocab td {
+    padding: 4px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .page table .ipa, .hv-entry { white-space: normal; }
+  .hv-entry { max-width: 100%; overflow-wrap: anywhere; }
+  .travel-poster-img { max-width: 100%; height: auto; }
+}
+</style>
+<style>
+body { font-family:"Segoe UI","Yu Gothic",Arial,sans-serif; }
+.ipa { font-family:"Segoe UI",sans-serif; color:#475569; }
+.konj th .ipa { color:inherit; }
+.passiv-hilfe-item { flex-wrap:wrap; }
+.passiv-hilfe-item .pw .ipa { margin-left:.4em; }
+.baukasten-phrase .ipa { display:block; }
+@media screen {
+  .page { max-width:100%; }
+  .page table td,.page table th { overflow-wrap:anywhere; }
+}
+@media screen and (min-width:801px) {
+  .konj .verb-form { white-space:nowrap; }
+  .verb-form .ipa { margin-left:.35em; }
+}
+@media screen and (max-width:800px) {
+  .page table td,.page table th { white-space:normal !important; overflow-wrap:anywhere; }
+  .page [class$="-grid"], .page .three-col { grid-template-columns:minmax(0,1fr); }
+  .page .karten-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .page .fill-line { flex-wrap:wrap; }
+  .page .passiv-hilfe-item { min-width:0; overflow-wrap:anywhere; }
+}
+</style><style>@page{size:A4;margin:0} @media print{html,body{margin:0!important;padding:0!important}.page{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;break-after:page!important}.page:last-of-type{break-after:auto!important}.page:nth-of-type(1){zoom:0.96}.page:nth-of-type(2){zoom:0.98}.page:nth-of-type(3){zoom:0.98}.page:nth-of-type(4){zoom:0.98}.page:nth-of-type(5){zoom:0.98}}</style></head>
+<body>
+
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Phonetik + Lernziele + Wortschatz + Verben-Tabelle) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 9</h1>
+      <h2>Einkaufen &amp; Preise</h2>
+      <h2>買い物と値段</h2>
+    </div>
+    <div class="badge">A1 · Lektion 9</div>
+  </div>
+
+  <!-- Wiederholung -->
+  <div class="section-title">⏱️ WIEDERHOLUNG LEKTION 7–8 / 第7～8課の復習</div>
+  <div class="wiederholung-box">
+    <div class="wh-title">Grammatik-Warm-up: Akkusativ + „essen" + sein mit Adjektiv / 文法の復習　4格、essen、sein＋形容詞</div>
+    <div class="wiederholung-grid">
+      <div class="wh-item">
+        <div class="wh-laut">den</div>
+        <div class="wh-mund">Ergänze: Ich esse ___ Apfel. (der Apfel)</div>
+        <div class="wh-beispiel">4格の正しい冠詞を入れましょう。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">einen</div>
+        <div class="wh-mund">Ergänze: Ich kaufe ___ Kaffee. (der Kaffee)</div>
+        <div class="wh-beispiel">ein → einen の変化を復習しましょう。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">sein + Farbe</div>
+        <div class="wh-mund">Richtig oder falsch: „Der Pullover ist blaue."</div>
+        <div class="wh-beispiel">第7課を思い出しましょう。述語の形容詞に語尾は付きません。</div>
+      </div>
+      <div class="wh-item" style="grid-column:1 / -1;">
+        <div class="wh-laut">essen</div>
+        <div class="wh-mund">Konjugiere vollständig: ich ___ · du ___ · er/sie/es ___ · wir ___ · ihr ___ · sie/Sie ___</div>
+        <div class="wh-beispiel">第8課を見ずに、主語を変えながら essen の活用を表の6行分言いましょう。</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lernziele -->
+  <div class="section-title">🎯 Lernziele / 学習目標</div>
+  <div class="lernziele">
+    <p class="de">Nach dieser Stunde kannst du: / <span style="font-weight:400; color:#3b82f6;">この課でできるようになること</span></p>
+    <p class="de">✔ Kleidungsstücke und Farben benennen <span class="vn">— 服や色の名前を言える。</span></p>
+    <p class="de">✔ Mit „möchten" + Akkusativ höflich Wünsche äußern <span class="vn">— möchten と4格の目的語で欲しいものを丁寧に伝えられる。</span></p>
+    <p class="de">✔ Nach dem Preis fragen und Singular/Plural bei „kosten" korrekt unterscheiden <span class="vn">— 値段を尋ね、商品の名前が単数か複数かに合わせて kostet と kosten を使い分けられる。</span></p>
+    <p class="de">✔ Eine kurze Einkaufs-Notiz an Freunde schreiben <span class="vn">— 友達に短い買い物メモを書ける。</span></p>
+  </div>
+
+  <!-- Legende -->
+  <div class="section-title">🎨 Farbkodierung / 色分けの見方</div>
+  <div class="legend">
+    <div class="legend-item"><span class="der">der</span> maskulin / 男性</div>
+    <div class="legend-item"><span class="die">die</span> feminin / 女性</div>
+    <div class="legend-item"><span class="das">das</span> neutral / 中性</div>
+    <div class="legend-item"><span class="plural">Pl.</span> hier Plural / この表では複数形</div>
+    <div class="legend-item"><span class="warn">⚠️</span> unregelmäßig / 不規則</div>
+  </div>
+
+  <!-- Phonetik -->
+  <div class="section-title">🔊 Aussprache-Minute / 発音練習</div>
+  <div class="phon-box">
+    <div class="phon-title">Kurzes ö [œ] in möchte / möchte の短い ö</div>
+    <div class="phon-de">Runde die Lippen wie bei „o", aber forme mit der Zunge ein „e" — so entsteht dieser Laut. Du kennst ihn schon aus „zwölf" (L3) und „Töchter" (L6) — und jetzt auch aus unserem neuen Wort „möchte"!</div>
+    <div class="phon-vn">[œ] は「エ」に近い [ɛ] の舌の位置で唇を丸く前に出して発音します。第3課の zwölf、第6課の Töchter、今回の möchte に共通する音です。</div>
+    <div class="phon-beispiele">Beispiele / 発音例　zwölf [tsvœlf] · Töchter [ˈtœçtɐ] · möchte [ˈmœçtə]</div>
+  </div>
+
+  <!-- Wortschatz Kleidung -->
+  <div class="section-title">📚 Wortschatz-Tabelle: Kleidung / 語彙表　衣類</div>
+  <table class="vocab">
+    <colgroup><col style="width:14%"><col style="width:13%"><col style="width:48%"><col style="width:25%"></colgroup>
+    <thead><tr><th>Nomen</th><th>IPA</th><th>Beispielsatz (möchten + Farbe)</th><th>日本語の意味（名詞）</th></tr></thead>
+    <tbody>
+      <tr><td><span class="der">der</span>Pullover</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ pʊˈloːvɐ]</span></td><td>Ich möchte <span class="der">den</span>Pullover. Er ist blau. <span class="vn-word">そのセーターが欲しいです。青いセーターです。</span></td><td class="vn-word">セーター</td></tr>
+      <tr><td><span class="die">die</span>Hose</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈhoːzə]</span></td><td>Du möchtest die Hose. Sie ist schwarz. <span class="vn-word">そのズボンが欲しいんですね。色は黒です。</span></td><td class="vn-word">ズボン</td></tr>
+      <tr><td><span class="das">das</span>Hem<strong>d</strong></td><td class="phonetik"><span class="ipa" lang="de">[das hɛmt]</span></td><td>Er möchte das Hemd. Es ist weiß. <span class="vn-word">彼はそのシャツを欲しがっています。色は白です。</span></td><td class="vn-word">シャツ</td></tr>
+      <tr><td><span class="die">die</span>Jacke</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈjakə]</span></td><td>Wir möchten die Jacke. Sie ist rot. <span class="vn-word">私たちはそのジャケットが欲しいです。色は赤です。</span></td><td class="vn-word">ジャケット、上着</td></tr>
+      <tr><td><span class="das">das</span>Klei<strong>d</strong></td><td class="phonetik"><span class="ipa" lang="de">[das klaɪ̯t]</span></td><td>Sie möchte das Kleid. Es ist grün. <span class="vn-word">彼女はそのワンピースを欲しがっています。色は緑です。</span></td><td class="vn-word">ワンピース</td></tr>
+      <tr><td><span class="der">der</span>Rock</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ʁɔk]</span></td><td>Ihr möchtet <span class="der">den</span>Rock. Er ist gelb. <span class="vn-word">みんなはそのスカートが欲しいんですね。色は黄色です。</span></td><td class="vn-word">スカート</td></tr>
+      <tr><td><span class="plural">Pl.</span>die Schuhe</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈʃuːə]</span></td><td>Sie möchten die Schuhe. Sie sind schwarz. <span class="vn-word">彼らはその靴を欲しがっています。色は黒です。</span></td><td class="vn-word">靴（複数形）</td></tr>
+      <tr><td><span class="plural">Pl.</span>die Socken</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈzɔkn̩]</span></td><td>Ich möchte die Socken. Sie sind weiß. <span class="vn-word">その靴下が欲しいです。色は白です。</span></td><td class="vn-word">靴下（複数形）</td></tr>
+      <tr><td><span class="die">die</span>Mütze</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈmʏtsə]</span></td><td>Du möchtest die Mütze. Sie ist blau. <span class="vn-word">その帽子が欲しいんですね。色は青です。</span></td><td class="vn-word">ニット帽などの帽子</td></tr>
+      <tr><td><span class="der">der</span>Schal</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ʃaːl]</span></td><td>Er möchte <span class="der">den</span>Schal. Er ist braun. <span class="vn-word">彼はそのマフラーを欲しがっています。色は茶色です。</span></td><td class="vn-word">マフラー</td></tr>
+    </tbody>
+  </table>
+
+  <!-- Wortschatz Farben -->
+  <div class="section-title">🎨 Wortschatz-Tabelle: Farben (prädikativ, ohne Endung!) / 語彙表　色（述語として使うときは語尾なし）</div>
+  <table class="vocab">
+    <colgroup><col style="width:20%"><col style="width:25%"><col style="width:55%"></colgroup>
+    <thead><tr><th>Farbe</th><th>IPA</th><th>日本語の意味</th></tr></thead>
+    <tbody>
+      <tr><td style="background:#dc2626; color:#ffffff; font-weight:700;">ro<strong>t</strong></td><td class="phonetik"><span class="ipa" lang="de">[ʁoːt]</span></td><td class="vn-word">赤</td></tr>
+      <tr><td style="background:#2563eb; color:#ffffff; font-weight:700;">blau</td><td class="phonetik"><span class="ipa" lang="de">[blaʊ̯]</span></td><td class="vn-word">青</td></tr>
+      <tr><td style="background:#16a34a; color:#ffffff; font-weight:700;">grün</td><td class="phonetik"><span class="ipa" lang="de">[ɡʁyːn]</span></td><td class="vn-word">緑</td></tr>
+      <tr><td style="background:#facc15; color:#1a1a1a; font-weight:700;">gelb</td><td class="phonetik"><span class="ipa" lang="de">[ɡɛlp]</span></td><td class="vn-word">黄色</td></tr>
+      <tr><td style="background:#111827; color:#ffffff; font-weight:700;">schwar<strong>z</strong></td><td class="phonetik"><span class="ipa" lang="de">[ʃvaʁts]</span></td><td class="vn-word">黒</td></tr>
+      <tr><td style="background:#ffffff; color:#1a1a1a; font-weight:700; border:1.5px solid #94a3b8;">wei<strong>ß</strong></td><td class="phonetik"><span class="ipa" lang="de">[vaɪ̯s]</span></td><td class="vn-word">白</td></tr>
+      <tr><td style="background:#92400e; color:#ffffff; font-weight:700;">braun</td><td class="phonetik"><span class="ipa" lang="de">[bʁaʊ̯n]</span></td><td class="vn-word">茶色</td></tr>
+      <tr><td style="background:#6b7280; color:#ffffff; font-weight:700;">grau</td><td class="phonetik"><span class="ipa" lang="de">[ɡʁaʊ̯]</span></td><td class="vn-word">灰色</td></tr>
+    </tbody>
+  </table>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 9</span>
+    <span>Seite 1 / 5</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 2 (Grammatik 1: möchten + Akkusativ + Häufige Fehler + Übung 1 + Kulturinfo 1) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 9</h1>
+      <h2>„möchten" + Akkusativ + Farbe / möchten と4格・色の言い方</h2>
+    </div>
+    <div class="badge">A1 · Lektion 9</div>
+  </div>
+
+  <!-- Grammatik 1 -->
+  <div class="section-title">📖 Grammatik 1 — „möchten" + Akkusativ-Nomen / 文法1　möchten と4格の目的語</div>
+  <div class="tip-box">
+    <div class="tip-de">Wenn man mit möchten direkt einen Gegenstand nennt, steht dieser im Akkusativ. Bei maskulinen Nomen im Singular heißt es den oder einen.</div>
+    <div class="tip-vn">💡 日本語の「～が欲しい」に当たる möchten の文では、欲しいものが4格の目的語になります。第8課と同じく、男性単数の冠詞は den または einen です。</div>
+  </div>
+  <div class="gram-box">
+    <h4>✅ Richtig / 正しい例</h4>
+    <div class="rule-de">„Ich möchte den Pullover. Er ist rot." — <strong>zwei kurze Sätze</strong>, das Adjektiv „rot" steht nach „sein" und bekommt <strong>keine Endung</strong> (wie in Lektion 7 gelernt).</div>
+    <div class="rule-vn">短い2文で表せます。Ich möchte den Pullover. Er ist rot.（そのセーターが欲しいです。色は赤です。）2文目の rot は述語なので語尾が付きません。 <br>物を指すときも名詞の性に合わせます。男性名詞は er、女性名詞は sie、中性名詞は es、複数形は sie です。日本語では「彼」「彼女」と訳す必要はありません。<br>der Pullover → Er ist blau. ／ die Jacke → Sie ist rot. ／ das Hemd → Es ist weiß. ／ die Schuhe → Sie sind braun.</div>
+  </div>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Ich möchte der Pullover."</span> → <span class="wb-ok">✅ „Ich möchte den Pullover."</span> — Akkusativobjekt (maskulin) braucht „den"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich möchte der Pullover."</span> → <span class="wb-ok">✅ „Ich möchte den Pullover."</span> — Pullover は男性単数なので、4格の定冠詞は den です。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich möchte ein Rock."</span> → <span class="wb-ok">✅ „Ich möchte einen Rock."</span> — „der Rock" ist maskulin → „ein" wird zu „einen"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich möchte ein Rock."</span> → <span class="wb-ok">✅ „Ich möchte einen Rock."</span> — Rock は男性単数なので、4格の不定冠詞は einen です。</div>
+  </div>
+
+  <!-- Übung 1 -->
+  <div class="ubung-header">Übung 1 — Der richtige Kleiderschrank: Satzbau &amp; Fehlersuche / 練習1　語句の並べ替えと間違い探し</div>
+  <div class="ubung-body">
+    <div class="instr-de">Teil A: Bringe die Wörter in die richtige Reihenfolge. Teil B: Finde den Fehler in jedem Satz und schreibe ihn richtig.</div>
+    <div class="instr-vn">A　語句を並べ替えて文を作りましょう。B　間違いを見つけて正しい文に直しましょう。</div>
+
+    <div class="small" style="font-weight:700; color:#1e3a8a; margin:4px 0 2px 0;">Teil A — Satzbau / 語句の並べ替え</div>
+    <div class="wortsalat-item">
+      <span class="wortsalat-num">1.</span>
+      <div class="wortsalat-situation">Situation: Wintershopping 🧥</div>
+      <div class="wortsalat-woerter"><span class="wort-chip">ich</span><span class="wort-chip">einen</span><span class="wort-chip">Pullover</span><span class="wort-chip">möchte</span></div>
+      <div class="wortsalat-answer-row"><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+    </div>
+    <div class="wortsalat-item">
+      <span class="wortsalat-num">2.</span>
+      <div class="wortsalat-situation">Situation: Kleiderladen 👗</div>
+      <div class="wortsalat-woerter"><span class="wort-chip">du</span><span class="wort-chip">die</span><span class="wort-chip">Hose</span><span class="wort-chip">möchtest</span></div>
+      <div class="wortsalat-answer-row"><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+    </div>
+    <div class="wortsalat-item">
+      <span class="wortsalat-num">3.</span>
+      <div class="wortsalat-situation">Situation: neues Hemd 👔</div>
+      <div class="wortsalat-woerter"><span class="wort-chip">er</span><span class="wort-chip">das</span><span class="wort-chip">Hemd</span><span class="wort-chip">möchte</span></div>
+      <div class="wortsalat-answer-row"><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+    </div>
+    <div class="wortsalat-item">
+      <span class="wortsalat-num">4.</span>
+      <div class="wortsalat-situation">Situation: Schuhgeschäft 👟</div>
+      <div class="wortsalat-woerter"><span class="wort-chip">wir</span><span class="wort-chip">die</span><span class="wort-chip">Schuhe</span><span class="wort-chip">möchten</span></div>
+      <div class="wortsalat-answer-row"><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+    </div>
+
+    <div class="small" style="font-weight:700; color:#1e3a8a; margin:6px 0 2px 0;">Teil B — Fehlersuche / 文の訂正</div>
+    <div class="fill-line"><span class="num">5.</span> „Ich möchte ein Rock." (der Rock) → <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">6.</span> „Ich möchte der Pullover." (der Pullover) → <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">7.</span> „Ich möchte das Jacke. Sie ist rot." (die Jacke, rot) → <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">8.</span> „Er möchte das Hemd. Es ist weißes." → <span class="blank-xl"></span></div>
+  </div>
+
+  <!-- Kulturinfo 1 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 EXTRA · KULTURINFO #1 — Öffnungszeiten in Deutschland / 文化メモ1　ドイツの店の営業時間</div>
+    <div class="kb-de">Öffnungszeiten unterscheiden sich je nach Bundesland, Ort und Geschäft. <b>Sonntags sind viele Geschäfte geschlossen</b>; Ausnahmen gibt es zum Beispiel an Bahnhöfen, Flughäfen, Tankstellen und teilweise bei Bäckereien. Prüfe bei wichtigen Einkäufen am besten vorher die Öffnungszeiten.</div>
+    <div class="kb-vn">営業時間は州や地域、店によって異なります。日曜日は休む店が多いですが、駅や空港の店、ガソリンスタンド、一部のパン屋などは開いていることもあります。買い物の前に確認してみましょう。</div>
+  </div>
+
+  <!-- Verben-Tabelle -->
+  <div class="section-title">🔧 Verben-Tabelle: „möchten" (neu) / 動詞の活用　möchten</div>
+  <table class="konj">
+    <colgroup><col style="width:75px"><col style="width:165px"><col style="width:*"></colgroup>
+    <thead><tr><th class="pronomen-col">Person</th><th>möchten <span class="ipa" lang="de">[ˈmœçtn̩]</span> <span lang="ja">～が欲しい</span></th><th>Beispielsatz (mit Wortschatz aus L8)</th></tr></thead>
+    <tbody>
+      <tr><td class="pronomen">ich</td><td class="verb-form">möchte <span class="ipa" lang="de">[ˈmœçtə]</span></td><td style="text-align:left;">Ich möchte den Apfel. <span class="vn-word">そのりんごが欲しいです。</span></td></tr>
+      <tr><td class="pronomen">du</td><td class="verb-form">möchte<strong>st</strong> <span class="ipa" lang="de">[ˈmœçtəst]</span></td><td style="text-align:left;">Du möchtest die Wurst. <span class="vn-word">そのソーセージが欲しいんですね。</span></td></tr>
+      <tr><td class="pronomen">er/sie/es</td><td class="verb-form">möchte <span class="ipa" lang="de">[ˈmœçtə]</span></td><td style="text-align:left;">Er möchte das Brot. <span class="vn-word">彼はそのパンを欲しがっています。</span></td></tr>
+      <tr><td class="pronomen">wir</td><td class="verb-form">möchten <span class="ipa" lang="de">[ˈmœçtn̩]</span></td><td style="text-align:left;">Wir möchten den Kaffee. <span class="vn-word">私たちはそのコーヒーが欲しいです。</span></td></tr>
+      <tr><td class="pronomen">ihr</td><td class="verb-form">möchte<strong>t</strong> <span class="ipa" lang="de">[ˈmœçtət]</span></td><td style="text-align:left;">Ihr möchtet die Milch. <span class="vn-word">みんなはその牛乳が欲しいんですね。</span></td></tr>
+      <tr><td class="pronomen">sie/Sie</td><td class="verb-form">möchten <span class="ipa" lang="de">[ˈmœçtn̩]</span></td><td style="text-align:left;">Sie möchten den Fisch. <span class="vn-word">（三人称複数）彼らはその魚を欲しがっています。／（敬称）その魚をご希望ですね。</span></td></tr>
+    </tbody>
+  </table>
+  <div class="tip-box">
+    <div class="tip-de">🔮 <strong>EXTRA · Ausblick:</strong> Bei „möchten" sind ich- und er/sie/es-Form identisch: beide heißen „möchte". Weitere Modalverben lernst du später.</div>
+    <div class="tip-vn">🔮 ich と er/sie/es では同じ形の möchte を使います。ほかの話法の助動詞は後の課で学びます。</div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 9</span>
+    <span>Seite 2 / 5</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 3 (Grammatik 2: kosten Sg./Pl. + Übung 2 + Solo-Spiel + Kulturinfo 2) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 9</h1>
+      <h2>Die „kosten"-Falle: Singular vs. Plural / kostet と kosten の使い分け</h2>
+    </div>
+    <div class="badge">A1 · Lektion 9</div>
+  </div>
+
+  <!-- Grammatik 2 -->
+  <div class="section-title">📖 Grammatik 2 — Preisfragen: „kostet" (Singular) vs. „kosten" (Plural) / 文法2　値段の尋ね方と単数・複数</div>
+  <div class="tip-box">
+<div class="tip-de">💡 Steht das Subjekt im Singular, heißt es <b>kostet</b>. Im Plural heißt es <b>kosten</b>. Die Schuhe kosten 60 Euro. Ein Paar Schuhe kostet 60 Euro.</div>
+    <div class="tip-vn">💡 値段を尋ねる商品の名前が単数なら kostet、複数なら kosten を使います。語彙表の Pl. は複数形の印です。 die Schuhe は複数形ですが、ein Paar Schuhe では Paar が単数なので kostet を使います。</div>
+  </div>
+  <table class="konj">
+    <colgroup><col style="width:90px"><col style="width:*"><col style="width:*"></colgroup>
+    <thead><tr><th class="pronomen-col">Anzahl</th><th>Beispiel</th><th>Verbform</th></tr></thead>
+    <tbody>
+      <tr><td class="pronomen"><span class="der">der</span>/<span class="die">die</span>/<span class="das">das</span> (Sg.)</td><td>Der Pullover kostet 30 Euro.</td><td><strong>kostet</strong> (Singular)</td></tr>
+      <tr><td class="pronomen"><span class="plural">Pl.</span></td><td>Die Schuhe kosten 50 Euro.</td><td><strong>kosten</strong> (Plural)</td></tr>
+    </tbody>
+  </table>
+  <div class="tip-box">
+    <div class="tip-de">💡 Kombiniere Preisfrage + Farbe in zwei einfachen Sätzen: „Wie viel kostet der Pullover?" — „Er ist blau und kostet 40 Euro." (blau bleibt als prädikatives Adjektiv ohne Endung)</div>
+    <div class="tip-vn">💡 値段と色を一緒に言ってみましょう。Wie viel kostet der Pullover?（セーターはいくらですか。）― Er ist blau und kostet 40 Euro.（青で40ユーロです。）blau は述語なので語尾が付きません。</div>
+  </div>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Die Schuhe kostet 50 Euro."</span> → <span class="wb-ok">✅ „Die Schuhe kosten 50 Euro."</span> — „die Schuhe" ist Plural, das Verb braucht die Plural-Endung „-en"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Die Schuhe kostet 50 Euro."</span> → <span class="wb-ok">✅ „Die Schuhe kosten 50 Euro."</span> — 日本語の「いくらですか」は数で変わりません。ドイツ語では靴が1足でも die Schuhe は複数形なので kosten を使います。</div>
+  </div>
+
+  <!-- Übung 2 -->
+  <div class="ubung-header">Übung 2 — Der Preis-Check im Modegeschäft / 練習2　服の値段を尋ねよう</div>
+  <div class="ubung-body">
+    <div class="instr-de">Teil A: Sortiere die Kleidungsstücke nach Singular („kostet") oder Plural („kosten"). Teil B: Verbinde die Preisfrage mit der passenden Antwort.</div>
+    <div class="instr-vn">A　服の名前を単数（kostet）と複数（kosten）に分けましょう。B　値段の質問と答えを組み合わせましょう。</div>
+
+    <div class="small" style="font-weight:700; color:#1e3a8a; margin:4px 0 2px 0;">Teil A — Singular oder Plural? / 単数と複数</div>
+    <div class="warenkorb-box">
+      <div class="small" style="margin-bottom:3px; color:#64748b;">Wörter: die Hose · die Schuhe · das Hemd · der Pullover · die Socken</div>
+      <div class="warenkorb-grid">
+        <div>
+          <div class="warenkorb-spalte-label">___ kostet... (Singular)</div>
+          <div class="wk-item"><span class="wk-chip">1</span> <span class="wk-blank"></span></div>
+          <div class="wk-item"><span class="wk-chip">2</span> <span class="wk-blank"></span></div>
+          <div class="wk-item"><span class="wk-chip">3</span> <span class="wk-blank"></span></div>
+        </div>
+        <div>
+          <div class="warenkorb-spalte-label">___ kosten... (Plural)</div>
+          <div class="wk-item"><span class="wk-chip">1</span> <span class="wk-blank"></span></div>
+          <div class="wk-item"><span class="wk-chip">2</span> <span class="wk-blank"></span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="small" style="font-weight:700; color:#1e3a8a; margin:6px 0 2px 0;">Teil B — Logische Dialog-Paare finden / 質問と答えの組み合わせ</div>
+    <div class="gegenteile-box">
+      <div class="gegenteile-grid">
+        <div>
+          <div class="gegenteile-spalte-label">Frage</div>
+          <div class="gt-item"><span class="gt-chip">1</span> Wie viel kosten die Schuhe? <span class="gt-blank"></span></div>
+          <div class="gt-item"><span class="gt-chip">2</span> Wie viel kostet der Pullover? <span class="gt-blank"></span></div>
+        </div>
+        <div>
+          <div class="gegenteile-spalte-label">Antwort</div>
+          <div class="gt-item"><span class="gt-letter">A</span> Er ist blau und kostet 40 Euro.</div>
+          <div class="gt-item"><span class="gt-letter">B</span> Sie sind schwarz und kosten 80 Euro.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Solo-Spiel: Budget-Challenge -->
+  <div class="warenkorb-box" style="background:#faf5ff; border-color:#c4b5fd; padding:7px 11px;">
+    <div style="font-size:11px; font-weight:700; color:#6d28d9; margin-bottom:4px;">
+      🛍️ 70-EURO-CHALLENGE — DEIN WARENKORB / 70ユーロで買い物に挑戦
+    </div>
+    <div style="font-size:9.5px; color:#374151; line-height:1.35; margin-bottom:4px;">
+      Du hast <strong>70 Euro</strong>. Wähle Produkte, rechne den Preis und sprich die Sätze laut. So wiederholst du gleichzeitig Zahlen, Akkusativ, „möchten" und „kostet/kosten".
+    </div>
+    <div style="font-size:9px; color:#0f766e; font-style:italic; margin-bottom:5px;">
+      ① 70ユーロ以内で2品選んで合計を言いましょう。② 単数と複数の品を1つずつ選び、値段を言いましょう。③ 単数の品を選び、欲しいもの・色・値段を3文で伝えましょう。
+    </div>
+
+    <div class="two-col" style="gap:10px; margin-bottom:5px;">
+      <div class="gram-box" style="margin-bottom:0; background:#ffffff;">
+        <h4 style="margin-bottom:2px;">🏷️ Preisliste / 価格表</h4>
+        <div class="rule-de">der Pullover <span class="ipa" lang="de">[deːɐ̯ pʊˈloːvɐ]</span> — 35 €</div>
+        <div class="rule-de">die Hose <span class="ipa" lang="de">[diː ˈhoːzə]</span> — 30 €</div>
+        <div class="rule-de">das Hemd <span class="ipa" lang="de">[das hɛmt]</span> — 25 €</div>
+        <div class="rule-de">die Mütze <span class="ipa" lang="de">[diː ˈmʏtsə]</span> — 12 €</div>
+      </div>
+      <div class="gram-box" style="margin-bottom:0; background:#ffffff;">
+        <h4 style="margin-bottom:2px;">🏷️ Preisliste / 価格表</h4>
+        <div class="rule-de">die Schuhe <span class="ipa" lang="de">[diː ˈʃuːə]</span> — 60 €</div>
+        <div class="rule-de">die Socken <span class="ipa" lang="de">[diː ˈzɔkn̩]</span> — 8 €</div>
+        <div class="rule-de">der Schal <span class="ipa" lang="de">[deːɐ̯ ʃaːl]</span> — 15 €</div>
+        <div class="rule-de">der Rock <span class="ipa" lang="de">[deːɐ̯ ʁɔk]</span> — 28 €</div>
+      </div>
+    </div>
+
+    <div class="small" style="font-weight:700; color:#6d28d9; margin-bottom:2px;">🎯 Missionen / 課題</div>
+    <div class="fill-line"><span class="num">1.</span> Wähle <strong>zwei Dinge</strong> für maximal 70 €. Sage: „Ich möchte ___ und ___." Gesamt: <span class="blank"></span> €</div>
+    <div class="fill-line"><span class="num">2.</span> Wähle <strong>ein Singularwort + ein Pluralwort</strong>. Sage zwei Preissätze mit „kostet" und „kosten".</div>
+    <div class="fill-line"><span class="num">3.</span> Wähle ein Kleidungsstück im Singular und eine Farbe. Sage drei Sätze: „Ich möchte ___. Er/Sie/Es ist ___. Er/Sie/Es kostet ___ Euro."</div>
+    <div class="tip-box" style="margin-top:4px; margin-bottom:0;">
+      <div class="tip-de"><strong>KERN:</strong> Ich möchte … · Wie viel kostet/kosten …? · … kostet/kosten … Euro. &nbsp; <strong>PLUS im Dialog:</strong> Haben Sie …? · Ich nehme … · Das ist zu teuer.</div>
+      <div class="tip-vn">基本表現　Ich möchte …（～が欲しいです）・Wie viel kostet/kosten …?（～はいくらですか。）・… kostet/kosten … Euro.（～ユーロです。）会話で使おう　Haben Sie …?（～はありますか。）・Ich nehme …（～にします）・Das ist zu teuer.（高すぎます。）</div>
+    </div>
+  </div>
+
+  <!-- Kulturinfo 2 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 EXTRA · KULTURINFO #2 — Bezahlen in Deutschland / 文化メモ2　ドイツでの支払い</div>
+    <div class="kb-de">In Deutschland kann man vielerorts <b>bar oder mit Karte</b> bezahlen. Je nach Geschäft kann es Unterschiede geben; kleinere Läden akzeptieren manchmal nur bestimmte Zahlungsarten. Für Reisende ist es praktisch, vor dem Bezahlen kurz auf die Hinweise an der Kasse zu achten.</div>
+    <div class="kb-vn">ドイツでは現金とカードの両方が使える店が多いですが、小さな店では支払い方法が限られることもあります。レジの表示を確認しましょう。</div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 9</span>
+    <span>Seite 3 / 5</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 4 (Dialog + Lesetext + MC + Freies Sprechen) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 9</h1>
+      <h2>Dialog &amp; Lesetext / 会話と読解</h2>
+    </div>
+    <div class="badge">A1 · Lektion 9</div>
+  </div>
+
+  <!-- Dialog -->
+  <div class="section-title">💬 Beispieldialog / 会話例</div>
+  <div class="dialog-box">
+    <div class="dialog-line"><span class="speaker">Verkäuferin:</span>Guten Tag! Was möchten Sie?</div>
+    <div class="dialog-line"><span class="speaker">Kunde:</span>Ich möchte einen Pullover. Haben Sie ihn in Blau?</div>
+    <div class="dialog-line"><span class="speaker">Verkäuferin:</span>Ja, hier ist er. Er kostet 35 Euro.</div>
+    <div class="dialog-line"><span class="speaker">Kunde:</span>Und die Schuhe dort? Wie viel kosten sie?</div>
+    <div class="dialog-line"><span class="speaker">Verkäuferin:</span>Sie kosten 60 Euro. Sie sind sehr bequem!</div>
+    <div class="dialog-line"><span class="speaker">Kunde:</span>Gut, ich nehme den Pullover und die Schuhe.</div>
+    <div class="dialog-line"><span class="speaker">Verkäuferin:</span>Perfekt! Das macht zusammen 95 Euro.</div>
+  </div>
+  <div class="passiv-hilfe">
+    <div class="passiv-hilfe-title">🔎 Verständnishilfe / 会話のための語彙</div>
+    <div class="passiv-hilfe-grid">
+      <div class="passiv-hilfe-item"><span class="pw">ihn <span class="ipa" lang="de">[iːn]</span></span><span class="pv">それ（ここではセーター）</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">ich nehme ... <span class="ipa" lang="de">[ɪç ˈneːmə]</span></span><span class="pv">～にします</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">dort <span class="ipa" lang="de">[dɔʁt]</span></span><span class="pv">あそこに</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">bequem <span class="ipa" lang="de">[bəˈkveːm]</span></span><span class="pv">履き心地のよい、快適な</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">zusammen <span class="ipa" lang="de">[tsuˈzamən]</span></span><span class="pv">一緒に、合計で</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">Das macht ... <span class="ipa" lang="de">[das maxt]</span></span><span class="pv">全部で～です</span></div>
+    </div>
+  </div>
+
+  <!-- Lesetext -->
+  <div class="section-title">📄 Lesetext / 読解</div>
+  <div class="lese-box">
+    Heute gehe ich einkaufen. Ich brauche neue Kleidung für den Winter. Zuerst finde ich einen Pullover. Er ist ro<strong>t</strong> und kostet 30 Euro. Dann sehe ich eine Jacke. Sie ist schwarz und kostet 55 Euro. Ich möchte auch neue Schuhe. Sie sind braun und kosten 70 Euro. An der Kasse zahle ich zusammen 155 Euro. Ich bezahle bar — das ist in Deutschland sehr üblich. Zu Hause probiere ich alles an. Der Pullover ist warm und die Schuhe sind bequem. Ich bin sehr glücklich mit meinem Einkauf!
+  </div>
+  <div class="passiv-hilfe">
+    <div class="passiv-hilfe-title">🔎 Verständnishilfe / 読解のための語彙</div>
+    <div class="passiv-hilfe-grid">
+      <div class="passiv-hilfe-item"><span class="pw">die Kleidung <span class="ipa" lang="de">[diː ˈklaɪ̯dʊŋ]</span></span><span class="pv">衣類</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">der Winter <span class="ipa" lang="de">[deːɐ̯ ˈvɪntɐ]</span></span><span class="pv">冬</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">die Kasse <span class="ipa" lang="de">[diː ˈkasə]</span></span><span class="pv">レジ</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">bar bezahlen <span class="ipa" lang="de">[baːɐ̯ bəˈtsaːlən]</span></span><span class="pv">現金で払う</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">üblich <span class="ipa" lang="de">[ˈyːplɪç]</span></span><span class="pv">よくある、一般的な</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">anprobieren <span class="ipa" lang="de">[ˈanpʁoˌbiːʁən]</span></span><span class="pv">試着する</span></div>
+    </div>
+  </div>
+  <div class="tip-box">
+    <div class="tip-de">📌 <strong>Lesetipp:</strong> Du musst noch nicht jedes Verb und jede Grammatikform verstehen. Suche zuerst die Informationen für die Fragen. Achte besonders auf <strong>möchte/möchten</strong>, <strong>kostet/kosten</strong> und die Preise.</div>
+    <div class="tip-vn">📌 まず質問を読み、möchte と möchten、kostet と kosten、値段に注目して答えを探しましょう。まだ習っていない文法や動詞は後回しで大丈夫です。</div>
+  </div>
+  <div class="mc-block">
+    <div class="mc-frage">1. Warum geht die Person einkaufen?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) sie hat Geburtstag</span>
+      <span><span class="mc-kreis"></span> b) sie braucht neue Kleidung für den Winter</span>
+      <span><span class="mc-kreis"></span> c) sie hat kein Geld</span>
+    </div>
+    <div class="mc-frage">2. Was findet sie zuerst?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) einen Pullover</span>
+      <span><span class="mc-kreis"></span> b) eine Jacke</span>
+      <span><span class="mc-kreis"></span> c) Schuhe</span>
+    </div>
+    <div class="mc-frage">3. Wie viel kostet die Jacke?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) 30 Euro</span>
+      <span><span class="mc-kreis"></span> b) 55 Euro</span>
+      <span><span class="mc-kreis"></span> c) 70 Euro</span>
+    </div>
+    <div class="mc-frage">4. Wie bezahlt die Person?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) mit Karte</span>
+      <span><span class="mc-kreis"></span> b) online</span>
+      <span><span class="mc-kreis"></span> c) bar</span>
+    </div>
+    <div class="mc-frage">5. Wie sind die Schuhe?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) klein und rot</span>
+      <span><span class="mc-kreis"></span> b) braun und bequem</span>
+      <span><span class="mc-kreis"></span> c) schwarz und teuer</span>
+    </div>
+    <div class="freie-frage">
+      <div class="ff-de">➕ Freie Zusatzfrage: Was möchtest du heute kaufen? Was ist deine Lieblingsfarbe?</div>
+      <div class="ff-vn">自由回答　今日は何を買いたいですか。いちばん好きな色は何ですか。（Meine Lieblingsfarbe ist …）</div>
+    </div>
+  </div>
+
+  <!-- Freies Sprechen -->
+  <div class="section-title">🃏 Freies Sprechen / 自由に話そう</div>
+  <div class="tip-box">
+    <div class="tip-de">🎙️ <strong>Selbstlern-Routine:</strong> 1. Lies nur die Karte. 2. Antworte laut in maximal 30 Sekunden. 3. Vergleiche später mit den Beispielen auf Seite 5. 4. Sprich dieselbe Antwort noch einmal ohne Hilfe.</div>
+    <div class="tip-vn">🎙️ 1. カードを見ましょう。2. 30秒以内に声に出して答えましょう。3. 5ページの解答例と比べましょう。4. 何も見ずにもう一度言いましょう。</div>
+  </div>
+  <div class="karten-grid">
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 1</div>
+      <div class="wort-pill">möchten</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Was möchtest du heute kaufen?</div>
+      <div class="anweisung-vn">今日は何を買いたいですか。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 2</div>
+      <div class="wort-pill">Farben</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Was ist deine Lieblingsfarbe?</div>
+      <div class="anweisung-vn">いちばん好きな色は何ですか。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 3</div>
+      <div class="wort-pill">kosten</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Wie viel kostet dein Pullover ungefähr?</div>
+      <div class="anweisung-vn">セーターはいくらぐらいですか。（ungefähr ＝ およそ）</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 4</div>
+      <div class="wort-pill">Satz</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Satz</span></div>
+      <div class="anweisung-de">Bilde: „Ich möchte ... Er/Sie/Es ist ..."</div>
+      <div class="anweisung-vn">この形で言いましょう。Ich möchte … Er/Sie/Es ist …</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 9</span>
+    <span>Seite 4 / 5</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 5 (Schreib-Transfer + Selbstcheck + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 9</h1>
+      <h2>Schreiben &amp; Finale / 作文とまとめ</h2>
+    </div>
+    <div class="badge">A1 · Lektion 9</div>
+  </div>
+
+  <!-- Schreib-Format: Einkaufs-Notiz -->
+  <div class="section-title">✍️ SCHREIB-FORMAT — Die Einkaufs-Notiz (Schreib-Stufe 3) / 作文練習　買い物メモ</div>
+
+  <div class="baukasten-box">
+    <div class="baukasten-title">🧱 Der Phrasen-Baukasten — kopiere einfach, was passt! / 使いたい表現を選ぼう</div>
+    <div class="baukasten-grid">
+      <div>
+        <div class="baukasten-kategorie-label">Kleidungsstück / 衣類</div>
+        <div class="baukasten-phrase">Ich möchte den Pullover.<span class="ipa" lang="de">[ɪç ˈmœçtə deːn pʊˈloːvɐ]</span><span class="bp-vn">そのセーターが欲しいです。</span></div>
+        <div class="baukasten-phrase">Ich möchte die Jacke.<span class="ipa" lang="de">[ɪç ˈmœçtə diː ˈjakə]</span><span class="bp-vn">そのジャケットが欲しいです。</span></div>
+        <div class="baukasten-phrase">Ich möchte die Schuhe.<span class="ipa" lang="de">[ɪç ˈmœçtə diː ˈʃuːə]</span><span class="bp-vn">その靴が欲しいです。</span></div>
+      </div>
+      <div>
+        <div class="baukasten-kategorie-label">Farbe / 色</div>
+        <div class="baukasten-phrase">Er ist blau.<span class="ipa" lang="de">[eːɐ̯ ɪst blaʊ̯]</span><span class="bp-vn">青です。</span></div>
+        <div class="baukasten-phrase">Sie ist schwarz.<span class="ipa" lang="de">[ziː ɪst ʃvaʁts]</span><span class="bp-vn">黒です。</span></div>
+        <div class="baukasten-phrase">Sie sind braun.<span class="ipa" lang="de">[ziː zɪnt bʁaʊ̯n]</span><span class="bp-vn">茶色です（複数）。</span></div>
+      </div>
+      <div>
+        <div class="baukasten-kategorie-label">Preis / 値段</div>
+        <div class="baukasten-phrase">Er kostet 30 Euro.<span class="ipa" lang="de">[eːɐ̯ ˈkɔstət ˈdʁaɪ̯sɪç ˈɔʏ̯ʁo]</span><span class="bp-vn">30ユーロです。</span></div>
+        <div class="baukasten-phrase">Sie kostet 25 Euro.<span class="ipa" lang="de">[ziː ˈkɔstət ˌfʏnfʊntˈtsvantsɪç ˈɔʏ̯ʁo]</span><span class="bp-vn">25ユーロです。</span></div>
+        <div class="baukasten-phrase">Sie kosten 60 Euro.<span class="ipa" lang="de">[ziː ˈkɔstn̩ ˈzɛçtsɪç ˈɔʏ̯ʁo]</span><span class="bp-vn">60ユーロです（複数）。</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ha-box">
+    <h4>✍️ Schreib-Transfer / 作文に挑戦</h4>
+    <div class="ha-item"><strong>Deine Aufgabe:</strong> Fülle die leere Einkaufs-Notiz unten aus. Nutze 4–5 Phrasen aus dem Baukasten oder eigene Sätze. Verwende mindestens einmal <strong>möchte</strong> und einmal <strong>kostet/kosten</strong>.
+      <div class="ha-vn">下の買い物メモを完成させましょう。上から4～5文を選ぶか、自分で文を作ります。möchte を少なくとも1回、kostet または kosten も少なくとも1回使いましょう。</div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div class="postkarte-card">
+      <div class="postkarte-header"><span>🛍️ Muster</span><span>Beispiel</span></div>
+      <div class="postkarte-body">
+        <div class="pk-anrede">Liebe Mia,</div>
+        ich gehe heute einkaufen! Ich möchte den Pullover. Er ist blau und kostet 30 Euro. Die Schuhe sind auch schön — sie sind braun und kosten 60 Euro.
+        <div class="pk-gruss">Viele Grüße<br>Deine/Dein [Name]</div>
+      </div>
+    </div>
+    <div class="postkarte-card">
+      <div class="postkarte-header"><span>📝 Deine Notiz</span><span>Schreib-Transfer</span></div>
+      <div class="postkarte-body">
+        <div class="postkarte-lines"></div>
+        <div class="postkarte-lines"></div>
+        <div class="postkarte-lines"></div>
+        <div class="postkarte-lines"></div>
+        <div class="postkarte-lines" style="min-width:60%;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ha-box">
+    <h4>✅ Selbstcheck / 自己チェック</h4>
+    <div class="ha-item">□ Habe ich 4–5 vollständige Sätze geschrieben? <span class="ha-vn">/ 完全な文を4～5文書けましたか。</span></div>
+    <div class="ha-item">□ Habe ich <strong>möchte/möchten</strong> richtig verwendet? <span class="ha-vn">/ möchte と möchten を正しく使えましたか。</span></div>
+    <div class="ha-item">□ Ist der Akkusativ bei maskulinen Nomen richtig (<strong>den/einen</strong>)? <span class="ha-vn">/ 男性単数の4格に den または einen を使えましたか。</span></div>
+    <div class="ha-item">□ Passt <strong>kostet</strong> zu Singular und <strong>kosten</strong> zu Plural? <span class="ha-vn">/ 単数には kostet、複数には kosten を使えましたか。</span></div>
+    <div class="ha-item">🔁 Vergleiche danach mit dem Muster oben und verbessere deine Notiz einmal selbst. <span class="ha-vn">/ 上の解答例と比べて一度見直しましょう。</span></div>
+  </div>
+
+  <!-- Antworten -->
+  <div class="antworten">
+    <h4>✅ Antworten / 解答・解答例</h4>
+    <p><strong>Wiederholung (Lektion 7–8):</strong> 1. den &nbsp; 2. einen &nbsp; 3. Falsch — richtig ist „Der Pullover ist blau." &nbsp; 4. essen: ich esse · du isst · er/sie/es isst · wir essen · ihr esst · sie/Sie essen</p>
+    <p><strong>Übung 1, Teil A (Satzbau):</strong> 1. Ich möchte einen Pullover. &nbsp; 2. Du möchtest die Hose. &nbsp; 3. Er möchte das Hemd. &nbsp; 4. Wir möchten die Schuhe.</p>
+    <p><strong>Übung 1, Teil B (Fehlersuche):</strong> 5. Ich möchte einen Rock. &nbsp; 6. Ich möchte den Pullover. &nbsp; 7. Ich möchte die Jacke. Sie ist rot. &nbsp; 8. Er möchte das Hemd. Es ist weiß.</p>
+    <p><strong>Übung 2, Teil A (Singular/Plural):</strong> kostet (Singular): die Hose, das Hemd, der Pullover &nbsp;|&nbsp; kosten (Plural): die Schuhe, die Socken</p>
+    <p><strong>Übung 2, Teil B (Zuordnung):</strong> 1 → B (Schuhe = Plural = „kosten"/„sie sind") &nbsp; 2 → A (Pullover = Singular = „kostet"/„er ist")</p>
+    <p><strong>70-Euro-Challenge (mögliche Lösungen):</strong> Mission 1: „Ich möchte einen Pullover und die Socken." Gesamt: 43 Euro. &nbsp; Mission 2: „Der Schal kostet 15 Euro. Die Socken kosten 8 Euro." &nbsp; Mission 3: „Ich möchte den Rock. Er ist blau. Er kostet 28 Euro."</p>
+    <p><strong>Leseverständnis:</strong> 1. b) sie braucht neue Kleidung für den Winter &nbsp; 2. a) einen Pullover &nbsp; 3. b) 55 Euro &nbsp; 4. c) bar &nbsp; 5. b) braun und bequem</p>
+    <p><strong>Freie Zusatzfrage — Selbstcheck:</strong> Antworte in 2 vollständigen Sätzen. Modell: „Ich möchte heute einen Pullover. Meine Lieblingsfarbe ist Blau."</p>
+    <p><strong>Freies Sprechen / 解答例（ほかの表現も可能です）</strong> Karte 1: Ich möchte eine Jacke. &nbsp; Karte 2: Meine Lieblingsfarbe ist Blau. &nbsp; Karte 3: Er kostet ungefähr 40 Euro. &nbsp; Karte 4: Ich möchte den Rock. Er ist gelb.</p>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 9 · Viel Erfolg! / お疲れさまでした！</span>
+    <span>Seite 5 / 5</span>
+  </div>
+</div>
+
+</body>
+</html>

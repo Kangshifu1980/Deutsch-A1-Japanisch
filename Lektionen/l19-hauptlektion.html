@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Deutsch A1 — Lektion 19</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 8mm 13mm 4mm 13mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.plural { display:inline-block; background:#fef9c3; color:#854d0e; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 4px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 90px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 5px 9px; margin-bottom: 4px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0 6px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 1px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 5px 8px; margin-bottom: 4px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 2px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 5px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 5px 9px; margin: 4px 0; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.2; font-size: 11px; }
+.compact .doc-header { padding-bottom: 3px; margin-bottom: 5px; }
+.compact .section-title { margin: 5px 0 3px 0; }
+.compact table { margin-bottom: 3px; }
+.compact table.vocab th, .compact table.vocab td { padding: 2px 5px; }
+.compact .gram-box { padding: 4px 8px; margin-bottom: 3px; }
+.compact .tip-box { padding: 3px 7px; margin: 2px 0; }
+.compact .warn-box { padding: 3px 7px; margin: 2px 0 5px 0; }
+.compact .ubung-header { padding: 2px 8px; }
+.compact .ubung-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .fill-line { margin-bottom: 1px; }
+.compact .footer { margin-top: 3px; padding-top: 2px; }
+.compact .phon-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .kultur-box { padding: 4px 9px; margin: 3px 0 5px 0; }
+.compact .dialog-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .lese-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .mc-block { margin-bottom: 3px; }
+.compact .mc-optionen { margin-bottom: 4px; }
+.compact .ha-box { padding: 4px 9px; }
+.compact .antworten { padding: 4px 9px; }
+.compact .wiederholung-box { padding: 4px 9px; margin-bottom: 5px; }
+.compact .karten-grid { margin-top: 3px; gap: 6px; }
+.compact .sprech-karte { padding: 5px 7px; }
+.compact .sprech-karte .karte-num { padding: 1px 7px; margin-bottom: 3px; }
+.compact .sprech-karte .wort-pill { font-size: 11.5px; padding: 2px 5px; margin-bottom: 3px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 3px; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 3px; }
+.compact .game-header { padding: 2px 8px; }
+.compact .game-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .wuerfel-grid { margin: 3px 0 4px 0; gap: 6px; }
+.compact .wuerfel-spalte { padding: 4px 6px; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .prompt-tag.satz { background: #fef3c7; color: #92400e; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .game-header / .game-body: Spielelement (wiederverwendet aus L12/L13/L15/L17) ===== */
+.game-header { background: #ea580c; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.game-body { border: 0.5px solid #fdba74; border-top: none; border-radius: 0 0 5px 5px; padding: 6px 8px; margin-bottom: 4px; background: #fff7ed; }
+.game-body .instr-de { font-size: 10px; color: #7c2d12; font-style: italic; }
+.game-body .instr-vn { font-size: 9.5px; color: #c2410c; font-style: italic; margin-bottom: 4px; }
+
+/* ===== .wuerfel-box: Würfel-Legende (wiederverwendet aus L12/L13/L15/L17), hier 3 Spalten ===== */
+.wuerfel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 4px 0 6px 0; }
+.wuerfel-grid.drei-spalten { grid-template-columns: 1fr 1fr 1fr; }
+.wuerfel-spalte { background: white; border: 1px solid #fdba74; border-radius: 8px; padding: 6px 8px; }
+.wuerfel-spalte .ws-title { font-size: 9.5px; font-weight: 700; color: #9a3412; text-align: center; margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.3px; }
+.wuerfel-zeile { display: flex; align-items: center; gap: 5px; font-size: 10px; margin-bottom: 2px; }
+.wuerfel-zahl { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; background: #ea580c; color: white; font-weight: 700; font-size: 9px; border-radius: 4px; flex-shrink: 0; }
+.wuerfel-kombi { display: flex; align-items: center; gap: 6px; font-size: 10.5px; margin-bottom: 3px; flex-wrap: wrap; }
+.wuerfel-kombi .wk-num { font-weight: 700; color: #64748b; min-width: 14px; }
+.wuerfel-kombi .wk-set { display: inline-flex; gap: 3px; }
+.wortsalat-arrow { color: #94a3b8; font-weight: 700; }
+
+/* ===== .punkte-box: Punktesystem-Anzeige (neu in L19) ===== */
+.punkte-box { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 6px 0; }
+.punkte-item { background: #fef9c3; border: 1px solid #fde047; border-radius: 6px; padding: 4px 9px; font-size: 10px; color: #713f12; display: flex; align-items: center; gap: 4px; }
+.punkte-item .pk-zahl { font-weight: 800; color: #92400e; }
+
+/* Kompakte passive Verständnishilfe: nur Wort + Japanisch */
+.vok-hilfe{border:.5px solid #cbd5e1;border-radius:4px;overflow:hidden;margin:1px 0 3px;background:#fff;break-inside:avoid}
+.vok-hilfe-title{background:#f8fafc;color:#64748b;font-size:8.3px;font-weight:700;padding:1px 5px;border-bottom:.5px solid #e2e8f0}
+.vok-hilfe-grid{display:grid;grid-template-columns:1fr 1fr}
+.vok-hilfe-item{display:grid;grid-template-columns:48% 52%;gap:2px;padding:1px 5px;font-size:8.7px;line-height:1.15;border-bottom:.5px solid #eef2f7}
+.vok-hilfe-item:nth-child(odd){border-right:.5px solid #eef2f7}
+.vok-hilfe-item:nth-last-child(-n+2){border-bottom:none}
+.vok-hilfe .vw{font-weight:600;color:#374151}.vok-hilfe .vv{color:#0f766e}
+</style>
+<style>body{font-family:"Segoe UI","Yu Gothic",sans-serif}.ipa,.phonetik{text-transform:none}table.vocab th{white-space:normal}@media screen and (max-width:820px){.page,.page.compact{width:100%;max-width:100%;min-height:0;padding:18px 12px}table{max-width:100%;overflow-wrap:anywhere}table.vocab colgroup col{width:auto!important}.karten-grid,.two-col,.wiederholung-grid,.wuerfel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}img,svg{max-width:100%}.fill-line{flex-wrap:wrap}.blank,.blank-long,.blank-xl{max-width:100%}}</style><style>@page{size:A4;margin:0}@media print{html,body{margin:0!important;padding:0!important}.page{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;break-after:page!important}.page:last-of-type{break-after:auto!important}}</style></head>
+<body>
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Aussprache + Lernziele + Wortschatz Aktivitäten + Wortschatz Zeitangaben) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 19</h1>
+<h2>Das Perfekt – Teil 1</h2>
+<h2>現在完了形（Perfekt）第1部</h2>
+</div>
+<div class="badge">A1 · Lektion 19</div>
+</div>
+<!-- Wiederholung -->
+<div class="section-title">⏱️ WIEDERHOLUNG LEKTION 18 / 第18課の復習</div>
+<div class="wiederholung-box">
+<div class="wh-title">Grammatik-Warm-up: Schmerzen und Imperativ / 文法の復習　痛みの伝え方と命令形</div>
+<div class="wiederholung-grid">
+<div class="wh-item">
+<div class="wh-laut">Mein/Meine?</div>
+<div class="wh-mund">Ergänze: ___ Hand tut weh. (die Hand)</div>
+<div class="wh-beispiel">適切な所有冠詞を入れましょう。</div>
+</div>
+<div class="wh-item">
+<div class="wh-laut">-schmerzen</div>
+<div class="wh-mund">Ich habe Kopf___. — welches Wort fehlt?</div>
+<div class="wh-beispiel">足りない語は何ですか。</div>
+</div>
+<div class="wh-item">
+<div class="wh-laut">Imperativ (Sie)</div>
+<div class="wh-mund">Bilde die Sie-Form: ___ Sie den Mund! (öffnen)</div>
+<div class="wh-beispiel">Sie の命令形を書きましょう。</div>
+</div>
+</div>
+</div>
+<!-- Aussprache-Minute -->
+<div class="section-title">🔊 Aussprache / 発音練習</div>
+<div class="phon-box">
+<div class="phon-title">Wortakzent im Partizip / 過去分詞のアクセント</div>
+<div class="phon-de">Bei den folgenden Partizipien ist „ge-“ unbetont: ge<strong>KOCHT</strong>, ge<strong>LERNT</strong>, ge<strong>SPIELT</strong>. Bei telefonieren, studieren und reparieren ist die Silbe „ier“ betont. Das Partizip endet auf -iert und hat kein ge-.</div>
+<div class="phon-vn">この課の過去分詞では ge- を弱く読みます。geKOCHT、geLERNT、geSPIELT と声に出しましょう。ここで練習する3つの動詞（telefonieren、studieren、reparieren）の過去分詞には ge- が付かず、-iert にアクセントがあります。<br/>強く読む音節に注意し、語末の [t] もはっきり発音しましょう。</div>
+<div class="phon-beispiele">geKOCH<strong>T</strong> [ɡəˈkɔxt] · geLERN<strong>T</strong> [ɡəˈlɛʁnt] · geSPIEL<strong>T</strong> [ɡəˈʃpiːlt] · telefonIER<strong>T</strong> [telefoˈniːɐ̯t]</div>
+</div>
+<!-- Lernziele -->
+<div class="section-title">🎯 Lernziele / 学習目標</div>
+<div class="lernziele">
+<p class="de">Nach dieser Stunde kannst du: / <span style="font-weight:400; color:#3b82f6;">この課でできるようになること</span></p>
+<p class="de">✔ Das Perfekt mit „haben" bilden (regelmäßige Verben) <span class="vn">— haben と規則動詞を使って現在完了形を作れる。</span></p>
+<p class="de">✔ Das Grundmuster vieler regelmäßiger Partizipien bilden (ge-...-t) <span class="vn">— 多くの規則動詞で ge- … -t を使って過去分詞を作れる。</span></p>
+<p class="de">✔ Über gestern und die letzte Woche sprechen <span class="vn">— 昨日や先週の出来事を話せる。</span></p>
+<p class="de">✔ Eine kurze Alltagsgeschichte in der Vergangenheit erzählen <span class="vn">— 日常の出来事を過去のこととして短く話せる。</span></p>
+</div>
+<!-- Wortschatz Aktivitäten -->
+<div class="section-title">📚 Alltagsaktivitäten / 日常の活動</div>
+<table class="vocab">
+<colgroup><col style="width:22%"/><col style="width:20%"/><col style="width:33%"/><col style="width:25%"/></colgroup>
+<thead><tr><th>Wort</th><th>IPA</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>🍳 kochen</td><td class="phonetik">[ˈkɔxn̩]</td><td>Ich habe gestern gekoch<strong>t</strong>. <span class="vn-word">昨日は料理をしました。</span></td><td class="vn-word">料理をする</td></tr>
+<tr><td>💼 arbeiten</td><td class="phonetik">[ˈaʁbaɪ̯tn̩]</td><td>Er hat den ganzen Tag gearbeite<strong>t</strong>. <span class="vn-word">彼は一日中働きました。</span></td><td class="vn-word">働く</td></tr>
+<tr><td>📖 lernen</td><td class="phonetik">[ˈlɛʁnən]</td><td>Wir haben Deutsch gelern<strong>t</strong>. <span class="vn-word">私たちはドイツ語を勉強しました。</span></td><td class="vn-word">勉強する、学ぶ</td></tr>
+<tr><td>⚽ spielen</td><td class="phonetik">[ˈʃpiːlən]</td><td>Ihr habt Fußball gespiel<strong>t</strong>. <span class="vn-word">みんなはサッカーをしました。</span></td><td class="vn-word">遊ぶ、球技をする</td></tr>
+<tr><td>🛒 kaufen</td><td class="phonetik">[ˈkaʊ̯fn̩]</td><td>Sie hat eine Pizza gekauf<strong>t</strong>. <span class="vn-word">彼女はピザを1枚買いました。</span></td><td class="vn-word">買う</td></tr>
+<tr><td>🧹 putzen</td><td class="phonetik">[ˈpʊt͡sn̩]</td><td>Ich habe die Wohnung geputz<strong>t</strong>. <span class="vn-word">家の中を掃除しました。</span></td><td class="vn-word">掃除する</td></tr>
+<tr><td>📞 telefonieren</td><td class="phonetik">[telefoˈniːʁən]</td><td>Du hast lange telefonier<strong>t</strong>. <span class="vn-word">長い間電話で話したんですね。</span></td><td class="vn-word">電話で話す</td></tr>
+<tr><td>🎧 hören</td><td class="phonetik">[ˈhøːʁən]</td><td>Wir haben Musik gehör<strong>t</strong>. <span class="vn-word">私たちは音楽を聴きました。</span></td><td class="vn-word">聴く、聞く</td></tr>
+<tr><td>💃 tanzen</td><td class="phonetik">[ˈtant͡sn̩]</td><td>Sie haben die ganze Nacht getanz<strong>t</strong>. <span class="vn-word">彼らは一晩中踊りました。</span></td><td class="vn-word">踊る</td></tr>
+<tr><td>😄 lachen</td><td class="phonetik">[ˈlaxn̩]</td><td>Wir haben viel gelach<strong>t</strong>. <span class="vn-word">私たちはたくさん笑いました。</span></td><td class="vn-word">笑う</td></tr>
+</tbody>
+</table>
+<!-- Wortschatz Zeitangaben -->
+<div class="section-title">📚 Zeitangaben / 過去の時を表す言葉</div>
+<table class="vocab">
+<colgroup><col style="width:22%"/><col style="width:20%"/><col style="width:33%"/><col style="width:25%"/></colgroup>
+<thead><tr><th>Wort</th><th>IPA</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>📅 gestern</td><td class="phonetik">[ˈɡɛstɐn]</td><td>Gestern habe ich gearbeite<strong>t</strong>. <span class="vn-word">昨日は働きました。</span></td><td class="vn-word">昨日</td></tr>
+<tr><td>📅 gestern Abend</td><td class="phonetik">[ˈɡɛstɐn ˈaːbn̩t]</td><td>Gestern Abend haben wir gekoch<strong>t</strong>. <span class="vn-word">私たちは昨夜料理をしました。</span></td><td class="vn-word">昨夜</td></tr>
+<tr><td>📅 vorgestern</td><td class="phonetik">[ˈfoːɐ̯ˌɡɛstɐn]</td><td>Vorgestern habe ich telefonier<strong>t</strong>. <span class="vn-word">おととい電話をしました。</span></td><td class="vn-word">おととい</td></tr>
+<tr><td>📅 letzte Woche</td><td class="phonetik">[ˈlɛt͡stə ˈvɔxə]</td><td>Letzte Woche habe ich viel gelern<strong>t</strong>. <span class="vn-word">先週はたくさん勉強しました。</span></td><td class="vn-word">先週</td></tr>
+<tr><td>📅 letztes Wochenende</td><td class="phonetik">[ˈlɛt͡stəs ˈvɔxn̩ˌʔɛndə]</td><td>Letztes Wochenende haben wir getanz<strong>t</strong>. <span class="vn-word">私たちは先週末に踊りました。</span></td><td class="vn-word">先週末</td></tr>
+<tr><td>📅 am Montag</td><td class="phonetik">[am ˈmoːntaːk]</td><td>Am Montag hat sie gearbeite<strong>t</strong>. <span class="vn-word">彼女は月曜日に働きました。</span></td><td class="vn-word">月曜日に</td></tr>
+</tbody>
+</table>
+<div class="footer">
+<span>Deutsch A1 · Lektion 19</span>
+<span>Seite 1 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 2 (Verben/Partizip-Tabelle + Grammatik 1: Perfekt-Klammer + Häufige Fehler + Übung 1) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 19</h1>
+<h2>Die Perfekt-Klammer / 現在完了形の枠構造</h2>
+</div>
+<div class="badge">A1 · Lektion 19</div>
+</div>
+<!-- Verben/Partizip-Tabelle -->
+<div class="section-title">🔧 Infinitiv → Partizip Perfekt / 不定形と過去分詞</div>
+<table class="konj">
+<colgroup><col style="width:110px"/><col style="width:*"/><col style="width:*"/></colgroup>
+<thead><tr><th class="pronomen-col">Infinitiv</th><th>Partizip Perfekt</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td class="pronomen">kochen <span class="ipa" lang="de">[ˈkɔxn̩]</span></td><td><strong>gekocht</strong> [ɡəˈkɔxt]</td><td class="vn-word">料理をする</td></tr>
+<tr><td class="pronomen">arbeiten <span class="ipa" lang="de">[ˈaʁbaɪ̯tn̩]</span></td><td><strong>gearbeitet</strong> [ɡəˈʔaʁbaɪ̯tət]</td><td class="vn-word">働く</td></tr>
+<tr><td class="pronomen">lernen <span class="ipa" lang="de">[ˈlɛʁnən]</span></td><td><strong>gelernt</strong> [ɡəˈlɛʁnt]</td><td class="vn-word">勉強する、学ぶ</td></tr>
+<tr><td class="pronomen">spielen <span class="ipa" lang="de">[ˈʃpiːlən]</span></td><td><strong>gespielt</strong> [ɡəˈʃpiːlt]</td><td class="vn-word">遊ぶ、球技をする</td></tr>
+<tr><td class="pronomen">kaufen <span class="ipa" lang="de">[ˈkaʊ̯fn̩]</span></td><td><strong>gekauft</strong> [ɡəˈkaʊ̯ft]</td><td class="vn-word">買う</td></tr>
+<tr><td class="pronomen">putzen <span class="ipa" lang="de">[ˈpʊt͡sn̩]</span></td><td><strong>geputzt</strong> [ɡəˈpʊt͡st]</td><td class="vn-word">掃除する</td></tr>
+<tr><td class="pronomen">telefonieren <span class="ipa" lang="de">[telefoˈniːʁən]</span></td><td><strong>telefoniert</strong> [telefoˈniːɐ̯t]</td><td class="vn-word">電話で話す</td></tr>
+<tr><td class="pronomen">hören <span class="ipa" lang="de">[ˈhøːʁən]</span></td><td><strong>gehört</strong> [ɡəˈhøːɐ̯t]</td><td class="vn-word">聴く、聞く</td></tr>
+</tbody>
+</table>
+<!-- Grammatik 1 -->
+<div class="section-title">📖 Grammatik 1 — haben + Partizip / haben＋過去分詞</div>
+<div class="tip-box">
+<div class="tip-de">💡 Genau wie beim Modalverb-Sandwich aus Lektion 12: „haben" (konjugiert) ist die eine Brotscheibe auf <strong>Position 2</strong>, das <strong>Partizip Perfekt</strong> ist die andere Brotscheibe ganz am <strong>Satzende</strong>. Beispiel: „<strong style="color:#1e40af;">Ich habe</strong> [ 🥬 gestern 🥬 ] <strong style="color:#b45309;">gekocht</strong>."</div>
+<div class="tip-vn">💡 第12課の枠構造に似ています。この課の平叙文では、活用した haben が <strong>2番目</strong>, <strong>過去分詞</strong> は <strong>文末</strong>です。例：Ich habe gestern gekocht.</div>
+</div>
+<table class="konj">
+<colgroup><col style="width:90px"/><col style="width:*"/><col style="width:*"/></colgroup>
+<thead><tr><th class="pronomen-col">Pronomen</th><th>haben（2番目）</th><th>過去分詞（文末）</th></tr></thead>
+<tbody>
+<tr><td class="pronomen">ich <span class="ipa" lang="de">[ɪç]</span></td><td><strong>habe</strong></td><td>gekoch<strong>t</strong></td></tr>
+<tr><td class="pronomen">du <span class="ipa" lang="de">[duː]</span></td><td><strong>hast</strong></td><td>gelern<strong>t</strong></td></tr>
+<tr><td class="pronomen">er/sie/es</td><td><strong>hat</strong></td><td>gespiel<strong>t</strong></td></tr>
+<tr><td class="pronomen">wir <span class="ipa" lang="de">[viːɐ̯]</span></td><td><strong>haben</strong></td><td>gekauf<strong>t</strong></td></tr>
+<tr><td class="pronomen">ihr <span class="ipa" lang="de">[iːɐ̯]</span></td><td><strong>habt</strong></td><td>geputz<strong>t</strong></td></tr>
+<tr><td class="pronomen">sie/Sie</td><td><strong>haben</strong></td><td>telefonier<strong>t</strong></td></tr>
+</tbody>
+</table>
+<div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="wb-de"><strong>Formuliere in der Satzklammer dieser Lektion.</strong> „Ich habe gekocht gestern.“ → <span class="wb-ok">„Ich habe gestern gekocht.“</span></div>
+<div class="wb-vn"><strong>この課の基本語順に直しましょう。</strong> „Ich habe gekocht gestern.“ → <span class="wb-ok">„Ich habe gestern gekocht.“</span></div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich gekocht habe gestern."</span> → <span class="wb-ok">✅ „Ich habe gestern gekocht."</span> — „haben" MUSS auf Position 2 stehen!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Ich gekocht habe gestern."</span> → <span class="wb-ok">✅ „Ich habe gestern gekocht."</span> — 平叙文では活用した haben が2番目です。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Du hast gestern spielt Fußball."</span> → <span class="wb-ok">✅ „Du hast gestern Fußball gespielt."</span> — nach „haben" brauchst du das Partizip (gespielt), nicht die Präsensform!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Du hast gestern spielt Fußball."</span> → <span class="wb-ok">✅ „Du hast gestern Fußball gespielt."</span> — ここでは過去分詞 gespielt を使います。</div>
+</div>
+<!-- Übung 1 -->
+<div class="ubung-header">Übung 1 — haben ergänzen / 練習1　haben の活用</div>
+<div class="ubung-body">
+<div class="instr-de">Ergänze die richtige Form von „haben".</div>
+<div class="instr-vn">主語に合う haben の形を入れましょう。</div>
+<div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> gestern gekocht. <span class="vn-word">（昨日は料理をしました。）</span></div>
+<div class="fill-line"><span class="num">2.</span> Du <span class="blank"></span> viel gelernt. <span class="vn-word">（たくさんのことを学んだね。）</span></div>
+<div class="fill-line"><span class="num">3.</span> Er <span class="blank"></span> Fußball gespielt. <span class="vn-word">（彼はサッカーをしました。）</span></div>
+<div class="fill-line"><span class="num">4.</span> Wir <span class="blank"></span> die Wohnung geputzt. <span class="vn-word">（私たちは家の中を掃除しました。）</span></div>
+<div class="fill-line"><span class="num">5.</span> Ihr <span class="blank"></span> lange telefoniert. <span class="vn-word">（みんなは長い間電話で話しました。）</span></div>
+<div class="fill-line"><span class="num">6.</span> Sie (Pl.) <span class="blank"></span> Musik gehört. <span class="vn-word">（彼らは音楽を聴きました。）</span></div>
+</div>
+<!-- Übung 1b -->
+<div class="ubung-header">Übung 1b — Perfekt-Sätze bilden / 練習1b　現在完了形で文を作ろう</div>
+<div class="ubung-body">
+<div class="instr-de">Bilde aus den Satzteilen einen vollständigen Perfekt-Satz — achte auf die Satzklammer (haben Position 2, Partizip am Ende)!</div>
+<div class="instr-vn">与えられた語句で平叙文を作りましょう。活用した haben を2番目に、過去分詞を文末に置きます。</div>
+<div class="fill-line"><span class="num">1.</span> ich / letztes Wochenende / tanzen <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">2.</span> er / gestern Morgen / arbeiten <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">3.</span> wir / vorgestern / lachen <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">4.</span> ihr / am Montag / eine Pizza kaufen <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">5.</span> du / gestern Abend / Musik hören <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">6.</span> sie (Pl.) / letzte Woche / die Wohnung putzen <span class="blank-xl"></span></div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 19</span>
+<span>Seite 2 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 3 (Kulturinfo 1 + Grammatik 2: Partizip-Bildung + Häufige Fehler + Übung 2) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 19</h1>
+<h2>Wie bildet man das Partizip Perfekt? / 過去分詞の作り方</h2>
+</div>
+<div class="badge">A1 · Lektion 19</div>
+</div>
+<!-- Kulturinfo 1 -->
+<div class="kultur-box">
+<div class="kb-title">🌍 Perfekt und Präteritum / 話し言葉と書き言葉で過去を表す</div>
+<div class="kb-de">Für vergangene Ereignisse ist das <strong>Perfekt</strong> in der gesprochenen Alltagssprache sehr wichtig: „Ich habe gestern gekocht." Das <strong>Präteritum</strong> kommt besonders häufig in geschriebenen Texten vor; einige sehr häufige Verben benutzt man aber auch beim Sprechen oft im Präteritum. Für A1 konzentrierst du dich hier zuerst auf das Perfekt.</div>
+<div class="kb-vn">過去の出来事を伝えるとき、 <strong>Perfekt</strong> は日常会話でよく使われます。例：Ich habe gestern gekocht.（昨日は料理をしました。） <strong>Präteritum</strong> は書き言葉でよく使いますが、よく使う動詞の中には会話でも過去形が普通のものがあります。日本語の「～した」に当たることをこの課の現在完了形で言うには、主語に合わせて haben を活用し、過去分詞を文末に置きます。</div>
+</div>
+<!-- Grammatik 2 -->
+<div class="section-title">📖 Grammatik 2 — Regelmäßige Partizipien / 規則動詞の過去分詞と -ieren</div>
+<div class="tip-box">
+<div class="tip-de">💡 In Teil 1 lernst du zuerst das Grundmuster vieler regelmäßiger Verben: <strong>ge- + Verbstamm + -t</strong>. Weitere Partizip-Muster kommen später.</div>
+<div class="tip-vn">💡 第1部では多くの規則動詞に共通する基本形を練習します。 <strong>ge-＋語幹＋-t</strong>。ほかの作り方は後の課で学びます。</div>
+</div>
+<table class="vocab">
+<colgroup><col style="width:25%"/><col style="width:15%"/><col style="width:20%"/><col style="width:40%"/></colgroup>
+<thead><tr><th>Infinitiv</th><th>Stamm</th><th>Partizip</th><th>Muster</th></tr></thead>
+<tbody>
+<tr><td>kochen</td><td>koch-</td><td><strong>ge</strong>koch<strong>t</strong></td><td>ge- + koch + -t</td></tr>
+<tr><td>lernen</td><td>lern-</td><td><strong>ge</strong>lern<strong>t</strong></td><td>ge- + lern + -t</td></tr>
+<tr><td>arbeiten</td><td>arbeit-</td><td><strong>ge</strong>arbeit<strong>e</strong>t</td><td>ge- + arbeit + -et (Stamm endet auf -t!)</td></tr>
+</tbody>
+</table>
+<div class="gram-box">
+<h4>⭐ Drei Verben mit dem Suffix -ieren / 接尾辞 -ieren の付く動詞の例</h4>
+<div class="rule-de">telefonieren → <strong>telefoniert</strong> (nicht „getelefoniert"!)  |  studieren → <strong>studiert</strong>  |  reparieren → <strong>repariert</strong>. Diese Verben bilden das Partizip nur mit „-t" am Ende, ganz ohne „ge-"!</div>
+<div class="rule-vn">telefonieren → telefoniert、studieren → studiert、reparieren → repariert。語幹に -t を付け、ge- は付けません。</div>
+</div>
+<div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="wb-de"><span class="wb-err">❌ „Ich habe getelefoniert."</span> → <span class="wb-ok">✅ „Ich habe telefoniert."</span> — Das Partizip von telefonieren hat kein „ge-“!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Ich habe getelefoniert."</span> → <span class="wb-ok">✅ „Ich habe telefoniert."</span> — telefonieren の過去分詞に ge- は付きません。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich habe gekaufen."</span> → <span class="wb-ok">✅ „Ich habe gekauft."</span> — bei diesem regelmäßigen Verb endet das Partizip auf „-t", nicht auf „-en"!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Ich habe gekaufen."</span> → <span class="wb-ok">✅ „Ich habe gekauft."</span> — この規則動詞の過去分詞は -t で終わります。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Wir haben gearbeitt."</span> → <span class="wb-ok">✅ „Wir haben gearbeitet."</span> — wenn der Stamm auf „-t" endet, brauchst du ein zusätzliches „-e-" vor der Endung!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Wir haben gearbeitt."</span> → <span class="wb-ok">✅ „Wir haben gearbeitet."</span> — arbeiten は語幹が -t で終わるため、過去分詞では -et を付けます。</div>
+</div>
+<!-- Übung 2 -->
+<div class="ubung-header">Übung 2 — Partizipien bilden / 練習2　過去分詞を書こう</div>
+<div class="ubung-body">
+<div class="instr-de">Bilde das passende Partizip Perfekt zum gegebenen Infinitiv.</div>
+<div class="instr-vn">次の動詞の過去分詞を書きましょう。</div>
+<div class="fill-line"><span class="num">1.</span> spielen → <span class="blank"></span> <span class="vn-word">（遊ぶ、球技をする）</span></div>
+<div class="fill-line"><span class="num">2.</span> putzen → <span class="blank"></span> <span class="vn-word">（掃除する）</span></div>
+<div class="fill-line"><span class="num">3.</span> studieren → <span class="blank"></span> <span class="vn-word">（大学で学ぶ）</span></div>
+<div class="fill-line"><span class="num">4.</span> hören → <span class="blank"></span> <span class="vn-word">（聞く、聴く）</span></div>
+<div class="fill-line"><span class="num">5.</span> arbeiten → <span class="blank"></span> <span class="vn-word">（働く）</span></div>
+<div class="fill-line"><span class="num">6.</span> tanzen → <span class="blank"></span> <span class="vn-word">（踊る）</span></div>
+</div>
+<!-- Übung 2b -->
+<div class="ubung-header">Übung 2b — Fehler korrigieren / 練習2b　間違いを直そう</div>
+<div class="ubung-body">
+<div class="instr-de">Jeder Satz enthält einen Fehler beim Partizip Perfekt. Finde ihn und schreibe den korrekten Satz.</div>
+<div class="instr-vn">各文の過去分詞の間違いを見つけ、正しい文全体を書きましょう。</div>
+<div class="fill-line"><span class="num">1.</span> Ich habe gestern getelefoniert. <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">2.</span> Du hast eine Pizza gekaufen. <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">3.</span> Wir haben lange gestudiert. <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">4.</span> Er hat den ganzen Tag gearbeitt. <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">5.</span> Wir haben die Wohnung geputzen. <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">6.</span> Ihr habt am Wochenende viel gelachen. <span class="blank-xl"></span></div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 19</span>
+<span>Seite 3 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 4 (GAME: Perfekt-Casino + Kulturinfo 2) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 19</h1>
+<h2>Perfekt-Casino / 現在完了形のサイコロゲーム</h2>
+</div>
+<div class="badge">A1 · Lektion 19</div>
+</div>
+<!-- Game: Perfekt-Casino -->
+<div class="game-header">🎲 Perfekt-Casino / サイコロで現在完了形を練習しよう</div>
+<div class="game-body">
+<div class="instr-de">Würfle dreimal (oder wähle dreimal eine Zahl von 1–6) — einmal für jede Spalte. Bilde dann blitzschnell den korrekten Perfekt-Satz aus Subjekt + Zeitangabe + Aktivität!</div>
+<div class="instr-vn">サイコロを3回振るか、1～6から各列に1つずつ数字を選びましょう。主語・時・活動を組み合わせて現在完了形の文を作ります。</div>
+<div class="wuerfel-grid drei-spalten">
+<div class="wuerfel-spalte">
+<div class="ws-title">Würfel 1: Subjekt</div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">1</span> <span>ich <span class="ipa" lang="de">[ɪç]</span><br><span lang="ja">私</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">2</span> <span>du <span class="ipa" lang="de">[duː]</span><br><span lang="ja">親しい相手1人</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">3</span> <span>er/sie <span class="ipa" lang="de">[eːɐ̯ ziː]</span><br><span lang="ja">彼／彼女</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">4</span> <span>wir <span class="ipa" lang="de">[viːɐ̯]</span><br><span lang="ja">私たち</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">5</span> <span>ihr <span class="ipa" lang="de">[iːɐ̯]</span><br><span lang="ja">親しい相手が複数</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">6</span> <span>Sie <span class="ipa" lang="de">[ziː]</span><br><span lang="ja">あなた、皆さん（敬称）</span></span></div>
+</div>
+<div class="wuerfel-spalte">
+<div class="ws-title">Würfel 2: Zeitangabe</div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">1</span> <span>gestern <span class="ipa" lang="de">[ˈɡɛstɐn]</span><br><span lang="ja">昨日</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">2</span> <span>am Wochenende <span class="ipa" lang="de">[am ˈvɔxn̩ˌʔɛndə]</span><br><span lang="ja">週末に</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">3</span> <span>letzte Woche <span class="ipa" lang="de">[ˈlɛt͡stə ˈvɔxə]</span><br><span lang="ja">先週</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">4</span> <span>gestern Morgen <span class="ipa" lang="de">[ˈɡɛstɐn ˈmɔʁɡn̩]</span><br><span lang="ja">昨日の朝</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">5</span> <span>vorgestern <span class="ipa" lang="de">[ˈfoːɐ̯ˌɡɛstɐn]</span><br><span lang="ja">おととい</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">6</span> <span>am Montag <span class="ipa" lang="de">[am ˈmoːntaːk]</span><br><span lang="ja">月曜日</span></span></div>
+</div>
+<div class="wuerfel-spalte">
+<div class="ws-title">Würfel 3: Aktivität</div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">1</span> <span>kochen <span class="ipa" lang="de">[ˈkɔxn̩]</span><br><span lang="ja">料理をする</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">2</span> <span>Fußball spielen <span class="ipa" lang="de">[ˈfuːsˌbal ˈʃpiːlən]</span><br><span lang="ja">サッカーをする</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">3</span> <span>Deutsch lernen <span class="ipa" lang="de">[dɔʏ̯t͡ʃ ˈlɛʁnən]</span><br><span lang="ja">ドイツ語を学ぶ</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">4</span> <span>Pizza kaufen <span class="ipa" lang="de">[ˈpɪt͡sa ˈkaʊ̯fn̩]</span><br><span lang="ja">ピザを買う</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">5</span> <span>die Wohnung putzen <span class="ipa" lang="de">[diː ˈvoːnʊŋ ˈpʊt͡sn̩]</span><br><span lang="ja">家の中を掃除する</span></span></div>
+<div class="wuerfel-zeile"><span class="wuerfel-zahl">6</span> <span>telefonieren <span class="ipa" lang="de">[telefoˈniːʁən]</span><br><span lang="ja">電話で話す</span></span></div>
+</div>
+</div>
+<div class="punkte-box">
+<div class="punkte-item">⭐ <span class="pk-zahl">1 Punkt</span> pro korrektem Perfekt-Satz</div>
+<div class="punkte-item">🎁 <span class="pk-zahl">+5 Bonus-Punkte</span> bei fehlerfreiem „-ieren"-Verb (telefonieren!)</div>
+</div>
+<div class="instr-de" style="margin-bottom:3px;">Vorgegebene Würfe — bilde den Perfekt-Satz: <span class="vn-word" style="font-style:normal;">次の数字の組み合わせで文を作りましょう。</span></div>
+<div class="wuerfel-kombi"><span class="wk-num">1.</span><span class="wk-set"><span class="wuerfel-zahl">2</span><span class="wuerfel-zahl">5</span><span class="wuerfel-zahl">3</span></span><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+<div class="wuerfel-kombi"><span class="wk-num">2.</span><span class="wk-set"><span class="wuerfel-zahl">1</span><span class="wuerfel-zahl">1</span><span class="wuerfel-zahl">6</span></span><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+<div class="wuerfel-kombi"><span class="wk-num">3.</span><span class="wk-set"><span class="wuerfel-zahl">4</span><span class="wuerfel-zahl">3</span><span class="wuerfel-zahl">5</span></span><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+<div class="wuerfel-kombi"><span class="wk-num">4.</span><span class="wk-set" style="color:#9a3412; font-weight:700; font-size:9.5px;">🎲 Freie Runde — würfle selbst!</span><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+<div class="instr-de" style="margin-top:4px;">🪞 Selbsteinschätzung (kein Partner nötig!): <span class="vn-word" style="font-style:normal;">一人で練習した後の確認</span></div>
+<div class="fill-line">Wie viele Punkte hast du erreicht? <span class="blank"></span> / Wie viele Bonus-Punkte? <span class="blank"></span></div>
+</div>
+<!-- Kulturinfo 2 -->
+<div class="kultur-box">
+<div class="kb-title">🌍 Der Sonntag in Deutschland / ドイツの日曜日</div>
+<div class="kb-de">In Deutschland sind die meisten Geschäfte am Sonntag geschlossen. Der Sonntag gilt traditionell als Ruhetag: Man besucht die Familie, macht einen Spaziergang, kocht gemeinsam einen „Sonntagsbraten" oder trifft Freunde zum Kaffee. Deshalb ist die Frage „Was hast du am Wochenende gemacht?" am Montag im Büro oder in der Schule fast schon ein Ritual!</div>
+<div class="kb-vn">ドイツでは日曜日に多くの店が休みです。親戚を訪ねたり散歩や料理をしたり、友達とコーヒーを飲んだりして過ごす人もいます。月曜日には Was hast du am Wochenende gemacht?（週末は何をしたの？）と聞いてみましょう。</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 19</span>
+<span>Seite 4 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 5 (Dialog + Lesetext + MC) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 19</h1>
+<h2>Dialog &amp; Lesetext / 会話と読解</h2>
+</div>
+<div class="badge">A1 · Lektion 19</div>
+</div>
+<!-- Dialog -->
+<div class="section-title">💬 Beispieldialog / 会話例</div>
+<div class="dialog-box">
+<div class="dialog-line"><span class="speaker">Mia:</span>Hallo Paul! Was hast du gestern gemacht?</div>
+<div class="dialog-line"><span class="speaker">Paul:</span>Hallo Mia! Ich habe den ganzen Tag gearbeitet, und am Abend habe ich gekocht.</div>
+<div class="dialog-line"><span class="speaker">Mia:</span>Was hast du gekocht?</div>
+<div class="dialog-line"><span class="speaker">Paul:</span>Nur Nudeln mit Tomatensoße, ganz einfach. Und du, was hast du gemacht?</div>
+<div class="dialog-line"><span class="speaker">Mia:</span>Ich habe Deutsch gelernt und dann mit meiner Schwester telefoniert.</div>
+<div class="dialog-line"><span class="speaker">Paul:</span>Wie lange habt ihr telefoniert?</div>
+<div class="dialog-line"><span class="speaker">Mia:</span>Fast eine Stunde! Wir haben viel gelacht.</div>
+<div class="dialog-line"><span class="speaker">Paul:</span>Das klingt schön. Und am Wochenende, hast du auch etwas geplant?</div>
+<div class="dialog-line"><span class="speaker">Mia:</span>Ja, am Samstag putze ich die Wohnung, und am Sonntag spiele ich Fußball mit Freunden.</div>
+</div><div class="vok-hilfe"><div class="vok-hilfe-title">🔎 Verständnishilfe / 会話のための語彙</div><div class="vok-hilfe-grid"><div class="vok-hilfe-item"><span class="vw">den ganzen Tag <span class="ipa" lang="de">[deːn ˈɡant͡sn̩ taːk]</span></span><span class="vv">一日中</span></div><div class="vok-hilfe-item"><span class="vw">die Tomatensoße <span class="ipa" lang="de">[diː toˈmaːtn̩ˌzoːsə]</span><br>die Tomatensoßen <span class="ipa" lang="de">[diː toˈmaːtn̩ˌzoːsn̩]</span></span><span class="vv">トマトソース</span></div><div class="vok-hilfe-item"><span class="vw">fast <span class="ipa" lang="de">[fast]</span></span><span class="vv">ほとんど</span></div><div class="vok-hilfe-item"><span class="vw">etwas planen <span class="ipa" lang="de">[ˈɛtvas ˈplaːnən]</span></span><span class="vv">～を計画する</span></div></div></div>
+<!-- Lesetext -->
+<div class="section-title">📄 Lesetext / 読解</div>
+<div class="lese-box"><div class="instr-vn">まだ習っていない過去分詞は、今は意味が分かれば十分です。einkaufen → eingekauft（買い物をした）、erwarten → erwartet（待っていた）、probieren → probiert（味見をした）、erzählen → erzählt（話した）。eingekauft では ein と gekauft を続けて書きます。</div>
+    Julia hat am Samstag einen aufregenden Tag gehabt. Am Morgen hat sie zuerst die Wohnung geputzt, denn zur Mittagszeit hat sie Besuch erwartet. Danach hat sie eingekauft: Sie hat Gemüse, Nudeln und einen Kuchen gekauft. Um 11 Uhr hat sie ein großes Mittagessen für ihre Familie gekocht. Um 11:30 Uhr haben ihre Eltern mit Julia telefoniert. „Wir kommen erst um zwölf“, haben sie gesagt. Julia hat die Zeit genutzt, noch schnell Musik gehört und ein bisschen getanzt. Um 12 Uhr hat es endlich an der Tür geklingelt. Alle haben zusammen das Mittagessen probiert und Julias Kochkünste gelobt. Am Nachmittag hat die Familie noch den Kuchen probiert und stundenlang zusammen gelacht. Am Abend hat Julia noch kurz mit der Oma telefoniert und ihr von dem schönen Tag erzählt. Danach hat sie noch etwas für die Deutschprüfung gelernt. „Was für ein perfekter Samstag", hat sie zu sich selbst gesagt.
+  </div><div class="vok-hilfe"><div class="vok-hilfe-title">🔎 Verständnishilfe / 読解のための語彙</div><div class="vok-hilfe-grid"><div class="vok-hilfe-item"><span class="vw">aufregend <span class="ipa" lang="de">[ˈaʊ̯fˌʁeːɡn̩t]</span></span><span class="vv">わくわくする、面白い</span></div><div class="vok-hilfe-item"><span class="vw">Besuch erwarten <span class="ipa" lang="de">[bəˈzuːx ɛɐ̯ˈvaʁtn̩]</span></span><span class="vv">来客を待つ</span></div><div class="vok-hilfe-item"><span class="vw">die Kochkünste <span class="ipa" lang="de">[diː ˈkɔxˌkʏnstə]</span><br>die Kochkunst <span class="ipa" lang="de">[diː ˈkɔxˌkʊnst]</span></span><span class="vv">料理の腕前</span></div><div class="vok-hilfe-item"><span class="vw">stundenlang <span class="ipa" lang="de">[ˈʃtʊndn̩ˌlaŋ]</span></span><span class="vv">何時間も</span></div></div></div>
+<div class="mc-block">
+<div class="mc-frage">1. Was hat Julia zuerst am Morgen gemacht?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) sie hat die Wohnung geputzt</span>
+<span><span class="mc-kreis"></span> b) sie hat gekocht</span>
+<span><span class="mc-kreis"></span> c) sie hat telefoniert</span>
+</div>
+<div class="mc-frage">2. Was hat Julia eingekauft?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) Blumen für die Oma</span>
+<span><span class="mc-kreis"></span> b) nur Getränke</span>
+<span><span class="mc-kreis"></span> c) Gemüse, Nudeln und einen Kuchen</span>
+</div>
+<div class="mc-frage">3. Um wie viel Uhr hat Julia das Mittagessen gekocht?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) um 10 Uhr</span>
+<span><span class="mc-kreis"></span> b) um 11 Uhr</span>
+<span><span class="mc-kreis"></span> c) um 13 Uhr</span>
+</div>
+<div class="mc-frage">4. Was haben Julias Eltern am Telefon gesagt?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) sie kommen gar nicht</span>
+<span><span class="mc-kreis"></span> b) Sie kommen erst um zwölf.</span>
+<span><span class="mc-kreis"></span> c) sie haben das Essen vergessen</span>
+</div>
+<div class="mc-frage">5. Was hat Julia gemacht, während sie gewartet hat?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) sie hat die Wohnung noch einmal geputzt</span>
+<span><span class="mc-kreis"></span> b) sie hat gearbeitet</span>
+<span><span class="mc-kreis"></span> c) sie hat Musik gehört und getanzt</span>
+</div>
+<div class="mc-frage">6. Mit wem hat Julia am Abend telefoniert?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) mit der Oma</span>
+<span><span class="mc-kreis"></span> b) mit dem Nachbarn</span>
+<span><span class="mc-kreis"></span> c) mit Julias Chef</span>
+</div>
+<div class="freie-frage">
+<div class="ff-de">➕ Freie Zusatzfrage: Was hast du letztes Wochenende gemacht? Erzähle mindestens 3 Aktivitäten im Perfekt. Antworte zuerst selbst und vergleiche danach mit dem Modell auf Seite 6.</div>
+<div class="ff-vn">➕ 自由回答　先週末は何をしましたか。現在完了形で3つ以上の活動を伝えましょう。答えてから6ページの例を見ましょう。</div>
+</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 19</span>
+<span>Seite 5 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 6 (Freies Sprechen + Abschlussaufgabe + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 19</h1>
+<h2>Freies Sprechen, Abschlussaufgabe &amp; Antworten / 会話・総合練習・解答</h2>
+</div>
+<div class="badge">A1 · Lektion 19</div>
+</div>
+<!-- Freies Sprechen -->
+<div class="section-title">🃏 Freies Sprechen / 自由に話そう</div>
+<div class="tip-box">
+<div class="tip-de">Sprich zuerst selbst. Versuche etwa 30 Sekunden zu antworten und vergleiche danach mit den Beispielen unten.</div>
+<div class="tip-vn">まず自分で30秒ほど話し、下の解答例と比べましょう。</div>
+</div>
+<div class="karten-grid">
+<div class="sprech-karte">
+<div class="karte-num">Karte 1</div>
+<div class="wort-pill">gestern</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Was hast du gestern gemacht?</div>
+<div class="anweisung-vn">昨日は何をしましたか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 2</div>
+<div class="wort-pill">letztes Wochenende</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Was hast du letztes Wochenende gekocht oder gekauft?</div>
+<div class="anweisung-vn">先週末は何を作ったり買ったりしましたか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 3</div>
+<div class="wort-pill">-ieren-Verb</div>
+<div class="prompt-row"><span class="prompt-tag satz">Satz</span></div>
+<div class="anweisung-de">Bilde einen Perfekt-Satz mit „telefonieren" oder „studieren".</div>
+<div class="anweisung-vn">telefonieren または studieren を使って現在完了形の文を作りましょう。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 4</div>
+<div class="wort-pill">letzte Woche</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Was hast du letzte Woche gelernt?</div>
+<div class="anweisung-vn">先週は何を学びましたか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+</div>
+<!-- Abschlussaufgabe -->
+<div class="ha-box">
+<h4>🎯 Abschlussaufgabe / 総合練習</h4>
+<div class="ha-item">✏️ <strong>Ein Tag oder ein Wochenende im Perfekt / ある一日、または週末の出来事を現在完了形で書こう</strong> Schreibe zuerst selbst 5–6 Sätze im Perfekt über einen Tag in letzter Zeit oder dein letztes Wochenende. Benutze mindestens 5 verschiedene Verben und mindestens 1× ein „-ieren"-Verb. Vergleiche danach mit dem Modell und dem Selbstcheck unten.
+      <div class="ha-vn">最近のある一日か先週末のことを、まず自分で5～6文書きましょう。異なる動詞を5つ以上使い、うち1つ以上は -ieren で終わる動詞にします。最後に解答例とチェック項目を確認しましょう。</div>
+</div>
+</div>
+<!-- Antworten -->
+<div class="antworten">
+<h4>✅ Antworten / 解答</h4>
+<p><strong>Wiederholung (Lektion 18):</strong> 1. Meine   2. schmerzen   3. Öffnen Sie den Mund!</p>
+<p><strong>Übung 1 (haben-Form):</strong> 1. habe   2. hast   3. hat   4. haben   5. habt   6. haben</p>
+<p><strong>Übung 1b (ganze Perfekt-Sätze):</strong> 1. Ich habe letztes Wochenende getanzt.   2. Er hat gestern Morgen gearbeitet.   3. Wir haben vorgestern gelacht.   4. Ihr habt am Montag eine Pizza gekauft.   5. Du hast gestern Abend Musik gehört.   6. Sie haben letzte Woche die Wohnung geputzt.</p>
+<p><strong>Übung 2 (Partizip bilden):</strong> 1. gespielt   2. geputzt   3. studiert   4. gehört   5. gearbeitet   6. getanzt</p>
+<p><strong>Übung 2b (Fehler korrigieren):</strong> 1. Ich habe gestern telefoniert. (kein „ge-" bei telefonieren)   2. Du hast eine Pizza gekauft. (Partizip endet auf -t, nicht -en)   3. Wir haben lange studiert. (kein „ge-" bei studieren)   4. Er hat den ganzen Tag gearbeitet. (Stamm endet auf -t → zusätzliches -e- nötig)   5. Wir haben die Wohnung geputzt. (Partizip endet auf -t, nicht -en)   6. Ihr habt am Wochenende viel gelacht. (Partizip endet auf -t, nicht -en)</p>
+<p><strong>Perfekt-Casino, Beispiele:</strong> 1. (2,5,3) Du hast vorgestern Deutsch gelernt.   2. (1,1,6) Ich habe gestern telefoniert.   3. (4,3,5) Wir haben letzte Woche die Wohnung geputzt.</p>
+<p><strong>Leseverständnis:</strong> 1. a) sie hat die Wohnung geputzt   2. c) Gemüse, Nudeln und einen Kuchen   3. b) um 11 Uhr   4. b) Sie kommen erst um zwölf.   5. c) sie hat Musik gehört und getanzt   6. a) mit der Oma</p>
+<p><strong>Freie Zusatzfrage – Modell:</strong> Letztes Wochenende habe ich die Wohnung geputzt. Danach habe ich Pizza gemacht. Am Abend habe ich mit meiner älteren Schwester telefoniert.<br/><span style="font-style:italic;">解答例　先週末は家の中を掃除し、それからピザを作りました。夜は姉と電話で話しました。</span><br/><strong>Selbstcheck:</strong> Mindestens 3 Aktivitäten? Perfekt mit „haben“? Partizip am Satzende?<br/><span style="font-style:italic;">自己チェック　活動を3つ以上言えましたか。haben を使い、過去分詞を文末に置きましたか。</span></p>
+<p><strong>Freies Sprechen (Beispiele):</strong> Karte 1: Gestern habe ich gearbeitet und dann gekocht.   Karte 2: Letztes Wochenende habe ich Pizza gekauft.   Karte 3: Ich habe gestern mit meiner Mutter telefoniert.   Karte 4: Letzte Woche habe ich viele neue Wörter gelernt.<br/><strong>Selbstcheck:</strong> Hilfsverb „haben“ korrekt? Partizip korrekt? Partizip am Satzende? Deine Antwort darf anders sein.<br/><span style="font-style:italic;">自己チェック　haben の活用と文末の過去分詞は正しいですか。答えは例と違ってもかまいません。</span></p>
+<p><strong>Abschlussaufgabe – Modell:</strong> Gestern habe ich lange gearbeitet. Danach habe ich zu Hause gekocht. Am Abend habe ich Deutsch gelernt. Später habe ich mit meiner Mutter telefoniert. Wir haben viel gelacht. Danach habe ich noch Musik gehört.<br/><span style="font-style:italic;">解答例　昨日は長い時間働きました。それから家で料理をしました。夜はドイツ語を勉強し、その後母と電話で話しました。二人でたくさん笑いました。後で音楽も聴きました。</span><br/><strong>Selbstcheck:</strong> 5–6 Sätze? Mindestens 5 verschiedene Verben? Mindestens ein „-ieren“-Verb? Alle Sätze im Perfekt mit „haben“? Partizip am Satzende?<br/><span style="font-style:italic;">□ 5～6文　□ 異なる動詞を5つ以上　□ -ieren 動詞が1つ以上　□ すべて haben を使用　□ 過去分詞は文末</span></p>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 19 · お疲れさまでした！</span>
+<span>Seite 6 / 6</span>
+</div>
+</div>
+</body>
+</html>

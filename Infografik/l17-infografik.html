@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ドイツ語 A1 · 第17課：天気</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.3; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 10mm 13mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #1e293b; padding-bottom: 4px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e293b; }
+.doc-header h2 { font-size: 10.5px; font-weight: 500; color: #475569; margin-top: 1px; }
+.doc-header .badge { font-size: 9.5px; font-weight: 600; background: #e2e8f0; color: #1e293b; padding: 2px 9px; border-radius: 20px; white-space: nowrap; }
+
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: white; padding: 3px 8px; border-radius: 4px 4px 0 0; margin-top: 6px; }
+.section-body { border: 1px solid; border-top: none; border-radius: 0 0 6px 6px; padding: 6px 9px; margin-bottom: 2px; }
+
+.c-verben .section-title { background: #2563eb; }
+.c-verben .section-body { border-color: #93c5fd; background: #eff6ff; }
+.c-grammatik .section-title { background: #16a34a; }
+.c-grammatik .section-body { border-color: #86efac; background: #f0fdf4; }
+.c-satzbau .section-title { background: #ca8a04; }
+.c-satzbau .section-body { border-color: #fde68a; background: #fffbeb; }
+.c-woerter .section-title { background: #ea580c; }
+.c-woerter .section-body { border-color: #fed7aa; background: #fff7ed; }
+.c-achtung .section-title { background: #dc2626; }
+.c-achtung .section-body { border-color: #fecaca; background: #fef2f2; }
+.c-beispiele .section-title { background: #7c3aed; }
+.c-beispiele .section-body { border-color: #ddd6fe; background: #faf5ff; }
+
+table { width: 100%; border-collapse: collapse; }
+table.konj th { background: #374151; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 4px; text-align: center; border: 0.5px solid #4b5563; }
+table.konj th.pronomen-col { background: #1e3a8a; text-align: left; width: 80px; }
+table.konj td { padding: 2px 4px; border: 0.5px solid #e2e8f0; font-size: 10px; text-align: center; background: white; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 9.5px; }
+table.konj tr:nth-child(even) td:not(.pronomen) { background: #f8fafc; }
+
+.gram-rule { border-left: 3px solid #16a34a; background: white; border-radius: 0 6px 6px 0; padding: 3px 7px; margin-bottom: 3px; font-size: 10px; }
+.gram-rule strong { color: #15803d; }
+
+table.wetter-vergleich th, table.wetter-vergleich td { font-size: 9.5px; padding: 3px 6px; text-align: center; }
+table.wetter-vergleich th.col-verb { background: #bfdbfe; color: #1e3a8a; }
+table.wetter-vergleich td.col-verb { background: #eff6ff; }
+table.wetter-vergleich th.col-adj { background: #fde68a; color: #92400e; }
+table.wetter-vergleich td.col-adj { background: #fffbeb; }
+table.wetter-vergleich th.col-nomen { background: #bbf7d0; color: #14532d; }
+table.wetter-vergleich td.col-nomen { background: #f0fdf4; }
+
+.satz-legende { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 5px; font-size: 9px; }
+.leg-item { display: flex; align-items: center; gap: 4px; }
+.leg-swatch { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.sw-subjekt { background: #60a5fa; }
+.sw-verb { background: #f87171; }
+.sw-erg { background: #4ade80; }
+
+.satzbau-box { display: flex; flex-direction: column; gap: 3px; }
+.satz-group-label { font-weight: 700; color: #78350f; font-size: 9.5px; margin-bottom: 2px; background: #fef3c7; display: inline-block; padding: 1px 7px; border-radius: 4px; border: 1px solid #fde68a; }
+.satz-pair { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.satz-row { display: flex; align-items: stretch; gap: 0; font-size: 10px; }
+.satz-row .cell { padding: 2px 7px; color: #1a1a1a; font-weight: 600; border: 1px solid rgba(0,0,0,0.08); }
+.cell.subjekt { background: #bfdbfe; }
+.cell.verb { background: #fecaca; }
+.cell.erg { background: #bbf7d0; }
+
+.wort-group h4 { font-size: 9px; font-weight: 700; color: #9a3412; text-transform: uppercase; margin-bottom: 2px; }
+.wort-pills { display: flex; flex-wrap: wrap; gap: 3px; }
+.pill { background: white; border: 1px solid #fdba74; border-radius: 5px; padding: 1.5px 5px; font-size: 9px; }
+.wort-row3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+
+.achtung-item { border: 0.5px solid #fecaca; border-radius: 6px; padding: 3px 7px; margin-bottom: 3px; background: white; font-size: 10px; }
+.achtung-item .row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.achtung-item .falsch { color: #b91c1c; }
+.achtung-item .richtig { color: #15803d; }
+
+.beispiele-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+.beispiel-box { border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; font-size: 10px; background: white; color: #4c1d95; font-weight: 600; }
+
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 8.5px; color: #94a3b8; display: flex; justify-content: space-between; }
+</style>
+<style>
+body {font-family:system-ui,"Yu Gothic","Meiryo",sans-serif;}
+@media screen and (max-width:820px) {
+  .page {width:100%;max-width:100%;min-height:0;margin:0 auto;padding:14px;overflow-wrap:anywhere;}
+  .doc-header,.footer,.satz-row {flex-wrap:wrap;}
+}
+@media screen and (max-width:540px) {
+  .verben-grid,.verben-split,.wort-gruppen,.wort-groups,.wort-row2,.beispiele-grid,
+  .grid2,.grid3,.verben-grid3,.verben-grid2,.satz-pair,.wort-row3,.dativ-box,.struktur-grid,.weg-grid {grid-template-columns:minmax(0,1fr);}
+}
+@page {size:A4;margin:0;}
+@media print {
+  body {background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact;}
+  .page {width:auto;min-height:0;margin:0;box-shadow:none;}
+}
+</style>
+<style>@media print{.page{zoom:0.98!important}}</style></head>
+<body>
+
+<div class="page">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Infografik / ドイツ語 A1 図解</h1>
+      <h2>Lektion 17 — Das Wetter / 天気</h2>
+    </div>
+    <div class="badge">A1 · Lektion 17</div>
+  </div>
+
+  <div class="c-verben">
+    <div class="section-title">🟦 Wetterverben / 天気を表す動詞</div>
+    <div class="section-body">
+      <table class="konj">
+        <thead><tr><th class="pronomen-col">Infinitiv / 不定詞</th><th>Form mit es / es を主語にした形</th></tr></thead>
+        <tbody>
+          <tr><td class="pronomen">regnen</td><td>es regnet · 雨が降る</td></tr>
+          <tr><td class="pronomen">schneien</td><td>es schneit · 雪が降る</td></tr>
+          <tr><td class="pronomen">donnern</td><td>es donnert · 雷が鳴る</td></tr>
+          <tr><td class="pronomen">blitzen</td><td>es blitzt · 稲妻が光る</td></tr>
+          <tr><td class="pronomen">stürmen</td><td>es stürmt · 激しい風が吹く</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="c-grammatik">
+    <div class="section-title">🟩 Grammatik / 文法</div>
+    <div class="section-body">
+      <div class="gram-rule">Das <strong>unpersönliche es / 非人称の es</strong> ist hier ein formales Subjekt und bezeichnet keine Person oder Sache. / ここでの es は形式上の主語で、特定の人や物を指しません。日本語には訳しません。</div>
+      <table class="wetter-vergleich">
+        <thead><tr><th class="col-verb">① es + Wetterverb / 天気を表す動詞</th><th class="col-adj">② es ist + Adjektiv / 形容詞</th><th class="col-nomen">③ es gibt + Nomen / 名詞</th></tr></thead>
+        <tbody>
+          <tr><td class="col-verb">Jetzt regnet es. · 今、雨が降っています。</td><td class="col-adj">Es ist sonnig. · 晴れています。</td><td class="col-nomen">Morgen gibt es Regen. · 明日は雨が降ります。</td></tr>
+          <tr><td class="col-verb">Jetzt schneit es. · 今、雪が降っています。</td><td class="col-adj">Es ist windig. · 風があります。</td><td class="col-nomen">Morgen gibt es Schnee. · 明日は雪が降ります。</td></tr>
+        </tbody>
+      </table>
+      <div class="gram-rule" style="margin-top:2px;">Steht eine Zeitangabe am Anfang des Aussagesatzes, bleibt das finite Verb an zweiter Stelle und das unpersönliche es folgt darauf. / 平叙文の先頭に時を表す語を置いても、動詞の活用形は2番目です。es は動詞の後に置きます。 <strong>Heute ist es kalt. · 今日は寒いです。</strong></div>
+      <div class="gram-rule">Adjektiv nach sein / sein の後で述語となる形容詞 <strong>bleibt ohne Endung / 語尾は変化しません。</strong> Beispiel / 例：Es ist sonnig.</div>
+    </div>
+  </div>
+
+  <div class="c-satzbau">
+    <div class="section-title">🟨 Satzbau / 文型</div>
+    <div class="section-body">
+      <div class="satz-legende">
+        <div class="leg-item"><span class="leg-swatch sw-subjekt"></span>es (formales Subjekt) / 形式上の主語</div>
+        <div class="leg-item"><span class="leg-swatch sw-verb"></span>Verb / 動詞</div>
+        <div class="leg-item"><span class="leg-swatch sw-erg"></span>Ergänzung / 補足語句</div>
+      </div>
+      <div class="satzbau-box">
+        <div>
+          <div class="satz-group-label">es + Wetterverb / 天気の動詞</div>
+          <div class="satz-pair">
+            <div class="satz-row"><div class="cell subjekt">Es</div><div class="cell verb">regnet.</div></div>
+            <div class="satz-row"><div class="cell subjekt">Es</div><div class="cell verb">schneit.</div></div>
+          </div>
+        </div>
+        <div>
+          <div class="satz-group-label">es ist + Adjektiv / 形容詞</div>
+          <div class="satz-pair">
+            <div class="satz-row"><div class="cell subjekt">Es</div><div class="cell verb">ist</div><div class="cell erg">sonnig.</div></div>
+            <div class="satz-row"><div class="cell subjekt">Es</div><div class="cell verb">ist</div><div class="cell erg">windig.</div></div>
+          </div>
+        </div>
+        <div>
+          <div class="satz-group-label">es gibt + Nomen im Akkusativ / 4格の名詞</div>
+          <div class="satz-pair">
+            <div class="satz-row"><div class="cell subjekt">Es</div><div class="cell verb">gibt</div><div class="cell erg">Regen.</div></div>
+            <div class="satz-row"><div class="cell subjekt">Es</div><div class="cell verb">gibt</div><div class="cell erg">ein Gewitter.</div></div>
+          </div>
+        </div>
+        <div>
+          <div class="satz-group-label">Zeitangabe zuerst / 時を表す語が先頭</div>
+          <div class="satz-pair">
+            <div class="satz-row"><div class="cell erg">Heute</div><div class="cell verb">ist</div><div class="cell subjekt">es</div><div class="cell erg">kalt.</div></div>
+            <div class="satz-row"><div class="cell erg">Im Winter</div><div class="cell verb">schneit</div><div class="cell subjekt">es</div><div class="cell erg">oft.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-woerter">
+    <div class="section-title">🟧 Wichtige Wörter / 重要語句</div>
+    <div class="section-body">
+      <div class="wort-row3">
+        <div class="wort-group">
+          <h4>Wetter (Nomen) / 天気を表す名詞</h4>
+          <div class="wort-pills">
+            <span class="pill">☀️ die Sonne · 太陽</span>
+            <span class="pill">🌧️ der Regen · 雨</span>
+            <span class="pill">💨 der Wind · 風</span>
+            <span class="pill">❄️ der Schnee · 雪</span>
+            <span class="pill">⛈️ das Gewitter · 雷雨</span>
+            <span class="pill">☁️ die Wolke · 雲</span>
+          </div>
+        </div>
+        <div class="wort-group">
+          <h4>Jahreszeiten / 季節</h4>
+          <div class="wort-pills">
+            <span class="pill">🌸 der Frühling · 春</span>
+            <span class="pill">☀️ der Sommer · 夏</span>
+            <span class="pill">🍂 der Herbst · 秋</span>
+            <span class="pill">⛄ der Winter · 冬</span>
+          </div>
+        </div>
+        <div class="wort-group">
+          <h4>Wetter-Adjektive / 天気を表す形容詞</h4>
+          <div class="wort-pills">
+            <span class="pill">sonnig · 晴れた</span>
+            <span class="pill">windig · 風のある</span>
+            <span class="pill">neblig · 霧のかかった</span>
+            <span class="pill">stürmisch · 嵐のような</span>
+            <span class="pill">regnerisch · 雨の多い</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-achtung">
+    <div class="section-title">🟥 Achtung / 間違えやすい点</div>
+    <div class="section-body">
+      <div class="achtung-item"><div class="row"><span class="falsch">❌ Der Regen regnet.</span><span class="richtig">✅ Es regnet.</span></div></div>
+      <div class="achtung-item"><div class="row"><span class="falsch">❌ Heute es ist kalt.</span><span class="richtig">✅ Heute ist es kalt.</span></div></div>
+      <div class="achtung-item"><div class="row"><span class="falsch">❌ Es ist sonniges heute.</span><span class="richtig">✅ Es ist heute sonnig.</span></div></div>
+    </div>
+  </div>
+
+  <div class="c-beispiele">
+    <div class="section-title">🟪 Beispiele / 例文</div>
+    <div class="section-body">
+      <div class="beispiele-grid">
+        <div class="beispiel-box">Es donnert und blitzt. · 雷が鳴り、稲妻が光っています。</div>
+        <div class="beispiel-box">Der Himmel ist wolkig. · 空は雲に覆われています。</div>
+        <div class="beispiel-box">Im Sommer ist es oft heiß. · 夏は暑い日が多いです。</div>
+        <div class="beispiel-box">Es gibt heute ein Gewitter. · 今日は雷雨です。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 17 · Infografik</span>
+    <span>Seite 1 / 1</span>
+  </div>
+</div>
+
+</body>
+</html>

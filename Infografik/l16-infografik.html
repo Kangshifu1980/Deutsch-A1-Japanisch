@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ドイツ語 A1 · 第16課：道を尋ねる・道を教える</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.3; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 10mm 13mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #1e293b; padding-bottom: 4px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e293b; }
+.doc-header h2 { font-size: 10.5px; font-weight: 500; color: #475569; margin-top: 1px; }
+.doc-header .badge { font-size: 9.5px; font-weight: 600; background: #e2e8f0; color: #1e293b; padding: 2px 9px; border-radius: 20px; white-space: nowrap; }
+
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: white; padding: 3px 8px; border-radius: 4px 4px 0 0; margin-top: 6px; }
+.section-body { border: 1px solid; border-top: none; border-radius: 0 0 6px 6px; padding: 6px 9px; margin-bottom: 2px; }
+
+.c-verben .section-title { background: #2563eb; }
+.c-verben .section-body { border-color: #93c5fd; background: #eff6ff; }
+.c-grammatik .section-title { background: #16a34a; }
+.c-grammatik .section-body { border-color: #86efac; background: #f0fdf4; }
+.c-satzbau .section-title { background: #ca8a04; }
+.c-satzbau .section-body { border-color: #fde68a; background: #fffbeb; }
+.c-woerter .section-title { background: #ea580c; }
+.c-woerter .section-body { border-color: #fed7aa; background: #fff7ed; }
+.c-achtung .section-title { background: #dc2626; }
+.c-achtung .section-body { border-color: #fecaca; background: #fef2f2; }
+.c-beispiele .section-title { background: #7c3aed; }
+.c-beispiele .section-body { border-color: #ddd6fe; background: #faf5ff; }
+
+table { width: 100%; border-collapse: collapse; }
+table.konj th { background: #374151; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 4px; text-align: center; border: 0.5px solid #4b5563; }
+table.konj th.pronomen-col { background: #1e3a8a; text-align: left; width: 80px; }
+table.konj td { padding: 2px 4px; border: 0.5px solid #e2e8f0; font-size: 10px; text-align: center; background: white; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 9.5px; }
+table.konj tr:nth-child(even) td:not(.pronomen) { background: #f8fafc; }
+table.konj td.irr-form { color: #dc2626; font-weight: 700; }
+
+.gram-rule { border-left: 3px solid #16a34a; background: white; border-radius: 0 6px 6px 0; padding: 3px 7px; margin-bottom: 3px; font-size: 10px; }
+.gram-rule strong { color: #15803d; }
+
+.imperativ-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 5px; }
+.imp-chip { flex: 1; min-width: 140px; background: white; border: 1px solid #86efac; border-radius: 7px; padding: 4px 8px; font-size: 9.5px; }
+.imp-chip b { color: #15803d; }
+
+.mini-table { margin-bottom: 3px; }
+.mini-table th { background: #16a34a; color: white; font-size: 9px; font-weight: 700; padding: 2px 4px; border: 0.5px solid #15803d; }
+.mini-table td { padding: 2px 4px; border: 0.5px solid #bbf7d0; font-size: 9.5px; text-align: center; background: white; }
+.mini-table td.g { background: #f0fdf4; font-weight: 700; text-align: left; }
+
+.weg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.weg-card { border: 1.5px solid #fde68a; border-radius: 9px; background: white; padding: 6px 6px; text-align: center; }
+.weg-card .icon { font-size: 22px; display: block; margin-bottom: 2px; }
+.weg-card .phrase { font-size: 9.5px; font-weight: 700; color: #78350f; }
+
+.wort-group h4 { font-size: 9px; font-weight: 700; color: #9a3412; text-transform: uppercase; margin-bottom: 2px; }
+.wort-pills { display: flex; flex-wrap: wrap; gap: 3px; }
+.pill { background: white; border: 1px solid #fdba74; border-radius: 5px; padding: 1.5px 5px; font-size: 9px; }
+.wort-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 5px; }
+
+.achtung-item { border: 0.5px solid #fecaca; border-radius: 6px; padding: 3px 7px; margin-bottom: 3px; background: white; font-size: 10px; }
+.achtung-item .row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.achtung-item .falsch { color: #b91c1c; }
+.achtung-item .richtig { color: #15803d; }
+
+.beispiele-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+.beispiel-box { border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; font-size: 10px; background: white; color: #4c1d95; font-weight: 600; }
+
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 8.5px; color: #94a3b8; display: flex; justify-content: space-between; }
+</style>
+<style>
+body {font-family:system-ui,"Yu Gothic","Meiryo",sans-serif;}
+@media screen and (max-width:820px) {
+  .page {width:100%;max-width:100%;min-height:0;margin:0 auto;padding:14px;overflow-wrap:anywhere;}
+  .doc-header,.footer,.satz-row {flex-wrap:wrap;}
+}
+@media screen and (max-width:540px) {
+  .verben-grid,.verben-split,.wort-gruppen,.wort-groups,.wort-row2,.beispiele-grid,
+  .grid2,.grid3,.verben-grid3,.verben-grid2,.satz-pair,.wort-row3,.dativ-box,.struktur-grid,.weg-grid {grid-template-columns:minmax(0,1fr);}
+}
+@page {size:A4;margin:0;}
+@media print {
+  body {background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact;}
+  .page {width:auto;min-height:0;margin:0;box-shadow:none;}
+}
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Infografik / ドイツ語 A1 図解</h1>
+      <h2>Lektion 16 — Wegbeschreibung / 道を尋ねる・道を教える</h2>
+    </div>
+    <div class="badge">A1 · Lektion 16</div>
+  </div>
+
+  <div class="c-verben">
+    <div class="section-title">🟦 Verben — der Imperativ / 動詞の命令形</div>
+    <div class="section-body">
+      <table class="konj">
+        <thead><tr><th class="pronomen-col">Infinitiv / 不定詞</th><th>du</th><th>ihr</th><th>Sie</th></tr></thead>
+        <tbody>
+          <tr><td class="pronomen">gehen</td><td>Geh!</td><td>Geht!</td><td>Gehen Sie!</td></tr>
+          <tr><td class="pronomen">folgen</td><td>Folg!</td><td>Folgt!</td><td>Folgen Sie!</td></tr>
+          <tr><td class="pronomen">abbiegen</td><td>Bieg ab!</td><td>Biegt ab!</td><td>Biegen Sie ab!</td></tr>
+          <tr><td class="pronomen">nehmen</td><td class="irr-form">Nimm!</td><td>Nehmt!</td><td>Nehmen Sie!</td></tr>
+          <tr><td class="pronomen">fahren</td><td>Fahr!</td><td>Fahrt!</td><td>Fahren Sie!</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="c-grammatik">
+    <div class="section-title">🟩 Grammatik / 文法</div>
+    <div class="section-body">
+      <div class="gram-rule">Der <strong>Imperativ</strong> hat hier drei Formen. / 相手に応じた3つの命令形を練習します。</div>
+      <div class="imperativ-chips">
+<div class="imp-chip">Für die <b>du</b>-Form genügt oft der Verbstamm. Beispiel: gehen → Geh!<br>du に対する命令形は、多くの場合、動詞の語幹だけで作れます。例：gehen → Geh!</div>
+        <div class="imp-chip"><b>ihr:</b> Form wie im Präsens, ohne ihr / 現在形の ihr の形を使い、主語の ihr は省きます。例：<br>„Geht!"</div>
+        <div class="imp-chip"><b>Sie:</b> Verbform vor Sie / 動詞を Sie の前に置きます。例：<br>„Gehen Sie!"</div>
+      </div>
+      <div class="gram-rule">Imperativ für <i>du</i> / <i>du</i> に対する命令形：<strong>nehmen → Nimm!</strong> (e → i), <strong>fahren → Fahr!</strong> (a bleibt / a のまま).</div>
+      <table class="mini-table">
+        <thead><tr><th>Präp. mit Dativ in diesen Ortsangaben / この課で使う3格の表現</th><th>Bedeutung / 意味</th><th>Beispiel / 例</th></tr></thead>
+        <tbody>
+          <tr><td class="g">an ... vorbei</td><td>～の前を通り過ぎて</td><td>am Rathaus vorbei</td></tr>
+          <tr><td class="g">gegenüber (von)</td><td>～の向かいに</td><td>gegenüber der Post</td></tr>
+          <tr><td class="g">zwischen</td><td>～の間に</td><td>zwischen der Kirche und dem Museum</td></tr>
+          <tr><td class="g">bis zu</td><td>～まで</td><td>bis zur Kreuzung</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="c-satzbau">
+    <div class="section-title">🟨 Satzbau — Wegbeschreibung / 道案内の表現</div>
+    <div class="section-body">
+      <div class="weg-grid">
+        <div class="weg-card"><span class="icon">⬆️</span><span class="phrase">Gehen Sie geradeaus! · まっすぐ進んでください。</span></div>
+        <div class="weg-card"><span class="icon">⬅️</span><span class="phrase">Biegen Sie links ab! · 左に曲がってください。</span></div>
+        <div class="weg-card"><span class="icon">➡️</span><span class="phrase">Biegen Sie rechts ab! · 右に曲がってください。</span></div>
+        <div class="weg-card"><span class="icon">🚦</span><span class="phrase">Gehen Sie bis zur Ampel! · 信号まで進んでください。</span></div>
+        <div class="weg-card"><span class="icon">🏛️</span><span class="phrase">Gehen Sie am Rathaus vorbei! · 市役所の前を通り過ぎてください。</span></div>
+        <div class="weg-card"><span class="icon">↔️</span><span class="phrase">Es liegt zwischen der Kirche und der Post. · 教会と郵便局の間にあります。</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-woerter">
+    <div class="section-title">🟧 Wichtige Wörter / 重要語句</div>
+    <div class="section-body">
+      <div class="wort-group">
+        <h4>Gebäude / 建物と場所</h4>
+        <div class="wort-pills">
+          <span class="pill">🏛️ das Rathaus · 市役所</span>
+          <span class="pill">⛪ die Kirche · 教会</span>
+          <span class="pill">🚉 der Bahnhof · 駅</span>
+          <span class="pill">🏦 die Bank · 銀行</span>
+          <span class="pill">💊 die Apotheke · 薬局</span>
+          <span class="pill">🎨 das Museum · 博物館</span>
+          <span class="pill">📮 die Post · 郵便局</span>
+          <span class="pill">🛒 der Supermarkt · スーパー</span>
+        </div>
+      </div>
+      <div class="wort-group" style="margin-top:5px;">
+        <h4>Richtungen &amp; Orientierung / 方向と目印</h4>
+        <div class="wort-pills">
+          <span class="pill">⬅️ links · 左・左へ</span>
+          <span class="pill">➡️ rechts · 右・右へ</span>
+          <span class="pill">⬆️ geradeaus · まっすぐ</span>
+          <span class="pill">🚦 die Kreuzung · 交差点</span>
+          <span class="pill">🚥 die Ampel · 信号</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-achtung">
+    <div class="section-title">🟥 Achtung / 間違えやすい点</div>
+    <div class="section-body">
+      <div class="achtung-item"><div class="row"><span class="falsch">Aussage / 平叙文：Du gehst geradeaus.</span><span class="richtig">Imperativ / 命令文：Geh geradeaus!</span></div></div>
+      <div class="achtung-item"><div class="row"><span class="falsch">❌ Fähr geradeaus!</span><span class="richtig">✅ Fahr geradeaus!</span></div></div>
+      <div class="achtung-item"><div class="row"><span class="falsch">Aussage / 平叙文：Sie gehen geradeaus.</span><span class="richtig">Imperativ / 命令文：Gehen Sie geradeaus!</span></div></div>
+    </div>
+  </div>
+
+  <div class="c-beispiele">
+    <div class="section-title">🟪 Beispiele / 例文</div>
+    <div class="section-body">
+      <div class="beispiele-grid">
+        <div class="beispiel-box">Nehmen Sie die erste Straße rechts. · 右側にある最初の道に入ってください。</div>
+        <div class="beispiel-box">Die Bank ist gegenüber der Post. · 銀行は郵便局の向かいにあります。</div>
+        <div class="beispiel-box">Entschuldigung, wo ist der Bahnhof? · すみません、駅はどこですか。</div>
+        <div class="beispiel-box">Fahren Sie bis zur Kreuzung. · 車で交差点まで進んでください。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 16 · Infografik</span>
+    <span>Seite 1 / 1</span>
+  </div>
+</div>
+
+<style>@page{size:A4;margin:0}@media print{*{print-color-adjust:exact!important}body{padding:0!important;margin:0!important}.page{margin:0 auto!important;min-height:0!important;box-shadow:none!important}}</style><style>@media print{.page{zoom:0.96}}</style></body>
+</html>

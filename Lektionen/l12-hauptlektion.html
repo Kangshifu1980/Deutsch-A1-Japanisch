@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch A1 — Lektion 12</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 7mm 12mm 3mm 12mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.plural { display:inline-block; background:#fef9c3; color:#854d0e; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 4px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 90px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 5px 9px; margin-bottom: 4px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0 6px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 1px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 5px 8px; margin-bottom: 4px; }
+.ubung-body .instr-de { font-size: 10.5px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 11.2px; margin-bottom: 2px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 5px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 5px 9px; margin: 4px 0; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.14; font-size: 10.7px; }
+.compact .doc-header { padding-bottom: 2px; margin-bottom: 4px; }
+.compact .section-title { margin: 4px 0 2px 0; }
+.compact table { margin-bottom: 2px; }
+.compact table.vocab th, .compact table.vocab td { padding: 1.5px 5px; }
+.compact .gram-box { padding: 3px 7px; margin-bottom: 2px; }
+.compact .tip-box { padding: 2px 6px; margin: 1px 0; }
+.compact .warn-box { padding: 2px 6px; margin: 1px 0 3px 0; }
+.compact .ubung-header { padding: 1px 7px; }
+.compact .ubung-body { padding: 3px 7px; margin-bottom: 2px; }
+.compact .fill-line { margin-bottom: 0px; }
+.compact .footer { margin-top: 2px; padding-top: 1px; }
+.compact .phon-box { padding: 2px 7px; margin-bottom: 2px; }
+.compact .kultur-box { padding: 3px 8px; margin: 2px 0 3px 0; }
+.compact .dialog-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .lese-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .mc-block { margin-bottom: 2px; }
+.compact .mc-optionen { margin-bottom: 3px; }
+.compact .ha-box { padding: 3px 8px; }
+.compact .antworten { padding: 3px 8px; }
+.compact .wiederholung-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .karten-grid { margin-top: 2px; gap: 5px; }
+.compact .sprech-karte { padding: 4px 6px; }
+.compact .sprech-karte .karte-num { padding: 1px 6px; margin-bottom: 2px; }
+.compact .sprech-karte .wort-pill { font-size: 11px; padding: 2px 4px; margin-bottom: 2px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 2px; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 2px; }
+.compact .gegenteile-box { padding: 4px 9px; margin-bottom: 3px; }
+.compact .wortsalat-item { margin-bottom: 3px; }
+.compact .meilenstein-box { padding: 5px 9px; margin: 3px 0; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .wortsalat: Satzbau-Scramble (auch für Spiele genutzt) ===== */
+.wortsalat-item { margin-bottom: 6px; }
+.wortsalat-num { font-weight: 700; color: #64748b; margin-right: 4px; font-size: 10.5px; }
+.wortsalat-situation { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 2px; margin-left: 20px; }
+.wortsalat-woerter { display: inline-flex; gap: 4px; flex-wrap: wrap; vertical-align: middle; }
+.wort-chip { display: inline-block; background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; font-size: 10px; font-weight: 600; padding: 2px 7px; border-radius: 6px; }
+.wortsalat-answer-row { display: flex; align-items: center; gap: 6px; margin-top: 2px; margin-left: 20px; }
+.wortsalat-arrow { color: #94a3b8; font-weight: 700; }
+
+/* ===== .game-header: Spielelement (aktive Auflockerung) ===== */
+.game-header { background: #ea580c; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.game-body { border: 0.5px solid #fdba74; border-top: none; border-radius: 0 0 5px 5px; padding: 6px 8px; margin-bottom: 4px; background: #fff7ed; }
+.game-body .instr-de { font-size: 10px; color: #7c2d12; font-style: italic; }
+.game-body .instr-vn { font-size: 9.5px; color: #c2410c; font-style: italic; margin-bottom: 4px; }
+
+/* ===== .wuerfel-box: Termin-Würfel-Legende ===== */
+.wuerfel-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin: 4px 0 6px 0; }
+.wuerfel-spalte { background: white; border: 1px solid #fdba74; border-radius: 8px; padding: 6px 8px; }
+.wuerfel-spalte .ws-title { font-size: 9.5px; font-weight: 700; color: #9a3412; text-align: center; margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.3px; }
+.wuerfel-zeile { display: flex; align-items: center; gap: 5px; font-size: 10px; margin-bottom: 2px; }
+.wuerfel-zahl { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; background: #ea580c; color: white; font-weight: 700; font-size: 9px; border-radius: 4px; flex-shrink: 0; }
+.wuerfel-kombi { display: flex; align-items: center; gap: 6px; font-size: 10.5px; margin-bottom: 3px; flex-wrap: wrap; }
+.wuerfel-kombi .wk-num { font-weight: 700; color: #64748b; min-width: 14px; }
+.wuerfel-kombi .wk-set { display: inline-flex; gap: 3px; }
+
+/* ===== .meilenstein-box: Brief-Spickzettel (Belohnungs-Design) ===== */
+.meilenstein-box { background: linear-gradient(180deg, #fffbeb 0%, #ffffff 70%); border: 1.5px solid #fbbf24; border-radius: 10px; padding: 8px 12px; margin: 6px 0; }
+.meilenstein-box .ms-title { font-size: 12px; font-weight: 800; color: #92400e; margin-bottom: 4px; display: flex; align-items: center; gap: 6px; }
+.brief-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; margin-top: 4px; }
+.brief-spalte-label { font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; color: #b45309; margin-bottom: 3px; border-bottom: 1px solid #fde68a; padding-bottom: 2px; }
+.brief-item { font-size: 10px; margin-bottom: 3px; color: #1a1a1a; }
+.brief-item .bi-vn { color: #b45309; font-style: italic; font-size: 9px; }
+
+/* ===== .regel-item: 5 Grundregeln Liste ===== */
+.regel-liste { margin-top: 4px; }
+.regel-item { display: flex; gap: 8px; margin-bottom: 5px; align-items: flex-start; }
+.regel-num { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; background: #b45309; color: white; font-weight: 700; font-size: 10px; border-radius: 50%; flex-shrink: 0; }
+.regel-text { font-size: 10px; }
+.regel-text .rt-de { color: #1a1a1a; font-weight: 600; }
+.regel-text .rt-vn { color: #92400e; font-style: italic; font-size: 9px; }
+.regel-text .rt-beispiel { color: #713f12; font-size: 9.5px; margin-top: 1px; }
+
+/* ===== .brief-beispiel-box: Musterbrief ===== */
+.brief-beispiel-box { border: 1px solid #fde68a; border-radius: 8px; padding: 6px 10px; margin: 5px 0; background: #fffef7; }
+.brief-beispiel-box.formell { border-color: #bfdbfe; background: #f8fbff; }
+.be-header { font-size: 10px; font-weight: 700; color: #92400e; margin-bottom: 2px; }
+.brief-beispiel-box.formell .be-header { color: #1e40af; }
+.be-aufgabe { font-size: 9.5px; color: #57534e; font-style: italic; margin-bottom: 3px; }
+.be-punkte { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+.be-punkt { background: #fef3c7; color: #92400e; font-size: 9px; font-weight: 600; padding: 2px 7px; border-radius: 5px; }
+.brief-beispiel-box.formell .be-punkt { background: #dbeafe; color: #1e40af; }
+.be-text { font-size: 10px; line-height: 1.5; }
+.be-text .be-de { color: #1a1a1a; }
+.be-text .be-vn { color: #78716c; font-size: 9px; font-style: italic; display: block; margin-bottom: 3px; }
+.be-schluss { font-size: 10px; margin-top: 2px; color: #1a1a1a; }
+
+.hilfe-vocab { background:#f8fafc; border-left:3px solid #0f766e; border-radius:0 6px 6px 0; padding:4px 8px; margin:3px 0 6px 0; font-size:9.5px; }
+.hilfe-vocab .hilfe-title { font-weight:700; color:#0f766e; margin-bottom:2px; }
+.hilfe-vocab .hilfe-row { display:flex; gap:8px; flex-wrap:wrap; line-height:1.35; }
+.hilfe-vocab .hilfe-item { white-space:nowrap; }
+</style>
+<style>
+body {font-family:"Segoe UI","Yu Gothic","Noto Sans CJK JP",sans-serif}
+.ipa,.phonetik {font-family:"Segoe UI","Doulos SIL","Yu Gothic",sans-serif; white-space:normal}
+.ipa {font-weight:400; color:#475569}
+table.vocab th {white-space:normal}
+.wuerfel-zeile .ipa {display:block}
+@media screen and (max-width:820px) {
+  .page,.page.compact {width:100%; min-height:0; min-width:0; padding:18px 12px}
+  table {max-width:100%; overflow-wrap:anywhere}
+  table.vocab colgroup col {width:auto !important}
+  table.vocab td,.vocab th {padding-inline:4px}
+  .mini-clock-grid,.karten-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mini-clock-item svg {max-width:100%}
+  .two-col,.gegenteile-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wuerfel-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .wuerfel-spalte {overflow-wrap:anywhere}
+  .wuerfel-kombi .blank-long {min-width:0; width:100%}
+  .blank,.blank-long,.blank-xl {max-width:100%}
+  .fill-line {flex-wrap:wrap}
+}
+</style>
+<style>@page{size:A4;margin:0}@media print{html,body{margin:0!important;padding:0!important}.page{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;break-after:page!important}.page:last-of-type{break-after:auto!important}}</style><style>@media print{.page:nth-of-type(1){zoom:0.93}}.vok-hilfe-item{grid-template-columns:minmax(0,48fr) minmax(0,52fr);overflow-wrap:anywhere}</style></head>
+<body>
+
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Phonetik + Lernziele + Wortschatz Wochentage + Monate) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 12</h1>
+      <h2>Wochentage &amp; Termine</h2>
+      <h2>曜日と予定</h2>
+    </div>
+    <div class="badge">A1 · Lektion 12</div>
+  </div>
+
+  <!-- Wiederholung -->
+  <div class="section-title">⏱️ WIEDERHOLUNG LEKTION 11 / 第11課の復習</div>
+  <div class="wiederholung-box">
+    <div class="wh-title">Grammatik-Warm-up: Trennbare Verben &amp; die Verbklammer / 文法の復習　分離動詞と枠構造</div>
+    <div class="wiederholung-grid">
+      <div class="wh-item">
+        <div class="wh-laut">aufstehen</div>
+        <div class="wh-mund">Ergänze: Ich ___ um 7 Uhr ___. (aufstehen)</div>
+        <div class="wh-beispiel">aufstehen の2つの部分を入れましょう。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">Position?</div>
+        <div class="wh-mund">Wo steht das Präfix bei trennbaren Verben im Hauptsatz?</div>
+        <div class="wh-beispiel">第11課で練習した主文では、分離する前つづりをどこに置きますか。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">Satzmuster</div>
+        <div class="wh-mund">Formuliere im Satzmuster aus Lektion 11: „Ich stehe auf um 7 Uhr.“</div>
+        <div class="wh-beispiel">第11課の基本語順に直しましょう。</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lernziele -->
+  <div class="section-title">🎯 Lernziele / 学習目標</div>
+  <div class="lernziele">
+    <p class="de">Nach dieser Stunde kannst du: / <span style="font-weight:400; color:#3b82f6;">この課でできるようになること</span></p>
+    <p class="de">✔ Wochentage und Monate benennen <span class="vn">— 曜日と月の名前を言える。</span></p>
+    <p class="de">✔ Mit „am" korrekt über Wochentage sprechen <span class="vn">— am を使って曜日を表せる。</span></p>
+    <p class="de">✔ Das Modalverb „müssen" konjugieren und in der Satzklammer verwenden — auch zusammen mit trennbaren Verben! <span class="vn">— 話法の助動詞 müssen を正しく活用し、分離動詞とも組み合わせられる。</span></p>
+    <p class="de">✔ Termine vereinbaren und über die eigene Wochenplanung sprechen <span class="vn">— 予約を取り、一週間の予定を説明できる。</span></p>
+  </div>
+
+  <!-- Legende -->
+  <div class="section-title">🎨 Farbkodierung / 色分けの見方</div>
+  <div class="legend">
+    <div class="legend-item"><span class="der">der</span> maskulin / 男性</div>
+    <div class="legend-item"><span class="die">die</span> feminin / 女性</div>
+    <div class="legend-item"><span class="das">das</span> neutral / 中性</div>
+    <div class="legend-item"><span class="warn">⚠️</span> unregelmäßig / 不規則</div>
+  </div>
+
+  <!-- Phonetik -->
+  <div class="section-title">🔊 Aussprache-Minute / 発音練習</div>
+  <div class="phon-box">
+    <div class="phon-title">Wortakzent: Wochentage / 曜日の名前のアクセント</div>
+    <div class="phon-de">Bei den Wochentagen in dieser Tabelle liegt der Hauptakzent auf der <strong>ersten Silbe</strong>, nicht auf „-tag"! Man sagt <strong>MON</strong>tag, nicht mon<strong>TAG</strong>.</div>
+    <div class="phon-vn">表にある曜日の名前では、いちばん強く読むのは <strong>最初の音節</strong>です。例えば <strong>MON</strong>tag では最初の音節を強く読みます。<br>発音記号の [ˈ] は最も強く読む音節の前に置きます。母音の長短にも注意して声に出しましょう。</div>
+    <div class="phon-beispiele">Beispiele: <strong>MON</strong>tag [ˈmoːntaːk] · <strong>DIENS</strong>tag [ˈdiːnstaːk] · <strong>MITT</strong>woch [ˈmɪtvɔx] · <strong>DON</strong>nerstag [ˈdɔnɐstaːk]</div>
+  </div>
+
+  <!-- Wortschatz Wochentage -->
+  <div class="section-title">📚 Wortschatz-Tabelle: Die Wochentage / 語彙表　曜日</div>
+  <table class="vocab">
+    <colgroup><col style="width:20%"><col style="width:20%"><col style="width:35%"><col style="width:25%"></colgroup>
+    <thead><tr><th>Wochentag</th><th>発音記号・単数形と複数形</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+    <tbody>
+      <tr><td><span class="der">der</span>Montag</td><td class="phonetik">[deːɐ̯ ˈmoːntaːk]<br>die Montage [diː ˈmoːntaːɡə]</td><td>Am Montag habe ich Deutschkurs. <span class="vn-word">月曜日はドイツ語の授業があります。</span></td><td class="vn-word">月曜日</td></tr>
+      <tr><td><span class="der">der</span>Dienstag</td><td class="phonetik">[deːɐ̯ ˈdiːnstaːk]<br>die Dienstage [diː ˈdiːnstaːɡə]</td><td>Am Dienstag arbeite ich lange. <span class="vn-word">火曜日は遅くまで働きます。</span></td><td class="vn-word">火曜日</td></tr>
+      <tr><td><span class="der">der</span>Mittwo<strong>ch</strong></td><td class="phonetik">[deːɐ̯ ˈmɪtvɔx]<br>die Mittwoche [diː ˈmɪtvɔxə]</td><td>Am Mittwoch kaufe ich ein. <span class="vn-word">水曜日は買い物に行きます。</span></td><td class="vn-word">水曜日</td></tr>
+      <tr><td><span class="der">der</span>Donnerstag</td><td class="phonetik">[deːɐ̯ ˈdɔnɐstaːk]<br>die Donnerstage [diː ˈdɔnɐstaːɡə]</td><td>Am Donnerstag rufe ich meine Mutter an. <span class="vn-word">木曜日は母に電話をします。</span></td><td class="vn-word">木曜日</td></tr>
+      <tr><td><span class="der">der</span>Freitag</td><td class="phonetik">[deːɐ̯ ˈfʁaɪ̯taːk]<br>die Freitage [diː ˈfʁaɪ̯taːɡə]</td><td>Am Freitag höre ich früh auf. <span class="vn-word">金曜日は早めに仕事を終えます。</span></td><td class="vn-word">金曜日</td></tr>
+      <tr><td><span class="der">der</span>Samstag</td><td class="phonetik">[deːɐ̯ ˈzamstaːk]<br>die Samstage [diː ˈzamstaːɡə]</td><td>Am Samstag sehe ich fern. <span class="vn-word">土曜日はテレビを見ます。</span></td><td class="vn-word">土曜日</td></tr>
+      <tr><td><span class="der">der</span>Sonntag</td><td class="phonetik">[deːɐ̯ ˈzɔntaːk]<br>die Sonntage [diː ˈzɔntaːɡə]</td><td>Am Sonntag ruhe ich mich aus. <span class="vn-word">日曜日は休みます。</span></td><td class="vn-word">日曜日</td></tr>
+      <tr><td><span class="das">das</span>Wochenende</td><td class="phonetik">[das ˈvɔxn̩ˌʔɛndə]<br>die Wochenenden [diː ˈvɔxn̩ˌʔɛndn̩]</td><td>Am Wochenende fahren wir weg. <span class="vn-word">週末は一緒に出かけます。</span></td><td class="vn-word">週末</td></tr>
+    </tbody>
+  </table>
+  <div class="tip-box">
+    <div class="tip-de">💡 Zusatz: heute [ˈhɔʏ̯tə] 今日 · morgen [ˈmɔʁɡn̩] 明日 · gestern [ˈɡɛstɐn] 昨日</div>
+    <div class="tip-vn"></div>
+  </div>
+
+  <!-- Wortschatz Monate -->
+  <div class="section-title">📚 Wortschatz-Tabelle: Die Monate / 語彙表　月の名前</div>
+  <table class="vocab">
+    <colgroup><col style="width:16%"><col style="width:18%"><col style="width:41%"><col style="width:25%"></colgroup>
+    <thead><tr><th>Monat</th><th>発音記号・単数形</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+    <tbody>
+      <tr><td><span class="der">der</span>Januar</td><td class="phonetik">[deːɐ̯ ˈjaːnuaːɐ̯]</td><td>Im Januar ist es sehr kalt. <span class="vn-word">1月は寒いです。</span></td><td class="vn-word">1月</td></tr>
+      <tr><td><span class="der">der</span>Februar</td><td class="phonetik">[deːɐ̯ ˈfeːbʁuaːɐ̯]</td><td>Mein Bruder hat im Februar Geburtstag. <span class="vn-word">兄（弟）の誕生日は2月です。</span></td><td class="vn-word">2月</td></tr>
+      <tr><td><span class="der">der</span>März</td><td class="phonetik">[deːɐ̯ mɛʁt͡s]</td><td>Im März beginnt der Frühling. <span class="vn-word">春は3月に始まります。</span></td><td class="vn-word">3月</td></tr>
+      <tr><td><span class="der">der</span>April</td><td class="phonetik">[deːɐ̯ aˈpʁɪl]</td><td>Im April regnet es oft. <span class="vn-word">4月はよく雨が降ります。</span></td><td class="vn-word">4月</td></tr>
+      <tr><td><span class="der">der</span>Mai</td><td class="phonetik">[deːɐ̯ maɪ̯]</td><td>Mein Geburtstag ist im Mai. <span class="vn-word">私の誕生日は5月です。</span></td><td class="vn-word">5月</td></tr>
+      <tr><td><span class="der">der</span>Juni</td><td class="phonetik">[deːɐ̯ ˈjuːni]</td><td>Im Juni fängt der Sommer an. <span class="vn-word">夏は6月に始まります。</span></td><td class="vn-word">6月</td></tr>
+      <tr><td><span class="der">der</span>Juli</td><td class="phonetik">[deːɐ̯ ˈjuːli]</td><td>Im Juli fahren wir in Urlaub. <span class="vn-word">7月は休暇で旅行に行きます。</span></td><td class="vn-word">7月</td></tr>
+      <tr><td><span class="der">der</span>Augus<strong>t</strong></td><td class="phonetik">[deːɐ̯ aʊ̯ˈɡʊst]</td><td>Im August ist es sehr heiß. <span class="vn-word">8月は暑いです。</span></td><td class="vn-word">8月</td></tr>
+      <tr><td><span class="der">der</span>September</td><td class="phonetik">[deːɐ̯ zɛpˈtɛmbɐ]</td><td>Im September beginnt die Schule wieder. <span class="vn-word">9月に学校が再開します。</span></td><td class="vn-word">9月</td></tr>
+      <tr><td><span class="der">der</span>Oktober</td><td class="phonetik">[deːɐ̯ ɔkˈtoːbɐ]</td><td>Im Oktober werden die Tage kürzer. <span class="vn-word">10月は日が短くなります。</span></td><td class="vn-word">10月</td></tr>
+      <tr><td><span class="der">der</span>November</td><td class="phonetik">[deːɐ̯ noˈvɛmbɐ]</td><td>Im November ist das Wetter oft grau. <span class="vn-word">11月は曇りの日が多いです。</span></td><td class="vn-word">11月</td></tr>
+      <tr><td><span class="der">der</span>Dezember</td><td class="phonetik">[deːɐ̯ deˈt͡sɛmbɐ]</td><td>Im Dezember feiern wir Weihnachten. <span class="vn-word">12月にはクリスマスを祝います。</span></td><td class="vn-word">12月</td></tr>
+    </tbody>
+  </table>
+  <div class="tip-box">
+    <div class="tip-de">💡 Merke: Bei Monaten benutzt man „im" (in + dem), bei Wochentagen dagegen „am"!</div>
+    <div class="tip-vn">💡 Wann?（いつ？）への答えは、月なら im＋月名、曜日なら am＋曜日です。</div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 12</span>
+    <span>Seite 1 / 6</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 2 (Verben-Tabelle müssen + Grammatik 1: „am" + Häufige Fehler + Übung 1) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 12</h1>
+      <h2>„am“ bei Wochentagen / am で曜日を表そう</h2>
+    </div>
+    <div class="badge">A1 · Lektion 12</div>
+  </div>
+
+  <!-- Verben-Tabelle -->
+  <div class="section-title">🔧 Verben-Tabelle: müssen <span class="ipa" style="text-transform:none;">[ˈmʏsn̩]</span> · ～しなければならない ⚠️</div>
+  <table class="konj">
+    <colgroup><col style="width:90px"><col style="width:*"><col style="width:*"></colgroup>
+    <thead><tr><th class="pronomen-col">Pronomen</th><th>müssen</th><th>Beispiel / 例文</th></tr></thead>
+    <tbody>
+      <tr><td class="pronomen">ich</td><td><strong>muss <span class="ipa">[mʊs]</span></strong></td><td class="beispiel" style="text-align:left;">Ich muss am Montag arbeiten. <span class="vn-word">月曜日は働かなければなりません。</span></td></tr>
+      <tr><td class="pronomen">du</td><td><strong>musst <span class="ipa">[mʊst]</span></strong></td><td class="beispiel" style="text-align:left;">Du musst früh aufstehen. <span class="vn-word">早く起きなくてはいけませんね。</span></td></tr>
+      <tr><td class="pronomen">er/sie/es</td><td><strong>muss <span class="ipa">[mʊs]</span></strong></td><td class="beispiel" style="text-align:left;">Er muss einkaufen. <span class="vn-word">彼は買い物に行かなければなりません。</span></td></tr>
+      <tr><td class="pronomen">wir</td><td><strong>müssen</strong> <span class="ipa">[ˈmʏsn̩]</span></td><td class="beispiel" style="text-align:left;">Wir müssen pünktlich sein. <span class="vn-word">私たちは時間どおりに着かなければなりません。</span></td></tr>
+      <tr><td class="pronomen">ihr</td><td><strong>müsst <span class="ipa">[mʏst]</span></strong></td><td class="beispiel" style="text-align:left;">Ihr müsst anrufen. <span class="vn-word">みんなは電話をかける必要があります。</span></td></tr>
+      <tr><td class="pronomen">sie/Sie</td><td><strong>müssen</strong> <span class="ipa">[ˈmʏsn̩]</span></td><td class="beispiel" style="text-align:left;">Sie müssen um 17 Uhr aufhören. <span class="vn-word">（三人称複数）彼らは17時に終えなければなりません。／（敬称）17時に終えていただく必要があります。</span></td></tr>
+    </tbody>
+  </table>
+  <div class="tip-box">
+    <div class="tip-de">💡 „müssen" ist unregelmäßig: Singular (ich/du/er) hat einen Vokalwechsel „ü" → „u"! Mehr zur Satzklammer mit „müssen" gleich auf Seite 3.</div>
+    <div class="tip-vn">💡 müssen の現在形は単数で ü が u に変わります。3ページで、ほかの動詞と組み合わせた枠構造を練習します。</div>
+  </div>
+
+  <!-- Grammatik 1 -->
+  <div class="section-title">📖 Grammatik 1 — „am“ bei Wochentagen (Wann?) / 「いつ？」に曜日で答えるときは am を使おう</div>
+  <div class="tip-box">
+    <div class="tip-de">💡 „am“ = an + dem. So antwortest du hier auf „Wann?“: <strong>am</strong> Montag, <strong>am</strong> Wochenende. Es gibt auch die Adverb-Form mit „-s": <strong>montags [ˈmoːntaːks]</strong> = jeden Montag (wiederkehrend), während „am Montag" einen bestimmten Tag meint.</div>
+    <div class="tip-vn">💡 am は an と dem が一つになった形です。Wann? に曜日や週末で答える例は <strong>am</strong> Montag, <strong>am</strong> Wochenende です。語尾に -s を付けた副詞も使えます。 <strong>montags [ˈmoːntaːks]</strong> は「毎週月曜日に」、この例の am Montag は「ある月曜日に」という意味です。</div>
+  </div>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Ich arbeite in Montag."</span> → <span class="wb-ok">✅ „Ich arbeite am Montag."</span> — Im Übungssatz heißt es „am Montag“.</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich arbeite in Montag."</span> → <span class="wb-ok">✅ „Ich arbeite am Montag."</span> — この文の「月曜日に」は am Montag です。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich habe am montags Deutschkurs."</span> → <span class="wb-ok">✅ „Ich habe montags Deutschkurs." / „Ich habe am Montag Deutschkurs."</span> — „am" und die „-s"-Form nie mischen!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich habe am montags Deutschkurs."</span> → <span class="wb-ok">✅ „Ich habe montags Deutschkurs." / „Ich habe am Montag Deutschkurs."</span> — montags は副詞なので、前置詞を付けずに使えます。</div>
+  </div>
+
+  <!-- Übung 1 -->
+  <div class="ubung-header">Monate nennen / 月の名前を言おう</div>
+<div class="ubung-body">Sage auf Deutsch / 2月、5月、12月をドイツ語で言いましょう。</div>
+<div class="ubung-header">Übung 1 — Lückentext: am oder im? / 練習1　am と im の使い分け</div>
+  <div class="ubung-body">
+    <div class="instr-de">Wochentag oder Monat? Entscheide dich und ergänze „am" oder „im" an der passenden Stelle.</div>
+    <div class="instr-vn">空欄の後が曜日か月かを確認し、am または im を入れましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Ich habe <span class="blank"></span> Montag Deutschkurs. <span class="vn-word">（月曜日はドイツ語の授業があります。）</span></div>
+    <div class="fill-line"><span class="num">2.</span> Mein Geburtstag ist <span class="blank"></span> Mai. <span class="vn-word">（私の誕生日は5月です。）</span></div>
+    <div class="fill-line"><span class="num">3.</span> Wir treffen uns <span class="blank"></span> Samstag im Café. <span class="vn-word">（土曜日にカフェで会います。）</span></div>
+    <div class="fill-line"><span class="num">4.</span> <span class="blank"></span> Dezember feiern wir Weihnachten. <span class="vn-word">（12月にクリスマスを祝います。）</span></div>
+    <div class="fill-line"><span class="num">5.</span> <span class="blank"></span> Sonntag ruhe ich mich aus. <span class="vn-word">（日曜日は休みます。）</span></div>
+    <div class="fill-line"><span class="num">6.</span> Er arbeitet <span class="blank"></span> Freitag bis 18 Uhr. <span class="vn-word">（彼は金曜日に18時まで働きます。）</span></div>
+    <div class="fill-line"><span class="num">7.</span> <span class="blank"></span> August ist es sehr heiß. <span class="vn-word">（8月は暑いです。）</span></div>
+    <div class="fill-line"><span class="num">8.</span> Hast du <span class="blank"></span> Mittwoch Zeit? <span class="vn-word">（水曜日は時間がある？）</span></div>
+  </div>
+
+  <!-- Übung 1b -->
+  <div class="ubung-header">Übung 1b — Satzbau mit am / 練習1b　am を使って文を作ろう</div>
+  <div class="ubung-body">
+    <div class="instr-de">Bringe die Wörter in die richtige Reihenfolge. Im Aussagesatz steht das konjugierte Verb auf Position 2. Bilde in Nr. 5 eine Ja/Nein-Frage. Trenne in Nr. 6 „anrufen“.</div>
+    <div class="instr-vn">語句を並べ替えましょう。平叙文では活用した動詞が2番目です。問5ははい・いいえで答える疑問文にし、問6は anrufen を分離させましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Montag / Deutschkurs / ich / habe / am &nbsp;→&nbsp; <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">2.</span> wir / Samstag / im Café / treffen / uns / am &nbsp;→&nbsp; <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">3.</span> Freitag / bis 18 Uhr / er / arbeitet / am &nbsp;→&nbsp; <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">4.</span> Wochenende / nach Hamburg / wir / fahren / am &nbsp;→&nbsp; <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">5.</span> Mittwoch / du / Zeit / hast / am / ? &nbsp;→&nbsp; <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">6.</span> Sonntag / meine Eltern / ich / anrufen / am &nbsp;→&nbsp; <span class="blank-xl"></span></div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 12</span>
+    <span>Seite 2 / 6</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 3 (Grammatik 2: müssen + Satzklammer + Häufige Fehler + GAME + Übung 2 + Kulturinfo 1+2) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 12</h1>
+      <h2>Das Modalverb „müssen“ &amp; die Satzklammer / 話法の助動詞 müssen と枠構造</h2>
+    </div>
+    <div class="badge">A1 · Lektion 12</div>
+  </div>
+
+  <div class="tip-box">
+    <div class="tip-de">🔁 Kurze Wiederholung: Bei einer genauen Uhrzeit steht „um" (Ich stehe <strong>um</strong> 7 Uhr auf) — aus Lektion 11!</div>
+    <div class="tip-vn">🔁 第11課の復習　決まった時刻には um を使います（Ich stehe <strong>um</strong> 7 Uhr auf）。</div>
+  </div>
+
+  <!-- Grammatik 2 -->
+  <div class="section-title">📖 Grammatik 2 — „müssen“ + Infinitiv / müssen＋動詞の不定形</div>
+  <div class="tip-box">
+    <div class="tip-de">💡 Diese Struktur nennen wir das <strong>„Modalverb-Sandwich"</strong>: „müssen" (konjugiert) ist die eine Brotscheibe auf <strong>Position 2</strong>, das <strong>Vollverb im Infinitiv</strong> ist die andere Brotscheibe ganz am <strong>Satzende</strong> — dazwischen liegt der Belag (Zeit, Ort, Objekt). Beispiel: „<strong style="color:#1e40af;">Ich muss</strong> [ 🥬 am Montag früh 🥬 ] <strong style="color:#b45309;">aufstehen</strong>."</div>
+    <div class="tip-vn">💡 文を挟む2つの部分に注目しましょう。 <strong>話法の助動詞の枠構造</strong>では、この課の平叙文で活用した müssen が <strong>2番目</strong>, <strong>本動詞の不定形</strong> が <strong>文末</strong> に来ます。間には時刻や場所、目的語などを置けます。</div>
+  </div>
+
+  <!-- Modalverb-Sandwich Tabelle, 4 farbige Blöcke -->
+  <table class="vocab">
+    <colgroup><col style="width:14%"><col style="width:20%"><col style="width:33%"><col style="width:33%"></colgroup>
+    <thead>
+      <tr>
+        <th style="background:#e2e8f0; color:#374151;">Subjekt (S)</th>
+        <th style="background:#dbeafe; color:#1e40af;">🍞 Modalverb — Position 2</th>
+        <th style="background:#fef9c3; color:#854d0e;">🥬 Belag (Zeit / Ort / Objekt)</th>
+        <th style="background:#ffedd5; color:#9a3412;">🍞 Verb im Infinitiv — Satzende</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="font-weight:700; text-align:center;">Ich</td>
+        <td style="background:#eff6ff; color:#1e3a8a; font-weight:700;">muss <span class="ipa">[mʊs]</span></td>
+        <td style="background:#fefce8; color:#713f12;">am Montag früh</td>
+        <td style="background:#fff7ed; color:#7c2d12; font-weight:700;">aufstehen</td>
+      </tr>
+      <tr>
+        <td style="font-weight:700; text-align:center;">Du</td>
+        <td style="background:#eff6ff; color:#1e3a8a; font-weight:700;">musst <span class="ipa">[mʊst]</span></td>
+        <td style="background:#fefce8; color:#713f12;">am Samstag</td>
+        <td style="background:#fff7ed; color:#7c2d12; font-weight:700;">einkaufen</td>
+      </tr>
+      <tr>
+        <td style="font-weight:700; text-align:center;">Er</td>
+        <td style="background:#eff6ff; color:#1e3a8a; font-weight:700;">muss <span class="ipa">[mʊs]</span></td>
+        <td style="background:#fefce8; color:#713f12;">pünktlich</td>
+        <td style="background:#fff7ed; color:#7c2d12; font-weight:700;">anfangen</td>
+      </tr>
+      <tr>
+        <td style="font-weight:700; text-align:center;">Wir</td>
+        <td style="background:#eff6ff; color:#1e3a8a; font-weight:700;">müssen</td>
+        <td style="background:#fefce8; color:#713f12;">am Freitag</td>
+        <td style="background:#fff7ed; color:#7c2d12; font-weight:700;">fernsehen</td>
+      </tr>
+      <tr>
+        <td style="font-weight:700; text-align:center;">Ihr</td>
+        <td style="background:#eff6ff; color:#1e3a8a; font-weight:700;">müsst <span class="ipa">[mʏst]</span></td>
+        <td style="background:#fefce8; color:#713f12;">um 17 Uhr</td>
+        <td style="background:#fff7ed; color:#7c2d12; font-weight:700;">anrufen</td>
+      </tr>
+      <tr>
+        <td style="font-weight:700; text-align:center;">Sie/Sie</td>
+        <td style="background:#eff6ff; color:#1e3a8a; font-weight:700;">müssen</td>
+        <td style="background:#fefce8; color:#713f12;">am Dienstag</td>
+        <td style="background:#fff7ed; color:#7c2d12; font-weight:700;">arbeiten</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="tip-box">
+    <div class="tip-de">💡 <span style="color:#1e40af; font-weight:700;">Blau</span> = Modalverb (im Aussagesatz auf Position 2) · <span style="color:#854d0e; font-weight:700;">Gelb</span> = In der Mitte können zum Beispiel Zeit- oder Ortsangaben oder Objekte stehen · <span style="color:#9a3412; font-weight:700;">Orange</span> = Infinitiv am Ende der geübten Aussagesätze</div>
+    <div class="tip-vn">💡 <span style="color:#1e40af; font-weight:700;">青</span> ＝話法の助動詞（平叙文の2番目） · <span style="color:#854d0e; font-weight:700;">黄</span> ＝間に置く語句（時刻・場所・目的語など） · <span style="color:#9a3412; font-weight:700;">オレンジ</span> ＝動詞の不定形（この課の平叙文では文末）</div>
+  </div>
+
+  <div class="gram-box">
+    <h4>⭐ Wichtiger Unterschied zu Lektion 11 / 第11課との違い</h4>
+    <div class="rule-de">Trennbares Verb ALLEIN: „Ich <strong style="color:#1e40af;">stehe</strong> um 6 Uhr <strong style="color:#b45309;">auf</strong>." (Präfix trennt sich ab!) &nbsp;|&nbsp; MIT Modalverb: „Ich <strong style="color:#1e40af;">muss <span class="ipa">[mʊs]</span></strong> um 6 Uhr <strong style="color:#b45309;">aufstehen</strong>." (bleibt EIN Wort!)</div>
+    <div class="rule-vn">分離動詞だけを使う平叙文では前つづりを文末に置きます。müssen と一緒に使う場合は、分離動詞を分けずに不定形のまま文末に置きます。</div>
+  </div>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Ich muss aufstehe um 6 Uhr."</span> → <span class="wb-ok">✅ „Ich muss um 6 Uhr aufstehen."</span> — das Vollverb bleibt im Infinitiv (nicht konjugiert) und steht ganz am Ende!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich muss aufstehe um 6 Uhr."</span> → <span class="wb-ok">✅ „Ich muss um 6 Uhr aufstehen."</span> — 本動詞は不定形で文末に置きます。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich muss auf um 6 Uhr stehen."</span> → <span class="wb-ok">✅ „Ich muss um 6 Uhr aufstehen."</span> — mit Modalverb TRENNT sich das Präfix NICHT ab, „aufstehen" bleibt ein Wort!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich muss auf um 6 Uhr stehen."</span> → <span class="wb-ok">✅ „Ich muss um 6 Uhr aufstehen."</span> — 話法の助動詞と一緒に使うとき、前つづりは <strong>分けません。</strong> aufstehen と一語で書きます。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich müsse am Montag arbeiten."</span> → <span class="wb-ok">✅ „Ich muss am Montag arbeiten."</span> — „müssen" ist unregelmäßig: ich muss, nicht „müsse"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich müsse am Montag arbeiten."</span> → <span class="wb-ok">✅ „Ich muss am Montag arbeiten."</span> — ここでは直説法現在の ich muss を使います。</div>
+  </div>
+
+  <!-- GAME -->
+  <div class="game-header">🎯 GAME — Termin-Mix / 予定を組み立てよう　誰がいつ何をする？</div>
+  <div class="game-body">
+    <div class="instr-de">Spielregel: Die Zahlen sind vorgegeben. Suche für jede Runde die passenden Wörter in A, B und C und bilde sofort einen korrekten Satz mit „müssen". Achtung: Das trennbare Verb bleibt im Infinitiv ZUSAMMEN!</div>
+    <div class="instr-vn">指定された番号に従ってA・B・Cの各列から語句を選び、müssen を使って文を言いましょう。分離動詞は分けずに不定形にします。</div>
+    <div class="wuerfel-grid">
+      <div class="wuerfel-spalte">
+        <div class="ws-title">A: Pronomen</div>
+        <div class="wuerfel-zeile"><span class="wuerfel-zahl">1</span> ich <span class="ipa">[ɪç]</span></div><div class="wuerfel-zeile"><span class="wuerfel-zahl">2</span> du <span class="ipa">[duː]</span></div><div class="wuerfel-zeile"><span class="wuerfel-zahl">3</span> er <span class="ipa">[eːɐ̯]</span></div><div class="wuerfel-zeile"><span class="wuerfel-zahl">4</span> wir <span class="ipa">[viːɐ̯]</span></div><div class="wuerfel-zeile"><span class="wuerfel-zahl">5</span> ihr <span class="ipa">[iːɐ̯]</span></div><div class="wuerfel-zeile"><span class="wuerfel-zahl">6</span> sie/Sie <span class="ipa">[ziː]</span></div>
+      </div>
+      <div class="wuerfel-spalte">
+        <div class="ws-title">B: Wochentag</div>
+        <div class="wuerfel-zeile"><span class="wuerfel-zahl">1</span> Montag <span class="ipa">[ˈmoːntaːk]</span></div><div class="wuerfel-zeile"><span class="wuerfel-zahl">2</span> Dienstag <span class="ipa">[ˈdiːnstaːk]</span></div><div class="wuerfel-zeile"><span class="wuerfel-zahl">3</span> Mittwoch <span class="ipa">[ˈmɪtvɔx]</span></div><div class="wuerfel-zeile"><span class="wuerfel-zahl">4</span> Donnerstag <span class="ipa">[ˈdɔnɐstaːk]</span></div><div class="wuerfel-zeile"><span class="wuerfel-zahl">5</span> Freitag <span class="ipa">[ˈfʁaɪ̯taːk]</span></div><div class="wuerfel-zeile"><span class="wuerfel-zahl">6</span> Samstag <span class="ipa">[ˈzamstaːk]</span></div>
+      </div>
+      <div class="wuerfel-spalte">
+        <div class="ws-title">C: Verb (Infinitiv)</div>
+        <div class="wuerfel-zeile"><span class="wuerfel-zahl">1</span> aufstehen <span class="ipa">[ˈaʊ̯fˌʃteːən]</span><span lang="ja">起きる</span></div><div class="wuerfel-zeile"><span class="wuerfel-zahl">2</span> anfangen <span class="ipa">[ˈanˌfaŋən]</span><span lang="ja">始まる、始める</span></div><div class="wuerfel-zeile"><span class="wuerfel-zahl">3</span> aufhören <span class="ipa">[ˈaʊ̯fˌhøːʁən]</span><span lang="ja">やめる、終える</span></div><div class="wuerfel-zeile"><span class="wuerfel-zahl">4</span> einkaufen <span class="ipa">[ˈaɪ̯nˌkaʊ̯fn̩]</span><span lang="ja">買い物をする</span></div><div class="wuerfel-zeile"><span class="wuerfel-zahl">5</span> anrufen <span class="ipa">[ˈanˌʁuːfn̩]</span><span lang="ja">電話をかける</span></div><div class="wuerfel-zeile"><span class="wuerfel-zahl">6</span> aufräumen <span class="ipa">[ˈaʊ̯fˌʁɔʏ̯mən]</span><span lang="ja">片付ける</span></div>
+      </div>
+    </div>
+    <div class="instr-de" style="margin-bottom:3px;">12 Runden — lies A + B + C ab und bilde den Satz: <span class="vn-word" style="font-style:normal;">A＋B＋C で12文作りましょう。</span></div>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:3px 12px;">
+      <div>
+        <div class="wuerfel-kombi"><span class="wk-num">1.</span><span class="wk-set"><span class="wuerfel-zahl">2</span><span class="wuerfel-zahl">3</span><span class="wuerfel-zahl">4</span></span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+        <div class="wuerfel-kombi"><span class="wk-num">2.</span><span class="wk-set"><span class="wuerfel-zahl">1</span><span class="wuerfel-zahl">1</span><span class="wuerfel-zahl">1</span></span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+        <div class="wuerfel-kombi"><span class="wk-num">3.</span><span class="wk-set"><span class="wuerfel-zahl">4</span><span class="wuerfel-zahl">5</span><span class="wuerfel-zahl">6</span></span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+        <div class="wuerfel-kombi"><span class="wk-num">4.</span><span class="wk-set"><span class="wuerfel-zahl">3</span><span class="wuerfel-zahl">6</span><span class="wuerfel-zahl">2</span></span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+        <div class="wuerfel-kombi"><span class="wk-num">5.</span><span class="wk-set"><span class="wuerfel-zahl">5</span><span class="wuerfel-zahl">2</span><span class="wuerfel-zahl">5</span></span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+        <div class="wuerfel-kombi"><span class="wk-num">6.</span><span class="wk-set"><span class="wuerfel-zahl">6</span><span class="wuerfel-zahl">4</span><span class="wuerfel-zahl">3</span></span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+      </div>
+      <div>
+        <div class="wuerfel-kombi"><span class="wk-num">7.</span><span class="wk-set"><span class="wuerfel-zahl">3</span><span class="wuerfel-zahl">1</span><span class="wuerfel-zahl">5</span></span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+        <div class="wuerfel-kombi"><span class="wk-num">8.</span><span class="wk-set"><span class="wuerfel-zahl">4</span><span class="wuerfel-zahl">3</span><span class="wuerfel-zahl">4</span></span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+        <div class="wuerfel-kombi"><span class="wk-num">9.</span><span class="wk-set"><span class="wuerfel-zahl">2</span><span class="wuerfel-zahl">5</span><span class="wuerfel-zahl">1</span></span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+        <div class="wuerfel-kombi"><span class="wk-num">10.</span><span class="wk-set"><span class="wuerfel-zahl">5</span><span class="wuerfel-zahl">4</span><span class="wuerfel-zahl">2</span></span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+        <div class="wuerfel-kombi"><span class="wk-num">11.</span><span class="wk-set"><span class="wuerfel-zahl">1</span><span class="wuerfel-zahl">6</span><span class="wuerfel-zahl">3</span></span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+        <div class="wuerfel-kombi"><span class="wk-num">12.</span><span class="wk-set"><span class="wuerfel-zahl">6</span><span class="wuerfel-zahl">2</span><span class="wuerfel-zahl">6</span></span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Übung 2 -->
+  <div class="ubung-header">Übung 2 — Sandwich-Check: Richtig oder falsch? / 練習2　正しい文を見分け、間違いを直そう</div>
+  <div class="ubung-body">
+    <div class="instr-de">Prüfe jeden Satz: Ist das Modalverb-Sandwich korrekt gebaut? Wenn nicht, korrigiere den Satz komplett.</div>
+    <div class="instr-vn">助動詞と本動詞の位置を確認しましょう。間違いがあれば文全体を書き直しましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> „Ich muss am Montag arbeiten." <span class="vn-word">（月曜日は働かなければなりません。）</span> → <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">2.</span> „Du musst aufstehe um 6 Uhr." <span class="vn-word">（6時に起きなければいけないね。）</span> → <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">3.</span> „Er muss am Samstag ein kaufen." <span class="vn-word">（彼は土曜日に買い物に行く必要があります。）</span> → <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">4.</span> „Wir müssen pünktlich anfangen." <span class="vn-word">（私たちは時間どおりに始めなければなりません。）</span> → <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">5.</span> „Ihr müsst um 17 Uhr ruft an." <span class="vn-word">（みんなは17時に電話をかける必要があります。）</span> → <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">6.</span> „Sie müssen am Freitag fernsehen." <span class="vn-word">（彼らは金曜日にテレビを見なければなりません。）</span> → <span class="blank-xl"></span></div>
+    <div class="tip-box">
+      <div class="tip-de">💡 Tipp: Drei Sätze sind schon perfekt gebaute Sandwiches — die brauchst du nur mit „✅ richtig" markieren!</div>
+      <div class="tip-vn">💡 正しい文が3つあります。その場合は ✅ richtig と書くだけでかまいません。</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 12</span>
+    <span>Seite 3 / 6</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 4 (Dialog + Lesetext + MC + MEILENSTEIN: Brief-Spickzettel) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 12</h1>
+      <h2>Dialog, Lesetext &amp; Meilenstein / 会話・読解・手紙の書き方</h2>
+    </div>
+    <div class="badge">A1 · Lektion 12</div>
+  </div>
+
+  <!-- Dialog -->
+  <div class="section-title">💬 Beispieldialog / 会話例</div>
+  <div class="dialog-box">
+    <div class="dialog-line"><span class="speaker">Empfang:</span>Zahnarztpraxis Dr. Berger, guten Tag!</div>
+    <div class="dialog-line"><span class="speaker">Herr Klein:</span>Guten Tag, hier is<strong>t</strong> Klein. Ich muss leider meinen Termin am Mittwoch verschieben.</div>
+    <div class="dialog-line"><span class="speaker">Empfang:</span>Kein Problem. Wann haben Sie denn Zeit?</div>
+    <div class="dialog-line"><span class="speaker">Herr Klein:</span>Ich muss am Montag arbeiten, aber am Donnerstag habe ich Zeit.</div>
+    <div class="dialog-line"><span class="speaker">Empfang:</span>Gut, passt Ihnen Donnerstag um 10 Uhr?</div>
+    <div class="dialog-line"><span class="speaker">Herr Klein:</span>Ja, das passt sehr gut. Muss ich sonst noch etwas mitbringen?</div>
+    <div class="dialog-line"><span class="speaker">Empfang:</span>Nein, nur Ihre Versichertenkarte. Bitte rufen Sie an, wenn Sie doch nicht kommen können.</div>
+    <div class="dialog-line"><span class="speaker">Herr Klein:</span>Alles klar, vielen Dank! Bis Donnerstag!</div>
+  </div>
+  <div class="hilfe-vocab">
+    <div class="hilfe-title">🔎 Verständnishilfe / 語彙のヒント</div>
+    <div class="hilfe-row">
+      <span class="hilfe-item"><strong>die Zahnarztpraxis [diː ˈt͡saːnʔaːɐ̯t͡stˌpʁaksɪs]</strong> — 歯科医院</span>
+      <span class="hilfe-item"><strong>den Termin verschieben [deːn tɛʁˈmiːn fɛɐ̯ˈʃiːbn̩]</strong> — 予約を変更する</span>
+      <span class="hilfe-item"><strong>Das passt. [das past]</strong> — その時間で大丈夫です。</span>
+      <span class="hilfe-item"><strong>mitbringen [ˈmɪtˌbʁɪŋən]</strong> — 持ってくる</span>
+      <span class="hilfe-item"><strong>die Versichertenkarte [diː fɛɐ̯ˈzɪçɐtn̩ˌkaʁtə]</strong> — 健康保険証</span>
+    </div>
+  </div>
+
+  <!-- Lesetext -->
+  <div class="section-title">📄 Lesetext / 読解</div>
+  <div class="lese-box">
+    Anna hat diese Woche viel zu tun. Am Montag muss sie früh aufstehen. Ihr Deutschkurs fängt um 8 Uhr an. Am Nachmittag lernt sie zu Hause. Am Dienstag muss sie arbeiten und danach einkaufen. Am Mittwoch hat sie um 15 Uhr einen Termin beim Arzt. Am Abend kauft sie im Supermarkt ein. Am Donnerstag muss sie ihre Eltern anrufen. Am Freitag hört sie um 16 Uhr mit der Arbeit auf. Am Abend sieht sie ihre Freunde. Am Samstag räumt sie die Wohnung auf. Am Sonntag hat Anna frei. Sie steht spät auf, kocht und hört Musik. Am Abend sieht sie fern.
+  </div>
+  <div class="hilfe-vocab">
+    <div class="hilfe-title">🔎 Verständnishilfe / 語彙のヒント</div>
+    <div class="hilfe-row">
+      <span class="hilfe-item"><strong>viel zu tun haben [fiːl t͡suː tuːn ˈhaːbn̩]</strong> — やることがたくさんある</span>
+      <span class="hilfe-item"><strong>der Arzt [deːɐ̯ aːɐ̯t͡st]</strong> — 医師</span>
+      <span class="hilfe-item"><strong>die Wohnung aufräumen [diː ˈvoːnʊŋ ˈaʊ̯fˌʁɔʏ̯mən]</strong> — 家を片付ける</span>
+      <span class="hilfe-item"><strong>frei haben [fʁaɪ̯ ˈhaːbn̩]</strong> — 仕事が休みである</span>
+    </div>
+  </div>
+  <div class="mc-block">
+    <div class="mc-frage">1. Wann fängt Annas Deutschkurs am Montag an?</div>
+    <div class="mc-optionen"><span><span class="mc-kreis"></span> a) um 7 Uhr</span><span><span class="mc-kreis"></span> b) um 8 Uhr</span><span><span class="mc-kreis"></span> c) um 15 Uhr</span></div>
+    <div class="mc-frage">2. Was muss Anna am Dienstag machen?</div>
+    <div class="mc-optionen"><span><span class="mc-kreis"></span> a) arbeiten und einkaufen</span><span><span class="mc-kreis"></span> b) ihre Eltern anrufen</span><span><span class="mc-kreis"></span> c) die Wohnung aufräumen</span></div>
+    <div class="mc-frage">3. Wann hat Anna einen Arzttermin?</div>
+    <div class="mc-optionen"><span><span class="mc-kreis"></span> a) am Dienstag um 15 Uhr</span><span><span class="mc-kreis"></span> b) am Freitag um 16 Uhr</span><span><span class="mc-kreis"></span> c) am Mittwoch um 15 Uhr</span></div>
+    <div class="mc-frage">4. Wen muss Anna am Donnerstag anrufen?</div>
+    <div class="mc-optionen"><span><span class="mc-kreis"></span> a) ihre Eltern</span><span><span class="mc-kreis"></span> b) ihre Freunde</span><span><span class="mc-kreis"></span> c) den Arzt</span></div>
+    <div class="mc-frage">5. Was macht Anna am Samstag?</div>
+    <div class="mc-optionen"><span><span class="mc-kreis"></span> a) Sie arbeitet.</span><span><span class="mc-kreis"></span> b) Sie kauft ein.</span><span><span class="mc-kreis"></span> c) Sie räumt die Wohnung auf.</span></div>
+    <div class="mc-frage">6. Wie ist Annas Sonntag?</div>
+    <div class="mc-optionen"><span><span class="mc-kreis"></span> a) Sie hat frei.</span><span><span class="mc-kreis"></span> b) Sie muss arbeiten.</span><span><span class="mc-kreis"></span> c) Sie hat einen Arzttermin.</span></div>
+    <div class="freie-frage">
+      <div class="ff-de">➕ Freie Zusatzfrage: Wie sieht deine typische Woche aus? Was musst du an welchem Tag machen? <strong>Antworte zuerst selbst.</strong></div>
+      <div class="ff-vn">➕ 自由回答　ふだんの一週間はどんな予定ですか。何曜日に何をする必要がありますか。 <strong>まず自分で答えましょう。</strong></div>
+    </div>
+    <div class="tip-box">
+      <div class="tip-de"><strong>Modell zum Vergleichen:</strong> Am Montag muss ich arbeiten. Am Dienstag muss ich einkaufen. Am Mittwoch habe ich einen Termin. Am Donnerstag muss ich meine Mutter anrufen.</div>
+      <div class="tip-vn"><strong>解答例と比べましょう。</strong> 月曜日は仕事です。火曜日は買い物に行く必要があります。水曜日は予約があります。木曜日は母に電話をしなければなりません。</div>
+    </div>
+    <div class="gram-box">
+      <h4>✅ Selbstcheck / 自己チェック</h4>
+      <div class="rule-de">□ Habe ich <strong>am + Wochentag</strong> richtig benutzt? &nbsp; □ Habe ich <strong>muss/musst/müssen</strong> richtig gewählt? &nbsp; □ Steht der Infinitiv am Satzende? &nbsp; □ Bleibt ein trennbares Verb mit „müssen" zusammen?</div>
+      <div class="rule-vn">□ 曜日を表すときに <strong>am＋曜日</strong>を使えましたか。 &nbsp; □ <strong>müssen</strong>の活用は正しいですか。 &nbsp; □ 不定形を文末に置きましたか。 &nbsp; □ müssen と一緒に使う分離動詞を一語で書きましたか。</div>
+    </div>
+  </div>
+
+  <!-- Kulturinfo 1 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 KULTURINFO #1 — Die Woche beginnt am Montag / ドイツのカレンダー</div>
+    <div class="kb-de">In Deutschland beginnt die Woche mit <b>Montag</b>, nicht mit Sonntag — das entspricht dem ISO-Standard. Deutsche Kalender zeigen oft die <b>Kalenderwoche</b> (KW), z. B. „KW 12".</div>
+    <div class="kb-vn">ドイツのカレンダーは多くが <b>月曜日</b>始まりです。週ごとに <b>週番号</b> （KW）が書かれているものもあります。例えば KW 12 はその年の第12週です。</div>
+  </div>
+
+  <!-- Kulturinfo 2 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 KULTURINFO #2 — Termine vereinbaren / 予約の習慣</div>
+    <div class="kb-de">In Deutschland braucht man für vieles einen <b>Termin</b> — beim Arzt, beim Amt, sogar beim Friseur. Man ruft an oder bucht online, und man sollte pünktlich erscheinen!</div>
+    <div class="kb-vn">ドイツでは診察や役所の手続き、散髪などに事前の <b>予約</b> が必要なことがよくあります。電話やオンラインで予約し、時間どおりに行きましょう。</div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 12</span>
+    <span>Seite 4 / 6</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 5 (MEILENSTEIN: Brief-Spickzettel, ausführlich) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 12</h1>
+      <h2>Meilenstein: Der Brief-Spickzettel / 手紙の書き方早見表</h2>
+    </div>
+    <div class="badge">A1 · Lektion 12</div>
+  </div>
+
+  <div class="meilenstein-box">
+    <div class="ms-title">🔥 MEILENSTEIN — Dein Brief-Spickzettel / 手紙の書き方早見表</div>
+    <div class="tip-box" style="margin-bottom:4px;">
+      <div class="tip-de">Ab Lektion 13 schreibst du deinen ersten echten Brief! Hebe diese Referenzseite gut auf — sie enthält alle Bausteine, Regeln und Musterbriefe, die du für die Prüfung brauchst. <strong>Noch nicht auswendig lernen:</strong> Diese Seite ist zunächst eine Referenz für die nächsten Lektionen.</div>
+      <div class="tip-vn">第13課から手紙を書く練習をします。このページは構成や表現、例文を確認できるように取っておきましょう。 <strong>今は暗記する必要はありません。</strong> この先の課でも必要に応じて見返しましょう。</div>
+    </div>
+
+    <div class="brief-spalte-label" style="margin-top:2px;">🏗 Vier Teile für diese Musterbriefe / 手紙の4つの部分</div>
+    <div class="brief-grid">
+      <div>
+        <div class="brief-spalte-label">👥 Informell (Freunde/Familie) / 親しい相手へ（友人・家族）</div>
+        <div class="brief-item"><strong>1. Anrede:</strong> Liebe Yui, / Lieber Peter,<div class="bi-vn">女性には Liebe Yui,、男性には Lieber Peter, のように書きます。</div></div>
+        <div class="brief-item"><strong>2. Haupttext:</strong> Bearbeite die drei Punkte dieser Musteraufgaben. Ein klarer Satz pro Punkt ist ein guter Anfang.<div class="bi-vn">課題の3つの要点に順番に答えましょう。まずは1項目につき1文で十分です。</div></div>
+        <div class="brief-item"><strong>3. Schluss-Satz:</strong> Schreib mir bald!<div class="bi-vn">結びの一文　近いうちに返事をくれるとうれしいな。</div></div>
+        <div class="brief-item"><strong>4. Gruß &amp; Name:</strong> Viele Grüße + nur Vorname<div class="bi-vn">結びのあいさつの下に署名します。親しい相手には下の名前だけでもかまいません。</div></div>
+      </div>
+      <div>
+        <div class="brief-spalte-label">🏢 Formell (Amt, Chef, Praxis) / 改まった相手へ（役所・上司・医院）</div>
+        <div class="brief-item"><strong>1. Anrede:</strong> Sehr geehrte Frau Müller, / Sehr geehrter Herr Schmidt, / Sehr geehrte Damen und Herren, (Name unbekannt)<div class="bi-vn">相手の名前が分からない場合は Sehr geehrte Damen und Herren, で始められます。</div></div>
+        <div class="brief-item"><strong>2. Haupttext:</strong> Bearbeite die drei Punkte dieser Musteraufgaben. Ein klarer Satz pro Punkt ist ein guter Anfang.<div class="bi-vn">課題の3つの要点に順番に答えましょう。まずは1項目につき1文で十分です。</div></div>
+        <div class="brief-item"><strong>3. Schluss-Satz:</strong> Ich freue mich auf Ihre Antwort.<div class="bi-vn">結びの一文　お返事をお待ちしております。</div></div>
+        <div class="brief-item"><strong>4. Gruß &amp; Name:</strong> Mit freundlichen Grüßen + voller Name<div class="bi-vn">結びのあいさつの下にフルネームで署名します。</div></div>
+      </div>
+    </div>
+
+    <div class="brief-spalte-label" style="margin-top:6px;">📋 Fünf Hinweise für die Schreibaufgaben / 手紙を書くときの5つのポイント</div>
+    <div class="regel-liste">
+      <div class="regel-item">
+        <span class="regel-num">1</span>
+        <div class="regel-text"><span class="rt-de">Das Komma-Gesetz:</span> Nach der Anrede steht ein Komma. Der folgende Text beginnt klein, wenn das erste Wort sonst kleingeschrieben wird: „Liebe Yui, ich möchte …“<div class="rt-vn">呼びかけの後にコンマを付けます。次の語は通常のつづりに従い、ich は小文字、名詞や敬称の Sie は大文字で始めます。</div></div>
+      </div>
+      <div class="regel-item">
+        <span class="regel-num">2</span>
+        <div class="regel-text"><span class="rt-de">Die Aufgabenpunkte:</span> Decke alle Punkte der Aufgabe ab. In diesen Beispielen sind es drei.<div class="rt-vn">課題の要点をすべて取り上げましょう。下の例題にはそれぞれ3つの要点があります。</div></div>
+      </div>
+      <div class="regel-item">
+        <span class="regel-num">3</span>
+        <div class="regel-text"><span class="rt-de">Das große „Sie":</span> In formellen Briefen müssen Sie, Ihr und Ihnen immer großgeschrieben werden.<div class="rt-vn">敬称の Sie、Ihr、Ihnen は大文字で始めます。</div></div>
+      </div>
+      <div class="regel-item">
+        <span class="regel-num">4</span>
+        <div class="regel-text"><span class="rt-de">Kein Satzzeichen am Ende:</span> Nach „Viele Grüße" oder „Mit freundlichen Grüßen" kommt kein Komma und kein Punkt!<div class="rt-vn">結びのあいさつの後には通常、句読点を付けません。</div></div>
+      </div>
+      <div class="regel-item">
+        <span class="regel-num">5</span>
+        <div class="regel-text"><span class="rt-de">Kurze Sätze:</span> Schreibe kurze, klare Sätze. Z. B. „Ich kann nicht kommen. Mein Sohn ist krank.“<div class="rt-vn">短く分かりやすい文で書きましょう。</div></div>
+      </div>
+    </div>
+
+    <div class="brief-spalte-label" style="margin-top:6px;">🏆 Prüfungs-Beispiele / 試験形式の作文例</div>
+
+    <div class="brief-beispiel-box">
+      <div class="be-header">Beispiel 1: Geburtstag — Informell / 誕生日の招待への返事（親しい相手）</div>
+      <div class="be-aufgabe">Michael lädt dich zum Geburtstag ein. <span class="vn-word">ミヒャエルから誕生日パーティーに招待されました。</span></div>
+      <div class="be-punkte"><span class="be-punkt">1. Bedanken / お礼を言う</span><span class="be-punkt">2. Zusagen / 参加を伝える</span><span class="be-punkt">3. Hilfe anbieten / 手伝いを申し出る</span></div>
+      <div class="be-text">
+        Lieber Michael,<br>
+        <span class="be-de">danke für die Einladung zu deiner Party.</span><span class="be-vn">パーティーに招待してくれてありがとう。</span>
+        <span class="be-de">Ich komme am Samstag sehr gerne.</span><span class="be-vn">土曜日、喜んで行くよ。</span>
+        <span class="be-de">Kann ich dir bei der Vorbereitung helfen?</span><span class="be-vn">パーティーの準備を手伝おうか。</span>
+        <div class="be-schluss">Schreib mir bald!<br>Viele Grüße<br>Aoi</div>
+      </div>
+    </div>
+
+    <div class="brief-beispiel-box formell">
+      <div class="be-header">Beispiel 2: Termin absagen — Formell / 予約のキャンセル（改まった相手）</div>
+      <div class="be-aufgabe">Termin bei Lehrerin Frau Berg absagen. <span class="vn-word">ベルク先生との約束をキャンセルし、別の日時を提案しましょう。</span></div>
+      <div class="be-punkte"><span class="be-punkt">1. Warum schreibst du? / 手紙の目的</span><span class="be-punkt">2. Grund: Arbeit / 理由は仕事</span><span class="be-punkt">3. Neuer Termin / 別の日時を提案する</span></div>
+      <div class="be-text">
+        Sehr geehrte Frau Berg,<br>
+        <span class="be-de">ich schreibe Ihnen wegen unseres Termins am Mittwoch.</span><span class="be-vn">水曜日のお約束についてご連絡いたします。</span>
+        <span class="be-de">Ich kann leider nicht kommen, weil ich arbeiten muss.</span><span class="be-vn">申し訳ありませんが、仕事のため伺えません。</span>
+        <span class="be-de">Können wir uns am Freitag um 14:00 Uhr treffen?</span><span class="be-vn">金曜日の14時にお会いできますか。</span>
+        <div class="be-schluss">Ich freue mich auf Ihre Antwort.<br>Mit freundlichen Grüßen<br>Aoi Suzuki</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 12</span>
+    <span>Seite 5 / 6</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 6 (Freies Sprechen + Abschlussaufgabe + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 12</h1>
+      <h2>Freies Sprechen &amp; Finale / 会話とまとめ</h2>
+    </div>
+    <div class="badge">A1 · Lektion 12</div>
+  </div>
+
+  <!-- Freies Sprechen -->
+  <div class="section-title">🃏 Freies Sprechen / 自由に話そう</div>
+  <div class="tip-box">
+    <div class="tip-de">Beantworte die Frage sofort und vollständig — du hast nur 30 Sekunden!</div>
+    <div class="tip-vn">30秒以内に文を最後まで声に出して答えましょう。</div>
+  </div>
+  <div class="karten-grid">
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 1</div>
+      <div class="wort-pill">müssen</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Was musst du diese Woche noch machen?</div>
+      <div class="anweisung-vn">今週はあと何をしなければなりませんか。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 2</div>
+      <div class="wort-pill">Lieblingstag</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Was ist dein Lieblings-Wochentag? Warum?</div>
+      <div class="anweisung-vn">いちばん好きなのは何曜日ですか。なぜですか。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 3</div>
+      <div class="wort-pill">Termin</div>
+      <div class="prompt-row"><span class="prompt-tag satz">Vorschlag</span></div>
+      <div class="anweisung-de">Du kannst am Mittwoch nicht kommen. Schlage in der Sie-Form Donnerstag um 10 Uhr vor.</div>
+      <div class="anweisung-vn">水曜日は来られません。木曜の午前10時を提案しましょう。丁寧に尋ねるには Passt Ihnen …?（～はご都合がよいですか。）を使います。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 4</div>
+      <div class="wort-pill">am + müssen</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Satz</span></div>
+      <div class="anweisung-de">Bilde einen Satz mit „am" und „müssen".</div>
+      <div class="anweisung-vn">am と müssen を使って一文作りましょう。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+  </div>
+
+  <div class="tip-box">
+    <div class="tip-de">✅ <strong>Nach dem Sprechen:</strong> Vergleiche deine Antworten mit den Beispielen bei den Lösungen. Deine Antwort darf anders sein. Prüfe: vollständiger Satz · „müssen" richtig · Infinitiv am Satzende.</div>
+    <div class="tip-vn">✅ <strong>話した後に</strong> 解答例と比べましょう。文は最後まで言えましたか。müssen の形と文末の不定形は正しいですか。内容は例と違ってもかまいません。</div>
+  </div>
+
+  <!-- Abschlussaufgabe -->
+  <div class="ubung-header">✍️ Abschlussaufgabe — Mein Wochenplan / 総合練習　私の週間予定</div>
+  <div class="ubung-body">
+    <div class="instr-de"><strong>Schreibe zuerst selbst 6–8 zusammenhängende Sätze</strong> über deine Woche. Benutze mindestens <strong>3-mal „müssen"</strong> (mindestens einmal mit einem trennbaren Verb) und mindestens <strong>3 verschiedene Wochentage mit „am"</strong>. Sieh das Modell erst danach an.</div>
+    <div class="instr-vn"><strong>まず自分で6～8文書き、</strong> 一週間の予定を紹介しましょう。使うのは <strong>müssen を3回以上</strong> （うち1回以上は分離動詞と一緒に）と、am を付けた <strong>異なる曜日を3つ以上</strong>です。書き終えてから例を見ましょう。</div>
+  </div>
+  <div class="tip-box">
+    <div class="tip-de"><strong>Modell — erst nach dem Schreiben lesen:</strong> Am Montag muss ich früh arbeiten. Am Dienstag habe ich am Abend Deutschkurs. Am Mittwoch muss ich im Supermarkt einkaufen. Am Donnerstag habe ich um 15 Uhr einen Termin. Am Freitag muss ich meine Eltern anrufen. Am Wochenende muss ich nicht früh aufstehen.</div>
+    <div class="tip-vn"><strong>作文例（書き終えてから見ましょう）</strong> 月曜日は朝早くから働かなければなりません。火曜の夜はドイツ語の授業です。水曜はスーパーで買い物をしなければなりません。木曜は15時に予約があります。金曜は両親に電話をしなければなりません。週末は早起きしなくてもかまいません。 💡 nicht müssen は「～しなくてもいい」という意味です。ここでは、週末は早起きしてもしなくてもかまいません。</div>
+  </div>
+  <div class="gram-box">
+    <h4>✅ Selbstcheck / 自己チェック</h4>
+    <div class="rule-de">□ 6–8 Sätze &nbsp; □ mindestens 3× „müssen" &nbsp; □ mindestens 3 Wochentage mit „am" &nbsp; □ mindestens 1 trennbares Verb bleibt mit „müssen" im Infinitiv zusammen &nbsp; □ Infinitiv steht am Satzende</div>
+    <div class="rule-vn">□ 6～8文 &nbsp; □ müssen を3回以上 &nbsp; □ am＋曜日を3種類以上 &nbsp; □ 分離動詞を müssen と一緒に使い、分けずに書けた &nbsp; □ 不定形は文末</div>
+  </div>
+
+  <!-- Antworten -->
+  <div class="antworten">
+    <h4>✅ Antworten / 解答</h4>
+    <p><strong>Wiederholung (Lektion 11):</strong> 1. stehe ... auf &nbsp; 2. Am Satzende / 文末 &nbsp; 3. Im geübten Satzmuster: „Ich stehe um 7 Uhr auf.“</p>
+    <p><strong>Monate nennen / 月の名前　</strong> Februar · Mai · Dezember</p>
+    <p><strong>Übung 1 (am/im):</strong> 1. am &nbsp; 2. im &nbsp; 3. am &nbsp; 4. Im &nbsp; 5. Am &nbsp; 6. am &nbsp; 7. Im &nbsp; 8. am</p>
+    <p><strong>Übung 1b (Satzbau):</strong> 1. Ich habe am Montag Deutschkurs. &nbsp; 2. Wir treffen uns am Samstag im Café. &nbsp; 3. Er arbeitet am Freitag bis 18 Uhr. &nbsp; 4. Wir fahren am Wochenende nach Hamburg. &nbsp; 5. Hast du am Mittwoch Zeit? &nbsp; 6. Ich rufe am Sonntag meine Eltern an.</p>
+    <p><strong>Game (Termin-Mix):</strong> 1. Du musst am Mittwoch einkaufen. &nbsp; 2. Ich muss am Montag aufstehen. &nbsp; 3. Wir müssen am Freitag aufräumen. &nbsp; 4. Er muss am Samstag anfangen. &nbsp; 5. Ihr müsst am Dienstag anrufen. &nbsp; 6. Sie müssen am Donnerstag aufhören. &nbsp; 7. Er muss am Montag anrufen. &nbsp; 8. Wir müssen am Mittwoch einkaufen. &nbsp; 9. Du musst am Freitag aufstehen. &nbsp; 10. Ihr müsst am Donnerstag anfangen. &nbsp; 11. Ich muss am Samstag aufhören. &nbsp; 12. Sie müssen am Dienstag aufräumen.</p>
+    <p><strong>Übung 2 (Sandwich-Check):</strong> 1. ✅ richtig &nbsp; 2. falsch → „Du musst um 6 Uhr aufstehen." &nbsp; 3. falsch → „Er muss am Samstag einkaufen." &nbsp; 4. ✅ richtig &nbsp; 5. falsch → „Ihr müsst um 17 Uhr anrufen." &nbsp; 6. ✅ richtig</p>
+    <p><strong>Leseverständnis:</strong> 1. b) um 8 Uhr &nbsp; 2. a) arbeiten und einkaufen &nbsp; 3. c) am Mittwoch um 15 Uhr &nbsp; 4. a) ihre Eltern &nbsp; 5. c) Sie räumt die Wohnung auf. &nbsp; 6. a) Sie hat frei.</p>
+    <p><strong>Freie Zusatzfrage:</strong> Individuelle Antwort. Vergleiche mit dem Modell und prüfe selbst: am + Wochentag · passende Form von „müssen“ · Infinitiv am Satzende · trennbares Verb bleibt mit „müssen“ zusammen.</p>
+    <p><strong>Freies Sprechen / 解答例（ほかの答えも可能です）</strong> Karte 1: Ich muss noch einkaufen. &nbsp; Karte 2: Mein Lieblingstag ist Freitag. Am Freitag höre ich früh auf. &nbsp; Karte 3: Ich kann am Mittwoch leider nicht kommen. Passt Ihnen Donnerstag um 10 Uhr? &nbsp; Karte 4: Ich muss am Montag früh aufstehen.</p>
+    <p><strong>Abschlussaufgabe:</strong> Individuelle Lösung. Erst selbst schreiben, danach mit dem Modell vergleichen und den Selbstcheck durchführen.</p>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 12 · お疲れさまでした！</span>
+    <span>Seite 6 / 6</span>
+  </div>
+</div>
+
+</body>
+</html>

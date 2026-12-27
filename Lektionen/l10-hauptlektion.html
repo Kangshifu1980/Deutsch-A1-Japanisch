@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch A1 — Lektion 10</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 8mm 13mm 4mm 13mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.plural { display:inline-block; background:#fef9c3; color:#854d0e; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 4px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 90px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 5px 9px; margin-bottom: 4px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0 6px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 1px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 5px 8px; margin-bottom: 4px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 2px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 5px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 5px 9px; margin: 4px 0; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.2; font-size: 11px; }
+.compact .doc-header { padding-bottom: 3px; margin-bottom: 5px; }
+.compact .section-title { margin: 5px 0 3px 0; }
+.compact table { margin-bottom: 3px; }
+.compact table.vocab th, .compact table.vocab td { padding: 2px 5px; }
+.compact .gram-box { padding: 4px 8px; margin-bottom: 3px; }
+.compact .tip-box { padding: 3px 7px; margin: 2px 0; }
+.compact .warn-box { padding: 3px 7px; margin: 2px 0 5px 0; }
+.compact .ubung-header { padding: 2px 8px; }
+.compact .ubung-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .fill-line { margin-bottom: 1px; }
+.compact .footer { margin-top: 3px; padding-top: 2px; }
+.compact .phon-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .kultur-box { padding: 4px 9px; margin: 3px 0 5px 0; }
+.compact .dialog-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .lese-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .mc-block { margin-bottom: 3px; }
+.compact .mc-optionen { margin-bottom: 4px; }
+.compact .ha-box { padding: 4px 9px; }
+.compact .antworten { padding: 4px 9px; }
+.compact .wiederholung-box { padding: 4px 9px; margin-bottom: 5px; }
+.compact .karten-grid { margin-top: 3px; gap: 6px; }
+.compact .sprech-karte { padding: 5px 7px; }
+.compact .sprech-karte .karte-num { padding: 1px 7px; margin-bottom: 3px; }
+.compact .sprech-karte .wort-pill { font-size: 11.5px; padding: 2px 5px; margin-bottom: 3px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 3px; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 3px; }
+.compact .gegenteile-box { padding: 5px 10px; margin-bottom: 4px; }
+.compact .wortsalat-item { margin-bottom: 4px; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .gegenteile-box: Zuordnungsspiel (wiederverwendet für Möbel-Zimmer-Matching) ===== */
+.gegenteile-box { border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 12px; background: #fafafa; margin-bottom: 5px; }
+.gegenteile-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 18px; }
+.gegenteile-spalte-label { font-size: 9px; text-transform: uppercase; letter-spacing: 0.4px; color: #94a3b8; font-weight: 700; margin-bottom: 3px; }
+.gt-item { display: flex; align-items: center; gap: 6px; font-size: 10.5px; margin-bottom: 3px; }
+.gt-chip { display: inline-block; background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; font-weight: 700; font-size: 10px; padding: 2px 8px; border-radius: 6px; min-width: 18px; text-align: center; }
+.gt-letter { display: inline-block; background: #fce7f3; border: 1px solid #f9a8d4; color: #9d174d; font-weight: 700; font-size: 10px; padding: 2px 8px; border-radius: 6px; min-width: 18px; text-align: center; }
+.gt-blank { border-bottom: 1px solid #94a3b8; min-width: 26px; display: inline-block; text-align: center; }
+
+/* ===== .wortsalat: Satzbau-Scramble ===== */
+.wortsalat-item { margin-bottom: 6px; }
+.wortsalat-num { font-weight: 700; color: #64748b; margin-right: 4px; font-size: 10.5px; }
+.wortsalat-situation { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 2px; margin-left: 20px; }
+.wortsalat-woerter { display: inline-flex; gap: 4px; flex-wrap: wrap; vertical-align: middle; }
+.wort-chip { display: inline-block; background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; font-size: 10px; font-weight: 600; padding: 2px 7px; border-radius: 6px; }
+.wortsalat-answer-row { display: flex; align-items: center; gap: 6px; margin-top: 2px; margin-left: 20px; }
+.wortsalat-arrow { color: #94a3b8; font-weight: 700; }
+
+/* Kompakte passive Verständnishilfe – sonstiges Original-Layout unverändert */
+.passiv-hilfe{border:.5px solid #cbd5e1;border-radius:5px;overflow:hidden;margin:2px 0 4px;font-size:9.2px;background:#fff}
+.passiv-hilfe-title{background:#f8fafc;color:#64748b;font-size:8.8px;font-weight:700;padding:2px 6px;border-bottom:.5px solid #e2e8f0}
+.passiv-hilfe-grid{display:grid;grid-template-columns:1fr 1fr}
+.passiv-hilfe-item{display:grid;grid-template-columns:46% 54%;gap:4px;padding:1.5px 6px;border-bottom:.5px solid #eef2f7}
+.passiv-hilfe-item:nth-child(odd){border-right:.5px solid #eef2f7}
+.passiv-hilfe .pw{font-weight:600;color:#374151}.passiv-hilfe .pv{color:#0f766e}
+
+
+/* ===== Ergänzungen L10 FINAL ===== */
+.core-box{background:#eef6ff;border-left:4px solid #2563eb;border-radius:0 7px 7px 0;padding:6px 10px;margin:5px 0 7px;font-size:10px}
+.core-box .title{font-weight:800;color:#1e40af;margin-bottom:3px}
+.step-box{border:1px solid #93c5fd;border-radius:8px;background:#f8fbff;padding:7px 10px;margin:5px 0}
+.step-row{display:grid;grid-template-columns:34px 1fr;gap:7px;align-items:start;margin:3px 0;font-size:10px}
+.step-num{background:#2563eb;color:#fff;border-radius:20px;text-align:center;font-weight:800;padding:2px 0}
+.chunk-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px;margin:5px 0}
+.chunk{border:1px solid #bfdbfe;background:#eff6ff;border-radius:7px;padding:5px 7px;font-size:10px;text-align:center;font-weight:700;color:#1e3a8a}
+.plus-box{background:#fff7ed;border-left:3px solid #f97316;border-radius:0 6px 6px 0;padding:5px 8px;margin:4px 0;font-size:9.7px}
+.selfcheck{background:#f0fdf4;border:1px solid #86efac;border-radius:7px;padding:7px 10px;margin:5px 0;font-size:10px}
+.selfcheck h4{color:#166534;margin:0 0 4px;font-size:10.5px}
+.game-box{border:1px solid #c4b5fd;border-radius:8px;background:#faf5ff;padding:7px 10px;margin:5px 0}
+.game-box h4{color:#6d28d9;margin:0 0 4px;font-size:10.5px}
+.floorplan{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:5px 0}
+.room{border:1px solid #cbd5e1;border-radius:8px;background:#fff;padding:6px 8px;font-size:10px;min-height:52px}
+.room b{color:#1e3a8a}
+.live-box{background:#fdf4ff;border-left:3px solid #c026d3;border-radius:0 6px 6px 0;padding:5px 8px;margin:4px 0;font-size:9.8px}
+.read-tip{background:#ecfeff;border-left:3px solid #0891b2;border-radius:0 6px 6px 0;padding:5px 8px;margin:4px 0;font-size:9.7px}
+.answer-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+@media print{.page{min-height:297mm}}
+</style><style>
+body {font-family:"Segoe UI","Yu Gothic","Noto Sans CJK JP",sans-serif}
+.ipa,.phonetik {font-family:"Segoe UI","Doulos SIL","Yu Gothic",sans-serif; white-space:normal}
+.ipa {font-weight:400; color:#475569}
+table.vocab th {white-space:normal}
+.wuerfel-zeile .ipa {display:block}
+@media screen and (max-width:820px) {
+  .page,.page.compact {width:100%; min-height:0; min-width:0; padding:18px 12px}
+  table {max-width:100%; overflow-wrap:anywhere}
+  table.vocab colgroup col {width:auto !important}
+  table.vocab td,.vocab th {padding-inline:4px}
+  .mini-clock-grid,.karten-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mini-clock-item svg {max-width:100%}
+  .two-col,.gegenteile-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wuerfel-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .wuerfel-spalte {overflow-wrap:anywhere}
+  .wuerfel-kombi .blank-long {min-width:0; width:100%}
+  .blank,.blank-long,.blank-xl {max-width:100%}
+  .fill-line {flex-wrap:wrap}
+}
+</style>
+<style>@page{size:A4;margin:0} @media print{html,body{margin:0!important;padding:0!important}.page{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;break-after:page!important}.page:last-of-type{break-after:auto!important}.page:nth-of-type(1){zoom:0.91}.page:nth-of-type(2){zoom:0.91}}</style></head><body>
+<div class="page compact">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 10</h1>
+      <h2>Die Wohnung · 住まい</h2>
+    </div>
+    <div class="badge">A1 · 第10課 · 自習用</div>
+  </div>
+  
+<div class="section-title">⏱️ WIEDERHOLUNG LEKTION 9 / 第9課の復習</div>
+<div class="wiederholung-box">
+  <div class="wh-title">Warm-up: möchten · kostet/kosten · Akkusativ</div>
+  <div class="wiederholung-grid" style="grid-template-columns:repeat(4,1fr);">
+    <div class="wh-item"><div class="wh-laut">möchten</div><div class="wh-mund">Ich ___ den Pullover.</div><div class="wh-beispiel">主語は ich です。</div></div>
+    <div class="wh-item"><div class="wh-laut">Preis</div><div class="wh-mund">Die Schuhe ___ 50 Euro.</div><div class="wh-beispiel">靴は複数形です。</div></div>
+    <div class="wh-item"><div class="wh-laut">Preisfrage</div><div class="wh-mund">Wie viel ___ der Pullover?</div><div class="wh-beispiel">セーターは単数形です。</div></div>
+    <div class="wh-item"><div class="wh-laut">4格</div><div class="wh-mund">Ich möchte ___ Pullover. (der)</div><div class="wh-beispiel">定冠詞を入れましょう。</div></div>
+  </div>
+</div>
+
+<div class="section-title">🎯 Lernziele / 学習目標</div>
+<div class="lernziele">
+  <p class="de">Nach dieser Lektion kannst du:</p>
+  <p class="de">✔ Zimmer und wichtige Möbel benennen <span class="vn">— 部屋や身近な家具の名前を言える。</span></p>
+  <p class="de">✔ mit <b>Wo?</b> nach einem Ort fragen und mit <b>in / an / auf + Dativ</b> antworten <span class="vn">— Wo? で場所を尋ね、in・an・auf と3格で答えられる。</span></p>
+  <p class="de">✔ <b>im / am</b> richtig verwenden <span class="vn">— im と am を正しく使える。</span></p>
+  <p class="de">✔ Möbel aktiv mit <b>stehen / liegen / hängen</b> beschreiben <span class="vn">— stehen、liegen、hängen で家具の位置や置き方を説明できる。</span></p>
+</div>
+
+<div class="section-title">🔊 Aussprache-Minute / 発音練習</div>
+<div class="phon-box">
+  <div class="phon-title">„au“ in Haus</div>
+  <div class="phon-de">Sprich <b>Haus</b> wie einen gleitenden Laut: a → u. Wiederhole: Haus · Frau · kaufen.</div>
+  <div class="phon-vn">au は二重母音 [aʊ̯] です。「ア」から唇を丸めて「ウ」へ滑らかに移り、1音節で発音しましょう。Haus [haʊ̯s]、Frau [fʁaʊ̯]、kaufen [ˈkaʊ̯fn̩] で練習します。</div>
+</div>
+
+<div class="section-title">📚 Wortschatz-Tabelle: Zimmer / 語彙表　部屋</div>
+  <table class="vocab">
+    <colgroup><col style="width:20%"><col style="width:18%"><col style="width:37%"><col style="width:25%"></colgroup>
+    <thead><tr><th>Zimmer</th><th>発音記号・単数形と複数形</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+    <tbody>
+      <tr><td>🍳 <span class="die">die</span>Küche</td><td class="phonetik">[diː ˈkʏçə]<br>die Küchen [diː ˈkʏçn̩]</td><td>Die Küche is<strong>t</strong> klein. <span class="vn-word">台所は狭いです。</span></td><td class="vn-word">台所</td></tr>
+      <tr><td>🛋️ <span class="das">das</span>Wohnzimmer</td><td class="phonetik">[das ˈvoːnˌt͡sɪmɐ]<br>die Wohnzimmer [diː ˈvoːnˌt͡sɪmɐ]</td><td>Das Wohnzimmer is<strong>t</strong> groß. <span class="vn-word">居間は広いです。</span></td><td class="vn-word">居間</td></tr>
+      <tr><td>🛏️ <span class="das">das</span>Schlafzimmer</td><td class="phonetik">[das ˈʃlaːfˌt͡sɪmɐ]<br>die Schlafzimmer [diː ˈʃlaːfˌt͡sɪmɐ]</td><td>Das Schlafzimmer is<strong>t</strong> ruhig. <span class="vn-word">寝室は静かです。</span></td><td class="vn-word">寝室</td></tr>
+      <tr><td>🛁 <span class="das">das</span>Ba<strong>d</strong></td><td class="phonetik">[das baːt]<br>die Bäder [diː ˈbɛːdɐ]</td><td>Das Ba<strong>d</strong> is<strong>t</strong> modern. <span class="vn-word">浴室はモダンです。</span></td><td class="vn-word">浴室</td></tr>
+      <tr><td>🚪 <span class="der">der</span>Flur</td><td class="phonetik">[deːɐ̯ fluːɐ̯]<br>die Flure [diː ˈfluːʁə]</td><td>Der Flur is<strong>t</strong> lang. <span class="vn-word">廊下は長いです。</span></td><td class="vn-word">廊下</td></tr>
+      <tr><td>💻 <span class="das">das</span>Arbeitszimmer</td><td class="phonetik">[das ˈaʁbaɪ̯t͡sˌt͡sɪmɐ]<br>die Arbeitszimmer [diː ˈaʁbaɪ̯t͡sˌt͡sɪmɐ]</td><td>Das Arbeitszimmer is<strong>t</strong> hell. <span class="vn-word">書斎は明るいです。</span></td><td class="vn-word">書斎、仕事部屋</td></tr>
+      <tr><td>🌿 <span class="der">der</span>Balkon</td><td class="phonetik">[deːɐ̯ balˈkoːn]<br>die Balkone [diː balˈkoːnə]</td><td>Der Balkon is<strong>t</strong> schön. <span class="vn-word">バルコニーはすてきです。</span></td><td class="vn-word">バルコニー</td></tr>
+    </tbody>
+  </table>
+  <div class="tip-box">
+    <div class="tip-de">💡 Wohnungstypen: <span class="die">die</span>Wohnung [diː ˈvoːnʊŋ] 集合住宅の一戸 · die Wohnungen [diː ˈvoːnʊŋən] · <span class="das">das</span>Hau<strong>s</strong> [das haʊ̯s] 家 · die Häuser [diː ˈhɔʏ̯zɐ] · <span class="die">die</span>WG [diː veːˈɡeː] ルームシェア · die WGs [diː veːˈɡeːs]（Wohngemeinschaft の略）</div>
+    <div class="tip-vn">💡 住まいや暮らし方を表す3つの言葉です。</div>
+  </div>
+
+  <!-- Wortschatz Möbel -->
+  <div class="section-title">📚 Wortschatz-Tabelle: Möbel / 語彙表　家具</div>
+  <table class="vocab">
+    <colgroup><col style="width:18%"><col style="width:16%"><col style="width:41%"><col style="width:25%"></colgroup>
+    <thead><tr><th>Möbelstück</th><th>発音記号・単数形と複数形</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+    <tbody>
+      <tr><td>🍽️ <span class="der">der</span>Ti<strong>sch</strong></td><td class="phonetik">[deːɐ̯ tɪʃ]<br>die Tische [diː ˈtɪʃə]</td><td>Der Ti<strong>sch</strong> steh<strong>t</strong> in der Küche. <span class="vn-word">テーブルは台所にあります。</span></td><td class="vn-word">テーブル</td></tr>
+      <tr><td>🪑 <span class="der">der</span>Stuhl</td><td class="phonetik">[deːɐ̯ ʃtuːl]<br>die Stühle [diː ˈʃtyːlə]</td><td>Der Stuhl steh<strong>t</strong> am Tisch. <span class="vn-word">椅子はテーブルのそばにあります。</span></td><td class="vn-word">椅子</td></tr>
+      <tr><td>🛏️ <span class="das">das</span>Be<strong>tt</strong></td><td class="phonetik">[das bɛt]<br>die Betten [diː ˈbɛtn̩]</td><td>Das Be<strong>tt</strong> steh<strong>t</strong> im Schlafzimmer. <span class="vn-word">ベッドは寝室にあります。</span></td><td class="vn-word">ベッド</td></tr>
+      <tr><td>🚪 <span class="der">der</span>Schra<strong>nk</strong></td><td class="phonetik">[deːɐ̯ ʃʁaŋk]<br>die Schränke [diː ˈʃʁɛŋkə]</td><td>Der Schra<strong>nk</strong> steh<strong>t</strong> im Schlafzimmer. <span class="vn-word">戸棚は寝室にあります。</span></td><td class="vn-word">戸棚、たんす</td></tr>
+      <tr><td>🛋️ <span class="das">das</span>Sofa</td><td class="phonetik">[das ˈzoːfa]<br>die Sofas [diː ˈzoːfas]</td><td>Das Sofa steh<strong>t</strong> im Wohnzimmer. <span class="vn-word">ソファは居間にあります。</span></td><td class="vn-word">ソファ</td></tr>
+      <tr><td>💡 <span class="die">die</span>Lampe</td><td class="phonetik">[diː ˈlampə]<br>die Lampen [diː ˈlampn̩]</td><td>Die Lampe häng<strong>t</strong> an der Wan<strong>d</strong>. <span class="vn-word">ランプは壁に掛かっています。</span></td><td class="vn-word">ランプ</td></tr>
+      <tr><td>📚 <span class="das">das</span>Regal</td><td class="phonetik">[das ʁeˈɡaːl]<br>die Regale [diː ʁeˈɡaːlə]</td><td>Das Regal steh<strong>t</strong> im Wohnzimmer. <span class="vn-word">棚は居間にあります。</span></td><td class="vn-word">棚</td></tr>
+      <tr><td>🟫 <span class="der">der</span>Teppi<strong>ch</strong></td><td class="phonetik">[deːɐ̯ ˈtɛpɪç]<br>die Teppiche [diː ˈtɛpɪçə]</td><td>Der Teppi<strong>ch</strong> lieg<strong>t</strong> auf dem Boden. <span class="vn-word">じゅうたんは床に敷いてあります。</span></td><td class="vn-word">じゅうたん</td></tr>
+      <tr><td>🧱 <span class="die">die</span>Wan<strong>d</strong></td><td class="phonetik">[diː vant]<br>die Wände [diː ˈvɛndə]</td><td>Die Wan<strong>d</strong> is<strong>t</strong> weiß. <span class="vn-word">壁は白いです。</span></td><td class="vn-word">壁</td></tr>
+      <tr><td>⬜ <span class="der">der</span>Boden</td><td class="phonetik">[deːɐ̯ ˈboːdn̩]<br>die Böden [diː ˈbøːdn̩]</td><td>Der Boden is<strong>t</strong> warm. <span class="vn-word">床は暖かいです。</span></td><td class="vn-word">床</td></tr>
+    </tbody>
+  </table>
+
+
+  <div class="footer"><span>Deutsch A1 · Lektion 10</span><span>Seite 1 / 5</span></div>
+</div>
+
+<div class="page compact">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 10</h1>
+      <h2>Wo? · 3格（Dativ）と stehen・liegen・hängen</h2>
+    </div>
+    <div class="badge">A1 · 第10課 · 自習用</div>
+  </div>
+  
+<div class="section-title">🔧 KERN — stehen · liegen · hängen</div>
+<div class="core-box"><div class="title">Diese drei Verben sind AKTIV.</div>
+Du sollst Möbel nicht immer nur mit <b>sein</b> beschreiben. Im Deutschen sagt man sehr oft:
+<b>Der Tisch steht.</b> · <b>Der Teppich liegt.</b> · <b>Die Lampe hängt.</b>
+</div>
+<table class="konj">
+<thead><tr><th class="pronomen-col">Verb / 動詞</th><th>Bedeutung / 意味</th><th>3. Person Singular / 三人称単数</th><th>3. Person Plural / 三人称複数</th></tr></thead>
+<tbody>
+<tr><td class="pronomen">stehen <span class="ipa">[ˈʃteːən]</span><br>立っている、置いてある</td><td><b>aufrecht stehen</b><br><span class="vn-word">例：Der Tisch steht in der Küche.</span></td><td><b>steht <span class="ipa">[ʃteːt]</span></b></td><td><b>stehen <span class="ipa">[ˈʃteːən]</span></b></td></tr>
+<tr><td class="pronomen">liegen <span class="ipa">[ˈliːɡn̩]</span><br>横たわっている、平らに置いてある</td><td><b>flach liegen</b><br><span class="vn-word">例：Die Zeitung liegt auf dem Tisch.</span></td><td><b>liegt <span class="ipa">[liːkt]</span></b></td><td><b>liegen <span class="ipa">[ˈliːɡn̩]</span></b></td></tr>
+<tr><td class="pronomen">hängen <span class="ipa">[ˈhɛŋən]</span><br>掛かっている</td><td><b>aufgehängt sein</b><br><span class="vn-word">例：Die Lampe hängt an der Wand.</span></td><td><b>hängt <span class="ipa">[hɛŋt]</span></b></td><td><b>hängen <span class="ipa">[ˈhɛŋən]</span></b></td></tr>
+</tbody></table>
+<div class="tip-box"><div class="tip-de">💡 <b>Merkhilfe:</b> <b>stehen</b> → aufrecht · <b>liegen</b> → flach · <b>hängen</b> → aufgehängt.</div>
+<div class="tip-vn">💡 <b>覚え方</b> <b>stehen</b> → 立ててある・家具が据えてある · <b>liegen</b> → 平らに置いてある · <b>hängen</b> → 掛かっている。</div></div>
+
+<div class="section-title">🧱 Zuerst lernen: Ortsbausteine / まず覚えたい場所の表現</div>
+<div class="chunk-grid">
+  <div class="chunk">im Wohnzimmer <span class="ipa">[ɪm ˈvoːnˌt͡sɪmɐ]</span></div><div class="chunk">im Schlafzimmer <span class="ipa">[ɪm ˈʃlaːfˌt͡sɪmɐ]</span></div><div class="chunk">in der Küche <span class="ipa">[ɪn deːɐ̯ ˈkʏçə]</span></div>
+  <div class="chunk">auf dem Tisch <span class="ipa">[aʊ̯f deːm tɪʃ]</span></div><div class="chunk">auf dem Boden <span class="ipa">[aʊ̯f deːm ˈboːdn̩]</span></div><div class="chunk">an der Wand <span class="ipa">[an deːɐ̯ vant]</span></div>
+</div>
+<div class="core-box"><div class="title">Sprich die sechs Bausteine laut. / 6つの表現を声に出して読みましょう。</div>
+<div><b>DE:</b> Du musst die Dativ-Regel noch nicht erklären können. Zuerst sollen die Formen vertraut klingen.</div>
+<div class="vn-word"><b>日本語　</b> まずは一まとまりで言えるようにしましょう。3格の仕組みは次に学びます。</div>
+</div>
+
+<div class="section-title">📖 KERN — Die Dativ-Maschine: WO?</div>
+<div class="step-box">
+  <div class="step-row"><div class="step-num">1</div><div><b>DE:</b> Frage: <b>WO?</b> (= an welchem Ort?)<br>Bei Ortsangaben mit <b>in, an und auf</b> steht in diesen Wo?-Antworten der <b>Dativ</b>.<br><span class="vn-word"><b>日本語　</b> 疑問詞 <b>WO?</b> は「どこに」という意味です。物の位置を in、an、auf で表すときに使うのは3格です。ドイツ語での呼び名は <b>Dativ</b>.</span></div></div>
+  <div class="step-row"><div class="step-num">2</div><div><b>DE:</b> Wähle die Bedeutung: <b>in</b> = innen · <b>an</b> = an einer Seite / bei etwas · <b>auf</b> = oben auf einer Oberfläche.<br><span class="vn-word"><b>日本語　</b> 場所に合う前置詞を選びましょう。 <b>in</b> ＝ 中に · <b>an</b> ＝ そばに、接して（an der Wand は「壁に」） · <b>auf</b> ＝ 表面に。</span></div></div>
+  <div class="step-row"><div class="step-num">3</div><div><b>DE:</b> Artikel im Dativ: <b>der → dem</b> · <b>die → der</b> · <b>das → dem</b>.<br><span class="vn-word"><b>日本語　</b> 3格の定冠詞は次のように変わります。 <b>der → dem</b> · <b>die → der</b> · <b>das → dem</b>.</span></div></div>
+  <div class="step-row"><div class="step-num">4</div><div><b>DE:</b> Kurzform: <b>in + dem = im</b> · <b>an + dem = am</b>. <b>auf dem</b> bleibt getrennt.<br><span class="vn-word"><b>日本語　</b> 前置詞と冠詞をまとめた形も覚えましょう。 <b>in + dem = im</b> · <b>an + dem = am</b>. <b>auf dem</b> は分けて書きます。</span></div></div>
+</div>
+<table class="konj">
+<thead><tr><th class="pronomen-col">Nomen</th><th>WO?</th><th>Beispiel</th></tr></thead>
+<tbody>
+<tr><td class="pronomen">der Tisch</td><td>dem Tisch</td><td>auf <b>dem Tisch</b></td></tr>
+<tr><td class="pronomen">die Küche</td><td>der Küche</td><td>in <b>der Küche</b></td></tr>
+<tr><td class="pronomen">das Zimmer</td><td>dem Zimmer</td><td>in <b>dem Zimmer → im Zimmer</b></td></tr>
+</tbody></table>
+<div class="plus-box"><b>PLUS:</b> Plural <b>den + -n</b> und unbestimmte Artikel <b>einem / einer</b>. Du darfst sie in Texten sehen; der Kern von L10 ist zuerst der bestimmte Artikel im Singular.<br><span class="vn-word"><b>日本語　</b> 3格の複数形 <b>den + -n</b> と不定冠詞 <b>einem / einer</b> は発展内容です。まずは単数の定冠詞を練習しましょう。3格複数では名詞の語尾に原則 -n を付けますが、すでに -n または -s で終わる場合は付けません。</span></div>
+<div class="warn-box"><div class="wb-title">⚠️ Wichtig</div><div class="wb-de">In L10 üben wir nur <b>WO?</b>. <b>Wohin?</b> kommt später.</div><div class="wb-vn">この課の練習は <b>WO?</b> （どこにありますか）です。 <b>Wohin?</b> （どこへ）は後の課で学びます。</div></div>
+
+<div class="section-title">✏️ Geführte Übung / ヒント付き練習</div><div class="rule-vn">Bでは stehen・liegen・hängen を主語に合わせて使いましょう。das Bild（絵）→ die Bilder、die Zeitung（新聞）→ die Zeitungen</div>
+<div class="ubung-header">A — Artikel bilden / 冠詞または前置詞と冠詞の縮約形を入れよう</div><div class="ubung-body">
+<div class="fill-line"><span class="num">1.</span> auf + der Tisch → auf <span class="blank"></span> Tisch</div>
+<div class="fill-line"><span class="num">2.</span> in + die Küche → in <span class="blank"></span> Küche</div>
+<div class="fill-line"><span class="num">3.</span> in + das Zimmer → <span class="blank"></span> Zimmer</div>
+<div class="fill-line"><span class="num">4.</span> an + die Wand → an <span class="blank"></span> Wand</div>
+<div class="fill-line"><span class="num">5.</span> auf + der Boden → auf <span class="blank"></span> Boden</div>
+<div class="fill-line"><span class="num">6.</span> an + der Tisch → <span class="blank"></span> Tisch</div>
+<div class="fill-line"><span class="num">7.</span> in + das Schlafzimmer → <span class="blank"></span> Schlafzimmer</div>
+<div class="fill-line"><span class="num">8.</span> in + die Wohnung → in <span class="blank"></span> Wohnung</div>
+</div>
+<div class="ubung-header">B — Verb + Ort / 動詞と場所の表現</div><div class="ubung-body">
+<div class="fill-line"><span class="num">1.</span> Der Tisch <span class="blank"></span> in der Küche.</div>
+<div class="fill-line"><span class="num">2.</span> Der Teppich <span class="blank"></span> auf dem Boden.</div>
+<div class="fill-line"><span class="num">3.</span> Die Lampe <span class="blank"></span> an der Wand.</div>
+<div class="fill-line"><span class="num">4.</span> Die Stühle <span class="blank"></span> am Tisch.</div>
+<div class="fill-line"><span class="num">5.</span> Das Bett <span class="blank"></span> im Schlafzimmer.</div>
+<div class="fill-line"><span class="num">6.</span> Die Bilder <span class="blank"></span> an der Wand.</div>
+<div class="fill-line"><span class="num">7.</span> Die Zeitung <span class="blank"></span> auf dem Tisch.</div>
+<div class="fill-line"><span class="num">8.</span> Das Sofa <span class="blank"></span> im Wohnzimmer.</div>
+</div>
+
+  <div class="footer"><span>Deutsch A1 · Lektion 10</span><span>Seite 2 / 5</span></div>
+</div>
+
+<div class="page compact">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 10</h1>
+      <h2>in · an · auf · Wohnungsdetektiv</h2>
+    </div>
+    <div class="badge">A1 · 第10課 · 自習用</div>
+  </div>
+  
+<div class="section-title">📖 in · an · auf — Bedeutung</div>
+<table class="vocab"><thead><tr><th>Präposition / 前置詞</th><th>Bedeutung / 意味</th><th>Beispiele / 例</th></tr></thead>
+<tbody>
+<tr><td><b>in</b></td><td><b>innen</b><br><span class="vn-word">中に</span></td><td>in der Küche · im Zimmer</td></tr>
+<tr><td><b>an</b></td><td><b>an einer Seite / bei etwas</b><br><span class="vn-word">そばに、接して（an der Wand は「壁に」）</span></td><td>an der Wand · am Tisch</td></tr>
+<tr><td><b>auf</b></td><td><b>oben auf einer Oberfläche</b><br><span class="vn-word">表面に</span></td><td>auf dem Tisch · auf dem Boden</td></tr>
+</tbody></table>
+<div class="tip-box"><div class="tip-de">💡 Denke in Bildern: <b>in = Box</b> · <b>an = Wand</b> · <b>auf = Tischplatte</b>.</div><div class="tip-vn">💡 場所を思い浮かべましょう。 <b>in ＝ 箱の中に</b> · <b>an ＝ 壁に接して、そばに</b> · <b>auf ＝ テーブルの上に</b>.</div></div>
+
+<div class="game-box"><h4>🕵️ SELBSTLERN-SPIEL — Wohnungsdetektiv</h4>
+<div class="floorplan">
+<div class="room"><b>🍳 Küche</b><br>🍽️ Tisch · 🪑 Stuhl</div>
+<div class="room"><b>🛋️ Wohnzimmer</b><br>🛋️ Sofa · 🟫 Teppich (auf dem Boden) · 💡 Lampe (an der Wand)</div>
+<div class="room"><b>🛏️ Schlafzimmer</b><br>🛏️ Bett · 🚪 Schrank</div>
+<div class="room"><b>🚪 Flur</b><br>keine Möbel im Plan</div>
+</div>
+<div class="small"><b>Welche Aussagen passen?</b> Korrigiere die falschen Sätze.<br><span class="vn-word">図と合っている文はどれですか。合っていない文は直しましょう。</span></div>
+<div class="fill-line"><span class="num">1.</span> Das Bett steht im Wohnzimmer. → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">2.</span> Der Tisch steht in der Küche. → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">3.</span> Der Teppich liegt auf dem Boden im Wohnzimmer. → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">4.</span> Die Lampe hängt an der Wand im Wohnzimmer. → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">5.</span> Das Sofa steht im Schlafzimmer. → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">6.</span> Der Schrank steht im Schlafzimmer. → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">7.</span> Der Stuhl steht im Flur. → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">8.</span> Das Sofa steht im Wohnzimmer. → <span class="blank-xl"></span></div>
+</div>
+
+<div class="section-title">🧩 Satzbau</div>
+<div class="ubung-header">Bilde Sätze und beginne jeweils mit dem Subjekt. / 主語から始めて語句を並べ替えましょう。動詞は2番目です。</div>
+<div class="ubung-body">
+<div class="wortsalat-item"><span class="wortsalat-num">1.</span> <span class="wortsalat-woerter"><span class="wort-chip">in der Küche</span><span class="wort-chip">der Tisch</span><span class="wort-chip">steht</span></span><div class="wortsalat-answer-row">→ <span class="blank-xl"></span></div></div>
+<div class="wortsalat-item"><span class="wortsalat-num">2.</span> <span class="wortsalat-woerter"><span class="wort-chip">steht</span><span class="wort-chip">das Sofa</span><span class="wort-chip">im Wohnzimmer</span></span><div class="wortsalat-answer-row">→ <span class="blank-xl"></span></div></div>
+<div class="wortsalat-item"><span class="wortsalat-num">3.</span> <span class="wortsalat-woerter"><span class="wort-chip">auf dem Tisch</span><span class="wort-chip">liegt</span><span class="wort-chip">die Zeitung</span></span><div class="wortsalat-answer-row">→ <span class="blank-xl"></span></div></div>
+<div class="wortsalat-item"><span class="wortsalat-num">4.</span> <span class="wortsalat-woerter"><span class="wort-chip">hängt</span><span class="wort-chip">an der Wand</span><span class="wort-chip">die Lampe</span></span><div class="wortsalat-answer-row">→ <span class="blank-xl"></span></div></div>
+<div class="wortsalat-item"><span class="wortsalat-num">5.</span> <span class="wortsalat-woerter"><span class="wort-chip">am Tisch</span><span class="wort-chip">der Stuhl</span><span class="wort-chip">steht</span></span><div class="wortsalat-answer-row">→ <span class="blank-xl"></span></div></div>
+<div class="wortsalat-item"><span class="wortsalat-num">6.</span> <span class="wortsalat-woerter"><span class="wort-chip">steht</span><span class="wort-chip">das Bett</span><span class="wort-chip">im Schlafzimmer</span></span><div class="wortsalat-answer-row">→ <span class="blank-xl"></span></div></div>
+<div class="wortsalat-item"><span class="wortsalat-num">7.</span> <span class="wortsalat-woerter"><span class="wort-chip">an der Wand</span><span class="wort-chip">hängen</span><span class="wort-chip">die Bilder</span></span><div class="wortsalat-answer-row">→ <span class="blank-xl"></span></div></div>
+<div class="wortsalat-item"><span class="wortsalat-num">8.</span> <span class="wortsalat-woerter"><span class="wort-chip">liegen</span><span class="wort-chip">auf dem Boden</span><span class="wort-chip">die Teppiche</span></span><div class="wortsalat-answer-row">→ <span class="blank-xl"></span></div></div>
+</div>
+
+<div class="kultur-box">
+<div class="kb-title">🌍 EXTRA · KULTURINFO — WG</div>
+<div class="kb-de">Eine WG ist eine Wohnform, bei der mehrere Personen eine Wohnung teilen. Häufig hat jede Person ein eigenes Zimmer; Küche und Bad werden gemeinsam genutzt.</div>
+<div class="kb-vn">WG は複数の人が一緒に住む住居のことです。一般に一人ずつ個室があり、台所や浴室は共用です。</div>
+</div>
+
+  <div class="footer"><span>Deutsch A1 · Lektion 10</span><span>Seite 3 / 5</span></div>
+</div>
+
+<div class="page compact">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 10</h1>
+      <h2>Dialog · Lesen · Freies Sprechen</h2>
+    </div>
+    <div class="badge">A1 · 第10課 · 自習用</div>
+  </div>
+  
+<div class="section-title">💬 Beispieldialog / 会話例</div>
+<div class="dialog-box">
+<div class="dialog-line"><span class="speaker">Vermieter:</span>Guten Tag! Willkommen zur Wohnungsbesichtigung. Das ist das Wohnzimmer.</div>
+<div class="dialog-line"><span class="speaker">Interessentin:</span>Sehr schön! Wo ist die Küche?</div>
+<div class="dialog-line"><span class="speaker">Vermieter:</span>Die Küche ist dort, direkt am Flur. Sie ist klein, aber praktisch.</div>
+<div class="dialog-line"><span class="speaker">Interessentin:</span>Und wie viele Schlafzimmer gibt es? <span lang="ja">寝室はいくつありますか。</span></div>
+<div class="dialog-line"><span class="speaker">Vermieter:</span>Zwei Schlafzimmer. Im ersten Zimmer stehen schon ein Bett und ein Schrank.</div>
+<div class="dialog-line"><span class="speaker">Interessentin:</span>Perfekt für eine WG! Gibt es auch einen Balkon? <span lang="ja">バルコニーもありますか。</span></div>
+<div class="dialog-line"><span class="speaker">Vermieter:</span>Ja, der Balkon ist am Wohnzimmer. Er ist klein, aber sehr sonnig.</div>
+<div class="dialog-line"><span class="speaker">Interessentin:</span>Ich finde die Wohnung toll. Ich möchte sie nehmen!</div>
+</div>
+<div class="passiv-hilfe"><div class="passiv-hilfe-title">🔎 Verständnishilfe</div><div class="passiv-hilfe-grid">
+<div class="passiv-hilfe-item"><span class="pw">der Vermieter <span class="ipa">[deːɐ̯ fɛɐ̯ˈmiːtɐ]</span></span><span class="pv">大家、貸主</span></div>
+<div class="passiv-hilfe-item"><span class="pw">die Wohnungsbesichtigung <span class="ipa">[diː ˈvoːnʊŋsbəˌzɪçtɪɡʊŋ]</span></span><span class="pv">部屋の内見</span></div>
+<div class="passiv-hilfe-item"><span class="pw">es gibt <span class="ipa">[ɛs ɡiːpt]</span></span><span class="pv">～がある（物・場所）／～がいる（人・動物）</span></div>
+<div class="passiv-hilfe-item"><span class="pw">Ich möchte sie nehmen. <span class="ipa">[ɪç ˈmœçtə ziː ˈneːmən]</span></span><span class="pv">この部屋を借りたいです。</span></div>
+</div></div><div class="rule-vn"><b>Im Wohnzimmer</b> gibt es <b>ein Sofa</b>.（居間にはソファがあります。）場所を表す im Wohnzimmer は3格です。es gibt で「何があるか」を表す名詞は4格です。男性名詞なら冠詞の違いが見えます。<br>Im Wohnzimmer gibt es <b>einen Tisch</b>.（居間にはテーブルがあります。）</div>
+
+<div class="section-title">📄 Lesetext / 読解</div>
+<div class="read-tip"><b>Lesetipp / 読解のヒント</b><br><b>DE:</b> Du musst nicht jede Grammatikform verstehen. Suche zuerst die Informationen. Achte besonders auf <b>Wo?</b>, <b>im / in der / am / an der / auf dem</b> und <b>steht / liegt / hängt</b>.<br><span class="vn-word"><b>日本語　</b> 文法がすべて分からなくても大丈夫です。まず質問を読み、次の表現に注目して答えを探しましょう。 <b>Wo?</b>, <b>im / in der / am / an der / auf dem</b> と <b>steht / liegt / hängt</b>.</span></div>
+<div class="lese-box">
+Ich heiße Laura und wohne in einer Wohnung in Berlin. Die Wohnung hat drei Zimmer, eine Küche und ein Bad. Meine Mitbewohnerin Nina und ich haben je ein eigenes Zimmer. Das Wohnzimmer nutzen wir gemeinsam. In der Küche steht ein Tisch mit vier Stühlen. Der Tisch ist groß, und die Stühle stehen direkt am Tisch. Auf dem Tisch liegt oft eine Zeitung, und daneben steht eine Kaffeetasse. Im Wohnzimmer gibt es ein Sofa und ein Regal. Im Regal stehen viele Bücher, denn ich lese sehr gern. Das Sofa ist bequem, und an der Wand hängt eine Lampe. Im Schlafzimmer steht mein Bett, und daneben ist ein Schrank für meine Kleidung. Auf dem Boden liegt ein Teppich. Nina kommt aus Hamburg. Am Wochenende sitzen wir oft zusammen im Wohnzimmer, trinken Tee und sprechen über unsere Woche.
+</div>
+<div class="passiv-hilfe"><div class="passiv-hilfe-title">🔎 Verständnishilfe</div><div class="passiv-hilfe-grid">
+<div class="passiv-hilfe-item"><span class="pw">daneben <span class="ipa">[daˈneːbn̩]</span></span><span class="pv">その隣に</span></div>
+<div class="passiv-hilfe-item"><span class="pw">die Kaffeetasse <span class="ipa">[diː ˈkafeˌtasə]</span></span><span class="pv">コーヒーカップ</span></div>
+<div class="passiv-hilfe-item"><span class="pw">allein <span class="ipa">[aˈlaɪ̯n]</span></span><span class="pv">一人で</span></div>
+<div class="passiv-hilfe-item"><span class="pw">die Mitbewohnerin <span class="ipa">[diː ˈmɪtbəˌvoːnəʁɪn]</span></span><span class="pv">同じ家や部屋に住んでいる女性</span></div>
+</div></div>
+<div class="mc-block">
+<div class="mc-frage">1. Wo wohnt Laura?</div><div class="mc-optionen"><span>○ a) München</span><span>○ b) Berlin</span><span>○ c) Hamburg</span></div>
+<div class="mc-frage">2. Wie viele Zimmer hat die Wohnung ohne Küche und Bad?</div><div class="mc-optionen"><span>○ a) drei</span><span>○ b) vier</span><span>○ c) fünf</span></div>
+<div class="mc-frage">3. Was liegt auf dem Tisch?</div><div class="mc-optionen"><span>○ a) eine Zeitung</span><span>○ b) eine Lampe</span><span>○ c) ein Bett</span></div>
+<div class="mc-frage">4. Wo hängt die Lampe?</div><div class="mc-optionen"><span>○ a) an der Wand</span><span>○ b) auf dem Boden</span><span>○ c) im Schrank</span></div>
+<div class="mc-frage">5. Woher kommt Nina?</div><div class="mc-optionen"><span>○ a) Hamburg</span><span>○ b) Berlin</span><span>○ c) Wien</span></div>
+</div>
+
+<div class="section-title">🃏 Freies Sprechen / 自由に話そう</div>
+<div class="tip-box"><div class="tip-de"><b>Routine:</b> 1. Karte lesen → 2. 30 Sek. laut sprechen → 3. Modell auf Seite 5 ansehen → 4. Noch einmal ohne Hilfe sprechen.</div>
+<div class="tip-vn">1. カードを読みましょう。→ 2. 30秒間話しましょう。→ 3. 5ページの解答例を見ましょう。→ 4. 例を隠してもう一度言いましょう。</div></div>
+<div class="karten-grid">
+<div class="sprech-karte"><div class="karte-num">1</div><div class="wort-pill">Zimmer</div><div class="anweisung-de">Wie viele Zimmer hat deine Wohnung ohne Küche und Bad? Du kannst dir eine Wohnung ausdenken.</div> <div class="anweisung-vn">住まいには部屋がいくつありますか。台所と浴室は数えません。架空の住まいでもかまいません。</div></div>
+<div class="sprech-karte"><div class="karte-num">2</div><div class="wort-pill">Wohnzimmer</div><div class="anweisung-de">Was steht im Wohnzimmer?</div> <div class="anweisung-vn">居間にはどんな家具が置いてありますか。</div></div>
+<div class="sprech-karte"><div class="karte-num">3</div><div class="wort-pill">Bett</div><div class="anweisung-de">Frage nach dem Bett und antworte.</div><div class="anweisung-vn">ベッドがどこにあるか尋ね、答えましょう。</div></div>
+<div class="sprech-karte"><div class="karte-num">4</div><div class="wort-pill">liegt / hängt</div><div class="anweisung-de">Sag je einen Satz mit liegt und hängt.</div> <div class="anweisung-vn">liegt と hängt を使って、1文ずつ言いましょう。</div></div>
+</div>
+
+  <div class="footer"><span>Deutsch A1 · Lektion 10</span><span>Seite 4 / 5</span></div>
+</div>
+
+<div class="page compact">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 10</h1>
+      <h2>Modelle · Selbstcheck · Antworten</h2>
+    </div>
+    <div class="badge">A1 · 第10課 · 自習用</div>
+  </div>
+  
+<div class="section-title">🗣️ Modelle fürs Sprechen / 会話の解答例</div>
+<div class="antworten">
+<p><b>Karte 1:</b> Meine Wohnung hat drei Zimmer.</p>
+<p><b>Karte 2:</b> Im Wohnzimmer stehen ein Sofa und ein Regal.</p>
+<p><b>Karte 3:</b> Wo steht das Bett? – Es steht im Schlafzimmer.</p>
+<p><b>Karte 4:</b> Der Teppich liegt auf dem Boden. Die Lampe hängt an der Wand.</p>
+</div>
+
+<div class="section-title">🪞 Selbstcheck / 自己チェック</div>
+<div class="selfcheck"><h4>Bin ich bereit?</h4>
+□ Ich kann mindestens 5 Zimmer und 6 Möbel nennen. / 部屋の名前を5つ以上、家具の名前を6つ以上言える。<br>
+□ Ich kann <b>steht / stehen · liegt / liegen · hängt / hängen</b> passend benutzen. / これらの動詞の形を正しく使い分けられる。<br>
+□ Ich kann bei <b>Wo?</b> der→dem, die→der, das→dem verwenden. / 3格の定冠詞を使って物の場所を説明できる。<br>
+□ Ich kann <b>im</b> und <b>am</b> verstehen und benutzen. / im と am の意味が分かり、使える。<br>
+□ Ich kann mindestens 4 Sätze über die Position von Möbeln sagen. / 家具の位置について4文以上言える。
+</div>
+
+<div class="section-title">🕵️ Wohnungsdetektiv — Lösungen</div>
+<div class="antworten">
+<p>1. Falsch → Das Bett steht im Schlafzimmer.</p>
+<p>2. Richtig.</p>
+<p>3. Richtig.</p>
+<p>4. Richtig.</p>
+<p>5. Falsch → Das Sofa steht im Wohnzimmer.</p>
+<p>6. Richtig.</p>
+<p>7. Falsch → Der Stuhl steht in der Küche.</p>
+<p>8. Richtig.</p>
+</div>
+
+<div class="section-title">✅ Antworten / 解答・解答例</div>
+<div class="antworten">
+<p><b>Warm-up:</b> möchte · kosten · kostet · den</p>
+<p><b>Geführte Übung A:</b> 1. dem · 2. der · 3. im (in dem) · 4. der · 5. dem · 6. am (an dem) · 7. im (in dem) · 8. der</p>
+<p><b>Geführte Übung B:</b> 1. steht · 2. liegt · 3. hängt · 4. stehen · 5. steht · 6. hängen · 7. liegt · 8. steht</p>
+<p><b>Satzbau:</b> 1. Der Tisch steht in der Küche. · 2. Das Sofa steht im Wohnzimmer. · 3. Die Zeitung liegt auf dem Tisch. · 4. Die Lampe hängt an der Wand. · 5. Der Stuhl steht am Tisch. · 6. Das Bett steht im Schlafzimmer. · 7. Die Bilder hängen an der Wand. · 8. Die Teppiche liegen auf dem Boden.</p>
+<p><b>Lesen:</b> 1b · 2a · 3a · 4a · 5a</p>
+</div>
+
+  <div class="footer"><span>Deutsch A1 · Lektion 10</span><span>Seite 5 / 5</span></div>
+</div>
+</body></html>

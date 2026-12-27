@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Deutsch A1 — Lektion 16</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 7mm 12mm 3mm 12mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.plural { display:inline-block; background:#fef9c3; color:#854d0e; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 4px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 90px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 5px 9px; margin-bottom: 4px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0 6px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 1px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 5px 8px; margin-bottom: 4px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 2px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 5px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 5px 9px; margin: 4px 0; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.14; font-size: 10.7px; }
+.compact .doc-header { padding-bottom: 2px; margin-bottom: 4px; }
+.compact .section-title { margin: 4px 0 2px 0; }
+.compact table { margin-bottom: 2px; }
+.compact table.vocab th, .compact table.vocab td { padding: 1.5px 5px; }
+.compact .gram-box { padding: 3px 7px; margin-bottom: 2px; }
+.compact .tip-box { padding: 2px 6px; margin: 1px 0; }
+.compact .warn-box { padding: 2px 6px; margin: 1px 0 3px 0; }
+.compact .ubung-header { padding: 1px 7px; }
+.compact .ubung-body { padding: 3px 7px; margin-bottom: 2px; }
+.compact .fill-line { margin-bottom: 0px; }
+.compact .footer { margin-top: 2px; padding-top: 1px; }
+.compact .phon-box { padding: 2px 7px; margin-bottom: 2px; }
+.compact .kultur-box { padding: 3px 8px; margin: 2px 0 3px 0; }
+.compact .dialog-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .lese-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .mc-block { margin-bottom: 2px; }
+.compact .mc-optionen { margin-bottom: 3px; }
+.compact .ha-box { padding: 3px 8px; }
+.compact .antworten { padding: 3px 8px; }
+.compact .wiederholung-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .karten-grid { margin-top: 2px; gap: 5px; }
+.compact .sprech-karte { padding: 4px 6px; }
+.compact .sprech-karte .karte-num { padding: 1px 6px; margin-bottom: 2px; }
+.compact .sprech-karte .wort-pill { font-size: 11px; padding: 2px 4px; margin-bottom: 2px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 2px; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 2px; }
+.compact .game-header { padding: 1px 7px; }
+.compact .game-body { padding: 3px 7px; margin-bottom: 2px; }
+.compact .stadtplan-box { padding: 4px 7px; margin-bottom: 3px; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .prompt-tag.satz { background: #fef3c7; color: #92400e; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .game-header: Spielelement (wiederverwendet aus L13/L14/L15) ===== */
+.game-header { background: #ea580c; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.game-body { border: 0.5px solid #fdba74; border-top: none; border-radius: 0 0 5px 5px; padding: 6px 8px; margin-bottom: 4px; background: #fff7ed; }
+.game-body .instr-de { font-size: 10px; color: #7c2d12; font-style: italic; }
+.game-body .instr-vn { font-size: 9.5px; color: #c2410c; font-style: italic; margin-bottom: 4px; }
+.wortsalat-arrow { color: #94a3b8; font-weight: 700; }
+.wuerfel-kombi { display: flex; align-items: center; gap: 6px; font-size: 10.5px; margin-bottom: 3px; flex-wrap: wrap; }
+.wuerfel-kombi .wk-num { font-weight: 700; color: #64748b; min-width: 14px; }
+
+/* ===== .stadtplan-box: Stadtplan-Navigator (neu in L16) ===== */
+.stadtplan-box { border: 1px solid #fdba74; border-radius: 8px; padding: 8px 10px; background: white; margin-bottom: 6px; }
+.wortsalat-woerter { display: flex; flex-wrap: wrap; gap: 4px; }
+.wort-chip { display: inline-block; background: #eef2ff; border: 1px solid #c7d2fe; border-radius: 5px; padding: 2px 8px; font-size: 10.5px; color: #3730a3; font-weight: 600; }
+.stadtplan-title { font-size: 10.5px; font-weight: 700; color: #9a3412; margin-bottom: 5px; }
+.stadtplan-grid { display: grid; grid-template-columns: 26px repeat(4, 1fr); grid-template-rows: 20px repeat(4, auto); gap: 3px; }
+.stadtplan-kopf { display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 700; color: #9a3412; }
+.stadtplan-zelle { background: #fff7ed; border: 1px solid #fdba74; border-radius: 6px; padding: 4px 2px; text-align: center; }
+.stadtplan-zelle .icon { font-size: 15px; display: block; }
+.stadtplan-zelle .label { font-size: 7.5px; color: #7c2d12; font-weight: 600; display: block; margin-top: 1px; }
+.stadtplan-zelle.start { background: #dbeafe; border-color: #93c5fd; }
+.stadtplan-zelle.start .label { color: #1e3a8a; }
+.koord-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 26px; height: 18px; padding: 0 4px; background: #ea580c; color: white; font-weight: 700; font-size: 9.5px; border-radius: 4px; }
+
+/* Kompakte passive Verständnishilfe: nur Wort + Japanisch */
+.vok-hilfe{border:.5px solid #cbd5e1;border-radius:4px;overflow:hidden;margin:1px 0 3px;background:#fff;break-inside:avoid}
+.vok-hilfe-title{background:#f8fafc;color:#64748b;font-size:8.3px;font-weight:700;padding:1px 5px;border-bottom:.5px solid #e2e8f0}
+.vok-hilfe-grid{display:grid;grid-template-columns:1fr 1fr}
+.vok-hilfe-item{display:grid;grid-template-columns:48% 52%;gap:2px;padding:1px 5px;font-size:8.7px;line-height:1.15;border-bottom:.5px solid #eef2f7}
+.vok-hilfe-item:nth-child(odd){border-right:.5px solid #eef2f7}
+.vok-hilfe-item:nth-last-child(-n+2){border-bottom:none}
+.vok-hilfe .vw{font-weight:600;color:#374151}.vok-hilfe .vv{color:#0f766e}
+</style>
+<style>body{font-family:"Segoe UI","Yu Gothic",sans-serif}.ipa,.phonetik{text-transform:none}table.vocab th{white-space:normal}@media screen and (max-width:820px){.page,.page.compact{width:100%;max-width:100%;min-height:0;padding:18px 12px}table{max-width:100%;overflow-wrap:anywhere}table.vocab colgroup col{width:auto!important}.karten-grid,.two-col,.wiederholung-grid,.wuerfel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}img,svg{max-width:100%}.fill-line{flex-wrap:wrap}.blank,.blank-long,.blank-xl{max-width:100%}}</style><style>@page{size:A4;margin:0}@media print{html,body{margin:0!important;padding:0!important}.page{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;break-after:page!important}.page:last-of-type{break-after:auto!important}}</style></head>
+<body>
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Aussprache + Lernziele + Wortschatz Gebäude + Wortschatz Richtungen) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 16</h1>
+<h2>Wegbeschreibung</h2>
+<h2>道の尋ね方と案内の仕方</h2>
+</div>
+<div class="badge">A1 · Lektion 16</div>
+</div>
+<!-- Wiederholung -->
+<div class="section-title">⏱️ WIEDERHOLUNG LEKTION 15 / 第15課の復習</div>
+<div class="wiederholung-box">
+<div class="wh-title">Grammatik-Warm-up: schmecken und gefallen / 文法の復習　3格を使う2つの動詞</div>
+<div class="wiederholung-grid">
+<div class="wh-item">
+<div class="wh-laut">schmecken</div>
+<div class="wh-mund">Ergänze: Die Suppe ___ mir gut. (schmecken)</div>
+<div class="wh-beispiel">schmecken を正しい形で入れましょう。</div>
+</div>
+<div class="wh-item">
+<div class="wh-laut">Richtig?</div>
+<div class="wh-mund">„Die Stühle gefällt ihnen." — ist das richtig?</div>
+<div class="wh-beispiel">この文は正しいですか。間違いを直しましょう。</div>
+</div>
+<div class="wh-item">
+<div class="wh-laut">Dativ</div>
+<div class="wh-mund">Wie heißt das Dativpronomen für „ich"?</div>
+<div class="wh-beispiel">ich の3格は何ですか。</div>
+</div>
+</div>
+</div>
+<!-- Aussprache-Minute -->
+<div class="section-title">🔊 Aussprache / 発音練習</div>
+<div class="phon-box">
+<div class="phon-title">Ach-Laut und Ich-Laut / ch の2つの音</div>
+<div class="phon-de">Deutsch hat zwei verschiedene „ch"-Laute: Nach a, o, u, au hörst du den harten <strong>ach-Laut</strong> (hinten im Rachen); nach allen anderen Vokalen und Konsonanten hörst du den weichen <strong>ich-Laut</strong>. Der Ausdruck „nach rechts" enthält sogar beide!</div>
+<div class="phon-vn">この課の例では a、o、u、au の後の ch は主に <strong>ach-Laut</strong> [x] です。rechts や Kirche では <strong>ich-Laut</strong> [ç] です。nach rechts には両方の音があります。<br/>[x] は舌の奥を、[ç] は舌の中央を上げ、狭い隙間に息を通して発音します。</div>
+<div class="phon-beispiele">n<strong>ach</strong> [naːx] · re<strong>ch</strong>ts [ʁɛçt͡s] · Kir<strong>ch</strong>e [ˈkɪʁçə] · a<strong>ch</strong>t [axt]</div>
+</div>
+<!-- Lernziele -->
+<div class="section-title">🎯 Lernziele / 学習目標</div>
+<div class="lernziele">
+<p class="de">Nach dieser Stunde kannst du: / <span style="font-weight:400; color:#3b82f6;">この課でできるようになること</span></p>
+<p class="de">✔ Befehle und Anweisungen geben mit dem Imperativ (du/ihr/Sie) <span class="vn">— du・ihr・Sie に応じて命令形を使い分けられる。</span></p>
+<p class="de">✔ Nach dem Weg fragen und antworten <span class="vn">— 道を尋ねたり案内したりできる。</span></p>
+<p class="de">✔ Lokale Präpositionen für Wegbeschreibungen benutzen (vorbei, gegenüber, zwischen, bis zu) <span class="vn">— vorbei、gegenüber、zwischen、bis zu を使って道順を伝えられる。</span></p>
+<p class="de">✔ Gebäude und Richtungen in der Stadt benennen <span class="vn">— 街の主な建物や方向を言える。</span></p>
+</div>
+<!-- Wortschatz Gebäude -->
+<div class="section-title">📚 Gebäude in der Stadt / 街の建物</div>
+<table class="vocab">
+<colgroup><col style="width:24%"/><col style="width:20%"/><col style="width:31%"/><col style="width:25%"/></colgroup>
+<thead><tr><th>Wort</th><th>発音記号・単数形と複数形</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>🏛️ <span class="das">das</span>Rathaus</td><td class="phonetik">[das ˈʁaːtˌhaʊ̯s]<br>die Rathäuser [diː ˈʁaːtˌhɔʏ̯zɐ]</td><td>Das Rathaus is<strong>t</strong> im Zentrum. <span class="vn-word">市庁舎は街の中心にあります。</span></td><td class="vn-word">市庁舎</td></tr>
+<tr><td>⛪ <span class="die">die</span>Kir<strong>ch</strong>e</td><td class="phonetik">[diː ˈkɪʁçə]<br>die Kirchen [diː ˈkɪʁçn̩]</td><td>Die Kirche steh<strong>t</strong> neben dem Park. <span class="vn-word">教会は公園の隣にあります。</span></td><td class="vn-word">教会</td></tr>
+<tr><td>🚉 <span class="der">der</span>Bahnhof</td><td class="phonetik">[deːɐ̯ ˈbaːnˌhoːf]<br>die Bahnhöfe [diː ˈbaːnˌhøːfə]</td><td>Der Bahnhof is<strong>t</strong> gleich um die Ecke. <span class="vn-word">駅は角を曲がってすぐです。</span></td><td class="vn-word">駅</td></tr>
+<tr><td>🏦 <span class="die">die</span>Bank</td><td class="phonetik">[diː baŋk]<br>die Banken [diː ˈbaŋkn̩]</td><td>Die Bank is<strong>t</strong> gegenüber der Pos<strong>t</strong>. <span class="vn-word">銀行は郵便局の向かいにあります。</span></td><td class="vn-word">銀行</td></tr>
+<tr><td>💊 <span class="die">die</span>Apotheke</td><td class="phonetik">[diː apoˈteːkə]<br>die Apotheken [diː apoˈteːkn̩]</td><td>Die Apotheke hat bis 18 Uhr geöffnet. <span class="vn-word">薬局は18時まで開いています。</span></td><td class="vn-word">薬局</td></tr>
+<tr><td>🎨 <span class="das">das</span>Museum</td><td class="phonetik">[das muˈzeːʊm]<br>die Museen [diː muˈzeːən]</td><td>Das Museum is<strong>t</strong> sehr interessant. <span class="vn-word">この博物館はとても面白いです。</span></td><td class="vn-word">博物館</td></tr>
+<tr><td>📮 <span class="die">die</span>Pos<strong>t</strong></td><td class="phonetik">[diː pɔst]</td><td>Ich muss noch zur Post. <span class="vn-word">まだ郵便局にも行かなければなりません。</span></td><td class="vn-word">郵便局</td></tr>
+<tr><td>🛒 <span class="der">der</span>Supermarkt</td><td class="phonetik">[deːɐ̯ ˈzuːpɐˌmaʁkt]<br>die Supermärkte [diː ˈzuːpɐˌmɛʁktə]</td><td>Der Supermarkt is<strong>t</strong> ganz in der Nähe. <span class="vn-word">スーパーはすぐ近くにあります。</span></td><td class="vn-word">スーパーマーケット</td></tr>
+<tr><td>🏥 <span class="das">das</span>Krankenhaus</td><td class="phonetik">[das ˈkʁaŋkn̩ˌhaʊ̯s]<br>die Krankenhäuser [diː ˈkʁaŋkn̩ˌhɔʏ̯zɐ]</td><td>Das Krankenhaus is<strong>t</strong> gleich hinter der Kirche. <span class="vn-word">病院は教会のすぐ裏です。</span></td><td class="vn-word">病院</td></tr>
+<tr><td>🏫 <span class="die">die</span>Schule</td><td class="phonetik">[diː ˈʃuːlə]<br>die Schulen [diː ˈʃuːlən]</td><td>Die Schule is<strong>t</strong> zwischen dem Park und der Bank. <span class="vn-word">学校は公園と銀行の間にあります。</span></td><td class="vn-word">学校</td></tr>
+</tbody>
+</table>
+<!-- Wortschatz Richtungen -->
+<div class="section-title">📚 Richtungen &amp; Wegbeschreibung / 方向と道順</div>
+<table class="vocab">
+<colgroup><col style="width:24%"/><col style="width:20%"/><col style="width:31%"/><col style="width:25%"/></colgroup>
+<thead><tr><th>Wort</th><th>発音記号・単数形と複数形</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>⬅️ links</td><td class="phonetik">[lɪŋks]</td><td>Gehen Sie nach links. <span class="vn-word">左へ進んでください。</span></td><td class="vn-word">左、左に</td></tr>
+<tr><td>➡️ re<strong>ch</strong>ts</td><td class="phonetik">[ʁɛçt͡s]</td><td>Biegen Sie rechts ab. <span class="vn-word">右に曲がってください。</span></td><td class="vn-word">右、右に</td></tr>
+<tr><td>⬆️ geradeaus</td><td class="phonetik">[ɡəˈʁaːdəˌʔaʊ̯s]</td><td>Gehen Sie immer geradeaus. <span class="vn-word">そのまままっすぐ進んでください。</span></td><td class="vn-word">まっすぐに</td></tr>
+<tr><td>🚦 <span class="die">die</span>Kreuzung</td><td class="phonetik">[diː ˈkʁɔʏ̯t͡sʊŋ]<br>die Kreuzungen [diː ˈkʁɔʏ̯t͡sʊŋən]</td><td>An der Kreuzung links abbiegen. <span class="vn-word">交差点を左に曲がります。</span></td><td class="vn-word">交差点</td></tr>
+<tr><td>🚥 <span class="die">die</span>Ampel</td><td class="phonetik">[diː ˈampl̩]<br>die Ampeln [diː ˈampl̩n]</td><td>Bei der Ampel rechts. <span class="vn-word">信号のところで右に曲がります。</span></td><td class="vn-word">信号</td></tr>
+<tr><td>📐 <span class="die">die</span>Ecke</td><td class="phonetik">[diː ˈɛkə]<br>die Ecken [diː ˈɛkn̩]</td><td>Es is<strong>t</strong> gleich um die Ecke. <span class="vn-word">ちょうど角のところです。</span></td><td class="vn-word">角</td></tr>
+<tr><td>🛣️ <span class="die">die</span>Straße</td><td class="phonetik">[diː ˈʃtʁaːsə]<br>die Straßen [diː ˈʃtʁaːsn̩]</td><td>Welche Straße is<strong>t</strong> das? <span class="vn-word">何という通りですか。</span></td><td class="vn-word">通り</td></tr>
+</tbody>
+</table>
+<div class="footer">
+<span>Deutsch A1 · Lektion 16</span>
+<span>Seite 1 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 2 (Grammatik 1: Der Imperativ + Verben-Tabelle + Häufige Fehler + Übung 1) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 16</h1>
+<h2>Der Imperativ (du/ihr/Sie) / 命令形</h2>
+</div>
+<div class="badge">A1 · Lektion 16</div>
+</div>
+<!-- Grammatik 1 -->
+<div class="section-title">📖 Grammatik 1 — Der Imperativ / 命令形で道を案内しよう</div>
+<div class="tip-box">
+<div class="tip-de">💡 Ganz neue Verbform: der <strong>Imperativ</strong>! Er hat drei Formen: <strong>du</strong> (Verbstamm, ohne Pronomen und ohne -st!), <strong>ihr</strong> (wie die ihr-Form im Präsens, ohne Pronomen), <strong>Sie</strong> (Infinitiv + Sie, Verb steht ZUERST). Beispiel: „<strong style="color:#1e40af;">Geh</strong> geradeaus!" / „<strong style="color:#1e40af;">Geht</strong> geradeaus!" / „<strong style="color:#1e40af;">Gehen Sie</strong> geradeaus!"</div>
+<div class="tip-vn">💡 この課で学ぶのは <strong>命令形（Imperativ）</strong>の3つの形です。 <strong>du</strong> （親しい相手1人。通常は語幹を使い、du も -st も付けません） <strong>ihr</strong> （親しい相手が複数。現在形の ihr の形から ihr を省きます） <strong>Sie</strong> （敬称。動詞の後に Sie を置きます）</div>
+</div>
+<!-- Verben-Tabelle -->
+<div class="section-title">🔧 Imperativformen / 道案内でよく使う動詞の命令形</div>
+<table class="konj">
+<colgroup><col style="width:100px"/><col style="width:*"/><col style="width:*"/><col style="width:*"/></colgroup>
+<thead><tr><th class="pronomen-col">Infinitiv</th><th>du</th><th>ihr</th><th>Sie</th></tr></thead>
+<tbody>
+<tr><td class="pronomen">gehen [ˈɡeːən] 行く、歩く</td><td><strong>Geh! [ɡeː]</strong></td><td><strong>Geht! [ɡeːt]</strong></td><td><strong>Gehen Sie! [ˈɡeːən ziː]</strong></td></tr>
+<tr><td class="pronomen">folgen [ˈfɔlɡn̩] ～に沿って進む</td><td><strong>Folg! [fɔlk]</strong></td><td><strong>Folgt! [fɔlkt]</strong></td><td><strong>Folgen Sie! [ˈfɔlɡn̩ ziː]</strong></td></tr>
+<tr><td class="pronomen">abbiegen [ˈapˌbiːɡn̩] 曲がる</td><td><strong>Bieg ab! [biːk ap]</strong></td><td><strong>Biegt ab! [biːkt ap]</strong></td><td><strong>Biegen Sie ab! [ˈbiːɡn̩ ziː ap]</strong></td></tr>
+<tr><td class="pronomen">nehmen [ˈneːmən] 取る、道を選んで進む</td><td><strong>Nimm! [nɪm]</strong></td><td><strong>Nehmt! [neːmt]</strong></td><td><strong>Nehmen Sie! [ˈneːmən ziː]</strong></td></tr>
+<tr><td class="pronomen">fahren [ˈfaːʁən] 乗り物で行く、運転する</td><td><strong>Fahr! [faːɐ̯]</strong></td><td><strong>Fahrt! [faːɐ̯t]</strong></td><td><strong>Fahren Sie! [ˈfaːʁən ziː]</strong></td></tr>
+</tbody>
+</table>
+<div class="gram-box">
+<h4>🔁 Vokalwechsel beim du-Imperativ / du の命令形と母音の変化</h4>
+<div class="rule-de">„folgen" zeigt den <strong>Normalfall</strong>: einfach der Verbstamm, keine Änderung nötig. Verben mit <strong>e→i/ie-Wechsel</strong> (wie „nehmen" → „nimmt") behalten diesen Wechsel im Imperativ: „Nimm!" Verben mit <strong>a→ä-Wechsel</strong> (wie „fahren" → „fährt") behalten den Umlaut im Imperativ NICHT: „Fahr!", nicht „Fähr!"</div>
+<div class="rule-vn">folgen は <strong>基本のパターン</strong>で、語幹を使えます。nehmen は du nimmst のように <strong>e が i に変わり</strong> 、命令形も Nimm! です。fahren は du fährst のように <strong>a が ä に変わりますが</strong> 、命令形は Fahr! です。</div>
+</div>
+<div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="wb-de"><span class="wb-err">❌ „Du gehst geradeaus!" (als Befehl)</span> → <span class="wb-ok">✅ „Geh geradeaus!"</span> — im Imperativ kein Subjektpronomen und keine Personalendung -st!</div>
+<div class="wb-vn"><span class="wb-err">Du gehst geradeaus!（命令形に直しましょう。）</span> → <span class="wb-ok">✅ „Geh geradeaus!"</span> — du と -st を省き、Geh! にします。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Fähr geradeaus!"</span> → <span class="wb-ok">✅ „Fahr geradeaus!"</span> — a→ä-Verben ändern sich NICHT im Imperativ (anders als im Präsens)!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Fähr geradeaus!"</span> → <span class="wb-ok">✅ „Fahr geradeaus!"</span> — fahren の du に対する命令形では a を使います。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Sie gehen geradeaus!" (falsche Wortstellung)</span> → <span class="wb-ok">✅ „Gehen Sie geradeaus!"</span> — bei der Sie-Form steht das Verb ZUERST, dann „Sie"!</div>
+<div class="wb-vn"><span class="wb-err">Sie gehen geradeaus!（命令形に直しましょう。）</span> → <span class="wb-ok">✅ „Gehen Sie geradeaus!"</span> — 敬称の命令文では動詞を Sie の前に置きます。</div>
+</div>
+<!-- Übung 1 -->
+<div class="ubung-header">Übung 1 — Bilde den Imperativ / 練習1　命令文に直そう</div>
+<div class="ubung-body">
+<div class="instr-de">Verwandle jeden Satz in einen Befehl im Imperativ. Achte auf die richtige Form (du/ihr/Sie)!</div>
+<div class="instr-vn">指定された相手（du・ihr・Sie）に合わせて書き換えましょう。</div>
+<div class="fill-line"><span class="num">1.</span> Du gehst geradeaus. <span class="vn-word">（まっすぐ進んでね。）</span> → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">2.</span> Ihr nehmt die zweite Straße links. <span class="vn-word">（みんな、左側の2本目の道に入ってね。）</span> → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">3.</span> Sie biegen an der Ampel rechts ab. <span class="vn-word">（信号で右に曲がってください。）</span> → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">4.</span> Du fährst bis zur Kreuzung. <span class="vn-word">（交差点まで車で進んでね。）</span> → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">5.</span> Ihr folgt der Hauptstraße. <span class="vn-word">（みんな、大通りに沿って進んでね。）</span> → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">6.</span> Sie nehmen die erste Straße rechts. <span class="vn-word">（右側の最初の道に入ってください。）</span> → <span class="blank-xl"></span></div>
+</div>
+<!-- Übung 1b -->
+<div class="ubung-header">Übung 1b — Der Weg zum Bahnhof / 練習1b　駅までの道順</div>
+<div class="ubung-body">
+<div class="instr-de">Du erklärst einem Freund den Weg. Ergänze die Imperativ-Form (du-Form!) des Verbs in Klammern. Achte besonders auf „folge“ und „nimm“.</div>
+<div class="instr-vn">友達1人に道を教えます。括弧の動詞を du の命令形にしましょう。folge と nimm に注意しましょう。</div>
+<div class="fill-line" style="line-height:1.7;"><span class="blank"></span> (1, gehen) zuerst geradeaus bis zur Kreuzung. <span class="blank"></span> (2, abbiegen) dort rechts ab und <span class="blank"></span> (3, folgen) der Straße bis zum Museum. <span class="blank"></span> (4, gehen) am Museum vorbei. <span class="blank"></span> (5, nehmen) dann die erste Straße links — der Bahnhof ist gleich auf der rechten Seite!</div>
+<div class="vn-word" style="display:block; margin-top:2px;">（まず交差点までまっすぐ進んでね。そこで右に曲がって、博物館まで道なりに進んでね。博物館の前を通り過ぎてね。左側の最初の道に入ると右手に駅があるよ。）</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 16</span>
+<span>Seite 2 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 3 (Grammatik 2: Lokale Präpositionen + Häufige Fehler + Kulturinfo 1 + Übung 2) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 16</h1>
+<h2>Lokale Präpositionen / 道案内の前置詞</h2>
+</div>
+<div class="badge">A1 · Lektion 16</div>
+</div>
+<!-- Grammatik 2 -->
+<div class="section-title">📖 Grammatik 2 — vorbei, gegenüber, zwischen, bis zu / よく使う道案内の表現</div>
+<div class="tip-box">
+<div class="tip-de">💡 Diese Präpositionen bauen auf dem <strong>Dativ</strong> aus Lektion 10 und 15 auf.</div>
+<div class="tip-vn">💡 次の表現で使うのは <strong>Dativ</strong> です。第10課と第15課を復習しましょう。</div>
+</div>
+<table class="vocab">
+<colgroup><col style="width:22%"/><col style="width:26%"/><col style="width:52%"/></colgroup>
+<thead><tr><th>Präposition</th><th>日本語の意味</th><th>Beispiel</th></tr></thead>
+<tbody>
+<tr><td>an ... vorbei <span class="vn-word">(+ Dativ)</span></td><td class="vn-word">～の前を通り過ぎて</td><td>Gehen Sie am Rathaus vorbei. <span class="vn-word">市庁舎の前を通り過ぎてください。</span></td></tr>
+<tr><td>gegenüber (von) <span class="ipa">[ɡeːɡn̩ˈʔyːbɐ] / [ɡeːɡn̩ˈʔyːbɐ fɔn]</span> <span class="vn-word">(+ Dativ)</span></td><td class="vn-word">～の向かいに</td><td>Die Bank ist gegenüber der Post. <span class="vn-word">銀行は郵便局の向かいにあります。</span></td></tr>
+<tr><td>zwischen <span class="vn-word">(+ Dativ)</span></td><td class="vn-word">～の間に</td><td>Es liegt zwischen der Kirche und dem Museum. <span class="vn-word">教会と博物館の間にあります。</span></td></tr>
+<tr><td>bis zu <span class="vn-word">(+ Dativ)</span></td><td class="vn-word">～まで</td><td>Fahren Sie bis zur Kreuzung. <span class="vn-word">交差点まで車で進んでください。</span></td></tr>
+</tbody>
+</table>
+<div class="tip-box">
+<div class="tip-de">💡 Bonus (nicht prüfungsrelevant für A1, aber gut zu kennen): „entlang" bedeutet <strong>～に沿って</strong> und steht als Ausnahme meistens NACH dem Nomen, mit Akkusativ: „Gehen Sie die Straße entlang." Wenn dir das zu schwierig ist, reicht auch einfach: „Gehen Sie geradeaus."</div>
+<div class="tip-vn">💡 発展　entlang の意味は <strong>～に沿って</strong> です。名詞の後に置くときは4格をよく使います。例：Gehen Sie die Straße entlang.</div>
+</div>
+<div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="wb-de"><span class="wb-err">❌ „Gehen Sie an das Rathaus vorbei."</span> → <span class="wb-ok">✅ „Gehen Sie an dem Rathaus vorbei." (am Rathaus)</span> — „an ... vorbei" braucht Dativ, nicht Akkusativ!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Gehen Sie an das Rathaus vorbei."</span> → <span class="wb-ok">✅ „Gehen Sie an dem Rathaus vorbei." (am Rathaus)</span> — an … vorbei の an の後は3格です。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Es liegt zwischen die Kirche und die Post."</span> → <span class="wb-ok">✅ „Es liegt zwischen der Kirche und der Post."</span> — Position (Wo?) = Dativ, nicht Akkusativ!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Es liegt zwischen die Kirche und die Post."</span> → <span class="wb-ok">✅ „Es liegt zwischen der Kirche und der Post."</span> — Wo? に答えて場所を示す zwischen の後は3格です。</div>
+</div>
+<!-- Kulturinfo 1 -->
+<div class="kultur-box">
+<div class="kb-title">🌍 Das deutsche Adress-System / ドイツの住所</div>
+<div class="kb-de">Eine deutsche Adresse besteht meistens aus Straßenname, Hausnummer, Postleitzahl (PLZ) und Stadt — z. B. „Goethestraße 12, 10115 Berlin". Auf einer Straßenseite stehen meist die geraden Hausnummern, auf der anderen die ungeraden.</div>
+<div class="kb-vn">ドイツの住所は通常、通りの名前、番地、郵便番号（PLZ）、市名の順です。例：Goethestraße 12, 10115 Berlin。通りの片側が偶数、反対側が奇数のこともよくあります。</div>
+</div>
+<!-- Übung 2 -->
+<div class="ubung-header">Übung 2 — Präpositionen ergänzen / 練習2　前置詞の穴埋め</div>
+<div class="ubung-body">
+<div class="instr-de">Ergänze die passende Präposition (an ... vorbei, gegenüber von, zwischen, bis zu).</div>
+<div class="instr-vn">an … vorbei、gegenüber von、zwischen、bis zu から選びましょう。</div><div class="instr-vn">an dem Museum vorbei はふつう am Museum vorbei、bis zu der Kreuzung は bis zur Kreuzung と言います。ここでは dem と der が印刷されています。2番では最初の空欄に an、次の空欄に vorbei を入れます。</div>
+<div class="fill-line"><span class="num">1.</span> Die Bank ist <span class="blank"></span> der Post. <span class="vn-word">（銀行は郵便局の向かいです。）</span></div>
+<div class="fill-line"><span class="num">2.</span> Gehen Sie <span class="blank"></span> dem Museum <span class="blank"></span>. <span class="vn-word">（博物館の前を通り過ぎてください。）</span></div>
+<div class="fill-line"><span class="num">3.</span> Der Bahnhof liegt <span class="blank"></span> der Kirche und dem Park. <span class="vn-word">（駅は教会と公園の間です。）</span></div>
+<div class="fill-line"><span class="num">4.</span> Fahren Sie <span class="blank"></span> der nächsten Kreuzung. <span class="vn-word">（次の交差点まで車で進んでください。）</span></div>
+<div class="fill-line"><span class="num">5.</span> Das Krankenhaus liegt <span class="blank"></span> der Schule und der Apotheke. <span class="vn-word">（病院は学校と薬局の間です。）</span></div>
+<div class="fill-line"><span class="num">6.</span> Das Rathaus ist <span class="blank"></span> dem Supermarkt. <span class="vn-word">（市庁舎はスーパーの向かいです。）</span></div>
+</div>
+<!-- Übung 2b -->
+<div class="ubung-header">Übung 2b — Eine kleine Stadt / 練習2b　街の道案内</div>
+<div class="ubung-body">
+<div class="instr-de">Lies den kurzen Text und ergänze die vier fehlenden Präpositionen. Wähle aus der Wortliste — jedes Wort passt nur einmal!</div>
+<div class="instr-vn">下の4つの表現を1回ずつ使って空欄を埋めましょう。</div>
+<div class="wortsalat-woerter" style="margin-bottom:5px;"><span class="wort-chip">bis zu <span class="ipa">[bɪs t͡suː]</span></span><span class="wort-chip">gegenüber von</span><span class="wort-chip">an ... vorbei <span class="ipa">[an … foːɐ̯ˈbaɪ̯]</span></span><span class="wort-chip">zwischen <span class="ipa">[ˈt͡svɪʃn̩]</span></span></div>
+<div class="fill-line" style="line-height:1.6;">In unserer Stadt ist die Bank <span class="blank"></span> (1) der Post. Das Rathaus liegt genau <span class="blank"></span> (2) der Kirche und dem Park. Wenn Sie zum Bahnhof wollen, gehen Sie <span class="blank"></span> (3) dem Museum <span class="blank"></span> und folgen Sie der Straße <span class="blank"></span> (4) der Kreuzung. Von dort ist der Bahnhof nicht mehr weit.</div>
+<div class="vn-word" style="display:block; margin-top:2px;">（銀行は郵便局の向かい、市庁舎は教会と公園の間です。駅へは博物館の前を通り、交差点まで道なりに進みます。駅はそこからすぐです。）</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 16</span>
+<span>Seite 3 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 4 (GAME: Stadtplan-Navigator + Kulturinfo 2) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 16</h1>
+<h2>Stadtplan-Navigator / 地図で道案内</h2>
+</div>
+<div class="badge">A1 · Lektion 16</div>
+</div>
+<!-- GAME -->
+<div class="game-header">🎲 Der Stadtplan-Navigator / 地図を見て道を教えよう</div>
+<div class="game-body">
+<div class="instr-de">Ein Tourist fragt dich nach dem Weg. Wähle Start und Ziel aus der Karte (oder benutze die vorgegebenen Kombinationen) und beschreibe den Weg im Imperativ — benutze die <strong>Sie</strong>-Form, mindestens zwei Imperative und mindestens zwei Verwendungen von Präpositionsstrukturen aus Grammatik 2. Dieselbe Struktur darf zweimal vorkommen.</div>
+<div class="instr-vn">出発地と目的地を選ぶか、指定のルートを使いましょう。敬称の <strong>Sie</strong>で命令形を2回以上使い、文法2の前置詞表現も2回以上使いましょう。同じ表現を繰り返してもかまいません。</div>
+<div class="stadtplan-box">
+<div class="stadtplan-title">🗺️ Der Stadtplan / 街の地図</div><div class="instr-vn">Drehen Sie sich um.（後ろを向いてください。）</div>
+<div class="stadtplan-grid">
+<div class="stadtplan-kopf"></div>
+<div class="stadtplan-kopf">1</div>
+<div class="stadtplan-kopf">2</div>
+<div class="stadtplan-kopf">3</div>
+<div class="stadtplan-kopf">4</div>
+<div class="stadtplan-kopf">A</div>
+<div class="stadtplan-zelle"><span class="icon">🏛️</span><span class="label">Rathaus</span></div>
+<div class="stadtplan-zelle"><span class="icon">⛪</span><span class="label">Kirche</span></div>
+<div class="stadtplan-zelle"><span class="icon">🏦</span><span class="label">Bank</span></div>
+<div class="stadtplan-zelle"><span class="icon">💊</span><span class="label">Apotheke</span></div>
+<div class="stadtplan-kopf">B</div>
+<div class="stadtplan-zelle"><span class="icon">🅿️</span><span class="label">Parkplatz</span></div>
+<div class="stadtplan-zelle"><span class="icon">🚦</span><span class="label">Ampel</span></div>
+<div class="stadtplan-zelle"><span class="icon">📮</span><span class="label">Post</span></div>
+<div class="stadtplan-zelle"><span class="icon">🛒</span><span class="label">Supermarkt</span></div>
+<div class="stadtplan-kopf">C</div>
+<div class="stadtplan-zelle"><span class="icon">🎨</span><span class="label">Museum</span></div>
+<div class="stadtplan-zelle"><span class="icon">🌳</span><span class="label">Park</span></div>
+<div class="stadtplan-zelle"><span class="icon">🚉</span><span class="label">Bahnhof</span></div>
+<div class="stadtplan-zelle"><span class="icon">🏫</span><span class="label">Schule</span></div>
+<div class="stadtplan-kopf">D</div>
+<div class="stadtplan-zelle"><span class="icon">🏨</span><span class="label">Hotel</span></div>
+<div class="stadtplan-zelle"><span class="icon">☕</span><span class="label">Café</span></div>
+<div class="stadtplan-zelle"><span class="icon">🍽️</span><span class="label">Restaurant</span></div>
+<div class="stadtplan-zelle start"><span class="icon">🏠</span><span class="label">Start (Zuhause)</span></div>
+</div>
+</div>
+<div class="instr-de" style="margin-bottom:3px;">Vorgegebene Routen — schau am Start nach oben auf der Karte und beschreibe den Weg: <span class="vn-word" style="font-style:normal;">地図の上を向いて出発します。次の地点間の道順を説明しましょう。</span></div>
+<div class="wuerfel-kombi"><span class="wk-num">1.</span><span class="koord-badge">D4</span><span class="wortsalat-arrow">→</span><span class="koord-badge">C3</span><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+<div class="wuerfel-kombi"><span class="wk-num">2.</span><span class="koord-badge">A1</span><span class="wortsalat-arrow">→</span><span class="koord-badge">D2</span><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+<div class="wuerfel-kombi"><span class="wk-num">3.</span><span class="koord-badge">B4</span><span class="wortsalat-arrow">→</span><span class="koord-badge">A3</span><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+<div class="wuerfel-kombi"><span class="wk-num">4.</span><span style="color:#9a3412; font-weight:700; font-size:9.5px;">🎲 Freie Runde — wähle selbst zwei Orte!</span><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+<div class="instr-de"><strong>Selbstcheck zum Stadtplan:</strong> Habe ich die Sie-Form und mindestens zwei Imperative verwendet? Habe ich Präpositionsstrukturen aus Grammatik 2 mindestens zweimal gebraucht? Führt mein Weg zum Ziel?</div>
+<div class="instr-vn"><strong>道案内の自己チェック</strong> Sie の命令形と文法2の前置詞表現をそれぞれ2回以上使いましたか。目的地に着けますか。</div>
+</div>
+<!-- Kulturinfo 2 -->
+<div class="kultur-box">
+<div class="kb-title">🌍 Fußgängerzonen / ドイツの中心街の歩行者専用区域</div>
+<div class="kb-de">In den meisten deutschen Innenstädten gibt es eine <b>Fußgängerzone</b> — einen Bereich, in dem Autos nicht fahren dürfen. Hier findet man Geschäfte, Cafés und oft auch historische Gebäude. Fahrräder dürfen die Fußgängerzone meistens nur schieben, nicht fahren.</div>
+<div class="kb-vn">ドイツの多くの街には中心部に <b>歩行者専用区域</b> があります。店やカフェ、歴史的な建物がよく見られます。車や自転車の通行については現地の標識で確認します。</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 16</span>
+<span>Seite 4 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 5 (Dialog + Lesetext + MC) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 16</h1>
+<h2>Dialog &amp; Lesetext / 会話と読解</h2>
+</div>
+<div class="badge">A1 · Lektion 16</div>
+</div>
+<!-- Dialog -->
+<div class="section-title">💬 Beispieldialog / 会話例</div>
+<div class="dialog-box">
+<div class="dialog-line"><span class="speaker">Tourist:</span>Entschuldigung, wie komme ich zum Bahnhof?</div>
+<div class="dialog-line"><span class="speaker">Passant:</span>Kein Problem! Gehen Sie hier geradeaus bis zur Ampel.</div>
+<div class="dialog-line"><span class="speaker">Tourist:</span>Und dann?</div>
+<div class="dialog-line"><span class="speaker">Passant:</span>Biegen Sie an der Ampel rechts ab. Folgen Sie dann der Hauptstraße.</div><div class="instr-vn">信号のところで右に曲がってください。それから、大通りに沿って進んでください。</div>
+<div class="dialog-line"><span class="speaker">Tourist:</span>Ist das weit?</div>
+<div class="dialog-line"><span class="speaker">Passant:</span>Nein, nur fünf Minuten zu Fuß. Gehen Sie am Rathaus vorbei, dann sehen Sie den Bahnhof schon.</div>
+<div class="dialog-line"><span class="speaker">Tourist:</span>Super, vielen Dank!</div>
+<div class="dialog-line"><span class="speaker">Passant:</span>Gern geschehen! Der Bahnhof liegt übrigens direkt gegenüber vom Museum.</div>
+<div class="dialog-line"><span class="speaker">Tourist:</span>Perfekt, das hilft mir sehr. Auf Wiedersehen!</div>
+<div class="dialog-line"><span class="speaker">Passant:</span>Auf Wiedersehen, gute Reise!</div>
+</div><div class="vok-hilfe"><div class="vok-hilfe-title">🔎 Verständnishilfe / 会話のための語彙</div><div class="vok-hilfe-grid"><div class="vok-hilfe-item"><span class="vw">der Passant [deːɐ̯ paˈsant] / die Passantin [diː paˈsantɪn]</span><span class="vv">通行人</span></div><div class="vok-hilfe-item"><span class="vw">folgen [ˈfɔlɡn̩]</span><span class="vv">～について行く、～に沿って進む</span></div><div class="vok-hilfe-item"><span class="vw">zu Fuß <span class="ipa">[t͡suː fuːs]</span></span><span class="vv">徒歩で</span></div><div class="vok-hilfe-item"><span class="vw">übrigens <span class="ipa">[ˈyːbʁɪɡn̩s]</span></span><span class="vv">ところで</span></div></div></div>
+<!-- Lesetext -->
+<div class="section-title">📄 Lesetext / 読解</div>
+<div class="lese-box"><div class="instr-vn">まず、駅を出てからの道順を表す言葉を探しましょう。die zweite Kreuzung＝2つ目の交差点、nicht verfehlen können＝必ず見つけられる。</div>
+    Lukas wohnt in einer kleinen Stadt in Bayern und bekommt heute Besuch von seiner Freundin Aoi Suzuki（鈴木 葵） aus Japan. Weil Aoi zum ersten Mal in der Stadt ist, schickt Lukas ihr eine genaue Wegbeschreibung vom Bahnhof zu seiner Wohnung. „Geh aus dem Bahnhof direkt geradeaus", schreibt er, „und folge der Bahnhofstraße bis zur zweiten Kreuzung." Danach soll Aoi an der Post vorbeigehen und dann links in die Goethestraße abbiegen. Seine Wohnung liegt zwischen einer Bäckerei und einem kleinen Park, direkt gegenüber von der Kirche. „Du kannst mein Haus nicht verfehlen", schreibt Lukas, „es is<strong>t</strong> rot und hat einen großen Baum davor." Aoi is<strong>t</strong> ein bisschen nervös, weil sie sich in fremden Städten oft verläuft, aber die Wegbeschreibung is<strong>t</strong> zum Glück sehr klar. Sie druckt die Nachricht aus und nimmt sie mit. Am Bahnhof angekommen, folgt sie genau den Anweisungen: geradeaus, an der Post vorbei, links abbiegen — und tatsächlich, nach zehn Minuten steh<strong>t</strong> sie vor einem roten Haus mit einem großen Baum. Lukas öffnet die Tür und lacht: „Siehs<strong>t</strong> du, so schwer war das gar nicht!"
+  </div><div class="vok-hilfe"><div class="vok-hilfe-title">🔎 Verständnishilfe / 読解のための語彙</div><div class="vok-hilfe-grid"><div class="vok-hilfe-item"><span class="vw">der Besuch <span class="ipa">[deːɐ̯ bəˈzuːx]</span></span><span class="vv">訪問、来客</span></div><div class="vok-hilfe-item"><span class="vw">genau <span class="ipa">[ɡəˈnaʊ̯]</span></span><span class="vv">正確な、詳しい</span></div><div class="vok-hilfe-item"><span class="vw">verfehlen <span class="ipa">[fɛɐ̯ˈfeːlən]</span></span><span class="vv">見落とす、通り過ぎる</span></div><div class="vok-hilfe-item"><span class="vw">sich verlaufen <span class="ipa">[zɪç fɛɐ̯ˈlaʊ̯fn̩]</span></span><span class="vv">道に迷う</span></div></div></div>
+<div class="mc-block">
+<div class="mc-frage">1. Woher kommt Aoi?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) aus Italien</span>
+<span><span class="mc-kreis"></span> b) aus Japan</span>
+<span><span class="mc-kreis"></span> c) aus Korea</span>
+</div>
+<div class="mc-frage">2. Was soll Aoi zuerst tun, wenn sie aus dem Bahnhof kommt?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) rechts abbiegen</span>
+<span><span class="mc-kreis"></span> b) ein Taxi nehmen</span>
+<span><span class="mc-kreis"></span> c) geradeaus gehen</span>
+</div>
+<div class="mc-frage">3. Wo soll Aoi links abbiegen?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) in die Goethestraße</span>
+<span><span class="mc-kreis"></span> b) an der Post</span>
+<span><span class="mc-kreis"></span> c) an der Kirche</span>
+</div>
+<div class="mc-frage">4. Wo liegt Lukas' Wohnung?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) neben dem Bahnhof</span>
+<span><span class="mc-kreis"></span> b) gegenüber der Post</span>
+<span><span class="mc-kreis"></span> c) zwischen einer Bäckerei und einem Park</span>
+</div>
+<div class="mc-frage">5. Wie erkennt Aoi das Haus?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) es ist rot und hat einen großen Baum davor</span>
+<span><span class="mc-kreis"></span> b) es ist blau und hat einen Garten</span>
+<span><span class="mc-kreis"></span> c) es hat eine sehr große Tür</span>
+</div>
+<div class="mc-frage">6. Warum ist Aoi anfangs nervös?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) sie mag Lukas nicht</span>
+<span><span class="mc-kreis"></span> b) sie verläuft sich oft in fremden Städten</span>
+<span><span class="mc-kreis"></span> c) sie hat den Zug verpasst</span>
+</div>
+<div class="freie-frage">
+<div class="ff-de">➕ Freie Zusatzfrage: Wie kommt man von deiner Wohnung zur nächsten U-Bahn-Station oder zum nächsten Supermarkt? Beschreibe den Weg!</div>
+<div class="ff-vn">➕ 自由回答　家から最寄りの地下鉄の駅かスーパーまでの道順を説明しましょう。</div>
+<div class="ff-de" style="margin-top:4px;"><strong>Modell:</strong> Gehen Sie zuerst geradeaus. Biegen Sie an der Ampel links ab. Gehen Sie am Park vorbei. Der Supermarkt liegt gegenüber der Bank.</div>
+<div class="ff-vn"><strong>解答例　</strong> まっすぐ進み、信号で左折してください。公園の前を通り過ぎると、銀行の向かいにスーパーがあります。</div>
+<div class="ff-de" style="margin-top:3px;"><strong>Selbstcheck:</strong> Sind die Imperativformen korrekt? Benutze ich mindestens eine passende Präposition? Ist der Weg verständlich?</div>
+<div class="ff-vn"><strong>自己チェック　</strong> 命令形と前置詞表現を正しく使えましたか。道順は明確ですか。</div>
+</div>
+</div>
+<!-- Freies Sprechen -->
+<div class="section-title">🃏 Freies Sprechen / 自由に話そう</div>
+<div class="tip-box">
+<div class="tip-de">Beantworte die Frage sofort und vollständig — du hast nur 30 Sekunden! Antworte zuerst selbst. Vergleiche danach mit den Beispielen auf Seite 6. Deine Antwort darf anders sein.</div>
+<div class="tip-vn">まず30秒以内に文で答え、6ページの解答例と比べましょう。</div>
+</div>
+<div class="karten-grid">
+<div class="sprech-karte">
+<div class="karte-num">Karte 1</div>
+<div class="wort-pill">Imperativ</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Wie kommt man von hier zum nächsten Supermarkt?</div>
+<div class="anweisung-vn">ここから最寄りのスーパーへはどう行けばいいですか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 2</div>
+<div class="wort-pill">gegenüber</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Was liegt in deiner Stadt gegenüber von deiner Schule oder Wohnung?</div>
+<div class="anweisung-vn">住んでいる街で学校や家の向かいには何がありますか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 3</div>
+<div class="wort-pill">Rollenspiel</div>
+<div class="prompt-row"><span class="prompt-tag satz">Satz</span></div>
+<div class="anweisung-de">Frage zuerst nach dem Bahnhof. Wechsle dann die Rolle und beschreibe den Weg.</div>
+<div class="anweisung-vn">駅への行き方を尋ね、役割を交代して道を教えましょう。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 4</div>
+<div class="wort-pill">Gebäude</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Welche Gebäude gibt es in deiner Nähe? Nenne mindestens 3.</div>
+<div class="anweisung-vn">近くにある建物を3つ以上挙げましょう。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 16</span>
+<span>Seite 5 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 6 (Hausaufgaben + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 16</h1>
+<h2>Abschlussaufgabe &amp; Antworten / 総合練習と解答</h2>
+</div>
+<div class="badge">A1 · Lektion 16</div>
+</div>
+<!-- Abschlussaufgabe -->
+<div class="ha-box">
+<h4>🏁 Abschlussaufgabe: Wegbeschreibung / 道順を書こう</h4>
+<div class="ha-item"><strong>Schreibe eine kurze Wegbeschreibung.</strong> Benutze mindestens <strong>3 Imperativ-Verben</strong> in der <strong>Sie-Form</strong> und mindestens <strong>2 Präpositionen</strong> aus Grammatik 2.
+      <div class="ha-vn">短い道案内を書きましょう。使うのは <strong>命令形を3回以上</strong> です。相手の呼び方は <strong>Sie</strong> です。さらに <strong>前置詞表現を2回以上</strong> 使いましょう（文法2参照）。</div>
+</div>
+<div class="tip-box">
+<div class="tip-de"><strong>Modell:</strong> Gehen Sie zuerst geradeaus. Biegen Sie an der Ampel links ab. Gehen Sie am Rathaus vorbei. Folgen Sie der Straße bis zur Kreuzung. Der Supermarkt liegt gegenüber der Bank.</div>
+<div class="tip-vn"><strong>解答例　</strong> まっすぐ進み、信号で左折してください。市庁舎の前を通り過ぎ、道なりに交差点まで進んでください。スーパーは銀行の向かいです。</div>
+</div>
+<div class="tip-box">
+<div class="tip-de"><strong>Selbstcheck:</strong> Mindestens 3 Imperative? Sie-Form korrekt (Verb + Sie)? Mindestens 2 Präpositionen? Dativ nach den Präpositionen? Weg logisch und verständlich?</div>
+<div class="tip-vn"><strong>自己チェック　</strong> □ 命令文が3つ以上　□ 動詞が Sie の前　□ 前置詞表現が2つ以上　□ 3格が正しい　□ 道順が明確</div>
+</div>
+</div>
+<!-- Antworten -->
+<div class="antworten">
+<h4>✅ Antworten / 解答</h4>
+<p><strong>Wiederholung (Lektion 15):</strong> 1. schmeckt   2. Falsch — richtig ist „Die Stühle gefallen ihnen." (Plural-Verb)   3. mir</p>
+<p><strong>Übung 1 (Imperativ):</strong> 1. Geh geradeaus!   2. Nehmt die zweite Straße links!   3. Biegen Sie an der Ampel rechts ab!   4. Fahr bis zur Kreuzung!   5. Folgt der Hauptstraße!   6. Nehmen Sie die erste Straße rechts!</p>
+<p><strong>Übung 1b (Lückentext, du-Form):</strong> 1. Geh   2. Bieg   3. folge   4. Geh   5. Nimm</p>
+<p><strong>Übung 2 (Präpositionen):</strong> 1. gegenüber (von)   2. an ... vorbei   3. zwischen   4. bis zu   5. zwischen   6. gegenüber (von)</p>
+<p><strong>Übung 2b (Lückentext):</strong> 1. gegenüber (von)   2. zwischen   3. an ... vorbei   4. bis zu</p>
+<p><strong>Game (Stadtplan-Navigator), Beispiele:</strong> 1. D4→C3: Gehen Sie bis zur Schule. Biegen Sie dort links ab und gehen Sie bis zum Bahnhof.   2. A1→D2: Drehen Sie sich um. Gehen Sie am Parkplatz und am Museum vorbei bis zum Hotel. Biegen Sie links ab und gehen Sie bis zum Café.   3. B4→A3: Gehen Sie bis zur Apotheke. Biegen Sie dort links ab und gehen Sie bis zur Bank.</p>
+<p><strong>Leseverständnis:</strong> 1. b) aus Japan   2. c) geradeaus gehen   3. a) in die Goethestraße   4. c) zwischen einer Bäckerei und einem Park   5. a) es ist rot und hat einen großen Baum davor   6. b) sie verläuft sich oft in fremden Städten</p>
+<p><strong>Freie Zusatzfrage:</strong> Individuelle Antwort. Vergleiche mit dem Modell bei der Aufgabe und prüfe Imperativ + Präpositionen.</p>
+<p><strong>Freies Sprechen (Beispiele):</strong> Karte 1: Gehen Sie geradeaus und biegen Sie an der Kreuzung rechts ab.   Karte 2: Gegenüber meiner Schule ist ein Park.   Karte 3: „Entschuldigung, wie komme ich zum Bahnhof?“ – „Gehen Sie hier links. Dann sehen Sie den Bahnhof.“   Karte 4: Bei mir in der Nähe gibt es eine Bank, einen Supermarkt und eine Apotheke.</p>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 16 · お疲れさまでした！</span>
+<span>Seite 6 / 6</span>
+</div>
+</div>
+</body>
+</html>

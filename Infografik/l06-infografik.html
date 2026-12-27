@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ドイツ語 A1 · 第6課：私の家族</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.3; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 10mm 13mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #1e293b; padding-bottom: 4px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e293b; }
+.doc-header h2 { font-size: 10.5px; font-weight: 500; color: #475569; margin-top: 1px; }
+.doc-header .badge { font-size: 9.5px; font-weight: 600; background: #e2e8f0; color: #1e293b; padding: 2px 9px; border-radius: 20px; white-space: nowrap; }
+
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: white; padding: 3px 8px; border-radius: 4px 4px 0 0; margin-top: 6px; }
+.section-body { border: 1px solid; border-top: none; border-radius: 0 0 6px 6px; padding: 6px 9px; margin-bottom: 2px; }
+
+/* Blockfarben */
+.c-verben .section-title { background: #2563eb; }
+.c-verben .section-body { border-color: #93c5fd; background: #eff6ff; }
+
+.c-grammatik .section-title { background: #16a34a; }
+.c-grammatik .section-body { border-color: #86efac; background: #f0fdf4; }
+
+.c-satzbau .section-title { background: #ca8a04; }
+.c-satzbau .section-body { border-color: #fde68a; background: #fffbeb; }
+
+.c-woerter .section-title { background: #ea580c; }
+.c-woerter .section-body { border-color: #fed7aa; background: #fff7ed; }
+
+.c-achtung .section-title { background: #dc2626; }
+.c-achtung .section-body { border-color: #fecaca; background: #fef2f2; }
+
+.c-beispiele .section-title { background: #7c3aed; }
+.c-beispiele .section-body { border-color: #ddd6fe; background: #faf5ff; }
+
+table { width: 100%; border-collapse: collapse; }
+table.konj th { background: #374151; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 4px; text-align: center; border: 0.5px solid #4b5563; }
+table.konj th.pronomen-col { background: #1e3a8a; text-align: left; width: 70px; }
+table.konj td { padding: 2px 4px; border: 0.5px solid #e2e8f0; font-size: 10px; text-align: center; background: white; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 9.5px; }
+table.konj tr:nth-child(even) td:not(.pronomen) { background: #f8fafc; }
+table.konj td.irregular { color: #b45309; font-weight: 700; }
+
+.verb-block { max-width: 320px; }
+.verb-block h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.verb-block .tag { display:inline-block; font-size: 8.5px; font-weight:700; padding: 1px 6px; border-radius: 10px; margin-left: 5px; }
+.tag.irr { background:#fef3c7; color:#92400e; }
+
+.gram-rule { border-left: 3px solid #16a34a; background: white; border-radius: 0 6px 6px 0; padding: 3px 7px; margin-bottom: 3px; font-size: 10px; }
+.gram-rule strong { color: #15803d; }
+
+.poss-table { margin-bottom: 5px; }
+.poss-table th { background: #16a34a; color: white; font-size: 9px; font-weight: 700; padding: 2px 4px; border: 0.5px solid #15803d; }
+.poss-table td { padding: 2px 4px; border: 0.5px solid #bbf7d0; font-size: 9.5px; text-align: center; background: white; }
+.poss-table td.g { background: #f0fdf4; font-weight: 700; text-align: left; }
+
+.plural-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; margin-top: 3px; }
+.plural-cell { background: white; border: 1px solid #86efac; border-radius: 5px; padding: 3px 5px; text-align: center; font-size: 9px; }
+.plural-cell .muster { font-weight: 700; color: #15803d; display: block; margin-bottom: 1px; }
+
+/* Satzbau-Legende */
+.satz-legende { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 5px; font-size: 9px; }
+.leg-item { display: flex; align-items: center; gap: 4px; }
+.leg-swatch { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.sw-subjekt { background: #60a5fa; }
+.sw-verb { background: #f87171; }
+.sw-frage { background: #a78bfa; }
+.sw-erg { background: #4ade80; }
+
+.satzbau-box { display: flex; flex-direction: column; gap: 3px; }
+.satz-row { display: flex; align-items: stretch; gap: 0; font-size: 10px; }
+.satz-row .cell { padding: 2px 7px; color: #1a1a1a; font-weight: 600; border: 1px solid rgba(0,0,0,0.08); }
+.satz-row .label { min-width: 110px; font-weight: 700; color: #78350f; background: #fef3c7; display:flex; align-items:center; padding: 2px 7px; border: 1px solid #fde68a; }
+.cell.subjekt { background: #bfdbfe; }
+.cell.verb { background: #fecaca; }
+.cell.frage { background: #ddd6fe; }
+.cell.erg { background: #bbf7d0; }
+
+.wort-group h4 { font-size: 9px; font-weight: 700; color: #9a3412; text-transform: uppercase; margin-bottom: 2px; }
+.wort-pills { display: flex; flex-wrap: wrap; gap: 3px; }
+.pill { background: white; border: 1px solid #fdba74; border-radius: 5px; padding: 1.5px 5px; font-size: 9px; }
+.wort-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 5px; }
+
+.achtung-item { border: 0.5px solid #fecaca; border-radius: 6px; padding: 3px 7px; margin-bottom: 3px; background: white; font-size: 10px; }
+.achtung-item .row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 1px; }
+.achtung-item .row:last-child { margin-bottom: 0; }
+.achtung-item .falsch { color: #b91c1c; }
+.achtung-item .richtig { color: #15803d; }
+
+.beispiele-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+.beispiel-box { border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; font-size: 10px; background: white; color: #4c1d95; font-weight: 600; }
+
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 8.5px; color: #94a3b8; display: flex; justify-content: space-between; }
+
+/* ===== L6 Possessiv-Tabelle im visuellen System von L5 ===== */
+.poss-overview { table-layout: fixed; margin: 3px 0 5px 0; }
+.poss-overview th,.poss-overview td {
+  border: 0.5px solid #d1d5db; padding: 3px 4px; text-align:center;
+  vertical-align:middle; font-size:9px; line-height:1.12;
+}
+.poss-overview th { font-weight:700; background:#f8fafc; }
+.poss-overview .row-label { text-align:left; font-weight:700; background:#f8fafc; color:#475569; }
+.poss-overview .col-m { background:#eff6ff; }
+.poss-overview .col-f { background:#fdf2f8; }
+.poss-overview .col-n { background:#f0fdf4; }
+.poss-overview .col-p { background:#faf5ff; }
+.poss-overview th.col-m,.poss-overview td.col-m strong { color:#1e40af; }
+.poss-overview th.col-f,.poss-overview td.col-f strong { color:#9d174d; }
+.poss-overview th.col-n,.poss-overview td.col-n strong { color:#14532d; }
+.poss-overview th.col-p,.poss-overview td.col-p strong { color:#6b21a8; }
+.poss-overview small { display:block; margin-top:1px; font-size:7.2px; line-height:1.03; font-weight:500; color:#64748b; }
+
+</style>
+<style>
+body { font-family: system-ui, "Yu Gothic", "Meiryo", sans-serif; }
+@media screen and (max-width: 820px) {
+  .page { width:100%; max-width:100%; min-height:0; margin:0 auto; padding:14px; overflow-wrap:anywhere; }
+  .doc-header, .footer, .satz-row { flex-wrap:wrap; }
+}
+@media screen and (max-width: 540px) {
+  .verben-grid, .verben-split, .wort-gruppen, .wort-groups, .wort-row2,
+  .beispiele-grid, .grid2, .grid3, .verben-grid3, .satz-pair { grid-template-columns:minmax(0,1fr); }
+  .plural-grid, .monate-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@page { size:A4; margin:0; }
+@media print {
+  body { background:white; print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+  .page { width:auto; min-height:0; margin:0; box-shadow:none; }
+}
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Infografik / ドイツ語 A1 図解</h1>
+      <h2>Lektion 6 — Meine Familie / 私の家族</h2>
+    </div>
+    <div class="badge">A1 · Lektion 6</div>
+  </div>
+
+  <div class="c-verben">
+    <div class="section-title">🟦 Verben / 動詞</div>
+    <div class="section-body">
+      <div class="verb-block">
+        <h4>haben <span class="tag irr">unregelmäßig / 不規則変化</span></h4>
+        <table class="konj">
+          <thead><tr><th class="pronomen-col">Pronomen / 人称代名詞</th><th>haben</th></tr></thead>
+          <tbody>
+            <tr><td class="pronomen">ich</td><td>habe</td></tr>
+            <tr><td class="pronomen">du</td><td class="irregular">hast</td></tr>
+            <tr><td class="pronomen">er/sie/es</td><td class="irregular">hat</td></tr>
+            <tr><td class="pronomen">wir</td><td>haben</td></tr>
+            <tr><td class="pronomen">ihr</td><td>habt</td></tr>
+            <tr><td class="pronomen">sie/Sie</td><td>haben</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-grammatik">
+    <div class="section-title">🟩 Grammatik / 文法</div>
+    <div class="section-body">
+<div class="gram-rule">Endungen von <strong>mein und dein</strong> im Nominativ / mein と dein の1格の語尾</div>
+      <table class="poss-overview">
+        <colgroup>
+          <col style="width:17%">
+          <col style="width:20.75%">
+          <col style="width:20.75%">
+          <col style="width:20.75%">
+          <col style="width:20.75%">
+        </colgroup>
+        <thead>
+          <tr>
+            <th></th>
+            <th class="col-m">MASKULIN<small>男性</small></th>
+            <th class="col-f">FEMININ<small>女性</small></th>
+            <th class="col-n">NEUTRUM<small>中性</small></th>
+            <th class="col-p">PLURAL<small>複数</small></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="row-label">Artikel L5<small>第5課の復習</small></td>
+            <td class="col-m"><strong>der → ein</strong><br>Vater</td>
+            <td class="col-f"><strong>die → eine</strong><br>Mutter</td>
+            <td class="col-n"><strong>das → ein</strong><br>Kind</td>
+            <td class="col-p"><strong>die → —</strong><br>Eltern</td>
+          </tr>
+          <tr>
+            <td class="row-label">mein<small>私の</small></td>
+            <td class="col-m"><strong>mein</strong> Vater</td>
+            <td class="col-f"><strong>meine</strong> Mutter</td>
+            <td class="col-n"><strong>mein</strong> Kind</td>
+            <td class="col-p"><strong>meine</strong> Eltern</td>
+          </tr>
+          <tr>
+            <td class="row-label">dein<small>あなたの（du）</small></td>
+            <td class="col-m"><strong>dein</strong> Vater</td>
+            <td class="col-f"><strong>deine</strong> Mutter</td>
+            <td class="col-n"><strong>dein</strong> Kind</td>
+            <td class="col-p"><strong>deine</strong> Eltern</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="gram-rule" style="margin-top:2px;"><strong>Plural / 名詞の複数形</strong> Fünf häufige Muster. Lerne den Plural mit dem Nomen. / 代表的な5つの型です。名詞は複数形も一緒に覚えましょう。</div>
+      <div class="plural-grid">
+        <div class="plural-cell"><span class="muster">-e (+Umlaut)</span>Sohn→Söhne</div>
+        <div class="plural-cell"><span class="muster">-er, mit oder ohne Umlaut / 母音が変わることもある</span>Kind → Kinder<br>Buch → Bücher</div>
+        <div class="plural-cell"><span class="muster">-(e)n</span>Schwester→Schwestern</div>
+        <div class="plural-cell"><span class="muster">-s</span>Cousin→Cousins</div>
+        <div class="plural-cell"><span class="muster">Nullplural / 語尾なし</span>Onkel→Onkel</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-satzbau">
+    <div class="section-title">🟨 Satzbau / 文型</div>
+    <div class="section-body">
+      <div class="satz-legende">
+        <div class="leg-item"><span class="leg-swatch sw-subjekt"></span>Subjekt / 主語</div>
+        <div class="leg-item"><span class="leg-swatch sw-verb"></span>Verb / 動詞</div>
+        <div class="leg-item"><span class="leg-swatch sw-frage"></span>Fragewort / 疑問詞</div>
+        <div class="leg-item"><span class="leg-swatch sw-erg"></span>Ergänzung / 補語・目的語</div>
+      </div>
+      <div class="satzbau-box">
+        <div class="satz-row">
+          <div class="label">Possessiv (m) / 男性名詞</div>
+          <div class="cell subjekt">Das</div><div class="cell verb">ist</div><div class="cell erg">mein Vater.</div>
+        </div>
+        <div class="satz-row">
+          <div class="label">Possessiv (f) / 女性名詞</div>
+          <div class="cell subjekt">Das</div><div class="cell verb">ist</div><div class="cell erg">meine Mutter.</div>
+        </div>
+        <div class="satz-row">
+          <div class="label">Ja/Nein-Frage / 疑問詞なし</div>
+          <div class="cell verb">Hast</div><div class="cell subjekt">du</div><div class="cell erg">Geschwister?</div>
+        </div>
+        <div class="satz-row">
+          <div class="label">Aussage mit haben / 平叙文</div>
+          <div class="cell subjekt">Ich</div><div class="cell verb">habe</div><div class="cell erg">einen Bruder.</div>
+        </div>
+      </div><div class="gram-rule">Ich habe einen Bruder.（兄か弟が一人います。）は、このまま覚えましょう。haben の目的語は4格なので、ここでは ein が einen になります。</div>
+    </div>
+  </div>
+
+  <div class="c-woerter">
+    <div class="section-title">🟧 Wichtige Wörter / 重要語句</div>
+    <div class="section-body">
+      <div class="wort-group">
+        <h4>Kernfamilie / 家族</h4>
+        <div class="wort-pills">
+          <span class="pill">der Vater · 父</span>
+          <span class="pill">die Mutter · 母</span>
+          <span class="pill">die Eltern · 両親</span>
+          <span class="pill">der Bruder · 兄・弟</span>
+          <span class="pill">die Schwester · 姉・妹</span>
+          <span class="pill">die Geschwister · きょうだい</span>
+          <span class="pill">der Sohn · 息子</span>
+          <span class="pill">die Tochter · 娘</span>
+        </div>
+      </div>
+      <div class="wort-row2">
+        <div class="wort-group">
+          <h4>Verwandte / 親戚</h4>
+          <div class="wort-pills">
+            <span class="pill">der Opa · おじいさん</span>
+            <span class="pill">die Oma · おばあさん</span>
+            <span class="pill">der Onkel · おじ</span>
+            <span class="pill">die Tante · おば</span>
+            <span class="pill">der Cousin · いとこ（男性）</span>
+            <span class="pill">die Cousine · いとこ（女性）</span>
+          </div>
+        </div>
+        <div class="wort-group">
+          <h4>Sonstige / その他</h4>
+          <div class="wort-pills">
+            <span class="pill">die Generation · 世代</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-achtung">
+    <div class="section-title">🟥 Achtung / よくある間違い</div>
+    <div class="section-body">
+      <div class="achtung-item">
+        <div class="row"><span class="falsch">❌ Mein Mutter ist nett.</span><span class="richtig">✅ Meine Mutter ist nett.</span></div>
+        <div class="row"><span class="falsch">❌ Meine Vater arbeitet viel.</span><span class="richtig">✅ Mein Vater arbeitet viel.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-beispiele">
+    <div class="section-title">🟪 Beispiele / 例文</div>
+    <div class="section-body">
+      <div class="beispiele-grid">
+        <div class="beispiel-box">Das ist mein Vater. · こちらは父です。</div>
+        <div class="beispiel-box">Das ist meine Mutter. · こちらは母です。</div>
+        <div class="beispiel-box">Ich habe einen älteren Bruder. · 兄が一人います。</div>
+        <div class="beispiel-box">Hast du Geschwister? · きょうだいはいる？</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 6 · Infografik</span>
+    <span>Seite 1 / 1</span>
+  </div>
+</div>
+
+<style>@page{size:A4;margin:0}@media print{*{print-color-adjust:exact!important}body{padding:0!important;margin:0!important}.page{margin:0 auto!important;min-height:0!important;box-shadow:none!important}}</style><style>@media print{.page{zoom:0.96}}</style></body>
+</html>

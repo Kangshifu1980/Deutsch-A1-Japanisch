@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch A1 — Lektion 8</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 8mm 13mm 4mm 13mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); display: flex; flex-direction: column; }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 4px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 90px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 5px 9px; margin-bottom: 4px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0 6px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 1px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 5px 8px; margin-bottom: 4px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 2px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 5px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 5px 9px; margin: 4px 0; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: auto; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.2; font-size: 11px; }
+.compact .doc-header { padding-bottom: 3px; margin-bottom: 5px; }
+.compact .section-title { margin: 5px 0 3px 0; }
+.compact table { margin-bottom: 3px; }
+.compact table.vocab th, .compact table.vocab td { padding: 2px 5px; }
+.compact .gram-box { padding: 4px 8px; margin-bottom: 3px; }
+.compact .tip-box { padding: 3px 7px; margin: 2px 0; }
+.compact .warn-box { padding: 3px 7px; margin: 2px 0 5px 0; }
+.compact .ubung-header { padding: 2px 8px; }
+.compact .ubung-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .fill-line { margin-bottom: 1px; }
+.compact .footer { margin-top: auto; padding-top: 2px; }
+.compact .phon-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .kultur-box { padding: 4px 9px; margin: 3px 0 5px 0; }
+.compact .dialog-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .lese-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .mc-block { margin-bottom: 3px; }
+.compact .mc-optionen { margin-bottom: 4px; }
+.compact .ha-box { padding: 4px 9px; }
+.compact .antworten { padding: 4px 9px; }
+.compact .wiederholung-box { padding: 4px 9px; margin-bottom: 5px; }
+.compact .karten-grid { margin-top: 3px; gap: 6px; }
+.compact .sprech-karte { padding: 5px 7px; }
+.compact .sprech-karte .karte-num { padding: 1px 7px; margin-bottom: 3px; }
+.compact .sprech-karte .wort-pill { font-size: 11.5px; padding: 2px 5px; margin-bottom: 3px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 3px; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 3px; }
+.compact .game-box { padding: 4px 9px; margin-bottom: 3px; }
+.compact .gegenteile-box { padding: 5px 10px; margin-bottom: 4px; }
+.compact .wortsalat-item { margin-bottom: 4px; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .game-box: Gamification ===== */
+.game-box { background: linear-gradient(135deg, #fdf4ff 0%, #eff6ff 100%); border: 1.5px dashed #a78bfa; border-radius: 8px; padding: 6px 11px; margin-bottom: 4px; }
+.game-box .game-title { font-size: 10.5px; font-weight: 700; color: #6d28d9; margin-bottom: 2px; }
+.game-box .game-de { font-size: 10px; color: #1a1a1a; margin-bottom: 2px; }
+.game-box .game-vn { font-size: 9.5px; color: #7c3aed; font-style: italic; margin-bottom: 3px; }
+.raetsel-item { font-size: 10.5px; margin-bottom: 3px; color: #4c1d95; }
+.raetsel-item .rt-num { font-weight: 700; color: #6d28d9; margin-right: 3px; }
+
+/* ===== .warenkorb-box: Akkusativ-Sortierspiel (Übung 1) ===== */
+.warenkorb-box { border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 12px; background: #fafafa; margin-bottom: 5px; }
+.warenkorb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 18px; }
+.warenkorb-spalte-label { font-size: 9px; text-transform: uppercase; letter-spacing: 0.4px; color: #94a3b8; font-weight: 700; margin-bottom: 3px; }
+.wk-item { display: flex; align-items: center; gap: 6px; font-size: 10.5px; margin-bottom: 3px; }
+.wk-chip { display: inline-block; background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; font-weight: 700; font-size: 10px; padding: 2px 8px; border-radius: 6px; min-width: 18px; text-align: center; }
+.wk-blank { border-bottom: 1px solid #94a3b8; min-width: 110px; display: inline-block; text-align: center; }
+
+/* ===== .wortsalat: Situations-Satzbau-Scramble (Übung 2) ===== */
+.wortsalat-item { margin-bottom: 6px; }
+.wortsalat-num { font-weight: 700; color: #64748b; margin-right: 4px; font-size: 10.5px; }
+.wortsalat-situation { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 2px; margin-left: 20px; }
+.wortsalat-woerter { display: inline-flex; gap: 4px; flex-wrap: wrap; vertical-align: middle; }
+.wort-chip { display: inline-block; background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; font-size: 10px; font-weight: 600; padding: 2px 7px; border-radius: 6px; }
+.wortsalat-answer-row { display: flex; align-items: center; gap: 6px; margin-top: 2px; margin-left: 20px; }
+.wortsalat-arrow { color: #94a3b8; font-weight: 700; }
+
+.postkarte-body { padding: 8px 12px; background: #f0fdff; font-size: 10.5px; line-height: 1.55; min-height: 90px; }
+
+/* Kompakte passive Verständnishilfe – sonstiges Original-Layout unverändert */
+.passiv-hilfe{border:.5px solid #cbd5e1;border-radius:5px;overflow:hidden;margin:2px 0 4px;font-size:9.2px;background:#fff}
+.passiv-hilfe-title{background:#f8fafc;color:#64748b;font-size:8.8px;font-weight:700;padding:2px 6px;border-bottom:.5px solid #e2e8f0}
+.passiv-hilfe-grid{display:grid;grid-template-columns:1fr 1fr}
+.passiv-hilfe-item{display:grid;grid-template-columns:46% 54%;gap:4px;padding:1.5px 6px;border-bottom:.5px solid #eef2f7}
+.passiv-hilfe-item:nth-child(odd){border-right:.5px solid #eef2f7}
+.passiv-hilfe .pw{font-weight:600;color:#374151}.passiv-hilfe .pv{color:#0f766e}
+
+</style>
+<style>
+@media screen and (max-width: 800px) {
+  .page, .page.compact, .page.roomy {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 0 !important;
+    margin: 0 auto 12px !important;
+    padding: 14px 12px !important;
+  }
+  .doc-header { flex-wrap: wrap; gap: 4px 8px; }
+  .two-col, .three-col, .wiederholung-grid { grid-template-columns: minmax(0, 1fr); }
+  .karten-grid, .mathe-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fill-line { flex-wrap: wrap; }
+  .page .blank, .page .blank-long, .page .blank-xl {
+    min-width: 0;
+    width: min(100%, 12em);
+    max-width: 100%;
+  }
+  .page table { table-layout: fixed; max-width: 100%; }
+  .page table.konj col, .page table.konj th.pronomen-col { width: auto !important; }
+  .page table.konj th, .page table.konj td,
+  .page table.vocab th, .page table.vocab td {
+    padding: 4px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .page table .ipa, .hv-entry { white-space: normal; }
+  .hv-entry { max-width: 100%; overflow-wrap: anywhere; }
+  .travel-poster-img { max-width: 100%; height: auto; }
+}
+</style>
+<style>
+body { font-family:"Segoe UI","Yu Gothic",Arial,sans-serif; }
+.ipa { font-family:"Segoe UI",sans-serif; color:#475569; }
+.konj th .ipa { color:inherit; }
+.passiv-hilfe-item { flex-wrap:wrap; }
+.passiv-hilfe-item .pw .ipa { margin-left:.4em; }
+.baukasten-phrase .ipa { display:block; }
+@media screen {
+  .page { max-width:100%; }
+  .page table td,.page table th { overflow-wrap:anywhere; }
+}
+@media screen and (min-width:801px) {
+  .konj .verb-form { white-space:nowrap; }
+  .verb-form .ipa { margin-left:.35em; }
+}
+@media screen and (max-width:800px) {
+  .page table td,.page table th { white-space:normal !important; overflow-wrap:anywhere; }
+  .page [class$="-grid"], .page .three-col { grid-template-columns:minmax(0,1fr); }
+  .page .karten-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .page .fill-line { flex-wrap:wrap; }
+  .page .passiv-hilfe-item { min-width:0; overflow-wrap:anywhere; }
+}
+</style><style>@page{size:A4;margin:0} @media print{html,body{margin:0!important;padding:0!important}.page{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;break-after:page!important}.page:last-of-type{break-after:auto!important}.page:nth-of-type(4){zoom:0.87}}</style></head>
+<body>
+
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Phonetik + Lernziele + Wortschatz) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 8</h1>
+      <h2>Der Akkusativ (Essen &amp; Trinken)</h2>
+      <h2>4格（Akkusativ）と食べ物・飲み物</h2>
+    </div>
+    <div class="badge">A1 · Lektion 8</div>
+  </div>
+
+  <!-- Wiederholung -->
+  <div class="section-title">⏱️ WIEDERHOLUNG LEKTION 7 / 第7課の復習</div>
+  <div class="wiederholung-box">
+    <div class="wh-title">Grammatik-Warm-up: haben, sein &amp; Adjektive / 文法の復習　haben、sein と形容詞</div>
+    <div class="wiederholung-grid">
+      <div class="wh-item">
+        <div class="wh-laut">sein</div>
+        <div class="wh-mund">Ergänze: Ich ___ müde. (sein)</div>
+        <div class="wh-beispiel">sein を正しい形で入れましょう。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">haben</div>
+        <div class="wh-mund">Ergänze: Er ___ Hunger. (haben)</div>
+        <div class="wh-beispiel">haben を正しい形で入れましょう。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">sein + Adjektiv</div>
+        <div class="wh-mund">Richtig oder falsch? „Die Autos sind kleine."</div>
+        <div class="wh-beispiel">この文は正しいですか。述語の形容詞に語尾は必要ですか。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">haben</div>
+        <div class="wh-mund">Konjugiere „haben" vollständig.</div>
+        <div class="wh-beispiel">主語を変えながら haben の活用を表の6行分言いましょう。</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lernziele -->
+  <div class="section-title">🎯 Lernziele / 学習目標</div>
+  <div class="lernziele">
+    <p class="de">Nach dieser Stunde kannst du: / <span style="font-weight:400; color:#3b82f6;">この課でできるようになること</span></p>
+    <p class="de">✔ Grundlegende Lebensmittel und Getränke benennen <span class="vn">— 身近な食べ物や飲み物の名前を言える。</span></p>
+    <p class="de">✔ Den Akkusativ nach den Verben „essen", „trinken" und „kaufen" richtig bilden <span class="vn">— essen、trinken、kaufen と4格の目的語を正しく使える。</span></p>
+    <p class="de">✔ Das entscheidende Akkusativ-Signal „den"/„einen" (nur maskulin!) sicher anwenden <span class="vn">— 男性単数の4格の冠詞 den と einen を使い分けられる。</span></p>
+    <p class="de">✔ Eine einfache Einkaufsliste schreiben <span class="vn">— 簡単な買い物リストを書ける。</span></p>
+  </div>
+
+  <!-- Legende -->
+  <div class="section-title">🎨 Farbkodierung / 色分けの見方</div>
+  <div class="legend">
+    <div class="legend-item"><span class="der">der</span> maskulin / 男性</div>
+    <div class="legend-item"><span class="die">die</span> feminin / 女性</div>
+    <div class="legend-item"><span class="das">das</span> neutral / 中性</div>
+    <div class="legend-item"><span class="warn">⚠️</span> unregelmäßig / 不規則</div>
+  </div>
+
+  <!-- Phonetik -->
+  <div class="section-title">🔊 Aussprache-Minute / 発音練習</div>
+  <div class="phon-box">
+    <div class="phon-title">Unbetontes -en / アクセントのない語尾 -en</div>
+    <div class="phon-de">Unser wichtigstes neues Signalwort „einen" endet auf ein leises, unbetontes „-en" — die Zunge entspannt sich, der Ton wird ganz kurz und schwach. Genau dieselbe Endung hörst du auch bei „essen", „trinken" (wir/sie-Form) und „haben" (wir/sie-Form). Übe den Unterschied zwischen betontem und unbetontem „e"!</div>
+    <div class="phon-vn">einen、essen、trinken、haben の語尾 -en は弱く読みます。自然な会話では e が弱くなったり消えたりします。n だけで1音節を作る場合は [n̩] と書きます。</div>
+    <div class="phon-beispiele">Beispiele / 発音例　einen [ˈaɪ̯nən] · essen [ˈɛsn̩] · trinken [ˈtʁɪŋkən] · haben [ˈhaːbn̩]</div>
+  </div>
+
+  <!-- Wortschatz -->
+  <div class="section-title">📚 Wortschatz-Tabelle: Essen &amp; Trinken / 語彙表　食べ物と飲み物</div>
+  <table class="vocab">
+    <colgroup><col style="width:12%"><col style="width:12%"><col style="width:22%"><col style="width:38%"><col style="width:16%"></colgroup>
+    <thead><tr><th>Nomen</th><th>Plural</th><th>IPA</th><th>Beispielsatz (Akkusativ)</th><th>日本語の意味（名詞）</th></tr></thead>
+    <tbody>
+      <tr><td><span class="der">der</span>Apfel</td><td>die Äpfel <span class="warn">⚠️</span></td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈapfl̩] / [diː ˈɛpfl̩]</span></td><td>Du isst <span class="der">den</span>Apfel. <span class="vn-word">そのりんごを食べているんですね。</span></td><td class="vn-word">りんご</td></tr>
+      <tr><td><span class="die">die</span>Banane</td><td>die Bananen</td><td class="phonetik"><span class="ipa" lang="de">[diː baˈnaːnə] / [diː baˈnaːnən]</span></td><td>Sie isst die Banane. <span class="vn-word">彼女はそのバナナを食べています。</span></td><td class="vn-word">バナナ</td></tr>
+      <tr><td><span class="das">das</span>Bro<strong>t</strong></td><td>die Brote</td><td class="phonetik"><span class="ipa" lang="de">[das bʁoːt] / [diː ˈbʁoːtə]</span></td><td>Wir essen das Brot. <span class="vn-word">私たちはそのパンを食べています。</span></td><td class="vn-word">パン</td></tr>
+      <tr><td><span class="der">der</span>Käse</td><td><span style="color:#94a3b8;font-size:9px;">(meist kein Plural)</span></td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈkɛːzə]</span></td><td>Er isst <span class="der">den</span>Käse. <span class="vn-word">彼はチーズを食べています。</span></td><td class="vn-word">チーズ</td></tr>
+      <tr><td><span class="die">die</span>Wur<strong>st</strong></td><td>die Würste <span class="warn">⚠️</span></td><td class="phonetik"><span class="ipa" lang="de">[diː vʊʁst] / [diː ˈvʏʁstə]</span></td><td>Ihr esst die Wurst. <span class="vn-word">みんなはソーセージを食べています。</span></td><td class="vn-word">ソーセージ</td></tr>
+      <tr><td><span class="der">der</span>Rei<strong>s</strong></td><td><span style="color:#94a3b8;font-size:9px;">(kein Plural)</span></td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ʁaɪ̯s]</span></td><td>Sie essen <span class="der">den</span>Reis. <span class="vn-word">彼らはご飯を食べています。</span></td><td class="vn-word">米、ご飯</td></tr>
+      <tr><td><span class="das">das</span>Ei</td><td>die Eier <span class="warn">⚠️</span></td><td class="phonetik"><span class="ipa" lang="de">[das aɪ̯] / [diː ˈaɪ̯ɐ]</span></td><td>Ich esse das Ei. <span class="vn-word">卵を食べています。</span></td><td class="vn-word">卵</td></tr>
+      <tr><td><span class="der">der</span>Fi<strong>sch</strong></td><td>die Fische</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ fɪʃ] / [diː ˈfɪʃə]</span></td><td>Du isst <span class="der">den</span>Fisch. <span class="vn-word">魚を食べているんですね。</span></td><td class="vn-word">魚</td></tr>
+      <tr><td><span class="das">das</span>Gemüse</td><td><span style="color:#94a3b8;font-size:9px;">(meist ohne Plural)</span></td><td class="phonetik"><span class="ipa" lang="de">[das ɡəˈmyːzə]</span></td><td>Wir essen das Gemüse. <span class="vn-word">私たちは野菜を食べています。</span></td><td class="vn-word">野菜</td></tr>
+      <tr><td><span class="der">der</span>Sala<strong>t</strong></td><td>die Salate</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ zaˈlaːt] / [diː zaˈlaːtə]</span></td><td>Sie isst <span class="der">den</span>Salat. <span class="vn-word">彼女はサラダを食べています。</span></td><td class="vn-word">サラダ</td></tr>
+      <tr><td><span class="das">das</span>Wasser</td><td><span style="color:#94a3b8;font-size:9px;">(als Getränk meist ohne Plural)</span></td><td class="phonetik"><span class="ipa" lang="de">[das ˈvasɐ]</span></td><td>Ich trinke das Wasser. <span class="vn-word">水を飲んでいます。</span></td><td class="vn-word">水</td></tr>
+      <tr><td><span class="der">der</span>Kaffee</td><td><span style="color:#94a3b8;font-size:9px;">(meist kein Plural)</span></td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈkafeː]</span></td><td>Er trinkt <span class="der">den</span>Kaffee. <span class="vn-word">彼はコーヒーを飲んでいます。</span></td><td class="vn-word">コーヒー</td></tr>
+      <tr><td><span class="der">der</span>Tee</td><td><span style="color:#94a3b8;font-size:9px;">(meist kein Plural)</span></td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ teː]</span></td><td>Ihr trinkt <span class="der">den</span>Tee. <span class="vn-word">みんなはお茶を飲んでいます。</span></td><td class="vn-word">お茶、紅茶</td></tr>
+      <tr><td><span class="die">die</span>Mil<strong>ch</strong></td><td><span style="color:#94a3b8;font-size:9px;">(kein Plural)</span></td><td class="phonetik"><span class="ipa" lang="de">[diː mɪlç]</span></td><td>Sie trinkt die Milch. <span class="vn-word">彼女は牛乳を飲んでいます。</span></td><td class="vn-word">牛乳</td></tr>
+      <tr><td><span class="der">der</span>Saf<strong>t</strong></td><td>die Säfte <span class="warn">⚠️</span></td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ zaft] / [diː ˈzɛftə]</span></td><td>Wir trinken <span class="der">den</span>Saft. <span class="vn-word">私たちはジュースを飲んでいます。</span></td><td class="vn-word">ジュース</td></tr>
+      <tr><td><span class="der">der</span>Wein</td><td>die Weine</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ vaɪ̯n] / [diː ˈvaɪ̯nə]</span></td><td>Sie trinken <span class="der">den</span>Wein. <span class="vn-word">彼らはワインを飲んでいます。</span></td><td class="vn-word">ワイン</td></tr>
+      <tr><td><span class="das">das</span>Bier</td><td>die Biere</td><td class="phonetik"><span class="ipa" lang="de">[das biːɐ̯] / [diː ˈbiːʁə]</span></td><td>Er trinkt das Bier. <span class="vn-word">彼はビールを飲んでいます。</span></td><td class="vn-word">ビール</td></tr>
+    </tbody>
+  </table>
+  <div class="tip-box">
+    <div class="tip-de">💡 Viele Lebensmittel- und Getränkenamen sind <strong>Massennomen</strong> (nicht zählbar) und haben deshalb im Alltag meist keinen Plural — z. B. „Käse", „Reis", „Wasser", „Milch". Sagt man „zwei Kaffee, bitte!", meint man eigentlich „zwei Tassen Kaffee" (Mengenangabe statt echtem Plural).</div>
+    <div class="tip-vn">💡 Käse、Reis、Wasser、Milch などは、食品そのものを指すときは普通、数えません。注文の Zwei Kaffee, bitte!（コーヒーを2杯ください！）では、カップなどの単位が省略されています。</div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 8</span>
+    <span>Seite 1 / 5</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 2 (Grammatik 1: Der Akkusativ + Häufige Fehler + Kurz-Übung + Mini-Spiel + Kulturinfo 1 + Verben-Tabelle) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 8</h1>
+      <h2>Das Akkusativ-Signal: den / einen / 4格の目印　den と einen</h2>
+    </div>
+    <div class="badge">A1 · Lektion 8</div>
+  </div>
+
+  <!-- Grammatik 1 -->
+  <div class="section-title">📖 Grammatik 1 — Der Akkusativ: Nur maskulin ändert sich! / 文法1　4格で形が変わる冠詞</div>
+  <div class="tip-box">
+    <div class="tip-de">Bei den bestimmten und unbestimmten Artikeln in dieser Tabelle ändert sich im Akkusativ nur das Maskulinum im Singular: der → den und ein → einen.</div>
+    <div class="tip-vn">💡 「りんごを食べる」の「を」に当たる関係を、ドイツ語では4格で表します。この表で1格から4格に変わるときに形が変わるのは男性単数の冠詞だけです（der → den、ein → einen）。女性・中性・複数は同じ形です。</div>
+  </div>
+  <table class="konj">
+    <colgroup><col style="width:90px"><col style="width:*"><col style="width:*"><col style="width:*"></colgroup>
+    <thead><tr><th class="pronomen-col">Genus</th><th>Nominativ</th><th>Akkusativ</th><th>Ändert sich?</th></tr></thead>
+    <tbody>
+      <tr><td class="pronomen"><span class="der">der</span>(m)</td><td>der Apfel / ein Apfel</td><td><span class="der">den</span>Apfel / <span class="der">einen</span>Apfel</td><td class="small" style="color:#b45309;font-weight:700;">形が変わる</td></tr>
+      <tr><td class="pronomen"><span class="die">die</span>(f)</td><td>die Banane / eine Banane</td><td>die Banane / eine Banane</td><td class="small" style="color:#15803d;">同じ形</td></tr>
+      <tr><td class="pronomen"><span class="das">das</span>(n)</td><td>das Brot / ein Brot</td><td>das Brot / ein Brot</td><td class="small" style="color:#15803d;">同じ形</td></tr>
+      <tr><td class="pronomen">Plural</td><td>die Äpfel</td><td>die Äpfel</td><td class="small" style="color:#15803d;">同じ形</td></tr>
+    </tbody>
+  </table>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Ich esse der Apfel."</span> → <span class="wb-ok">✅ „Ich esse den Apfel."</span> — der Apfel ist hier das Akkusativobjekt (maskulin) → „der" wird zu „den"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich esse der Apfel."</span> → <span class="wb-ok">✅ „Ich esse den Apfel."</span> — Apfel は男性単数です。4格の目的語になると定冠詞は der から den に変わります。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich trinke ein Kaffee."</span> → <span class="wb-ok">✅ „Ich trinke einen Kaffee."</span> — der Kaffee ist maskulin → „ein" wird zu „einen"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich trinke ein Kaffee."</span> → <span class="wb-ok">✅ „Ich trinke einen Kaffee."</span> — Kaffee は男性単数です。4格の目的語になると不定冠詞は ein から einen に変わります。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich esse die Brot."</span> → <span class="wb-ok">✅ „Ich esse das Brot."</span> — „das Brot" ist neutral und ändert sich im Akkusativ NICHT — es bleibt „das", nicht „die"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich esse die Brot."</span> → <span class="wb-ok">✅ „Ich esse das Brot."</span> — Brot は中性名詞です。4格でも定冠詞は das です。</div>
+  </div>
+
+  <!-- Kurz-Übung: Akkusativ-Artikel -->
+  <div class="ubung-header">Kurz-Übung — Akkusativ: bestimmter oder unbestimmter Artikel? / ミニ練習　4格の定冠詞と不定冠詞</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze den richtigen Akkusativ-Artikel. Achte darauf: <strong>bestimmt</strong> oder <strong>unbestimmt</strong>?</div>
+    <div class="instr-vn">Ich kaufe … は「～を買います」です。定冠詞（bestimmt）か不定冠詞（unbestimmt）かを確認し、4格の正しい形を入れましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Ich kaufe ___ Apfel. <span class="small">(der → bestimmt)</span></div>
+        <div class="fill-line"><span class="num">2.</span> Ich kaufe ___ Kaffee. <span class="small">(ein → unbestimmt)</span></div>
+        <div class="fill-line"><span class="num">3.</span> Ich kaufe ___ Milch. <span class="small">(die → bestimmt)</span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">4.</span> Ich kaufe ___ Banane. <span class="small">(eine → unbestimmt)</span></div>
+        <div class="fill-line"><span class="num">5.</span> Ich kaufe ___ Brot. <span class="small">(das → bestimmt)</span></div>
+        <div class="fill-line"><span class="num">6.</span> Ich kaufe ___ Ei. <span class="small">(ein → unbestimmt)</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mini-Spiel: Supermarkt-Challenge -->
+  <div class="ubung-header">🛒 Mini-Spiel — Supermarkt-Challenge: Was kaufst du? / ミニゲーム　スーパーで何を買う？</div>
+  <div class="ubung-body">
+    <div class="instr-de">Wähle eine Situation. Wähle 3 Lebensmittel oder Getränke und antworte mit einem ganzen Satz: <strong>„Ich kaufe ...“</strong></div>
+    <div class="instr-vn">場面を1つ選び、食べ物や飲み物を3つ選んで、Ich kaufe …（～を買います）で始まる文を言いましょう。</div>
+
+    <div class="warenkorb-box">
+      <div class="warenkorb-grid">
+        <div>
+          <div class="warenkorb-spalte-label">🥐 Frühstück / 朝食</div>
+          <div class="wk-item">Was kaufst du zum Frühstück?</div>
+          <div class="wk-item" style="color:#0f766e; font-size:9.5px; font-style:italic;">朝食用に何を買いますか。</div>
+        </div>
+        <div>
+          <div class="warenkorb-spalte-label">🍽️ Abendessen / 夕食</div>
+          <div class="wk-item">Was kaufst du für das Abendessen?</div>
+          <div class="wk-item" style="color:#0f766e; font-size:9.5px; font-style:italic;">夕食用に何を買いますか。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="warenkorb-box">
+      <div class="warenkorb-spalte-label">🛒 Warenkorb / 買い物かご</div>
+      <div style="display:flex; flex-wrap:wrap; gap:4px 8px; font-size:10.5px;">
+        <span>🍎 <span class="der">der</span> Apfel <span class="ipa" lang="de">[deːɐ̯ ˈapfl̩]</span></span>
+        <span>🥛 <span class="die">die</span> Milch <span class="ipa" lang="de">[diː mɪlç]</span></span>
+        <span>🥖 <span class="das">das</span> Brot <span class="ipa" lang="de">[das bʁoːt]</span></span>
+        <span>☕ <span class="der">der</span> Kaffee <span class="ipa" lang="de">[deːɐ̯ ˈkafeː]</span></span>
+        <span>🧀 <span class="der">der</span> Käse <span class="ipa" lang="de">[deːɐ̯ ˈkɛːzə]</span></span>
+        <span>🥗 <span class="der">der</span> Salat <span class="ipa" lang="de">[deːɐ̯ zaˈlaːt]</span></span>
+        <span>🍌 <span class="die">die</span> Banane <span class="ipa" lang="de">[diː baˈnaːnə]</span></span>
+        <span>🐟 <span class="der">der</span> Fisch <span class="ipa" lang="de">[deːɐ̯ fɪʃ]</span></span>
+        <span>🥤 <span class="der">der</span> Saft <span class="ipa" lang="de">[deːɐ̯ zaft]</span></span>
+        <span>🥚 <span class="das">das</span> Ei <span class="ipa" lang="de">[das aɪ̯]</span></span>
+      </div>
+    </div>
+
+    <div class="tip-box">
+      <div class="tip-de">🗣️ <strong>Was kaufst du?</strong> — Antworte: <strong>„Ich kaufe ...“</strong> &nbsp; Beispiel: <strong>„Ich kaufe einen Apfel, Milch und Brot.“</strong></div>
+<div class="tip-vn">🗣️ Ich kaufe … で答えましょう。上の例は「りんごを1個と、牛乳とパンを買います」という意味です。りんご1個は einen Apfel。Milch や Brot は量を決めずに食品の種類を言うときは、ふつう冠詞を付けません。どの牛乳やパンか分かっているときは die Milch、das Brot と言えます。</div>
+    </div>
+  </div>
+
+  <!-- Kulturinfo 1 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 EXTRA · KULTURINFO #1 — Die deutsche Brotkultur / 文化メモ1　ドイツのパン文化</div>
+    <div class="kb-de">In Deutschland gibt es viele regionale Brotsorten, zum Beispiel Roggenbrot und Vollkornbrot. Die deutsche Brotkultur steht im bundesweiten Verzeichnis des immateriellen Kulturerbes. Ein klassisches Abendbrot besteht oft aus Brot mit Käse, Wurst oder Gemüse.</div>
+    <div class="kb-vn">ドイツにはライ麦パンや全粒粉パンなど、地域ごとにさまざまなパンがあります。ドイツのパン文化は国内の無形文化遺産の一覧に登録されています。伝統的な Abendbrot は、パンにチーズやソーセージ、野菜などを添えた簡単な夕食です。</div>
+  </div>
+
+  <!-- Verben-Tabelle -->
+  <div class="section-title">🔧 Verben-Tabelle: „essen“ (im Präsens unregelmäßig) &amp; „trinken“ (im Präsens regelmäßig) / 動詞の活用　essen（不規則）と trinken（規則的）</div>
+  <table class="konj">
+    <colgroup><col style="width:90px"><col style="width:*"><col style="width:*"></colgroup>
+    <thead><tr><th class="pronomen-col">Person</th><th>essen <span class="ipa" lang="de">[ˈɛsn̩]</span> <span lang="ja">食べる</span></th><th>trinken <span class="ipa" lang="de">[ˈtʁɪŋkən]</span> <span lang="ja">飲む</span></th></tr></thead>
+    <tbody>
+      <tr><td class="pronomen">ich</td><td class="verb-form">esse <span class="ipa" lang="de">[ˈɛsə]</span></td><td class="verb-form">trinke <span class="ipa" lang="de">[ˈtʁɪŋkə]</span></td></tr>
+      <tr><td class="pronomen">du</td><td class="verb-form"><strong>isst</strong> <span class="ipa" lang="de">[ɪst]</span></td><td class="verb-form">trink<strong>st</strong> <span class="ipa" lang="de">[tʁɪŋkst]</span></td></tr>
+      <tr><td class="pronomen">er/sie/es</td><td class="verb-form"><strong>isst</strong> <span class="ipa" lang="de">[ɪst]</span></td><td class="verb-form">trink<strong>t</strong> <span class="ipa" lang="de">[tʁɪŋkt]</span></td></tr>
+      <tr><td class="pronomen">wir</td><td class="verb-form">essen <span class="ipa" lang="de">[ˈɛsn̩]</span></td><td class="verb-form">trinken <span class="ipa" lang="de">[ˈtʁɪŋkən]</span></td></tr>
+      <tr><td class="pronomen">ihr</td><td class="verb-form">ess<strong>t</strong> <span class="ipa" lang="de">[ɛst]</span></td><td class="verb-form">trink<strong>t</strong> <span class="ipa" lang="de">[tʁɪŋkt]</span></td></tr>
+      <tr><td class="pronomen">sie/Sie</td><td class="verb-form">essen <span class="ipa" lang="de">[ˈɛsn̩]</span></td><td class="verb-form">trinken <span class="ipa" lang="de">[ˈtʁɪŋkən]</span></td></tr>
+    </tbody>
+  </table>
+  <div class="tip-box">
+    <div class="tip-de">💡 Erinnerst du dich an „sprechen" aus Lektion 3? „essen" folgt genau demselben Muster: e→i bei du/er/sie/es! (ich esse → du isst → er isst)</div>
+    <div class="tip-vn">💡 第3課の sprechen と同じように、essen も主語が du と er/sie/es のときに語幹の e が i に変わります。ich esse → du isst → er isst</div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 8</span>
+    <span>Seite 2 / 5</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 3 (Grammatik 2: Akkusativ nach Verben + Häufige Fehler + Übung 2 + Kulturinfo 2) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 8</h1>
+      <h2>Akkusativ-Verben &amp; Satzbau / 4格の目的語と語順</h2>
+    </div>
+    <div class="badge">A1 · Lektion 8</div>
+  </div>
+
+  <!-- Grammatik 2 -->
+  <div class="tip-box">
+    <div class="tip-de"><strong>Selbstlern-Routine:</strong> 1. Lies die Karte. 2. Antworte laut in maximal 30 Sekunden. 3. Vergleiche mit dem Modell. 4. Sprich noch einmal ohne Hilfe.</div>
+    <div class="tip-vn">1. カードを見ましょう。2. 30秒以内に声に出して答えましょう。3. 解答例と比べましょう。4. 何も見ずにもう一度言いましょう。</div>
+  </div>
+  
+<div class="section-title">📖 Grammatik 2 — Verben mit Akkusativobjekt / 文法2　4格の目的語を取る動詞</div>
+  <div class="tip-box">
+    <div class="tip-de">💡 Wenn „essen", „trinken" und „kaufen" ein direktes Objekt haben, steht es hier im Akkusativ. Die Frage dazu lautet: <strong>Wen oder was?</strong></div>
+    <div class="tip-vn">💡 essen（食べる）、trinken（飲む）、kaufen（買う）の直接目的語は4格です。人なら wen（誰を）、物なら was（何を）で尋ねます。</div>
+  </div>
+  <table class="vocab">
+    <colgroup><col style="width:22%"><col style="width:44%"><col style="width:34%"></colgroup>
+    <thead><tr><th>Verb</th><th>Beispiel (Frage: Wen/was?)</th><th>日本語の意味</th></tr></thead>
+    <tbody>
+      <tr><td>essen <span class="ipa" lang="de">[ˈɛsn̩]</span></td><td>Ich esse den Fisch.</td><td class="vn-word">魚を食べています。</td></tr>
+      <tr><td>trinken <span class="ipa" lang="de">[ˈtʁɪŋkən]</span></td><td>Du trinkst den Tee.</td><td class="vn-word">お茶を飲んでいるんですね。</td></tr>
+      <tr><td>kaufen <span class="ipa" lang="de">[ˈkaʊ̯fn̩]</span></td><td>Sie kauft die Milch.</td><td class="vn-word">彼女は牛乳を買います。</td></tr>
+      <tr><td>nehmen <strong>REZEPTIV</strong> <span class="ipa" lang="de">[ˈneːmən]</span></td><td>Er nimmt den Salat.</td><td class="vn-word">彼はサラダを取ります。</td></tr>
+      <tr><td>mögen <strong>REZEPTIV</strong> <span class="ipa" lang="de">[ˈmøːɡn̩]</span></td><td>Ich mag den Kaffee.<br>Ich mag Kaffee.</td><td class="vn-word">このコーヒーが好きです。<br>コーヒーが好きです。</td></tr>
+    </tbody>
+  </table>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Er esst den Fisch."</span> → <span class="wb-ok">✅ „Er isst den Fisch."</span> — bei er/sie/es heißt es „isst" (e→i), nicht „esst"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Er esst den Fisch."</span> → <span class="wb-ok">✅ „Er isst den Fisch."</span> — 主語が er/sie/es のときは isst です。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich kaufe den Milch."</span> → <span class="wb-ok">✅ „Ich kaufe die Milch."</span> — „die Milch" ist feminin, daher bleibt „die" im Akkusativ unverändert.</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich kaufe den Milch."</span> → <span class="wb-ok">✅ „Ich kaufe die Milch."</span> — Milch は女性名詞なので、4格でも定冠詞は die です。</div>
+  </div>
+
+  <!-- Übung 2: Situations-Satzbau-Scramble -->
+  <div class="ubung-header">Übung 2 — Einkaufs-Check: Situations-Satzbau-Scramble / 練習2　買い物の場面に合わせて語句を並べ替えよう</div>
+  <div class="ubung-body">
+    <div class="instr-de">Lies die Situation und bringe die Wörter in die richtige Reihenfolge — achte besonders auf den Akkusativ-Artikel!</div>
+    <div class="instr-vn">場面を読み、4格の冠詞に注意して文を作りましょう。</div>
+
+    <div class="wortsalat-item">
+      <span class="wortsalat-num">1.</span>
+      <div class="wortsalat-situation">Situation: Frühstückstisch 🍳</div>
+      <div class="wortsalat-woerter"><span class="wort-chip">ich</span><span class="wort-chip">das</span><span class="wort-chip">esse</span><span class="wort-chip">Ei</span></div>
+      <div class="wortsalat-answer-row"><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+    </div>
+
+    <div class="wortsalat-item">
+      <span class="wortsalat-num">2.</span>
+      <div class="wortsalat-situation">Situation: Café am Morgen ☕</div>
+      <div class="wortsalat-woerter"><span class="wort-chip">Kaffee</span><span class="wort-chip">ich</span><span class="wort-chip">einen</span><span class="wort-chip">trinke</span></div>
+      <div class="wortsalat-answer-row"><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+    </div>
+
+    <div class="wortsalat-item">
+      <span class="wortsalat-num">3.</span>
+      <div class="wortsalat-situation">Situation: Mittagessen im Restaurant 🍽️</div>
+      <div class="wortsalat-woerter"><span class="wort-chip">den</span><span class="wort-chip">er</span><span class="wort-chip">Fisch</span><span class="wort-chip">isst</span></div>
+      <div class="wortsalat-answer-row"><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+    </div>
+
+    <div class="wortsalat-item">
+      <span class="wortsalat-num">4.</span>
+      <div class="wortsalat-situation">Situation: vegetarisches Essen 🥗</div>
+      <div class="wortsalat-woerter"><span class="wort-chip">Salat</span><span class="wort-chip">wir</span><span class="wort-chip">den</span><span class="wort-chip">essen</span></div>
+      <div class="wortsalat-answer-row"><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+    </div>
+
+    <div class="wortsalat-item">
+      <span class="wortsalat-num">5.</span>
+      <div class="wortsalat-situation">Situation: Supermarkt-Regal 🛒</div>
+      <div class="wortsalat-woerter"><span class="wort-chip">die</span><span class="wort-chip">kauft</span><span class="wort-chip">Wurst</span><span class="wort-chip">sie</span></div>
+      <div class="wortsalat-answer-row"><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+    </div>
+
+    <div class="wortsalat-item">
+      <span class="wortsalat-num">6.</span>
+      <div class="wortsalat-situation">Situation: gemütlicher Abend 🍷</div>
+      <div class="wortsalat-woerter"><span class="wort-chip">Wein</span><span class="wort-chip">trinkt</span><span class="wort-chip">ihr</span><span class="wort-chip">den</span></div>
+      <div class="wortsalat-answer-row"><span class="wortsalat-arrow">→</span><span class="blank-xl"></span></div>
+    </div>
+  </div>
+
+  <!-- Kulturinfo 2 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 EXTRA · KULTURINFO #2 — Das Flaschenpfand-System / 文化メモ2　飲み物の容器の預かり金</div>
+    <div class="kb-de">Für viele Getränkeflaschen und Dosen zahlt man in Deutschland Pfand. Bei pfandpflichtigen Einwegverpackungen sind das 25 Cent, bei Mehrwegflaschen oft 8 oder 15 Cent. Gibt man die leere Verpackung an einer geeigneten Rückgabestelle ab, bekommt man das Pfand zurück.</div>
+    <div class="kb-vn">ドイツでは、瓶や缶に入った飲み物の多くに預かり金（Pfand）がかかります。対象の使い捨て容器は通常1本25セント、再利用する瓶は8セントや15セントが一般的です。対象の空き容器を回収場所に返すと、預かり金が戻ります。</div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 8</span>
+    <span>Seite 3 / 5</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 4 (Dialog + Lesetext + MC + Freies Sprechen + Hausaufgaben + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 8</h1>
+      <h2>Dialog, Lesetext &amp; Finale / 会話・読解・まとめ</h2>
+    </div>
+    <div class="badge">A1 · Lektion 8</div>
+  </div>
+
+  <!-- Dialog -->
+  <div class="section-title">💬 Beispieldialog / 会話例</div>
+  <div class="dialog-box">
+    <div class="dialog-line"><span class="speaker">Anna:</span>Hast du Hunger? Was isst du gern?</div>
+    <div class="dialog-line"><span class="speaker">Ben:</span>Ich esse gern Käse und Brot. Und du?</div>
+    <div class="dialog-line"><span class="speaker">Anna:</span>Ich esse gern Wurst und Äpfel.</div>
+    <div class="dialog-line"><span class="speaker">Ben:</span>Und was trinkst du dazu?</div>
+    <div class="dialog-line"><span class="speaker">Anna:</span>Ich trinke gern Tee. Und du?</div>
+    <div class="dialog-line"><span class="speaker">Ben:</span>Ich trinke lieber einen Kaffee.</div>
+    <div class="dialog-line"><span class="speaker">Anna:</span>Gut, dann kaufen wir zusammen im Supermarkt ein!</div>
+    <div class="dialog-line"><span class="speaker">Ben:</span>Im Supermarkt nehme ich den Käse und einen Apfel.</div>
+  </div>
+  <div class="passiv-hilfe">
+    <div class="passiv-hilfe-title">🔎 Verständnishilfe / 会話のための語彙</div>
+    <div class="passiv-hilfe-grid">
+      <div class="passiv-hilfe-item"><span class="pw">dazu <span class="ipa" lang="de">[daˈtsuː]</span></span><span class="pv">それに添えて、さらに</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">lieber <span class="ipa" lang="de">[ˈliːbɐ]</span></span><span class="pv">どちらかといえば～のほうが好き</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">zusammen <span class="ipa" lang="de">[tsuˈzamən]</span></span><span class="pv">一緒に</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">der Supermarkt <span class="ipa" lang="de">[deːɐ̯ ˈzuːpɐˌmaʁkt]</span></span><span class="pv">スーパーマーケット</span></div>
+    </div>
+  </div>
+
+  <!-- Lesetext -->
+  <div class="section-title">📄 Lesetext / 読解</div>
+  <div class="tip-box">
+    <div class="tip-de">💡 Lesetipp: Du musst noch nicht jede Grammatikform und jedes Verb verstehen. Suche zuerst die Informationen für die Fragen. Achte besonders auf <strong>den / einen</strong>.</div>
+    <div class="tip-vn">💡 まず質問を読み、den と einen に注目して答えの手がかりを探しましょう。まだ習っていない文法や動詞は後回しで大丈夫です。</div>
+  </div>
+  <div class="lese-box">
+    Heute gehe ich einkaufen. Ich brauche viele Lebensmittel für die Woche. Auf meiner Liste stehen die Produkte, die meine Familie immer kauft. Zuerst kaufe ich das Bro<strong>t</strong> und den Käse. Dann nehme ich die Wur<strong>st</strong> und den Fi<strong>sch</strong> für das Abendessen. Ich esse gern Obst, deshalb kaufe ich auch einen Apfel und eine Banane. Meine Familie mag Gemüse, also kaufe ich den Salat und das Gemüse. Zum Trinken kaufe ich einen Saf<strong>t</strong> und eine Flasche Wasser. An der Kasse bezahle ich 25 Euro. Zu Hause koche ich das Abendessen für meine Familie. Wir essen den Fi<strong>sch</strong> mit Rei<strong>s</strong> und trinken den Saf<strong>t</strong> dazu. Es schmeckt sehr gut!
+  </div>
+  <div class="passiv-hilfe">
+    <div class="passiv-hilfe-title">🔎 Verständnishilfe / 読解のための語彙</div>
+    <div class="passiv-hilfe-grid">
+      <div class="passiv-hilfe-item"><span class="pw">die Lebensmittel <span class="ipa" lang="de">[diː ˈleːbn̩sˌmɪtl̩]</span></span><span class="pv">食料品</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">zuerst <span class="ipa" lang="de">[tsuˈʔeːɐ̯st]</span></span><span class="pv">まず</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">das Abendessen <span class="ipa" lang="de">[das ˈaːbn̩tˌʔɛsn̩]</span></span><span class="pv">夕食</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">die Flasche <span class="ipa" lang="de">[diː ˈflaʃə]</span></span><span class="pv">瓶、ボトル</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">die Kasse <span class="ipa" lang="de">[diː ˈkasə]</span></span><span class="pv">レジ</span></div>
+      <div class="passiv-hilfe-item"><span class="pw">bezahlen <span class="ipa" lang="de">[bəˈtsaːlən]</span></span><span class="pv">支払う</span></div>
+    </div>
+  </div>
+  <div class="mc-block">
+    <div class="mc-frage">1. Was kauft die Person zuerst?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) den Fisch</span>
+      <span><span class="mc-kreis"></span> b) das Brot und den Käse</span>
+      <span><span class="mc-kreis"></span> c) den Saft</span>
+    </div>
+    <div class="mc-frage">2. Warum kauft sie einen Apfel und eine Banane?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) sie isst gern Obst</span>
+      <span><span class="mc-kreis"></span> b) sie mag keine Wurst</span>
+      <span><span class="mc-kreis"></span> c) sie hat Durst</span>
+    </div>
+    <div class="mc-frage">3. Was mag die Familie?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) Fleisch</span>
+      <span><span class="mc-kreis"></span> b) Gemüse</span>
+      <span><span class="mc-kreis"></span> c) Kaffee</span>
+    </div>
+    <div class="mc-frage">4. Wie viel bezahlt sie an der Kasse?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) 15 Euro</span>
+      <span><span class="mc-kreis"></span> b) 20 Euro</span>
+      <span><span class="mc-kreis"></span> c) 25 Euro</span>
+    </div>
+    <div class="mc-frage">5. Was isst die Familie zum Abendessen?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) den Fisch mit Reis</span>
+      <span><span class="mc-kreis"></span> b) die Wurst mit Brot</span>
+      <span><span class="mc-kreis"></span> c) den Salat mit Käse</span>
+    </div>
+    <div class="freie-frage">
+      <div class="ff-de">➕ Freie Zusatzfrage: Was kaufst du oft im Supermarkt? Was isst und trinkst du gern?</div>
+      <div class="ff-vn">自由回答　スーパーでよく買うものは何ですか。好きな食べ物や飲み物は何ですか。</div>
+    </div>
+  </div>
+
+  <!-- Freies Sprechen -->
+  <div class="section-title">🃏 Freies Sprechen / 自由に話そう</div>
+  <div class="tip-box">
+    <div class="tip-de">Beantworte die Frage sofort und vollständig — du hast nur 30 Sekunden!</div>
+    <div class="tip-vn">カードごとに30秒以内で、文を最後まで声に出して言いましょう。</div>
+  </div>
+  <div class="karten-grid">
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 1</div>
+      <div class="wort-pill">Frühstück</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Was isst du gern zum Frühstück?</div>
+      <div class="anweisung-vn">朝食には何を食べるのが好きですか。（zum Frühstück ＝ 朝食に）</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 2</div>
+      <div class="wort-pill">Kaffee / Tee</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Trinkst du lieber Kaffee oder Tee?</div>
+      <div class="anweisung-vn">コーヒーと紅茶ではどちらが好きですか。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 3</div>
+      <div class="wort-pill">Supermarkt</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Was kaufst du diese Woche im Supermarkt?</div>
+      <div class="anweisung-vn">今週はスーパーで何を買いますか。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 4</div>
+      <div class="wort-pill">den/die/das</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Satz</span></div>
+      <div class="anweisung-de">Bilde einen Satz: „Ich esse/trinke ___!"</div>
+      <div class="anweisung-vn">Ich esse … または Ich trinke … で始まる文を1つ言いましょう。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+  </div>
+
+  <div class="ubung-header">✍️ Schreiben: Eine Einkaufsliste / 作文　買い物リスト</div>
+  <div class="ubung-body">
+    <div class="instr-de">Schreibe eine Einkaufsliste mit fünf Lebensmitteln oder Getränken. Schreibe danach zwei Sätze mit „Ich kaufe …“.</div>
+    <div class="instr-vn" lang="ja">食べ物や飲み物を5つ書き出し、Ich kaufe … で始まる文を2つ書きましょう。</div>
+    <div class="fill-line">Liste / 買い物リスト <span class="blank-long" style="flex:1"></span></div>
+    <div class="fill-line">1. Ich kaufe <span class="blank-long" style="flex:1"></span></div>
+    <div class="fill-line">2. Ich kaufe <span class="blank-long" style="flex:1"></span></div>
+  </div>
+ 
+  <!-- Selbstcheck -->
+  <div class="ha-box">
+    <h4>☑ Selbstcheck / 自己チェック</h4>
+    <div class="ha-item">□ Ich kann grundlegende Lebensmittel und Getränke benennen.<div class="ha-vn" lang="ja">身近な食べ物と飲み物の名前を言える。</div></div>
+    <div class="ha-item">□ Ich kann <strong>der → den</strong> und <strong>ein → einen</strong> im Akkusativ bilden.<div class="ha-vn" lang="ja">男性単数の1格の der と ein を4格の den と einen に変えられる。</div></div>
+    <div class="ha-item">□ Ich weiß: Femininum, Neutrum und Plural bleiben bei diesen Artikeln gleich.<div class="ha-vn" lang="ja">女性・中性・複数では、この表の冠詞の形が1格と4格で同じだと分かる。</div></div>
+    <div class="ha-item">□ Ich kann <strong>essen</strong> richtig konjugieren.<div class="ha-vn" lang="ja">essen を正しく活用できる。</div></div>
+    <div class="ha-item">□ Ich kann Sätze mit <strong>essen, trinken und kaufen</strong> bilden.<div class="ha-vn" lang="ja">essen、trinken、kaufen を使って文を作れる。</div></div>
+    <div class="ha-item">□ Ich kann laut drei Dinge sagen, die ich esse, trinke oder kaufe.<div class="ha-vn" lang="ja">食べるもの、飲むもの、買うものを合わせて3つ声に出して言える。</div></div>
+  </div>
+
+
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 8 · Viel Erfolg! / お疲れさまでした！</span>
+    <span>Seite 4 / 5</span>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════ SEITE 5 (Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 8</h1>
+      <h2>Antworten / 解答</h2>
+    </div>
+    <div class="badge">A1 · Lektion 8</div>
+  </div>
+
+  <div class="section-title">✅ Antworten / 解答・解答例</div>
+
+    <div class="antworten">
+
+    <p><strong>Wiederholung (Lektion 7):</strong> 1. bin &nbsp; 2. hat &nbsp; 3. Falsch — richtig ist „Die Autos sind klein." (sein + Adjektiv ohne Endung) &nbsp; 4. haben: ich habe · du hast · er/sie/es hat · wir haben · ihr habt · sie/Sie haben</p>
+    <p><strong>Kurz-Übung (Akkusativ-Artikel):</strong> 1. den Apfel ⚠️ &nbsp; 2. einen Kaffee ⚠️ &nbsp; 3. die Milch &nbsp; 4. eine Banane &nbsp; 5. das Brot &nbsp; 6. ein Ei</p>
+    <p><strong>Übung 2 (Satzbau-Scramble):</strong> 1. Ich esse das Ei. &nbsp; 2. Ich trinke einen Kaffee. &nbsp; 3. Er isst den Fisch. &nbsp; 4. Wir essen den Salat. &nbsp; 5. Sie kauft die Wurst. &nbsp; 6. Ihr trinkt den Wein.</p>
+    <p><strong>Leseverständnis:</strong> 1. b) das Brot und den Käse &nbsp; 2. a) sie isst gern Obst &nbsp; 3. b) Gemüse &nbsp; 4. c) 25 Euro &nbsp; 5. a) den Fisch mit Reis</p>
+    <p><strong>Freie Zusatzfrage:</strong> Freie Antwort. Prüfe selbst: vollständiger Satz? passendes Objekt? bei Maskulinum <strong>den/einen</strong>? <strong>Modell:</strong> Ich kaufe oft Brot und Milch. Ich esse gern Äpfel und trinke gern Tee.（パンと牛乳をよく買います。りんごを食べるのと、お茶を飲むのが好きです。）</p>
+    <p><strong>Schreiben: Einkaufsliste (Beispiel) / 買い物リストの解答例　</strong> Brot, Milch, Apfel, Banane, Saft. 1. Ich kaufe Brot, Milch und einen Apfel. 2. Ich kaufe eine Banane und einen Saft.</p>
+    <p><strong>Freies Sprechen / 解答例（ほかの表現も可能です）</strong> Karte 1: Ich esse gern Brot mit Käse. &nbsp; Karte 2: Ich trinke lieber Kaffee. &nbsp; Karte 3: Ich kaufe Milch, Brot und Äpfel. &nbsp; Karte 4: Ich trinke den Tee.</p>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 8 · Viel Erfolg! / お疲れさまでした！</span>
+    <span>Seite 5 / 5</span>
+  </div>
+</div>
+
+</body>
+</html>

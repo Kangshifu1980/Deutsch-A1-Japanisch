@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch A1 — Mini-Review — Lektion 6–10</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; line-height: 1.4; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #dc2626; padding-bottom: 6px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 18px; font-weight: 700; color: #7f1d1d; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11.5px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #fee2e2; color: #b91c1c; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.teil-title { font-size: 14px; font-weight: 800; letter-spacing: 0.4px; color: #7f1d1d; margin: 2px 0 2px 0; }
+.teil-sub { font-size: 10.5px; color: #6b7280; margin-bottom: 10px; }
+.section-title { font-size: 12px; font-weight: 700; letter-spacing: 0.6px; color: #7f1d1d; margin: 14px 0 6px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 3px; }
+.instr-de { font-size: 10.5px; color: #374151; font-style: italic; }
+.instr-ja { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 6px; }
+.ubung-header { background: #7f1d1d; color: white; font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 6px 6px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 6px 6px; padding: 8px 10px; margin-bottom: 10px; }
+.fill-line { display: flex; align-items: baseline; gap: 5px; font-size: 11px; margin-bottom: 6px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 24px; font-weight: 700; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 90px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 340px; display: inline-block; height: 14px; }
+.ja-word { color: #0f766e; font-size: 9.5px; font-style: italic; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; }
+.wortsalat-block { margin-bottom: 10px; }
+.wortsalat { background: #fef2f2; border: 0.5px dashed #94a3b8; border-radius: 5px; padding: 4px 9px; font-size: 10.5px; color: #374151; margin-bottom: 3px; font-style: italic; }
+.wortsalat .ja-word { display: block; margin-top: 1px; }
+table.vocab { width: 100%; border-collapse: collapse; margin-bottom: 4px; table-layout: fixed; }
+table.vocab th { background: #7f1d1d; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #b91c1c; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10px; vertical-align: top; line-height: 1.25; }
+table.vocab tr:nth-child(even) td { background: #fef2f2; }
+table.vocab.compact td, table.vocab.compact th { padding: 2px 6px; }
+.hinweis { font-size: 10px; color: #374151; font-style: italic; margin-top: 4px; }
+.hinweis .ja-word { display: block; }
+.dialog-box { border: 0.5px solid #fecaca; border-radius: 6px; background: #fef2f2; padding: 8px 10px; margin-bottom: 8px; }
+.dialog-sub { font-size: 10.5px; font-weight: 700; color: #b91c1c; margin: 2px 0 6px; text-transform: uppercase; letter-spacing: 0.4px; }
+.dialog-line { font-size: 11px; margin-bottom: 5px; }
+.dialog-line .speaker { font-weight: 700; color: #991b1b; margin-right: 4px; }
+.schreib-line { border-bottom: 1px solid #94a3b8; min-height: 22px; margin-bottom: 12px; font-size: 11px; padding-left: 4px; }
+.schreib-line .num { color: #64748b; font-weight: 700; }
+.mc-block { margin-bottom: 10px; }
+.mc-frage { font-size: 11px; font-weight: 700; color: #7f1d1d; margin-bottom: 3px; }
+.mc-ja { font-size: 10px; color: #0f766e; font-style: italic; font-weight: 400; margin-bottom: 3px; }
+.mc-optionen { display: flex; gap: 16px; font-size: 11px; color: #1a1a1a; margin-bottom: 8px; padding-left: 4px; }
+.mc-optionen span { display: flex; align-items: center; gap: 4px; }
+.mc-kreis { display: inline-block; width: 10px; height: 10px; border: 1.3px solid #64748b; border-radius: 50%; flex-shrink: 0; }
+.kat-box { border: 0.5px solid #cbd5e1; border-radius: 6px; padding: 8px 10px; min-height: 40px; margin-bottom: 4px; }
+.kat-label { font-size: 10.5px; font-weight: 700; color: #7f1d1d; margin-bottom: 4px; }
+.wortbank { background: #fef2f2; border: 0.5px dashed #b91c1c; border-radius: 6px; padding: 8px 10px; font-size: 11px; color: #374151; margin-bottom: 10px; line-height: 1.7; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 8px 12px; margin-top: 6px; }
+.antworten h4 { font-size: 11px; font-weight: 700; color: #14532d; margin-bottom: 4px; }
+.antworten p { font-size: 10.5px; color: #166534; margin-bottom: 5px; line-height: 1.5; }
+.footer { margin-top: 10px; padding-top: 5px; border-top: 0.5px solid #e2e8f0; font-size: 9.5px; color: #94a3b8; display: flex; justify-content: space-between; }
+.titelseite { text-align: center; padding-top: 50px; }
+.titelseite .flag { font-size: 40px; margin-bottom: 12px; }
+.titelseite h1 { font-size: 28px; color: #7f1d1d; margin-bottom: 8px; }
+.titelseite h2 { font-size: 15px; color: #475569; font-weight: 500; margin-bottom: 4px; }
+.titelseite .ja { font-size: 13px; color: #0f766e; font-style: italic; margin-bottom: 26px; }
+.plan-table { width: 78%; margin: 0 auto; border-collapse: collapse; }
+.plan-table th { background: #7f1d1d; color: white; font-size: 11px; padding: 7px 10px; text-align: left; }
+.plan-table td { padding: 7px 10px; font-size: 11px; border-bottom: 0.5px solid #e2e8f0; text-align: left; }
+.plan-table tr:nth-child(even) td { background: #fef2f2; }
+.lekt-tags { margin-top: 30px; font-size: 10.5px; color: #64748b; }
+.lekt-tag { display: inline-block; background: #fee2e2; color: #7f1d1d; padding: 3px 10px; border-radius: 20px; margin: 3px 4px; font-weight: 600; }
+
+@media screen and (max-width: 820px) {
+  body { margin: 0; font-size: 14px; overflow-wrap: anywhere; }
+  .page { width: auto; min-height: 0; margin: 8px; padding: 14px; }
+  .two-col, .two-cols, .formular-grid, .kat-grid, .dialog-grid { grid-template-columns: minmax(0, 1fr); }
+  .doc-header { flex-wrap: wrap; gap: 6px; }
+  .blank-long { min-width: 0; width: min(240px, 100%); }
+  .vocab-table { table-layout: fixed; }
+  table { max-width: 100%; }
+}
+</style>
+<style>@page{size:A4;margin:0}body{font-family:"Segoe UI","Yu Gothic","Meiryo",sans-serif}[lang|="ja"]{font-style:normal;line-break:strict}@media print{.page{padding:8mm 11mm 7mm!important}.ubung-body{padding:4px 8px;margin-bottom:5px}.fill-line{margin-bottom:3px;gap:3px}.wortsalat-block{margin-bottom:4px}.wortsalat{padding:2px 7px;margin-bottom:1px}.wortsalat-situation{margin-bottom:1px}.schreib-line{margin-bottom:6px}.dialog-box{padding:5px 8px;margin-bottom:4px}.antworten p{margin-bottom:3px;line-height:1.35}.dialog-line{margin-bottom:3px}}</style><style>.print-script{display:none}.listening-transcript{padding:8px;line-height:1.5}.listening-transcript summary{cursor:pointer;color:#174368;font-weight:bold}@media print{.print-script{display:block}.listening-transcript{display:none}span[data-print]{font-size:0!important}span[data-print]::after{content:attr(data-print);font-size:11px}}</style></head>
+<body>
+
+<!-- ═════════════════════════════ SEITE 1 / 9 — TITEL ═════════════════════════════ -->
+<div class="page">
+  <div class="titelseite">
+    <div class="flag">🇩🇪</div>
+    <h1>Deutsch A1 — Mini-Review</h1>
+    <h2>Wiederholung: Lektion 6–10</h2>
+    <div class="ja" lang="ja-JP">第6～10課の総復習</div>
+
+    <table class="plan-table">
+      <tr><th>Teil</th><th>Inhalt</th></tr>
+      <tr><td><strong>A</strong> — Wortschatz</td><td>Zuordnen · Übersetzen · Synonyme &amp; Gegenteile · Kategorien</td></tr>
+      <tr><td><strong>B</strong> — Grammatik</td><td>gemischte Übungen aus allen 5 Lektionen</td></tr>
+      <tr><td><strong>C</strong> — Satzbau</td><td>Sätze bilden · umformen · Fehler finden</td></tr>
+      <tr><td><strong>D</strong> — Dialoge</td><td>Lücken · Antworten formulieren</td></tr>
+      <tr><td><strong>E</strong> — Lesen &amp; Hören</td><td>Leseverstehen · Hörverstehen</td></tr>
+      <tr><td><strong>F</strong> — Übersetzung</td><td>Japanisch → Deutsch</td></tr>
+    </table>
+
+    <div class="lekt-tags">
+      <div>Diese Wiederholung kombiniert Inhalte aus:</div>
+      <span class="lekt-tag">L6 · Familie / mein–dein</span>
+      <span class="lekt-tag">L7 · sein &amp; haben / Gegenteile</span>
+      <span class="lekt-tag">L8 · Akkusativ (Essen &amp; Trinken)</span>
+      <span class="lekt-tag">L9 · Einkaufen / möchten</span>
+      <span class="lekt-tag">L10 · Wohnung / Präpositionen</span>
+    </div>
+  </div>
+  <div class="footer">
+    <span>Deutsch A1 · Mini-Review · Lektion 6–10</span>
+    <span data-print="Seite 1 / 10">Seite 1 / 9</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 2 / 9 — TEIL A ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+      <h2>Wiederholung: Lektion 6–10 / 第6～10課の復習</h2>
+    </div>
+    <div class="badge">Mini-Review · Teil A–F</div>
+  </div>
+
+  <div class="teil-title">TEIL A — WORTSCHATZ</div>
+  <div class="teil-sub">第6～10課の語彙</div>
+
+  <div style="font-size:10px;line-height:1.4;padding:4px 7px;margin-bottom:5px;color:#174368;background:#edf6ff" lang="ja">印刷して解くか、ノートに答えを書きましょう。すべての問題を解き終えるまで、解答欄は見ないようにしましょう。</div><div class="ubung-header">🔗 A1 — Zuordnen / 単語と意味</div>
+  <div class="ubung-body">
+    <div class="instr-de">Schreibe den passenden Buchstaben in die mittlere Spalte. (Wörter aus mehreren Lektionen!)</div>
+    <div class="instr-ja" lang="ja-JP">各課で学んだ単語です。意味の合うものを選び、中央の欄に記号を書きましょう。</div>
+    <table class="vocab compact">
+      <tr><th style="width:34%;">Deutsch</th><th style="width:10%;">Antwort</th><th style="width:56%;">日本語</th></tr>
+      <tr><td>1. die Cousine</td><td></td><td rowspan="8" style="vertical-align:top; border-left:0.5px solid #e2e8f0; padding-top:3px; line-height:1.5;">
+        a) 疲れた · b) ソーセージ · c) いとこ（女性） · d) セーター · e) 寝室 · f) 野菜 · g) 両親 · h) 廊下
+      </td></tr>
+      <tr><td>2. die Wurst</td><td></td></tr>
+      <tr><td>3. der Pullover</td><td></td></tr>
+      <tr><td>4. das Schlafzimmer</td><td></td></tr>
+      <tr><td>5. das Gemüse</td><td></td></tr>
+      <tr><td>6. die Eltern</td><td></td></tr>
+      <tr><td>7. müde</td><td></td></tr>
+      <tr><td>8. der Flur</td><td></td></tr>
+    </table>
+  </div>
+
+  <div class="ubung-header">🌐 A2 — Übersetzen / 単語の訳</div>
+  <div class="ubung-body">
+    <div class="instr-de">Übersetze die Wörter in die jeweils andere Sprache.</div>
+    <div class="instr-ja" lang="ja-JP">ドイツ語は日本語に、日本語はドイツ語に訳しましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> kaufen → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">2.</span> der Onkel → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">3.</span> die Schuhe → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">4.</span> der Teppich → <span class="blank"></span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">5.</span> 幸せな → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">6.</span> 戸棚 → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">7.</span> ジャケット → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">8.</span> これはいくらですか。→ <span class="blank"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ubung-header">🔄 A3 — Gegenteile / 反対語</div>
+  <div class="ubung-body">
+    <div class="instr-de">Verbinde jedes Adjektiv mit seinem Gegenteil. Schreibe den passenden Buchstaben.</div>
+    <div class="instr-ja" lang="ja-JP">それぞれの形容詞と反対の意味を持つ語を選び、記号を書きましょう。</div>
+    <table class="vocab compact">
+      <tr><th style="width:40%;">Adjektiv</th><th style="width:10%;">Antwort</th><th style="width:50%;">Gegenteil</th></tr>
+      <tr><td>1. traurig</td><td></td><td rowspan="6" style="vertical-align:top; border-left:0.5px solid #e2e8f0; padding-top:3px; line-height:1.5;">
+        a) satt &nbsp;·&nbsp; b) gesund &nbsp;·&nbsp; c) klein &nbsp;·&nbsp; d) fit &nbsp;·&nbsp; e) glücklich &nbsp;·&nbsp; f) entspannt
+      </td></tr>
+      <tr><td>2. hungrig</td><td></td></tr>
+      <tr><td>3. krank</td><td></td></tr>
+      <tr><td>4. groß</td><td></td></tr>
+      <tr><td>5. müde</td><td></td></tr>
+      <tr><td>6. gestresst</td><td></td></tr>
+    </table>
+  </div>
+
+  <div class="ubung-header">🗂️ A4 — Kategorien / 単語の分類</div>
+  <div class="ubung-body">
+    <div class="instr-de">Sortiere die Wörter aus der Wortbank in die richtige Kategorie.</div>
+    <div class="instr-ja" lang="ja-JP">語群の単語を種類ごとに分けましょう。</div>
+    <div class="wortbank">
+      der Cousin &nbsp;·&nbsp; die Jacke &nbsp;·&nbsp; der Schrank &nbsp;·&nbsp; müde &nbsp;·&nbsp; die Tante &nbsp;·&nbsp; die Mütze &nbsp;·&nbsp; das Sofa &nbsp;·&nbsp; hungrig &nbsp;·&nbsp; der Sohn &nbsp;·&nbsp; die Hose &nbsp;·&nbsp; die Lampe &nbsp;·&nbsp; gestresst
+    </div>
+    <div class="two-col">
+      <div>
+        <div class="kat-box"><div class="kat-label">Familie</div></div>
+        <div class="kat-box"><div class="kat-label">Kleidung</div></div>
+      </div>
+      <div>
+        <div class="kat-box"><div class="kat-label">Möbel &amp; Wohnung</div></div>
+        <div class="kat-box"><div class="kat-label">Adjektive: Zustand</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Mini-Review · Lektion 6–10</span>
+    <span data-print="Seite 2 / 10">Seite 2 / 9</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 3 / 9 — TEIL B ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+      <h2>Wiederholung: Lektion 6–10 / 第6～10課の復習</h2>
+    </div>
+    <div class="badge">Mini-Review · Teil A–F</div>
+  </div>
+
+  <div class="teil-title">TEIL B — GRAMMATIK</div>
+  <div class="teil-sub">Gemischte Übungen aus allen 5 Lektionen — bewusst <u>nicht</u> nach Lektionen sortiert! / 各課の文法を、課の順番に <u>関係なく</u> 復習しましょう。</div>
+
+  <div class="ubung-header">🔧 B1 — Verben-Mix / 動詞の総復習（haben・sein・essen・möchten）</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze die richtige Verbform. Achtung — die Verben wechseln in jedem Satz!</div>
+    <div class="instr-ja" lang="ja-JP">文に合う動詞を選び、主語に合わせて活用しましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> Hunger. <span class="ja-word" lang="ja-JP">おなかがすきました。</span></div>
+        <div class="fill-line"><span class="num">2.</span> Du <span class="blank"></span> das Brot. <span class="ja-word" lang="ja-JP">そのパンを食べるんだね。</span></div>
+        <div class="fill-line"><span class="num">3.</span> Wir <span class="blank"></span> die Jacke. <span class="ja-word" lang="ja-JP">私たちはそのジャケットが欲しいです。</span></div>
+        <div class="fill-line"><span class="num">4.</span> Er <span class="blank"></span> nervös. <span class="ja-word" lang="ja-JP">彼は緊張しています。</span></div>
+        <div class="fill-line"><span class="num">5.</span> Ihr <span class="blank"></span> Glück! <span class="ja-word" lang="ja-JP">みんな、運がいいね！</span></div>
+        <div class="fill-line"><span class="num">6.</span> Sie (Plural) <span class="blank"></span> den Fisch. <span class="ja-word" lang="ja-JP">彼らはその魚を食べます。</span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">7.</span> Ich <span class="blank"></span> nicht durstig. <span class="ja-word" lang="ja-JP">のどは渇いていません。</span></div>
+        <div class="fill-line"><span class="num">8.</span> <span class="blank"></span> du das Kleid? <span class="ja-word" lang="ja-JP">そのワンピースが欲しいの？</span></div>
+        <div class="fill-line"><span class="num">9.</span> Wir <span class="blank"></span> sehr müde. <span class="ja-word" lang="ja-JP">私たちはとても疲れています。</span></div>
+        <div class="fill-line"><span class="num">10.</span> Er <span class="blank"></span> ein neues Fahrrad. <span class="ja-word" lang="ja-JP">彼は新しい自転車を持っています。</span></div>
+        <div class="fill-line"><span class="num">11.</span> <span class="blank"></span> ihr gern Käse? <span class="ja-word" lang="ja-JP">みんなはチーズを食べるのが好き？</span></div>
+        <div class="fill-line"><span class="num">12.</span> Sie (formell) <span class="blank"></span> die Schuhe. <span class="ja-word" lang="ja-JP">その靴をご希望ですね。</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ubung-header">👪 B2 — Possessivartikel: „mein" &amp; „dein"</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze mit der richtigen Form von „mein" oder „dein".</div>
+    <div class="instr-ja" lang="ja-JP">mein または dein を後ろの名詞に合う形にしましょう。Bruder は兄・弟、Schwester は姉・妹のどちらにも使います。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Das ist <span class="blank"></span> Bruder. Er heißt Paul. <span class="ja-word" lang="ja-JP">こちらは兄です。ポールといいます。</span></div>
+        <div class="fill-line"><span class="num">2.</span> Ist das <span class="blank"></span> Schwester? <span class="ja-word" lang="ja-JP">あちらはお姉さんですか。</span></div>
+        <div class="fill-line"><span class="num">3.</span> <span class="blank"></span> Mutter ist Ärztin. <span class="ja-word" lang="ja-JP">母は医師です。</span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">4.</span> Wie heißt <span class="blank"></span> Vater? <span class="ja-word" lang="ja-JP">お父さんのお名前は？</span></div>
+        <div class="fill-line"><span class="num">5.</span> Das sind <span class="blank"></span> Eltern. <span class="ja-word" lang="ja-JP">こちらは両親です。</span></div>
+        <div class="fill-line"><span class="num">6.</span> <span class="blank"></span> Tante wohnt in Berlin. <span class="ja-word" lang="ja-JP">おばさんはベルリンに住んでいるんだね。</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Mini-Review · Lektion 6–10</span>
+    <span data-print="Seite 3 / 10">Seite 3 / 9</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 4 / 9 — TEIL B Forts. ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+      <h2>Wiederholung: Lektion 6–10 / 第6～10課の復習</h2>
+    </div>
+    <div class="badge">Mini-Review · Teil A–F</div>
+  </div>
+
+  <div class="ubung-header">🛒 B3 — Akkusativ-Artikel / 4格の冠詞</div>
+  <div class="ubung-body">
+    <div class="instr-de">Schreibe zu jedem Nomen den korrekten Akkusativ-Artikel + Nomen.</div>
+    <div class="instr-ja" lang="ja-JP">定冠詞を4格にして名詞と一緒に書きましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Kaffee (der) → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">2.</span> Butter (die) → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">3.</span> Brot (das) → <span class="blank"></span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">4.</span> Schrank (der) → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">5.</span> Jacke (die) → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">6.</span> Hemd (das) → <span class="blank"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ubung-header">📍 B4 — „stehen", „liegen" oder „hängen" + Präposition</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze die richtige Verbform UND die passende Präposition (im / am / in der / an der / auf dem).</div>
+    <div class="instr-ja" lang="ja-JP">動詞を活用し、場所を表す前置詞と冠詞（im、am、in der、an der、auf dem）を補いましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Der Tisch <span class="blank"></span> <span class="blank"></span> Küche.</div>
+    <div class="fill-line"><span class="num">2.</span> Die Lampe <span class="blank"></span> <span class="blank"></span> Wand.</div>
+    <div class="fill-line"><span class="num">3.</span> Das Sofa <span class="blank"></span> <span class="blank"></span> Wohnzimmer.</div>
+    <div class="fill-line"><span class="num">4.</span> Der Teppich <span class="blank"></span> <span class="blank"></span> Boden.</div>
+    <div class="fill-line"><span class="num">5.</span> Die Bücher <span class="blank"></span> <span class="blank"></span> Regal. <span class="ja-word" lang="ja-JP">本は本棚に立ててあります。</span></div>
+    <div class="fill-line"><span class="num">6.</span> Das Bild <span class="blank"></span> <span class="blank"></span> Wand.</div>
+    <div class="fill-line"><span class="num">7.</span> Der Stuhl <span class="blank"></span> <span class="blank"></span> Tisch.</div>
+  </div>
+
+  <div class="ubung-header">💰 B5 — „kostet" oder „kosten"?</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze mit „kostet" (Singular) oder „kosten" (Plural).</div>
+    <div class="instr-ja" lang="ja-JP">主語が単数なら kostet、複数なら kosten を使いましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> Der Pullover <span class="blank"></span> 30 Euro.</div>
+        <div class="fill-line"><span class="num">2.</span> Die Schuhe <span class="blank"></span> 55 Euro.</div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">3.</span> Das Hemd <span class="blank"></span> 18 Euro.</div>
+        <div class="fill-line"><span class="num">4.</span> Die Socken <span class="blank"></span> 7 Euro.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Mini-Review · Lektion 6–10</span>
+    <span data-print="Seite 4 / 10">Seite 4 / 9</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 5 / 9 — TEIL C ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+      <h2>Wiederholung: Lektion 6–10 / 第6～10課の復習</h2>
+    </div>
+    <div class="badge">Mini-Review · Teil A–F</div>
+  </div>
+
+  <div class="teil-title">TEIL C — SATZBAU</div>
+  <div class="teil-sub">文の組み立て</div>
+
+  <div class="ubung-header">🔀 C1 — Sätze bilden (Wortsalat) / 並べ替え</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ordne die Wörter zu einem grammatisch korrekten Satz.</div>
+    <div class="instr-ja" lang="ja-JP">語句を並べ替えて正しい文を作りましょう。</div>
+    <div class="wortsalat-block"><div class="wortsalat">1. isst / sie / den / Apfel</div></div>
+    <div class="wortsalat-block"><div class="wortsalat">2. Mütze / ich / möchte / die</div></div>
+    <div class="wortsalat-block"><div class="wortsalat">3. Wand / hängt / an / das / Bild / der</div></div>
+    <div class="wortsalat-block"><div class="wortsalat">4. Hunger / wir / haben</div></div>
+    <div class="wortsalat-block"><div class="wortsalat">5. Bruder / mein / das / ist</div></div>
+  </div>
+
+  <div class="ubung-header">🔁 C2 — Umformen / 書き換え</div>
+  <div class="ubung-body">
+    <div class="instr-de">Forme die Sätze/Wörter wie angegeben um.</div>
+    <div class="instr-ja" lang="ja-JP">指示に従って文や語句を書き換えましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> eine Cousine <span class="ja-word" lang="ja-JP">→ Plural / 複数形にする</span> zwei <span class="blank"></span></div>
+    <div class="fill-line"><span class="num">2.</span> ein Onkel <span class="ja-word" lang="ja-JP">→ Plural / 複数形にする</span> drei <span class="blank"></span></div>
+    <div class="fill-line"><span class="num">3.</span> ein Sohn <span class="ja-word" lang="ja-JP">→ Plural / 複数形にする</span> zwei <span class="blank"></span></div>
+    <div class="fill-line"><span class="num">4.</span> Du hast Angst. <span class="ja-word" lang="ja-JP">→ Ja/Nein-Frage / はい・いいえで答える疑問文にする</span> <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">5.</span> Ihr möchtet die Schuhe. <span class="ja-word" lang="ja-JP">→ Ja/Nein-Frage / はい・いいえで答える疑問文にする</span> <span class="blank-long"></span></div>
+  </div>
+
+  <div class="ubung-header">🔍 C3 — Fehler finden / 間違いを直す</div>
+  <div class="ubung-body">
+    <div class="instr-de">Jeder Satz hat einen Fehler. Finde ihn und schreibe den Satz richtig.</div>
+    <div class="instr-ja" lang="ja-JP">各文の間違いを1つ見つけ、正しい文に書き直しましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Ich esse der Apfel. <span class="ja-word" lang="ja-JP">→</span> <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">2.</span> Er ist Hunger. <span class="ja-word" lang="ja-JP">→</span> <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">3.</span> Die Lampe hängen an der Wand. <span class="ja-word" lang="ja-JP">→</span> <span class="blank-long"></span></div>
+    <div class="fill-line"><span class="num">4.</span> Was kostet die Schuhe? <span class="ja-word" lang="ja-JP">→</span> <span class="blank-long"></span></div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Mini-Review · Lektion 6–10</span>
+    <span data-print="Seite 5 / 10">Seite 5 / 9</span>
+  </div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 6 / 9 — TEIL D ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+      <h2>Wiederholung: Lektion 6–10 / 第6～10課の復習</h2>
+    </div>
+    <div class="badge">Mini-Review · Teil A–F</div>
+  </div>
+
+  <div class="teil-title">TEIL D — DIALOGE</div>
+  <div class="teil-sub">会話</div>
+
+  <div class="ubung-header">💬 D1 — Lücken ergänzen / 会話の穴埋め</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze den Dialog mit der richtigen Form von „sein", „haben", „möchten", „stehen" oder „mein".</div>
+    <div class="instr-ja" lang="ja-JP">上の語を適切な形にして会話を完成させましょう。</div>
+    <div class="dialog-box">
+      <div class="dialog-sub">Zu Besuch in der neuen Wohnung</div>
+      <div class="dialog-line"><span class="speaker">Anna:</span>Hallo! Das ist <span class="blank"></span> neue Wohnung.</div>
+      <div class="dialog-line"><span class="speaker">Ben:</span>Wow, sehr schön! Wo <span class="blank"></span> das Wohnzimmer?</div>
+      <div class="dialog-line"><span class="speaker">Anna:</span>Es <span class="blank"></span> hier. Das Sofa <span class="blank"></span> direkt an der Wand.</div>
+      <div class="dialog-line"><span class="speaker">Ben:</span><span class="blank"></span> du auch eine Küche?</div>
+      <div class="dialog-line"><span class="speaker">Anna:</span>Ja, die Küche ist dort. <span class="blank"></span> du einen Tee?</div>
+      <div class="dialog-line"><span class="speaker">Ben:</span>Ja, gerne! Ich <span class="blank"></span> ein bisschen Durst.</div>
+    </div>
+  </div>
+
+  <div class="ubung-header">✍️ D2 — Antworten formulieren / 質問に答える</div>
+  <div class="ubung-body">
+    <div class="instr-de">Beantworte die Fragen mit vollständigen Sätzen.</div>
+    <div class="instr-ja" lang="ja-JP">文で答えましょう。</div>
+    <div class="schreib-line"><span class="num">1.</span> Wie viele Geschwister hast du? </div>
+    <div class="schreib-line"><span class="num">2.</span> Was möchtest du heute essen oder trinken? </div>
+    <div class="schreib-line"><span class="num">3.</span> Wo steht dein Bett? </div>
+    <div class="schreib-line"><span class="num">4.</span> Was trägst du heute? <span lang="ja">（今日は何を着ていますか。ヒント：Ich trage …）</span> </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Mini-Review · Lektion 6–10</span>
+    <span data-print="Seite 6 / 10">Seite 6 / 9</span>
+  </div>
+</div>
+
+
+<!-- ═════════════════════════════ SEITE 7 / 9 — TEIL E: LESEN ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header"><div>
+    <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+    <h2>Wiederholung: Lektion 6–10 / 第6～10課の復習</h2>
+  </div><div class="badge">Mini-Review · Teil A–F</div></div>
+
+  <div class="teil-title">TEIL E — LESE- &amp; HÖRVERSTEHEN</div>
+  <div class="teil-sub">読解と聞き取り</div>
+
+  <div class="ubung-header">📖 E1 — Lesen: Ein Samstag bei Familie Sato / 佐藤家の土曜日</div>
+  <div class="ubung-body">
+    <div class="instr-de">Lies den Text. Wähle danach die richtige Antwort. Achte auf Details und auf Informationen aus mehreren Lektionen.</div>
+    <div class="instr-ja" lang="ja-JP">細かい点にも注意して文章を読み、正しい答えを選びましょう。</div>
+
+    <div class="dialog-box" style="background:white;border-color:#cbd5e1;line-height:1.55">
+      Yui Sato kommt aus Japan und wohnt mit ihrer Familie in Hamburg. Sie ist 25 Jahre alt, spricht Japanisch, Deutsch und Englisch und arbeitet als Programmiererin.
+      Ihr Bruder Sota ist 19 und ist Student. Am Samstag sind beide zu Hause. Sota hat Hunger und möchte einen Apfel und ein Brot essen. Yui hat keinen Hunger, aber sie möchte einen Tee trinken.
+      Am Nachmittag gehen sie in ein Geschäft. Sota möchte einen Pullover kaufen. Der Pullover kostet 32 Euro. Die Schuhe daneben kosten 48 Euro, aber Sota braucht keine Schuhe.
+      Später besuchen sie ihre Tante Keiko. Ihre Wohnung ist klein, aber sehr schön. Im Wohnzimmer steht ein Sofa. Auf dem Boden liegt ein Teppich, und an der Wand hängt ein Bild. Im Schlafzimmer steht ein Schrank.
+      Keiko ist heute müde, aber sie ist glücklich, weil Yui und Sota zu Besuch sind. Am Abend schreiben Yui und Sota ihrem Cousin Paul eine E-Mail. Paul wohnt in Köln und spricht auch Deutsch.
+    </div>
+
+    <div class="two-col"><div>
+      <div class="mc-block"><div class="mc-frage">1. Welche Aussage über Yui ist richtig?</div><div class="mc-optionen" style="display:block"><span>○ A Sie ist Studentin.</span><span>○ B Sie ist Programmiererin.</span><span>○ C Sie wohnt in Köln.</span></div></div>
+      <div class="mc-block"><div class="mc-frage">2. Was möchte Sota am Samstag essen?</div><div class="mc-optionen" style="display:block"><span>○ A einen Fisch und Käse</span><span>○ B nur einen Apfel</span><span>○ C einen Apfel und ein Brot</span></div></div>
+      <div class="mc-block"><div class="mc-frage">3. Warum kauft Sota keine Schuhe?</div><div class="mc-optionen" style="display:block"><span>○ A Er braucht keine Schuhe.</span><span>○ B Die Schuhe sind zu klein.</span><span>○ C Er hat kein Geld.</span></div></div>
+    </div><div>
+      <div class="mc-block"><div class="mc-frage">4. Was liegt auf dem Boden?</div><div class="mc-optionen" style="display:block"><span>○ A das Bild</span><span>○ B der Teppich</span><span>○ C der Schrank</span></div></div>
+      <div class="mc-block"><div class="mc-frage">5. Welche Aussage ist NICHT richtig?</div><div class="mc-optionen" style="display:block"><span>○ A Keiko ist müde.</span><span>○ B Paul wohnt in Köln.</span><span>○ C Yui ist 19 Jahre alt.</span></div></div>
+      <div class="mc-block"><div class="mc-frage">6. Welche zwei Themen passen am besten zum Satz „An der Wand hängt ein Bild“?</div><div class="mc-optionen" style="display:block"><span>○ A Wohnung + Wo?-Präpositionen</span><span>○ B Familie + Preise</span><span>○ C Herkunft + Berufe</span></div></div>
+    </div></div>
+  </div>
+
+  <div class="footer"><span>Deutsch A1 · Mini-Review · Lektion 6–10</span><span data-print="Seite 7 / 10">Seite 7 / 9</span></div>
+</div>
+
+<!-- ═════════════════════════════ SEITE 8 / 9 — TEIL E: HÖREN ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header"><div>
+    <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+    <h2>Wiederholung: Lektion 6–10 / 第6～10課の復習</h2>
+  </div><div class="badge">Mini-Review · Teil A–F</div></div>
+
+  <div class="teil-title">TEIL E — LESE- &amp; HÖRVERSTEHEN</div>
+  <div class="teil-sub">読解と聞き取り</div>
+
+  <div class="ubung-header">🎧 E2 — Hören: Besuch und Einkauf / 聞き取り：訪問と買い物</div>
+  <div class="ubung-body">
+<div class="instr-de">Lass dir den Text zweimal vorlesen. Nutze dafür die Vorlesefunktion deines Geräts oder bitte jemanden um Hilfe. Lies beim Hören nicht mit. Kreuze pro Frage eine Antwort an.</div>
+<div class="instr-ja" lang="ja">問題の下にある台本を、端末の読み上げ機能で再生するか、ほかの人に読んでもらいましょう。台本を見ずに2回聞いて、各問の正しい答えを1つ選びましょう。印刷版の台本は10ページにあります。</div>
+
+    <div class="two-col"><div>
+      <div class="mc-block"><div class="mc-frage">1. Wer kommt zu Anna?</div><div class="mc-optionen" style="display:block"><span>○ A ihr Cousin</span><span>○ B ihre Schwester</span><span>○ C ihr Vater</span></div></div>
+      <div class="mc-block"><div class="mc-frage">2. Was möchte die Person zuerst trinken?</div><div class="mc-optionen" style="display:block"><span>○ A Kaffee</span><span>○ B Wasser</span><span>○ C Tee</span></div></div>
+      <div class="mc-block"><div class="mc-frage">3. Wo steht der Tisch?</div><div class="mc-optionen" style="display:block"><span>○ A in der Küche</span><span>○ B im Schlafzimmer</span><span>○ C im Flur</span></div></div>
+    </div><div>
+      <div class="mc-block"><div class="mc-frage">4. Was möchten sie später kaufen?</div><div class="mc-optionen" style="display:block"><span>○ A einen Schrank</span><span>○ B einen Pullover</span><span>○ C eine Lampe</span></div></div>
+      <div class="mc-block"><div class="mc-frage">5. Wie viel kostet der gewünschte Artikel?</div><div class="mc-optionen" style="display:block"><span>○ A 24 Euro</span><span>○ B 42 Euro</span><span>○ C 34 Euro</span></div></div>
+      <div class="mc-block"><div class="mc-frage">6. Welche Aussage ist richtig?</div><div class="mc-optionen" style="display:block"><span>○ A Anna hat keinen Hunger.</span><span>○ B Beide sind müde und bleiben zu Hause.</span><span>○ C Der Cousin möchte auch Schuhe kaufen.</span></div></div>
+    </div></div>
+  </div>
+
+  <details class="listening-transcript"><summary>E2 · Hörtext zum Vorlesen / 読み上げ用の台本</summary><p lang="de">Heute besucht Paul seine Cousine Anna. Paul möchte zuerst Tee trinken. In der Küche steht ein Tisch. Anna sagt: „Setz dich! Möchtest du auch etwas essen?“ Paul fragt: „Hast du Hunger?“ Anna antwortet: „Nein, ich habe keinen Hunger.“ Später gehen sie in ein Geschäft. Sie möchten einen Pullover kaufen. Der Pullover kostet 42 Euro.</p></details><div class="footer"><span>Deutsch A1 · Mini-Review · Lektion 6–10</span><span data-print="Seite 8 / 10">Seite 8 / 9</span></div>
+</div>
+<!-- ═════════════════════════════ SEITE 9 / 9 — TEIL F & ANTWORTEN ═════════════════════════════ -->
+<div class="page">
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Mini-Review</h1>
+      <h2>Wiederholung: Lektion 6–10 / 第6～10課の復習</h2>
+    </div>
+    <div class="badge">Mini-Review · Teil A–F</div>
+  </div>
+
+  <div class="teil-title">TEIL F — ÜBERSETZUNG</div>
+  <div class="teil-sub">日本語からドイツ語へ</div>
+
+  <div class="ubung-header">🌐 F1 — Übersetze ins Deutsche / ドイツ語に訳しましょう。</div>
+  <div class="ubung-body">
+    <div class="schreib-line"><span class="num">1.</span> こちらは妹です。 </div>
+    <div class="schreib-line"><span class="num">2.</span> 私たちはおなかがすいています。 </div>
+    <div class="schreib-line"><span class="num">3.</span> パンを食べて、お茶を飲みます。（ich） </div>
+    <div class="schreib-line"><span class="num">4.</span> このジャケットはいくらですか。 </div>
+    <div class="schreib-line"><span class="num">5.</span> テーブルは台所にあります。 </div>
+    <div class="schreib-line"><span class="num">6.</span> 疲れているの？（du） </div>
+  </div>
+
+  <div class="antworten">
+    <h4>✅ ANTWORTEN / 解答例</h4>
+<p><b>Wortschatz und Aussprache / 語彙と発音</b><br>die Cousine [diː kuˈziːnə] いとこ（女性） → die Cousinen [diː kuˈziːnən] · die Wurst [diː vʊʁst] ソーセージ · der Pullover [deːɐ̯ pʊˈloːvɐ] セーター · das Schlafzimmer [das ˈʃlaːfˌt͡sɪmɐ] 寝室 · das Gemüse [das ɡəˈmyːzə] 野菜 · die Eltern [diː ˈɛltɐn] 両親 · müde [ˈmyːdə] 疲れた · der Flur [deːɐ̯ fluːɐ̯] 廊下 · kaufen [ˈkaʊ̯fən] 買う · der Onkel [deːɐ̯ ˈɔŋkl̩] おじ → die Onkel [diː ˈɔŋkl̩] · der Schuh [deːɐ̯ ʃuː] 靴 → die Schuhe [diː ˈʃuːə] · der Teppich [deːɐ̯ ˈtɛpɪç] じゅうたん · glücklich [ˈɡlʏklɪç] 幸せな · der Schrank [deːɐ̯ ʃʁaŋk] 戸棚 · die Jacke [diː ˈjakə] ジャケット · Was kostet das? [vas ˈkɔstət das] これはいくらですか。</p>
+    <p><strong>A1 (Zuordnen):</strong> 1. c &nbsp; 2. b &nbsp; 3. d &nbsp; 4. e &nbsp; 5. f &nbsp; 6. g &nbsp; 7. a &nbsp; 8. h</p>
+    <p><strong>A2 (Übersetzen):</strong> 1. 買う　2. おじ　3. 靴　4. じゅうたん　5. glücklich　6. der Schrank　7. die Jacke　8. Was kostet das?</p>
+    <p><strong>A3 (Gegenteile):</strong> 1. e (glücklich) &nbsp; 2. a (satt) &nbsp; 3. b (gesund) &nbsp; 4. c (klein) &nbsp; 5. d (fit) &nbsp; 6. f (entspannt)</p>
+    <p><strong>A4 (Kategorien):</strong> Familie: der Cousin, die Tante, der Sohn &nbsp;·&nbsp; Kleidung: die Jacke, die Mütze, die Hose &nbsp;·&nbsp; Möbel &amp; Wohnung: der Schrank, das Sofa, die Lampe &nbsp;·&nbsp; Adjektive: müde, hungrig, gestresst</p>
+    <p><strong>B1 (Verben-Mix):</strong> 1. habe &nbsp; 2. isst &nbsp; 3. möchten &nbsp; 4. ist &nbsp; 5. habt &nbsp; 6. essen &nbsp; 7. bin &nbsp; 8. Möchtest &nbsp; 9. sind &nbsp; 10. hat &nbsp; 11. Esst &nbsp; 12. möchten</p>
+    <p><strong>B2 (mein/dein):</strong> 1. mein &nbsp; 2. deine &nbsp; 3. Meine &nbsp; 4. dein &nbsp; 5. meine &nbsp; 6. Deine</p>
+    <p><strong>B3 (Akkusativ-Artikel):</strong> 1. den Kaffee &nbsp; 2. die Butter &nbsp; 3. das Brot &nbsp; 4. den Schrank &nbsp; 5. die Jacke &nbsp; 6. das Hemd</p>
+    <p><strong>B4 (stehen/liegen/hängen + Präposition):</strong> 1. steht / in der &nbsp; 2. hängt / an der &nbsp; 3. steht / im &nbsp; 4. liegt / auf dem &nbsp; 5. stehen / im &nbsp; 6. hängt / an der &nbsp; 7. steht / am</p>
+    <p><strong>B5 (kostet/kosten):</strong> 1. kostet &nbsp; 2. kosten &nbsp; 3. kostet &nbsp; 4. kosten</p>
+    <p><strong>C1 (Wortsalat):</strong> 1. Sie isst den Apfel. &nbsp; 2. Ich möchte die Mütze. &nbsp; 3. Das Bild hängt an der Wand. &nbsp; 4. Wir haben Hunger. &nbsp; 5. Das ist mein Bruder.</p>
+    <p><strong>C2 (Umformen):</strong> 1. Cousinen &nbsp; 2. Onkel &nbsp; 3. Söhne &nbsp; 4. Hast du Angst? &nbsp; 5. Möchtet ihr die Schuhe?</p>
+    <p><strong>C3 (Fehler finden):</strong> 1. Ich esse den Apfel. &nbsp; 2. Er hat Hunger. &nbsp; 3. Die Lampe hängt an der Wand. &nbsp; 4. Was kosten die Schuhe?</p>
+    <p><strong>D1 (Dialog):</strong> meine / ist / ist / steht / Hast / Möchtest / habe</p>
+    <p><strong>D2:</strong> Freie Antworten. Selbstcheck: vollständiger Satz, passende Verbform und passende Struktur aus L6–L10.<br><span lang="ja-JP">自由回答です。文として完結していますか。動詞の活用は正しいですか。第6～10課の文型を正しく使いましたか。</span><br><b>Beispielantwort / 解答例</b> <span lang="ja-JP">ほかの答えも考えられます。</span><br>1. Ich habe einen Bruder. 2. Ich möchte Tee trinken. 3. Mein Bett steht im Schlafzimmer. 4. Ich trage heute eine Hose. Sie ist blau.<br><span lang="ja-JP">1. 兄が一人います。2. お茶を飲みたいです。3. ベッドは寝室にあります。4. 今日はズボンをはいています。色は青です。</span></p>
+    <p><strong>E1 (Lesen):</strong> 1. B &nbsp; 2. C &nbsp; 3. A &nbsp; 4. B &nbsp; 5. C &nbsp; 6. A</p>
+    <p><strong>E2 (Hören):</strong> 1. A &nbsp; 2. C &nbsp; 3. A &nbsp; 4. B &nbsp; 5. B &nbsp; 6. A</p>
+
+    <p><strong>F1 (Übersetzung):</strong> 1. Das ist meine Schwester. / Das ist meine jüngere Schwester. <span lang="ja">Schwester は姉にも妹にも使います。妹だと明確に伝えるなら jüngere Schwester と言います。</span> &nbsp; 2. Wir haben Hunger. &nbsp; 3. Ich esse Brot und trinke Tee. (Auch möglich mit bestimmtem Artikel: Ich esse das Brot und trinke den Tee.) &nbsp; 4. Was kostet die Jacke? &nbsp; 5. Der Tisch steht in der Küche. &nbsp; 6. Bist du müde?</p>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Mini-Review · Viel Erfolg! / がんばりましょう！</span>
+    <span data-print="Seite 9 / 10">Seite 9 / 9</span>
+  </div>
+</div>
+
+<div class="page print-script"><div class="ubung-header">E2 · Hörtext zum Vorlesen / 読み上げ用の台本</div><div class="dialog-box" style="font-size:16px;line-height:2"><p lang="de">Heute besucht Paul seine Cousine Anna. Paul möchte zuerst Tee trinken. In der Küche steht ein Tisch. Anna sagt: „Setz dich! Möchtest du auch etwas essen?“ Paul fragt: „Hast du Hunger?“ Anna antwortet: „Nein, ich habe keinen Hunger.“ Später gehen sie in ein Geschäft. Sie möchten einen Pullover kaufen. Der Pullover kostet 42 Euro.</p></div><div class="footer"><span>Deutsch A1 · Lektion6-10</span><span>Seite 10 / 10</span></div></div></body>
+</html>

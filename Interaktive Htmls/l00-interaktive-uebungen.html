@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ドイツ語 A1 · 第0課 · アルファベットと発音</title>
+<style>
+  :root{
+    --bg:#0f172a;
+    --panel:#111827;
+    --card:#ffffff;
+    --text:#172033;
+    --muted:#64748b;
+    --blue:#2563eb;
+    --blue2:#1d4ed8;
+    --green:#15803d;
+    --green-bg:#ecfdf5;
+    --red:#b91c1c;
+    --red-bg:#fef2f2;
+    --orange:#c2410c;
+    --purple:#7c3aed;
+    --line:#dbe3ef;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:#fff;
+    min-height:100vh;
+  }
+  .app{
+    max-width:860px;
+    margin:0 auto;
+    padding:20px 14px 34px;
+  }
+  .top{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:12px;
+    margin-bottom:14px;
+  }
+  .top h1{
+    margin:0;
+    font-size:clamp(21px,4vw,32px);
+    line-height:1.1;
+  }
+  .top p{
+    margin:5px 0 0;
+    color:#cbd5e1;
+    font-size:13px;
+  }
+  .badge{
+    white-space:nowrap;
+    background:#dbeafe;
+    color:#1e3a8a;
+    font-weight:700;
+    padding:7px 12px;
+    border-radius:999px;
+    font-size:12px;
+  }
+  .progress-wrap{
+    background:rgba(255,255,255,.14);
+    border-radius:999px;
+    height:12px;
+    overflow:hidden;
+    margin:10px 0 16px;
+  }
+  .progress{
+    height:100%;
+    width:0;
+    background:linear-gradient(90deg,#60a5fa,#22c55e);
+    transition:width .3s ease;
+  }
+  .card{
+    background:var(--card);
+    color:var(--text);
+    border-radius:18px;
+    padding:clamp(18px,4vw,34px);
+    box-shadow:0 18px 50px rgba(0,0,0,.28);
+  }
+  .meta{
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+    align-items:center;
+    margin-bottom:18px;
+    color:var(--muted);
+    font-size:13px;
+  }
+  .kind{
+    background:#eff6ff;
+    color:#1e40af;
+    border-radius:999px;
+    padding:5px 9px;
+    font-weight:700;
+  }
+  .question{
+    font-size:clamp(22px,4vw,34px);
+    font-weight:700;
+    line-height:1.25;
+    margin:4px 0 7px;
+  }
+  .ja{
+    color:#0f766e;
+    font-size:14px;
+    margin-bottom:21px;
+  }
+  .options{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px;
+  }
+  button.option{
+    border:2px solid var(--line);
+    background:#f8fafc;
+    color:#111827;
+    border-radius:14px;
+    padding:15px 14px;
+    font-size:18px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.15s ease;
+    min-height:58px;
+  }
+  button.option:hover{
+    border-color:#93c5fd;
+    transform:translateY(-1px);
+  }
+  button.option:disabled{cursor:default;transform:none}
+  button.option.correct{
+    border-color:#16a34a;
+    background:var(--green-bg);
+    color:var(--green);
+  }
+  button.option.wrong{
+    border-color:#dc2626;
+    background:var(--red-bg);
+    color:var(--red);
+  }
+  .feedback{
+    margin-top:18px;
+    border-radius:12px;
+    padding:12px 14px;
+    display:none;
+    line-height:1.45;
+    font-size:14px;
+  }
+  .feedback.good{
+    display:block;
+    background:var(--green-bg);
+    color:#14532d;
+    border-left:4px solid #16a34a;
+  }
+  .feedback.bad{
+    display:block;
+    background:var(--red-bg);
+    color:#7f1d1d;
+    border-left:4px solid #dc2626;
+  }
+  .actions{
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+    margin-top:20px;
+  }
+  .btn{
+    border:0;
+    border-radius:12px;
+    padding:12px 18px;
+    font-weight:700;
+    font-size:15px;
+    cursor:pointer;
+  }
+  .btn-primary{background:var(--blue);color:#fff}
+  .btn-primary:hover{background:var(--blue2)}
+  .btn-secondary{background:#e2e8f0;color:#334155}
+  .scoreline{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    margin-top:14px;
+  }
+  .chip{
+    background:rgba(255,255,255,.12);
+    color:#e2e8f0;
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:999px;
+    padding:6px 10px;
+    font-size:12px;
+  }
+  .medal-chip{
+    font-weight:800;
+    letter-spacing:.2px;
+  }
+  .medal-bronze{color:#f0b27a}
+  .medal-silver{color:#e5e7eb}
+  .medal-gold{color:#fde68a}
+  .medal-result{
+    font-size:24px;
+    font-weight:800;
+    margin:8px 0 4px;
+  }
+  .center{text-align:center}
+  .big{
+    font-size:64px;
+    margin:5px 0 10px;
+  }
+  .result-title{
+    font-size:30px;
+    font-weight:800;
+    margin:0 0 8px;
+  }
+  .result-sub{
+    color:var(--muted);
+    font-size:15px;
+    margin-bottom:18px;
+  }
+  .result-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+    margin:16px 0 22px;
+  }
+  .stat{
+    background:#f8fafc;
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:14px 10px;
+  }
+  .stat strong{
+    display:block;
+    font-size:26px;
+    color:#0f172a;
+  }
+  .stat span{
+    color:var(--muted);
+    font-size:12px;
+  }
+  .name-box{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:10px;
+  }
+  .letter{
+    min-width:45px;
+    padding:11px 12px;
+    border:2px solid var(--line);
+    border-radius:10px;
+    background:#fff;
+    color:#111827;
+    font-size:20px;
+    font-weight:700;
+    cursor:pointer;
+  }
+  .letter.selected{
+    background:#dbeafe;
+    border-color:#2563eb;
+  }
+  @media(max-width:620px){
+    .options{grid-template-columns:1fr}
+    .top{align-items:flex-start;flex-direction:column}
+    .badge{align-self:flex-start}
+    .result-grid{grid-template-columns:1fr}
+  }
+</style>
+<style>body{font-family:system-ui,"Yu Gothic","Meiryo",sans-serif}.question,.option,.feedback{overflow-wrap:anywhere}</style>
+</head>
+<body>
+<div class="app">
+  <div class="top">
+    <div>
+      <h1><span lang="de">🇩🇪 Mission 0 — Alphabet &amp; Aussprache</span></h1>
+      <p>第0課 · アルファベットと発音｜母音、ウムラウト、ch、st / sp、語末の無声化</p>
+    </div>
+    <div class="badge" id="counter">1 / 17 問</div>
+  </div>
+
+  <div class="progress-wrap"><div class="progress" id="progress"></div></div>
+
+  <div class="card" id="card"></div>
+
+  <div class="scoreline">
+    <div class="chip">⭐ 得点： <span id="score">0</span></div>
+    <div class="chip">✅ 正解： <span id="correctCount">0</span></div>
+    <div class="chip medal-chip" id="medalStatus">🥉 銅メダル</div>
+    <div class="chip">🔁 全問終了後に間違えた問題を復習します（初回正解10点、復習で正解5点）。</div>
+  </div>
+</div>
+
+<script>
+const baseQuestions = [
+  {
+    "kind": "ウムラウト",
+    "q": "Welcher Umlaut fehlt? sch_n",
+    "options": [
+      "ä",
+      "ö",
+      "ü",
+      "ß"
+    ],
+    "answer": "ö",
+    "de": "Die Lösung ist schön. Der Umlaut gehört zur richtigen Schreibweise und Aussprache.",
+    "ja": "空欄にはどのウムラウトが入りますか。",
+    "explanation": "schön（美しい）には ö を使います。"
+  },
+  {
+    "kind": "ウムラウト",
+    "q": "Welcher Umlaut fehlt? _bung",
+    "options": [
+      "Ö",
+      "Ä",
+      "Ü",
+      "E"
+    ],
+    "answer": "Ü",
+    "de": "Die Lösung ist Übung.",
+    "ja": "空欄にはどのウムラウトが入りますか。",
+    "explanation": "Übung（練習）の最初の文字は Ü です。"
+  },
+  {
+    "kind": "ウムラウト",
+    "q": "Welcher Umlaut fehlt? _rzte",
+    "options": [
+      "Ü",
+      "Ä",
+      "Ö",
+      "A"
+    ],
+    "answer": "Ä",
+    "de": "Die Lösung ist Ärzte. Hier ist Ä kurz [ɛ].",
+    "ja": "空欄にはどのウムラウトが入りますか。",
+    "explanation": "Ärzte（Arzt「医師」の複数形）の Ä は短い母音 [ɛ] です。"
+  },
+  {
+    "kind": "ch の発音",
+    "q": "Welcher ch-Laut ist in „ich“?",
+    "options": [
+      "ich-Laut [ç]",
+      "ach-Laut [x]"
+    ],
+    "answer": "ich-Laut [ç]",
+    "de": "Grundregel: Nach i hört man hier den ich-Laut [ç].",
+    "ja": "ich の ch はどう発音しますか。",
+    "explanation": "ich では i の後の ch を [ç] と発音します。日本語の「ひ」の子音に近い音です。"
+  },
+  {
+    "kind": "ch の発音",
+    "q": "Welcher ch-Laut ist in „Buch“?",
+    "options": [
+      "ich-Laut [ç]",
+      "ach-Laut [x]"
+    ],
+    "answer": "ach-Laut [x]",
+    "de": "Grundregel: Nach u hört man hier den ach-Laut [x].",
+    "ja": "Buch の ch はどう発音しますか。",
+    "explanation": "Buch では u の後の ch を [x] と発音します。舌の奥を上げ、すき間から息を出します。"
+  },
+  {
+    "kind": "sch、st、sp",
+    "q": "Ergänze: ___ule",
+    "options": [
+      "Sch",
+      "Sp",
+      "St",
+      "S"
+    ],
+    "answer": "Sch",
+    "de": "Schule beginnt mit Sch.",
+    "ja": "語頭に入る文字を選びましょう。",
+    "explanation": "Schule（学校）の語頭の Sch は [ʃ] と発音します。"
+  },
+  {
+    "kind": "sch、st、sp",
+    "q": "Ergänze: ___rechen",
+    "options": [
+      "st",
+      "sch",
+      "sp",
+      "s"
+    ],
+    "answer": "sp",
+    "de": "Im Wort sprechen schreibt man sp. Hier klingt es wie [ʃp].",
+    "ja": "語頭に入る文字を選びましょう。",
+    "explanation": "sprechen（話す）の語頭の sp は [ʃp] と発音します。"
+  },
+  {
+    "kind": "sch、st、sp",
+    "q": "Ergänze: ___raße",
+    "options": [
+      "St",
+      "Sp",
+      "Sch",
+      "S"
+    ],
+    "answer": "St",
+    "de": "Straße beginnt mit St, hier gesprochen als [ʃt].",
+    "ja": "語頭に入る文字を選びましょう。",
+    "explanation": "Straße（通り）の語頭の St は [ʃt] と発音します。"
+  },
+  {
+    "kind": "語末の無声化",
+    "q": "Wie klingt das d am Ende von „Abend“?",
+    "options": [
+      "[d]",
+      "[t]",
+      "[k]",
+      "[p]"
+    ],
+    "answer": "[t]",
+    "de": "Am Wortende wird d stimmlos wie [t] gesprochen. Die Schreibweise bleibt Abend.",
+    "ja": "Abend の最後の d はどう発音しますか。",
+    "explanation": "Abend の語末は d と書きますが、発音は無声音の [t] です。"
+  },
+  {
+    "kind": "語末の無声化",
+    "q": "Wie klingt das g am Ende von „Weg“?",
+    "options": [
+      "[g]",
+      "[d]",
+      "[k]",
+      "[p]"
+    ],
+    "answer": "[k]",
+    "de": "Am Wortende wird g stimmlos wie [k] gesprochen. Die Schreibweise bleibt Weg.",
+    "ja": "Weg の最後の g はどう発音しますか。",
+    "explanation": "Weg の語末は g と書きますが、発音は無声音の [k] です。"
+  },
+  {
+    "kind": "語末の無声化",
+    "q": "Wie klingt das b am Ende von „Urlaub“?",
+    "options": [
+      "[p]",
+      "[b]",
+      "[t]",
+      "[k]"
+    ],
+    "answer": "[p]",
+    "de": "Am Wortende wird b stimmlos wie [p] gesprochen. Die Schreibweise bleibt Urlaub.",
+    "ja": "Urlaub の最後の b はどう発音しますか。",
+    "explanation": "Urlaub の語末は b と書きますが、発音は無声音の [p] です。母音を足さずに終えましょう。"
+  },
+  {
+    "kind": "V と W",
+    "q": "Wie klingt das V in „Vater“?",
+    "options": [
+      "[f]",
+      "[v]",
+      "[w]",
+      "発音しない"
+    ],
+    "answer": "[f]",
+    "de": "In Vater steht V für [f].",
+    "ja": "Vater の V はどう発音しますか。",
+    "explanation": "Vater の V は [f] と発音します。"
+  },
+  {
+    "kind": "V と W",
+    "q": "Wie klingt das W in „Wohnung“?",
+    "options": [
+      "[v]",
+      "[f]",
+      "[w]",
+      "[u]"
+    ],
+    "answer": "[v]",
+    "de": "In Wohnung steht W für [v].",
+    "ja": "Wohnung の W はどう発音しますか。",
+    "explanation": "Wohnung の W は [v] です。上の前歯を下唇に軽く当て、声帯を振動させます。"
+  },
+  {
+    "kind": "Z の発音",
+    "q": "Wie klingt der Anfang von „Zeit“?",
+    "options": [
+      "[t͡s]",
+      "[s]",
+      "[z]",
+      "[ʃ]"
+    ],
+    "answer": "[t͡s]",
+    "de": "Zeit beginnt mit [t͡s].",
+    "ja": "Zeit の最初の音はどれですか。",
+    "explanation": "Zeit の Z は [t͡s] と発音します。"
+  },
+  {
+    "kind": "母音",
+    "q": "Welches Wort hat hier ein langes E [eː]?",
+    "options": [
+      "der Esel",
+      "essen",
+      "Bett",
+      "nett"
+    ],
+    "answer": "der Esel",
+    "de": "Im Wort „Esel“ ist das E lang [eː]. In deutschen Wörtern können Vokale lang oder kurz sein.",
+    "ja": "長い母音 [eː] を含む単語はどれですか。",
+    "explanation": "Esel の最初の E は長い母音 [eː] です。"
+  },
+  {
+    "kind": "ウムラウト",
+    "q": "Welche Aussage ist richtig?",
+    "options": [
+      "Ä ist immer lang.",
+      "Ä kann lang oder kurz sein.",
+      "Ä klingt immer wie A.",
+      "Ä wird nicht gesprochen."
+    ],
+    "answer": "Ä kann lang oder kurz sein.",
+    "de": "Ä kann lang sein wie in „spät“ [ɛː] oder kurz wie in „Ärzte“ [ɛ].",
+    "ja": "Ä について正しい説明はどれですか。",
+    "explanation": "spät の ä は長く [ɛː]、Ärzte の Ä は短く [ɛ] と発音します。"
+  },
+  {
+    "kind": "アルファベット",
+    "q": "Welcher Buchstabe kommt nach M?",
+    "options": [
+      "N",
+      "L",
+      "O",
+      "P"
+    ],
+    "answer": "N",
+    "de": "Im Alphabet kommt N nach M.",
+    "ja": "M の次の文字はどれですか。",
+    "explanation": "アルファベットで M の次は N です。"
+  }
+];
+
+let questions = [...baseQuestions];
+let current = 0;
+let score = 0;
+let correct = 0;
+let wrongQuestions = [];
+let answered = false;
+let reviewRound = false;
+
+const card = document.getElementById("card");
+const counter = document.getElementById("counter");
+const progress = document.getElementById("progress");
+const scoreEl = document.getElementById("score");
+const correctEl = document.getElementById("correctCount");
+const medalStatus = document.getElementById("medalStatus");
+
+function medalFor(percent){
+  if(percent >= 85) return {emoji:"🥇", name:"金メダル", cls:"medal-gold"};
+  if(percent >= 60) return {emoji:"🥈", name:"銀メダル", cls:"medal-silver"};
+  return {emoji:"🥉", name:"銅メダル", cls:"medal-bronze"};
+}
+
+function updateMedal(){
+  const maxBase = baseQuestions.length * 10;
+  const percent = Math.min(100, Math.round((score / maxBase) * 100));
+  const medal = medalFor(percent);
+  medalStatus.className = `chip medal-chip ${medal.cls}`;
+  medalStatus.textContent = `${medal.emoji} ${medal.name}`;
+}
+
+function renderQuestion(){
+  answered = false;
+  const item = questions[current];
+  counter.textContent = `${current+1} / ${questions.length} 問`;
+  progress.style.width = `${(current/questions.length)*100}%`;
+
+  card.innerHTML = `
+    <div class="meta">
+      <span class="kind">${item.kind}</span>
+      <span>${reviewRound ? "復習" : "練習"}</span>
+    </div>
+    <div class="question" lang="de">${item.q}</div>
+    <div class="ja">${item.ja}</div>
+    <div class="options" id="options"></div>
+    <div class="feedback" id="feedback" aria-live="polite"></div>
+    <div class="actions">
+      <button class="btn btn-secondary" id="restartBtn" type="button">最初からやり直す</button>
+      <button class="btn btn-primary" id="nextBtn" type="button" style="display:none">次の問題へ</button>
+    </div>
+  `;
+
+  const optionsWrap = document.getElementById("options");
+  item.options.forEach(opt=>{
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "option";
+    btn.textContent = opt;
+    btn.addEventListener("click",()=>chooseAnswer(btn,opt,item));
+    optionsWrap.appendChild(btn);
+  });
+
+  document.getElementById("nextBtn").addEventListener("click",nextQuestion);
+  document.getElementById("restartBtn").addEventListener("click",restartGame);
+}
+
+function chooseAnswer(button, selected, item){
+  if(answered) return;
+  answered = true;
+
+  const buttons = [...document.querySelectorAll(".option")];
+  buttons.forEach(b=>{
+    b.disabled = true;
+    if(b.textContent === item.answer) b.classList.add("correct");
+  });
+
+  const feedback = document.getElementById("feedback");
+  const nextBtn = document.getElementById("nextBtn");
+
+  if(selected === item.answer){
+    button.classList.add("correct");
+    score += reviewRound ? 5 : 10;
+    correct++;
+    feedback.className = "feedback good";
+    feedback.innerHTML = `✅ <strong>正解です！</strong><br><span lang="de">${item.de}</span><br>${item.explanation}`;
+  }else{
+    button.classList.add("wrong");
+    if(!reviewRound) wrongQuestions.push(item);
+    feedback.className = "feedback bad";
+    feedback.innerHTML = `❌ <strong>残念、不正解です。</strong><br><span lang="de">${item.de}</span><br>${item.explanation}`;
+  }
+
+  scoreEl.textContent = score;
+  correctEl.textContent = correct;
+  updateMedal();
+  nextBtn.style.display = "inline-block";
+}
+
+function nextQuestion(){
+  current++;
+  if(current < questions.length){
+    updateMedal();
+renderQuestion();
+    return;
+  }
+
+  if(!reviewRound && wrongQuestions.length){
+    reviewRound = true;
+    questions = [...wrongQuestions];
+    wrongQuestions = [];
+    current = 0;
+    renderQuestion();
+    return;
+  }
+
+  showResult();
+}
+
+function showResult(){
+  progress.style.width = "100%";
+  counter.textContent = "練習終了";
+  const maxBase = baseQuestions.length * 10;
+  const percent = Math.round((score / maxBase) * 100);
+  const medal = medalFor(percent);
+  let emoji = medal.emoji;
+  const title = "練習結果";
+
+
+  card.innerHTML = `
+    <div class="center">
+      <div class="big">${emoji}</div>
+      <div class="result-title">${title}</div>
+      <div class="medal-result ${medal.cls}">${medal.emoji} ${medal.name}</div>
+      
+      <div class="result-grid">
+        <div class="stat"><strong>${score}</strong><span>得点</span></div>
+        <div class="stat"><strong>${correct}</strong><span>正解数</span></div>
+        <div class="stat"><strong>${percent}%</strong><span>得点率</span></div>
+      </div>
+      <button class="btn btn-primary" id="againBtn" type="button">もう一度挑戦する</button>
+    </div>
+  `;
+  document.getElementById("againBtn").addEventListener("click",restartGame);
+}
+
+function restartGame(){
+  questions = [...baseQuestions];
+  current = 0;
+  score = 0;
+  correct = 0;
+  wrongQuestions = [];
+  answered = false;
+  reviewRound = false;
+  scoreEl.textContent = "0";
+  correctEl.textContent = "0";
+  updateMedal();
+  renderQuestion();
+}
+
+renderQuestion();
+</script>
+</body>
+</html>

@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch A1 — Lektion 22</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 8mm 13mm 4mm 13mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.plural { display:inline-block; background:#fef9c3; color:#854d0e; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 4px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 90px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+table.konj td.beispiel { text-align: left; font-size: 10px; color: #374151; }
+table.konj td.beispiel span { color: #0f766e; font-size: 9.5px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 5px 9px; margin-bottom: 4px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0 6px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 1px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 5px 8px; margin-bottom: 4px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 2px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 5px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 5px 9px; margin: 4px 0; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.2; font-size: 11px; }
+.compact .doc-header { padding-bottom: 3px; margin-bottom: 5px; }
+.compact .section-title { margin: 5px 0 3px 0; }
+.compact table { margin-bottom: 3px; }
+.compact table.vocab th, .compact table.vocab td { padding: 2px 5px; }
+.compact .gram-box { padding: 4px 8px; margin-bottom: 3px; }
+.compact .tip-box { padding: 3px 7px; margin: 2px 0; }
+.compact .warn-box { padding: 3px 7px; margin: 2px 0 5px 0; }
+.compact .ubung-header { padding: 2px 8px; }
+.compact .ubung-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .fill-line { margin-bottom: 1px; }
+.compact .footer { margin-top: 3px; padding-top: 2px; }
+.compact .phon-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .kultur-box { padding: 4px 9px; margin: 3px 0 5px 0; }
+.compact .dialog-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .lese-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .mc-block { margin-bottom: 3px; }
+.compact .mc-optionen { margin-bottom: 4px; }
+.compact .ha-box { padding: 4px 9px; }
+.compact .antworten { padding: 4px 9px; }
+.compact .wiederholung-box { padding: 4px 9px; margin-bottom: 5px; }
+.compact .karten-grid { margin-top: 3px; gap: 6px; }
+.compact .sprech-karte { padding: 5px 7px; }
+.compact .sprech-karte .karte-num { padding: 1px 7px; margin-bottom: 3px; }
+.compact .sprech-karte .wort-pill { font-size: 11.5px; padding: 2px 5px; margin-bottom: 3px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 3px; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 3px; }
+.compact .merk-box { padding: 5px 10px; margin: 4px 0 6px 0; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .prompt-tag.satz { background: #fef3c7; color: #92400e; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .merk-box: wiederverwendet aus L21, zwei Varianten in L22 (Steigerung + Verbstellung) ===== */
+.merk-box { background: #fff1f2; border: 1.5px solid #fda4af; border-radius: 8px; padding: 7px 12px; margin: 6px 0 8px 0; }
+.merk-box .mb-title { font-size: 11px; font-weight: 700; color: #9f1239; margin-bottom: 4px; }
+.merk-box .mb-step { font-size: 10.5px; color: #1a1a1a; margin-bottom: 2px; }
+.merk-box .mb-step strong { color: #9f1239; }
+.merk-box .mb-step .mb-vn { color: #be123c; font-size: 10px; font-style: italic; }
+.merk-box .mb-beispiel { display: inline-block; background: white; border: 0.5px solid #fecdd3; border-radius: 4px; padding: 1px 6px; font-size: 10px; color: #881337; margin-left: 3px; }
+.merk-box.verbstellung { text-align: center; }
+.merk-box .vs-zeile { font-size: 12px; font-weight: 700; color: #1e3a8a; margin: 3px 0; }
+.merk-box .vs-zeile .vs-dass { color: #9f1239; }
+.merk-box .vs-zeile .vs-verb { color: #ea580c; text-decoration: underline; }
+.merk-box .vs-pfeil { color: #94a3b8; font-size: 13px; }
+.merk-box .vs-regel { font-size: 10px; color: #7e22ce; font-style: italic; margin-top: 3px; }
+
+/* ===== Steigerung-Referenztabelle (neu in L22, wiederverwendet aus .partizip-Layout von L21) ===== */
+table.steigerung th.col-inf { background: #dbeafe; color: #1e3a8a; }
+table.steigerung td.col-inf { background: #eff6ff; font-weight: 600; }
+table.steigerung th.col-part { background: #fde68a; color: #92400e; }
+table.steigerung td.col-part { background: #fffbeb; font-weight: 700; }
+table.steigerung th.col-hilf { background: #bbf7d0; color: #14532d; }
+table.steigerung td.col-hilf { background: #f0fdf4; font-weight: 700; }
+</style>
+<style>body{font-family:"Segoe UI","Yu Gothic",sans-serif}.ipa,.phonetik{text-transform:none}table.vocab th{white-space:normal}@media screen and (max-width:820px){.page,.page.compact{width:100%;max-width:100%;min-height:0;padding:18px 12px}table{max-width:100%;overflow-wrap:anywhere}table.vocab colgroup col{width:auto!important}.karten-grid,.two-col,.wiederholung-grid,.wuerfel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}img,svg{max-width:100%}.fill-line{flex-wrap:wrap}.blank,.blank-long,.blank-xl{max-width:100%}}</style></head>
+<body>
+
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Aussprache + Lernziele + Wortschatz) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 22</h1>
+      <h2>Vergleiche &amp; Meinungen</h2>
+      <h2>比較と意見の述べ方</h2>
+    </div>
+    <div class="badge">A1 · Lektion 22</div>
+  </div>
+
+  <!-- Wiederholung -->
+  <div class="section-title">⏱️ WIEDERHOLUNG LEKTION 21 / 第21課の復習</div>
+  <div class="wiederholung-box">
+    <div class="wh-title">Grammatik-Warm-up: Perfekt / 現在完了形の助動詞と過去分詞を入れよう</div>
+    <div class="wiederholung-grid">
+      <div class="wh-item">
+        <div class="wh-laut">lesen</div>
+        <div class="wh-mund">Ich ___ gestern ein Buch ___. (Hilfsverb + Partizip II bilden!)</div>
+        <div class="wh-beispiel">助動詞と過去分詞を正しい形で入れましょう。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">aufstehen</div>
+        <div class="wh-mund">Du ___ heute früh ___. (Hilfsverb + Partizip II bilden!)</div>
+        <div class="wh-beispiel">助動詞と過去分詞を正しい形で入れましょう。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">anrufen</div>
+        <div class="wh-mund">Wir ___ unsere Freunde ___. (Hilfsverb + Partizip II bilden!)</div>
+        <div class="wh-beispiel">助動詞と過去分詞を正しい形で入れましょう。</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Aussprache-Minute -->
+  <div class="section-title">🔊 Aussprache / 発音練習</div>
+  <div class="phon-box">
+    <div class="phon-title">Umlaut im Komparativ / 比較級のウムラウト</div>
+    <div class="phon-de">Manche Adjektive bekommen im Komparativ und Superlativ einen <strong>Umlaut</strong> (a→ä, o→ö, u→ü). Der Umlaut verändert den Klang des Vokals deutlich — sprich ihn bewusst „heller" als den normalen Vokal:</div>
+    <div class="phon-vn">形容詞によっては、比較級や最上級を作るときに <strong>ウムラウト（母音の変化）</strong> が起こります。例　a→ä、o→ö、u→ü。<br>2つの母音の違いを意識して発音しましょう。[øː] や [ʏ] は唇を丸めて発音します。</div>
+    <div class="phon-beispiele">groß [ɡʁoːs] → gr<strong>ö</strong>ßer [ˈɡʁøːsɐ] &nbsp;|&nbsp; alt [alt] → <strong>ä</strong>lter [ˈɛltɐ] &nbsp;|&nbsp; jung [jʊŋ] → j<strong>ü</strong>nger [ˈjʏŋɐ] &nbsp;|&nbsp; warm [vaʁm] → w<strong>ä</strong>rmer [ˈvɛʁmɐ]</div>
+  </div>
+
+  <!-- Lernziele -->
+  <div class="section-title">🎯 Lernziele / 学習目標</div>
+  <div class="lernziele">
+    <p class="de">✅ Ich kann Adjektive im Komparativ und den Superlativ mit „am ...sten“ korrekt bilden (regelmäßig, mit Umlaut, unregelmäßig).</p>
+    <p class="vn">✅ ウムラウトのある形や不規則な形も含め、比較級と am を使う最上級を作れる。</p>
+    <p class="de">✅ Ich kann meine Meinung mit „Ich finde, dass..." und „Ich glaube, dass..." ausdrücken — mit dem Verb am Satzende.</p>
+    <p class="vn">✅ Ich finde, dass … や Ich glaube, dass … で意見を述べ、活用した動詞を副文の最後に置ける。</p>
+    <p class="de">✅ Ich kann zwei Dinge vergleichen und meine Präferenz begründen.</p>
+    <p class="vn">✅ 2つのものを比べ、どちらが好きか、その理由も説明できる。</p>
+  </div>
+
+  <!-- Wortschatz Adjektive -->
+  <div class="section-title">📚 Vergleichsadjektive / 比較に使う形容詞</div>
+  <table class="vocab">
+    <colgroup><col style="width:22%"><col style="width:20%"><col style="width:33%"><col style="width:25%"></colgroup>
+    <thead><tr><th>Wort</th><th>IPA</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+    <tbody>
+      <tr><td>📏 gro<strong>ß</strong></td><td class="phonetik">[ɡʁoːs]</td><td>Berlin is<strong>t</strong> eine große Stadt. <span class="vn-word">ベルリンは大きな都市です。</span></td><td class="vn-word">大きい</td></tr>
+      <tr><td>📏 klein</td><td class="phonetik">[klaɪ̯n]</td><td>Meine Wohnung is<strong>t</strong> klein. <span class="vn-word">私の住まいは小さいです。</span></td><td class="vn-word">小さい</td></tr>
+      <tr><td>💰 teuer</td><td class="phonetik">[ˈtɔʏ̯ɐ]</td><td>Das Hotel is<strong>t</strong> sehr teuer. <span class="vn-word">このホテルは料金が高いです。</span></td><td class="vn-word">値段が高い</td></tr>
+      <tr><td>💰 billig</td><td class="phonetik">[ˈbɪlɪç]</td><td>Der Markt is<strong>t</strong> billig. <span class="vn-word">この市場では安く買い物ができます。</span></td><td class="vn-word">安い</td></tr>
+      <tr><td>🏃 schnell</td><td class="phonetik">[ʃnɛl]</td><td>Der Zug is<strong>t</strong> schnell. <span class="vn-word">列車は速いです。</span></td><td class="vn-word">速い</td></tr>
+      <tr><td>🎂 al<strong>t</strong></td><td class="phonetik">[alt]</td><td>Das Gebäude is<strong>t</strong> sehr alt. <span class="vn-word">この建物は古いです。</span></td><td class="vn-word">年を取った、古い</td></tr>
+      <tr><td>🎂 jung</td><td class="phonetik">[jʊŋ]</td><td>Sie is<strong>t</strong> noch jung. <span class="vn-word">彼女はまだ若いです。</span></td><td class="vn-word">若い</td></tr>
+      <tr><td>🔥 warm</td><td class="phonetik">[vaʁm]</td><td>Im Süden is<strong>t</strong> es warm. <span class="vn-word">南部は暖かいです。</span></td><td class="vn-word">暖かい</td></tr>
+      <tr><td>⭐ gu<strong>t</strong></td><td class="phonetik">[ɡuːt]</td><td>Das Essen is<strong>t</strong> gut. <span class="vn-word">この料理はおいしいです。</span></td><td class="vn-word">よい</td></tr>
+      <tr><td>📚 interessan<strong>t</strong></td><td class="phonetik">[ɪntəʁɛˈsant]</td><td>Der Film war interessan<strong>t</strong>. <span class="vn-word">あの映画はおもしろいです。</span></td><td class="vn-word">おもしろい</td></tr>
+      <tr><td>😴 langweilig</td><td class="phonetik">[ˈlaŋvaɪ̯lɪç]</td><td>Der Vortrag war langweilig. <span class="vn-word">あの講演は退屈です。</span></td><td class="vn-word">退屈な</td></tr>
+      <tr><td>⛰️ ho<strong>ch</strong></td><td class="phonetik">[hoːx]</td><td>Der Turm is<strong>t</strong> sehr hoch. <span class="vn-word">この塔は高いです。</span></td><td class="vn-word">高い（高さ）</td></tr>
+    </tbody>
+  </table>
+
+  <!-- Wortschatz Meinungsausdrücke -->
+  <div class="section-title">📚 Meinung ausdrücken / 意見を述べる</div>
+  <table class="vocab">
+    <colgroup><col style="width:22%"><col style="width:20%"><col style="width:33%"><col style="width:25%"></colgroup>
+    <thead><tr><th>Wort/Ausdruck</th><th>Status</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+    <tbody>
+      <tr><td>💭 ich finde, dass … [ɪç ˈfɪndə das]</td><td class="vn-word">🟢 自分で使ってみよう</td><td>Ich finde, dass Berlin schön ist. <span class="vn-word">ベルリンはきれいだと思います。</span></td><td class="vn-word">～だと思う（感想）</td></tr>
+      <tr><td>💭 ich glaube, dass … [ɪç ˈɡlaʊ̯bə das]</td><td class="vn-word">🟢 自分で使ってみよう</td><td>Ich glaube, dass es morgen regnet. <span class="vn-word">明日は雨が降ると思います。</span></td><td class="vn-word">～だと思う（予想・判断）</td></tr>
+      <tr><td>❤️ ich mag [ɪç maːk]</td><td class="vn-word">🟢 自分で使ってみよう</td><td>Ich mag diese Stadt. <span class="vn-word">この街が気に入っています。</span></td><td class="vn-word">～が気に入っている</td></tr>
+      <tr><td>⚖️ als [als]</td><td class="vn-word">🟢 自分で使ってみよう</td><td>Berlin ist größer als Leipzig. <span class="vn-word">ベルリンはライプツィヒより大きいです。</span></td><td class="vn-word">～より（比較の対象を示す）</td></tr>
+      <tr><td>💭 ich denke, dass … [ɪç ˈdɛŋkə das]</td><td class="vn-word">⚪ 意味が分かれば十分</td><td>Ich denke, dass es stimmt. <span class="vn-word">本当だと思います。</span></td><td class="vn-word">～だと思う（予想・判断）</td></tr>
+      <tr><td>💭 meiner Meinung nach [ˈmaɪ̯nɐ ˈmaɪ̯nʊŋ naːx]</td><td class="vn-word">⚪ 意味が分かれば十分</td><td>Meiner Meinung nach ist das richtig. <span class="vn-word">私の考えでは、それは正しいです。</span></td><td class="vn-word">私の考えでは</td></tr>
+    </tbody>
+  </table>
+  <div class="tip-box">
+    <div class="tip-de">💡 🟢 = diese Ausdrücke übst du aktiv und produzierst sie selbst. &nbsp; ⚪ = diese Ausdrücke musst du nur erkennen/verstehen können, nicht aktiv anwenden.</div>
+    <div class="tip-vn">💡 🟢 は自分で使う練習をしましょう。⚪ は読んだり聞いたりして意味が分かれば十分です。</div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 22</span>
+    <span>Seite 1 / 6</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 2 (Steigerung-Tabelle + Merkkasten + Grammatik 1: Komparativ + Häufige Fehler + Übung 1 + Übung 2) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 22</h1>
+      <h2>Der Komparativ / 比較級</h2>
+    </div>
+    <div class="badge">A1 · Lektion 22</div>
+  </div>
+
+  <!-- Steigerung-Tabelle -->
+  <div class="section-title">🔧 Grundform → Komparativ → Superlativ / 原級・比較級・最上級</div>
+  <table class="konj steigerung">
+    <colgroup><col style="width:33%"><col style="width:33%"><col style="width:*"></colgroup>
+    <thead><tr><th class="col-inf">Grundform</th><th class="col-part">Komparativ</th><th class="col-hilf">Superlativ</th></tr></thead>
+    <tbody>
+      <tr><td class="col-inf">schnell <span class="ipa" lang="de">[ʃnɛl]</span></td><td class="col-part">schneller <span class="ipa" lang="de">[ʃnɛlɐ]</span></td><td class="col-hilf">am schnellsten <span class="ipa" lang="de">[am ʃnɛlstn̩]</span></td></tr>
+      <tr><td class="col-inf">klein <span class="ipa" lang="de">[klaɪ̯n]</span></td><td class="col-part">kleiner <span class="ipa" lang="de">[ˈklaɪ̯nɐ]</span></td><td class="col-hilf">am kleinsten <span class="ipa" lang="de">[am ˈklaɪ̯nstn̩]</span></td></tr>
+      <tr><td class="col-inf">billig <span class="ipa" lang="de">[ˈbɪlɪç]</span></td><td class="col-part">billiger <span class="ipa" lang="de">[ˈbɪlɪɡɐ]</span></td><td class="col-hilf">am billigsten <span class="ipa" lang="de">[am ˈbɪlɪçstn̩]</span></td></tr>
+      <tr><td class="col-inf">interessant <span class="ipa" lang="de">[ɪntəʁɛˈsant]</span></td><td class="col-part">interessanter <span class="ipa" lang="de">[ɪntəʁɛˈsantɐ]</span></td><td class="col-hilf">am interessantesten <span class="ipa" lang="de">[am ɪntəʁɛˈsantəstn̩]</span></td></tr>
+      <tr><td class="col-inf">groß ⚠️ <span class="ipa" lang="de">[ɡʁoːs]</span></td><td class="col-part">größer <span class="ipa" lang="de">[ˈɡʁøːsɐ]</span></td><td class="col-hilf">am größten <span class="ipa" lang="de">[am ˈɡʁøːstn̩]</span></td></tr>
+      <tr><td class="col-inf">alt ⚠️ <span class="ipa" lang="de">[alt]</span></td><td class="col-part">älter <span class="ipa" lang="de">[ˈɛltɐ]</span></td><td class="col-hilf">am ältesten <span class="ipa" lang="de">[am ˈɛltəstn̩]</span></td></tr>
+      <tr><td class="col-inf">jung ⚠️ <span class="ipa" lang="de">[jʊŋ]</span></td><td class="col-part">jünger <span class="ipa" lang="de">[ˈjʏŋɐ]</span></td><td class="col-hilf">am jüngsten <span class="ipa" lang="de">[am ˈjʏŋstn̩]</span></td></tr>
+      <tr><td class="col-inf">warm ⚠️ <span class="ipa" lang="de">[vaʁm]</span></td><td class="col-part">wärmer <span class="ipa" lang="de">[ˈvɛʁmɐ]</span></td><td class="col-hilf">am wärmsten <span class="ipa" lang="de">[am ˈvɛʁmstn̩]</span></td></tr>
+      <tr><td class="col-inf">gut ⚠️⚠️ <span class="ipa" lang="de">[ɡuːt]</span></td><td class="col-part">besser <span class="ipa" lang="de">[ˈbɛsɐ]</span></td><td class="col-hilf">am besten <span class="ipa" lang="de">[am ˈbɛstn̩]</span></td></tr>
+      <tr><td class="col-inf">viel ⚠️⚠️ <span class="ipa" lang="de">[fiːl]</span></td><td class="col-part">mehr <span class="ipa" lang="de">[meːɐ̯]</span></td><td class="col-hilf">am meisten <span class="ipa" lang="de">[am ˈmaɪ̯stn̩]</span></td></tr>
+      <tr><td class="col-inf">gern ⚠️⚠️ <span class="ipa" lang="de">[ɡɛʁn]</span></td><td class="col-part">lieber <span class="ipa" lang="de">[ˈliːbɐ]</span></td><td class="col-hilf">am liebsten <span class="ipa" lang="de">[am ˈliːpstn̩]</span></td></tr>
+      <tr><td class="col-inf">hoch ⚠️⚠️ <span class="ipa" lang="de">[hoːx]</span></td><td class="col-part">höher <span class="ipa" lang="de">[ˈhøːɐ̯]</span></td><td class="col-hilf">am höchsten <span class="ipa" lang="de">[am ˈhøːçstn̩]</span></td></tr>
+    </tbody>
+  </table>
+
+  <!-- Merkkasten -->
+  <div class="merk-box">
+    <div class="mb-title">🧠 Drei Bildungstypen / よくある3つの作り方</div>
+    <div class="mb-step"><strong>1. regelmäßig / 規則変化</strong> 比較級は -er、最上級は am …-sten または am …-esten <span class="mb-beispiel">schnell → schneller → am schnellsten</span></div>
+    <div class="mb-step"><strong>2. mit Umlaut / ウムラウトを伴う変化</strong> a→ä、o→ö、u→ü のように母音を変え、語尾を付ける <span class="mb-beispiel">groß → größer → am größten</span></div>
+    <div class="mb-step"><strong>3. unregelmäßig / 不規則変化</strong> ganz neue Form <span class="mb-beispiel">gut → besser → am besten</span></div>
+    <div class="mb-step" style="margin-top:3px;">⚠️ Nach dem Komparativ folgt <strong>als</strong>: „Berlin ist größer <strong>als</strong> Leipzig." &nbsp; ⚠️ In dieser Lektion übst du den Superlativ aktiv mit <strong>am + ...sten</strong>: „Berlin ist <strong>am größten</strong>." Formen vor einem Nomen wie „die größte Stadt“ musst du hier nur erkennen.</div>
+  </div>
+
+  <!-- Grammatik 1 -->
+  <div class="section-title">📖 Grammatik 1 — Der Komparativ / 比較級</div>
+  <div class="tip-box">
+    <div class="tip-de">💡 Der Komparativ vergleicht zwei Dinge. Formel: Ding A + sein + Adjektiv<strong>-er</strong> + als + Ding B. Beispiel: „<strong style="color:#1e40af;">Der Zug</strong> ist <strong style="color:#b45309;">schneller</strong> als <strong style="color:#1e40af;">das Auto</strong>."</div>
+    <div class="tip-vn">💡 2つのものを比べます。日本語の「AはBより～だ」の「Bより」はドイツ語では比較級の後です。A＋sein の活用形＋形容詞<strong>-er</strong> ＋als＋B。</div>
+  </div>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Der Zug ist mehr schnell als das Auto."</span> → <span class="wb-ok">✅ „Der Zug ist schneller als das Auto."</span> — im Deutschen hängt man „-er" ans Adjektiv, „mehr" gibt es hier nicht!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Der Zug ist mehr schnell als das Auto."</span> → <span class="wb-ok">✅ „Der Zug ist schneller als das Auto."</span> — ここでは形容詞の比較級を使います。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Berlin ist groser als Leipzig."</span> → <span class="wb-ok">✅ „Berlin ist größer als Leipzig."</span> — den Umlaut nicht vergessen!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Berlin ist groser als Leipzig."</span> → <span class="wb-ok">✅ „Berlin ist größer als Leipzig."</span> — 母音の変化に注意しましょう。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Berlin ist größer wie Leipzig."</span> → <span class="wb-ok">✅ „Berlin ist größer als Leipzig."</span> — nach dem Komparativ kommt „als", nicht „wie"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Berlin ist größer wie Leipzig."</span> → <span class="wb-ok">✅ „Berlin ist größer als Leipzig."</span> — 比較級の後に als を置き、比較の対象を示します。</div>
+  </div>
+
+  <!-- Übung 1 -->
+  <div class="ubung-header">Übung 1 — Vergleiche mit als / 練習1　als で比べよう</div>
+  <div class="ubung-body">
+    <div class="instr-de">Bilde den Komparativ und ergänze den Satz.</div>
+    <div class="instr-vn">比較級を入れましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Berlin ist <span class="blank"></span> als Leipzig. (groß) <span class="vn-word">（ベルリンはライプツィヒより大きいです。）</span></div>
+    <div class="fill-line"><span class="num">2.</span> Das Auto ist <span class="blank"></span> als das Fahrrad. (schnell) <span class="vn-word">（車は自転車より速いです。）</span></div>
+    <div class="fill-line"><span class="num">3.</span> Diese Wohnung ist <span class="blank"></span> als die andere. (klein) <span class="vn-word">（こちらの住まいはあちらより小さいです。）</span></div>
+    <div class="fill-line"><span class="num">4.</span> Der Kaffee hier ist <span class="blank"></span> als der Tee. (billig) <span class="vn-word">（ここではコーヒーのほうが紅茶より安いです。）</span></div>
+    <div class="fill-line"><span class="num">5.</span> Mein Bruder ist zwei Jahre <span class="blank"></span> als ich. (jung) <span class="vn-word">（弟は私より2歳年下です。）</span></div>
+    <div class="fill-line"><span class="num">6.</span> Der Film war <span class="blank"></span> als das Buch. (interessant) <span class="vn-word">（映画のほうが本よりおもしろかったです。）</span></div>
+  </div>
+
+  <!-- Übung 2 -->
+  <div class="ubung-header">Übung 2 — Komparativ / 練習2　別の文でも比較級を使おう</div>
+  <div class="ubung-body">
+    <div class="instr-de">Bilde auch hier den Komparativ — mit neuen Subjekten und Situationen.</div>
+    <div class="instr-vn">次の文にも比較級を入れましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Meine Oma ist <span class="blank"></span> als mein Opa. (alt) <span class="vn-word">（祖母は祖父より年上です。）</span></div>
+    <div class="fill-line"><span class="num">2.</span> Im Süden ist es <span class="blank"></span> als im Norden. (warm) <span class="vn-word">（南部は北部より暖かいです。）</span></div>
+    <div class="fill-line"><span class="num">3.</span> Der Zug ist <span class="blank"></span> als das Auto. (schnell) <span class="vn-word">（列車は車より速いです。）</span></div>
+    <div class="fill-line"><span class="num">4.</span> Diese Stadt ist <span class="blank"></span> als meine Heimatstadt. (klein) <span class="vn-word">（この街は私の故郷より小さいです。）</span></div>
+    <div class="fill-line"><span class="num">5.</span> Das neue Handy ist <span class="blank"></span> als das alte. (billig) <span class="vn-word">（新しいスマホは古いものより安いです。）</span></div>
+    <div class="fill-line"><span class="num">6.</span> Dieses Buch ist <span class="blank"></span> als der Film. (interessant) <span class="vn-word">（この本は映画よりおもしろいです。）</span></div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 22</span>
+    <span>Seite 2 / 6</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 3 (Grammatik 2: Superlativ + Häufige Fehler + Übung 3 + Übung 4 + Kulturinfo 1) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 22</h1>
+      <h2>Der Superlativ / 最上級</h2>
+    </div>
+    <div class="badge">A1 · Lektion 22</div>
+  </div>
+
+  <!-- Grammatik 2 -->
+  <div class="section-title">📖 Grammatik 2 — Der Superlativ / 最上級</div>
+  <div class="tip-box">
+    <div class="tip-de">💡 In dieser Lektion übst du den Superlativ aktiv mit <strong>am + ...sten</strong>. Formen vor einem Nomen wie „die größte Stadt“ siehst du nur zum Verstehen.</div>
+    <div class="tip-vn">💡 この課では <strong>am + ...sten</strong>を練習します。名詞の前に置く形（die größte Stadt など）は、読んで意味が分かれば十分です。</div>
+  </div>
+  <div class="gram-box">
+    <h4>🔁 Anwenden und verstehen / 使う表現と読んで理解する表現</h4>
+    <table class="vocab" style="margin-top:3px;">
+      <colgroup><col style="width:50%"><col style="width:50%"></colgroup>
+      <thead><tr><th>🟢 Aktiv: am + -sten</th><th>⚪ Nur erkennen: vor einem Nomen</th></tr></thead>
+      <tbody>
+        <tr><td>Berlin ist <strong>am größten</strong>.</td><td>Berlin ist <strong>die größte Stadt</strong>.</td></tr>
+        <tr><td>Pizza schmeckt <strong>am besten</strong>.</td><td>Das ist <strong>die beste Pizza</strong>.</td></tr>
+        <tr><td>Er fährt <strong>am schnellsten</strong>.</td><td>Das ist <strong>der schnellste Zug</strong>.</td></tr>
+        <tr><td>Das Auto ist <strong>am teuersten</strong>.</td><td>Das ist <strong>das teuerste Auto</strong>.</td></tr>
+      </tbody>
+    </table>
+    <div class="rule-de" style="margin-top:4px;"><strong>Merksatz für diese Lektion:</strong> Aktiv benutzt du <strong>am + Superlativform</strong>, z. B. „Berlin ist am größten.“ Formen vor einem Nomen wie „die größte Stadt“ sind hier nur Lesestrategie / Wiedererkennen und noch kein aktives Grammatikziel.</div>
+    <div class="rule-vn"><strong>この課のポイント</strong> 自分で使ってみよう <strong>am＋最上級</strong>。例　Berlin ist am größten. 読むときには die größte Stadt などの形にも注目しましょう。</div>
+  </div>
+  <div class="tip-box">
+    <div class="tip-de">💡 Im Dialog kann eine Form wie „Hamburg ist die schönste Stadt.“ vorkommen. Du musst diese Form hier nur verstehen — aktiv verwendest du in dieser Lektion „Hamburg ist am schönsten.“</div>
+    <div class="tip-vn">💡 会話に出てくる die schönste Stadt は「最も美しい街」です。文を作るときは Hamburg ist am schönsten. と言えます。</div>
+  </div>
+  <div class="gram-box">
+    <h4>🔁 Unregelmäßige Formen / よく使う不規則な形</h4>
+    <div class="rule-de"><strong>gut → besser → am besten</strong> &nbsp;|&nbsp; <strong>viel → mehr → am meisten</strong> &nbsp;|&nbsp; <strong>gern → lieber → am liebsten</strong></div>
+    <div class="rule-vn"><strong>gut→besser→am besten</strong>; <strong>viel→mehr→am meisten</strong>; <strong>gern→lieber→am liebsten</strong></div>
+  </div>
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Berlin ist größten."</span> → <span class="wb-ok">✅ „Berlin ist am größten."</span> — In diesem Satz übst du den Superlativ mit „am“.</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Berlin ist größten."</span> → <span class="wb-ok">✅ „Berlin ist am größten."</span> — ここでは最上級に am を付けます。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Pizza schmeckt am gutesten."</span> → <span class="wb-ok">✅ „Pizza schmeckt am besten."</span> — „gut" ist unregelmäßig: gut → besser → am besten!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Pizza schmeckt am gutesten."</span> → <span class="wb-ok">✅ „Pizza schmeckt am besten."</span> — gut の比較級は besser、最上級は am besten です。</div>
+    <div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Berlin ist größten."</span> → <span class="wb-ok">✅ „Berlin ist am größten."</span> — beim aktiv geübten Superlativ brauchst du hier „am"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Berlin ist größten."</span> → <span class="wb-ok">✅ „Berlin ist am größten."</span> — この課で練習する最上級には am を使います。</div>
+  </div>
+
+  <!-- Übung 3 -->
+  <div class="ubung-header">Übung 3 — Superlativ mit am / 練習3　am を使う最上級</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze die fehlende Form nach „am“.</div>
+    <div class="instr-vn">am はすでに書いてあります。空欄には am の後に続く語だけを入れましょう。例：schnell → am schnellsten（書くのは schnellsten だけです）。</div>
+    <div class="fill-line"><span class="num">1.</span> Von diesen Städten ist Berlin am <span class="blank"></span>. (groß) <span class="vn-word">（これらの都市の中ではベルリンが一番大きいです。）</span></div>
+    <div class="fill-line"><span class="num">2.</span> In meiner Familie ist mein Onkel am <span class="blank"></span>. (alt) <span class="vn-word">（家族の中ではおじが一番年上です。）</span></div>
+    <div class="fill-line"><span class="num">3.</span> Von diesen Zügen fährt der ICE am <span class="blank"></span>. (schnell) <span class="vn-word">（これらの列車の中では ICE が一番速いです。）</span></div>
+    <div class="fill-line"><span class="num">4.</span> Von den Cafés hier ist dieses am <span class="blank"></span>. (klein) <span class="vn-word">（この辺りのカフェではここが一番小さいです。）</span></div>
+    <div class="fill-line"><span class="num">5.</span> Von den Restaurants hier ist dieses am <span class="blank"></span>. (billig) <span class="vn-word">（この辺りのレストランではここが一番安いです。）</span></div>
+    <div class="fill-line"><span class="num">6.</span> Dieses Jahr war dieser Film für mich am <span class="blank"></span>. (interessant) <span class="vn-word">（今年は私にとって、この映画が一番おもしろかったです。）</span></div>
+  </div>
+
+  <!-- Übung 4 -->
+  <div class="ubung-header">Übung 4 — Besondere Superlative / 練習4　特別な形と不規則な最上級</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze nur das Wort nach „am“. Achte auf besondere Formen.</div>
+    <div class="instr-vn">不規則な形に注意して、am の後に続く語だけを書きましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Dieses Restaurant gefällt mir am <span class="blank"></span>. (gut) <span class="vn-word">（このレストランが一番気に入っています。）</span></div>
+    <div class="fill-line"><span class="num">2.</span> Ich esse am <span class="blank"></span> Pizza. (gern) <span class="vn-word">（食べ物ではピザが一番好きです。）</span></div>
+    <div class="fill-line"><span class="num">3.</span> Von allen arbeitet er am <span class="blank"></span>. (viel) <span class="vn-word">（みんなの中で彼が一番よく働きます。）</span></div>
+    <div class="fill-line"><span class="num">4.</span> Von diesen Gebäuden ist der Fernsehturm am <span class="blank"></span>. (hoch) <span class="vn-word">（これらの建物の中ではテレビ塔が一番高いです。）</span></div>
+    <div class="fill-line"><span class="num">5.</span> In meiner Familie ist mein Bruder am <span class="blank"></span>. (jung) <span class="vn-word">（家族の中で弟が一番年下です。）</span></div>
+    <div class="fill-line"><span class="num">6.</span> Im Sommer ist es am <span class="blank"></span>. (warm) <span class="vn-word">（夏が一番暖かいです。）</span></div>
+  </div>
+
+  <!-- Kulturinfo 1 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 Superlative in der Werbung / 広告の中の最上級</div>
+    <div class="kb-de">Öffne einen Prospekt, eine Zeitung oder eine Werbe-App in Deutschland, und du siehst den Superlativ überall: „Deutschlands günstigster Preis", „Das beste Angebot", „Unsere schnellste Lieferung". Werbung liebt Superlative, weil sie besonders stark wirken — auch wenn sie sprachlich manchmal vereinfacht sind. Wenn du diese Muster erkennst, verstehst du plötzlich viel mehr von dem, was um dich herum auf Deutsch steht!</div>
+    <div class="kb-vn">ドイツ語の広告では Deutschlands günstigster Preis（ドイツ国内で最もお得な価格）、Das beste Angebot（一番お得な商品）、Unsere schnellste Lieferung（当社最速の配送）などの最上級をよく見かけます。広告で探してみましょう。</div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 22</span>
+    <span>Seite 3 / 6</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 4 (Grammatik 3: dass-Satz mit Verbstellungs-Merkkasten + Häufige Fehler + Übung 5 + Übung 6) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 22</h1>
+      <h2>Grammatik 3 — Nebensätze mit dass / dass を使って意見を述べよう</h2>
+    </div>
+    <div class="badge">A1 · Lektion 22</div>
+  </div>
+
+  <div class="tip-box">
+    <div class="tip-de">💡 Mit „Ich finde, dass..." oder „Ich glaube, dass..." äußerst du deine Meinung. Das Wort „dass" selbst ist einfach — die eigentliche Herausforderung ist die <strong>Wortstellung</strong>: Im Nebensatz nach „dass" steht das konjugierte Verb ganz am <strong>Ende</strong> des Satzes!</div>
+    <div class="tip-vn">💡 Ich finde, dass … や Ich glaube, dass … は「～と思います」という意味です。日本語とは順序が逆で、「思います」を先に言います。 <strong>語順</strong>に注意しましょう。dass で始まる副文では、活用した動詞を <strong>副文の最後に置きます</strong>。</div>
+  </div>
+
+  <!-- Merkkasten Verbstellung -->
+  <div class="merk-box verbstellung">
+    <div class="mb-title">🧠 Verbstellung / dass で始まる副文の語順</div>
+    <div class="vs-zeile">Ich finde,</div>
+    <div class="vs-pfeil">↓</div>
+    <div class="vs-zeile"><span class="vs-dass">dass</span> Berlin größer <span class="vs-verb">ist</span>.</div>
+    <div class="vs-pfeil">↓</div>
+    <div class="vs-zeile">Verb <span class="vs-verb">immer ganz hinten!</span></div>
+    <div class="vs-regel">Vergleiche: Hauptsatz „Berlin ist größer." (Verb Position 2) → Nebensatz „..., dass Berlin größer ist." (Verb ganz am Ende!)</div>
+  </div>
+
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ „Ich finde, dass ist Berlin größer."</span> → <span class="wb-ok">✅ „Ich finde, dass Berlin größer ist."</span> — das Verb „ist" muss ganz ans Satzende, nicht direkt nach „dass"!</div>
+    <div class="wb-vn"><span class="wb-err">❌ „Ich finde, dass ist Berlin größer."</span> → <span class="wb-ok">✅ „Ich finde, dass Berlin größer ist."</span> — ist は副文の最後に置きます。</div>
+    <div class="wb-de" style="margin-top:2px;">„Ich finde, Berlin ist größer.“ → <span class="wb-ok">„Ich finde, dass Berlin größer ist.“</span> — Bilde für diese Übung einen dass-Satz.</div>
+    <div class="wb-vn">„Ich finde, Berlin ist größer.“ → <span class="wb-ok">„Ich finde, dass Berlin größer ist.“</span> — ここでは dass を使った文に書き換えます。</div>
+  </div>
+
+  <!-- Übung 5 -->
+  <div class="ubung-header">Übung 5 — dass-Sätze bilden / 練習5　dass で文をつなごう</div>
+  <div class="ubung-body">
+    <div class="instr-de">Verbinde die zwei Satzteile zu einem korrekten dass-Satz.</div>
+    <div class="instr-vn">2つの部分を dass でつなぎ、1文にしましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Ich finde / Deutsch ist interessant → <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">2.</span> Ich glaube / das Wetter ist morgen besser → <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">3.</span> Ich finde / die Stadt ist schön → <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">4.</span> Ich glaube / er kommt morgen → <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">5.</span> Ich finde / das Essen schmeckt gut → <span class="blank-xl"></span></div>
+    <div class="fill-line"><span class="num">6.</span> Ich glaube / sie hat recht → <span class="blank-xl"></span></div>
+  </div>
+
+  <!-- Übung 6 -->
+  <div class="ubung-header">Übung 6 — Vergleiche mit dass / 練習6　比較級・最上級と dass</div>
+  <div class="ubung-body">
+    <div class="instr-de">Jetzt kommt alles zusammen: Bilde einen dass-Satz UND setze das Adjektiv in die richtige Steigerungsform (Komparativ oder Superlativ mit „am“).</div>
+    <div class="instr-vn">dass を使い、意味に合わせて比較級か am を使う最上級を選びましょう。</div>
+    <div class="fill-line"><span class="num">1.</span> Ich finde, dass Berlin <span class="blank"></span> als Leipzig ist. (groß) <span class="vn-word">（ベルリンはライプツィヒより大きいと思います。）</span></div>
+    <div class="fill-line"><span class="num">2.</span> Ich glaube, dass der Zug <span class="blank"></span> als das Auto ist. (schnell) <span class="vn-word">（列車は車より速いと思います。）</span></div>
+    <div class="fill-line"><span class="num">3.</span> Ich finde, dass das Essen in diesem Restaurant am <span class="blank"></span> schmeckt. (gut) <span class="vn-word">（このレストランの料理が一番おいしいと思います。）</span></div>
+    <div class="fill-line"><span class="num">4.</span> Ich glaube, dass der Sommer <span class="blank"></span> als der Winter ist. (warm) <span class="vn-word">（夏は冬より暖かいと思います。）</span></div>
+    <div class="fill-line"><span class="num">5.</span> Ich finde, dass Hamburg von diesen Städten am <span class="blank"></span> ist. (interessant) <span class="vn-word">（これらの都市ではハンブルクが一番おもしろいと思います。）</span></div>
+    <div class="fill-line"><span class="num">6.</span> Ich glaube, dass mein älterer Bruder <span class="blank"></span> Bücher als ich liest. (viel) <span class="vn-word">（兄は私よりたくさん本を読むと思います。）</span></div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 22</span>
+    <span>Seite 4 / 6</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 5 (Beispieldialog + Kulturinfo 2 + Lesetext + MC-Fragen) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 22</h1>
+      <h2>Dialog, Lesetext &amp; Kulturinfo / 会話・読解・文化</h2>
+    </div>
+    <div class="badge">A1 · Lektion 22</div>
+  </div>
+
+  <!-- Beispieldialog -->
+  <div class="section-title">💬 Beispieldialog / 会話例</div>
+  <div class="dialog-box">
+    <div class="dialog-line"><span class="speaker">Jonas:</span>Warst du schon mal in Berlin?</div>
+    <div class="dialog-line"><span class="speaker">Lena:</span>Ja! Ich finde, dass Berlin interessanter als Leipzig ist.</div>
+    <div class="dialog-line"><span class="speaker">Jonas:</span>Wirklich? Und wie ist es mit den Preisen?</div>
+    <div class="dialog-line"><span class="speaker">Lena:</span>München ist teurer als Dresden, aber Berlin finde ich okay.</div>
+    <div class="dialog-line"><span class="speaker">Jonas:</span>Und welche Stadt gefällt dir am besten?</div>
+    <div class="dialog-line"><span class="speaker">Lena:</span>Ich glaube, dass mir Hamburg am besten gefällt — wegen des Wassers!</div>
+    <div class="dialog-line"><span class="speaker">Jonas:</span>Interessant! Ich finde, dass Hamburg auch am schönsten ist.</div>
+  </div>
+
+  <!-- Kulturinfo 2 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 Nord- und Süddeutschland / ドイツの北部と南部</div>
+    <div class="kb-de">Norddeutschland und Süddeutschland unterscheiden sich stark! Im Süden (z. B. Bayern) ist es im Sommer wärmer und es gibt Berge, während der Norden (z. B. Hamburg) flacher, windiger und näher am Meer ist. Süddeutsche Städte wie München sind oft teurer als norddeutsche Städte. Auch der Dialekt klingt anders: Bayerisch ist für Anfänger meist schwerer zu verstehen als Norddeutsch. Viele Deutsche diskutieren gern darüber, welche Region schöner ist — eine typische Vergleichs-Debatte!</div>
+    <div class="kb-vn">ドイツの各地を地形や気候から比べてみましょう。例えばハンブルクは北海に近く、バイエルン州の南部にはアルプスの山々があります。都市を比べるときは、どんな天気や風景が好きかも話してみましょう。</div>
+  </div>
+
+  <!-- Lesetext -->
+  <div class="section-title">📄 Lesetext / 読解</div>
+  <div class="instr-vn"><strong>読解のヒント　</strong>sich einig sein＝意見が一致する ／ pünktlich＝時間どおりの ／ die Miete＝家賃 ／ der Vorteil＝利点</div><div class="lese-box">
+    Tom kommt aus Hamburg und Anna kommt aus München. Die beiden Freunde vergleichen gerne ihre Städte. Tom findet, dass es in Hamburg oft regnet, aber im Sommer ist es dort etwas kühler als in München. Anna glaubt, dass München wärmer und sonniger ist, besonders im Frühling. Beim Verkehr sind sich beide einig: Sie finden die U-Bahn in München pünktlicher als die in Hamburg. Tom findet den Hamburger Hafen besonders interessant. In der Freizeit geht Tom gern spazieren, weil es am Wasser viele schöne Wege gibt. Anna findet, dass die Berge in der Nähe von München noch schöner als das Meer sind. Bei den Kosten sind sie sich auch einig: München ist teurer als Hamburg, besonders die Mieten. Am Ende sagt Tom: „Ich finde, dass jede Stadt ihre eigenen Vorteile hat." Anna lacht und antwortet: „Ich glaube, das ist die beste Antwort von allen!"
+  </div>
+  <div class="mc-block">
+    <div class="mc-frage">1. Woher kommt Tom?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) München</span>
+      <span><span class="mc-kreis"></span> b) Berlin</span>
+      <span><span class="mc-kreis"></span> c) Hamburg</span>
+    </div>
+    <div class="mc-frage">2. Wie ist das Wetter in München laut Anna?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) wärmer und sonniger</span>
+      <span><span class="mc-kreis"></span> b) kälter</span>
+      <span><span class="mc-kreis"></span> c) neblig</span>
+    </div>
+    <div class="mc-frage">3. Was ist laut den beiden pünktlicher?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) der Bus in Hamburg</span>
+      <span><span class="mc-kreis"></span> b) die U-Bahn in München</span>
+      <span><span class="mc-kreis"></span> c) der Zug</span>
+    </div>
+    <div class="mc-frage">4. Was findet Tom in seiner Freizeit schön?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) die Berge</span>
+      <span><span class="mc-kreis"></span> b) die Wege am Wasser</span>
+      <span><span class="mc-kreis"></span> c) die Innenstadt</span>
+    </div>
+    <div class="mc-frage">5. Was ist in München teurer?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) das Essen</span>
+      <span><span class="mc-kreis"></span> b) die Kleidung</span>
+      <span><span class="mc-kreis"></span> c) die Mieten</span>
+    </div>
+    <div class="mc-frage">6. Was sagt Tom am Ende?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) jede Stadt hat eigene Vorteile</span>
+      <span><span class="mc-kreis"></span> b) München ist besser</span>
+      <span><span class="mc-kreis"></span> c) Hamburg ist am schönsten</span>
+    </div>
+    <div class="freie-frage">
+      <div class="ff-de">➕ Freie Zusatzfrage: Vergleiche deine Heimatstadt mit einer anderen Stadt. Was findest du besser und warum? Antworte zuerst selbst und vergleiche danach mit dem Modell auf Seite 6.</div>
+      <div class="ff-vn">➕ 応用　故郷と別の街を比べましょう。どちらが好きですか。理由も言ってから6ページの例を見ましょう。</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 22</span>
+    <span>Seite 5 / 6</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 6 (Freies Sprechen + Abschlussaufgabe + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 22</h1>
+      <h2>Freies Sprechen, Abschlussaufgabe &amp; Antworten / 自由会話・まとめの課題・解答</h2>
+    </div>
+    <div class="badge">A1 · Lektion 22</div>
+  </div>
+
+  <!-- Freies Sprechen -->
+  <div class="section-title">🃏 Freies Sprechen / 自由会話</div>
+  <div class="tip-box">
+    <div class="tip-de">Sprich zuerst selbst. Versuche etwa 30 Sekunden zu antworten und vergleiche danach mit den Beispielen unten.</div>
+    <div class="tip-vn">まず自分で30秒ほど話し、下の例と比べましょう。</div>
+  </div>
+  <div class="karten-grid">
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 1</div>
+      <div class="wort-pill">Komparativ</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Vergleiche zwei Städte, die du kennst.</div>
+      <div class="anweisung-vn">よく知っている街を2つ比べましょう。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 2</div>
+      <div class="wort-pill">Superlativ</div>
+      <div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+      <div class="anweisung-de">Was ist für dich das beste Essen? Warum?</div>
+      <div class="anweisung-vn">食べ物では何が一番好きですか。なぜですか。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 3</div>
+      <div class="wort-pill">dass-Satz</div>
+      <div class="prompt-row"><span class="prompt-tag satz">Satz</span></div>
+      <div class="anweisung-de">Bilde einen Satz mit „Ich finde, dass..."</div>
+      <div class="anweisung-vn">Ich finde, dass … を使って文を作りましょう。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 4</div>
+      <div class="wort-pill">Kombiniert</div>
+      <div class="prompt-row"><span class="prompt-tag satz">Satz</span></div>
+      <div class="anweisung-de">Vergleiche zwei Handys/Autos und sag deine Meinung mit „dass".</div>
+      <div class="anweisung-vn">スマホ2台または車2台を比べ、dass を使って意見を述べましょう。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+  </div>
+
+  <!-- Abschlussaufgabe -->
+  <div class="ha-box">
+    <h4>🎯 Abschlussaufgabe — Grammatik anwenden / まとめの課題　文法を使ってみよう</h4>
+    <div class="ha-item">✏️ <strong>Zwei Städte vergleichen / 2つの街を比べよう</strong> Schreibe zuerst selbst einen Vergleichstext mit 6–8 Sätzen. Benutze mindestens 2 Komparative mit <strong>als</strong>, 1 Superlativ mit <strong>am ...sten</strong>, 2 dass-Sätze und mindestens 5 verschiedene Adjektive. Vergleiche danach mit dem Modell und dem Selbstcheck unten.
+      <div class="ha-vn">2つの街を比べて6～8文書きましょう。比較級と <strong>als</strong>を使う文を2文以上、 <strong>am ...sten</strong>を使う最上級の文を1文、dass を使う文を2文書きます。異なる形容詞を5つ以上使い、書いたら例と比べて確認しましょう。<br>語彙のヒント　lebhaft＝にぎやかな、ruhig＝静かな、angenehm＝快適な</div>
+    </div>
+    <div class="ha-item">💡 <strong>Optional / 任意課題</strong> Frage eine Person „Was findest du besser: X oder Y?" und notiere die Antwort mit einem dass-Satz. Wenn du allein lernst, erfinde stattdessen eine Person und schreibe eine passende Antwort.
+      <div class="ha-vn">相手に Was findest du besser: X oder Y? と尋ね、答えを dass を使って書きましょう。一人で練習するときは答えを想像してみましょう。</div>
+    </div>
+  </div>
+
+  <!-- Antworten -->
+  <div class="antworten">
+    <h4>✅ Antworten / 解答</h4>
+    <p><strong>Wiederholung (Lektion 21):</strong> 1. habe gelesen &nbsp; 2. bist aufgestanden &nbsp; 3. haben angerufen</p>
+    <p><strong>Übung 1 (Komparativ):</strong> 1. größer &nbsp; 2. schneller &nbsp; 3. kleiner &nbsp; 4. billiger &nbsp; 5. jünger &nbsp; 6. interessanter</p>
+    <p><strong>Übung 2 (Komparativ, Teil 2):</strong> 1. älter &nbsp; 2. wärmer &nbsp; 3. schneller &nbsp; 4. kleiner &nbsp; 5. billiger &nbsp; 6. interessanter</p>
+    <p><strong>Übung 3 (Superlativ):</strong> 1. größten &nbsp; 2. ältesten &nbsp; 3. schnellsten &nbsp; 4. kleinsten &nbsp; 5. billigsten &nbsp; 6. interessantesten</p>
+    <p><strong>Übung 4 (unregelmäßige Superlative):</strong> 1. besten &nbsp; 2. liebsten &nbsp; 3. meisten &nbsp; 4. höchsten &nbsp; 5. jüngsten &nbsp; 6. wärmsten</p>
+    <p><strong>Übung 5 (dass-Sätze):</strong> 1. Ich finde, dass Deutsch interessant ist. &nbsp; 2. Ich glaube, dass das Wetter morgen besser ist. &nbsp; 3. Ich finde, dass die Stadt schön ist. &nbsp; 4. Ich glaube, dass er morgen kommt. &nbsp; 5. Ich finde, dass das Essen gut schmeckt. &nbsp; 6. Ich glaube, dass sie recht hat.</p>
+    <p><strong>Übung 6 (Vergleichs-Marathon):</strong> 1. Ich finde, dass Berlin größer als Leipzig ist. &nbsp; 2. Ich glaube, dass der Zug schneller als das Auto ist. &nbsp; 3. Ich finde, dass das Essen in diesem Restaurant am besten schmeckt. &nbsp; 4. Ich glaube, dass der Sommer wärmer als der Winter ist. &nbsp; 5. Ich finde, dass Hamburg von diesen Städten am interessantesten ist. &nbsp; 6. Ich glaube, dass mein älterer Bruder mehr Bücher als ich liest.</p>
+    <p><strong>Leseverständnis:</strong> 1. c) Hamburg   2. a) wärmer und sonniger   3. b) die U-Bahn in München   4. b) die Wege am Wasser   5. c) die Mieten   6. a) jede Stadt hat eigene Vorteile</p>
+    <p><strong>Freie Zusatzfrage – Modell:</strong> Ich mag Kamakura lieber. Die Stadt ist ruhiger als Tokio.<br><span style="font-style:italic;">解答例　私は鎌倉のほうが好きです。東京より静かだからです。</span><br><strong>Selbstcheck:</strong> Habe ich zwei Städte verglichen? Habe ich gesagt, welche Stadt ich lieber mag und warum?<br><span style="font-style:italic;">□ 2つの街を比べた　□ どちらが好きか、理由も説明した</span></p>
+    <p><strong>Freies Sprechen (Beispiele):</strong> Karte 1: Ich finde, dass Berlin größer als meine Heimatstadt ist. &nbsp; Karte 2: Für mich ist Pizza am besten. Sie schmeckt sehr gut. &nbsp; Karte 3: Ich finde, dass Deutsch nicht so schwer ist. &nbsp; Karte 4: Ich glaube, dass das neue Handy besser als das alte ist.<br><strong>Selbstcheck:</strong> Komparativ korrekt? „als“ korrekt? Superlativ mit „am ...sten“ korrekt? Im dass-Satz steht das konjugierte Verb am Ende? Deine Antwort darf anders sein.<br><span style="font-style:italic;">自己チェック　比較級、als、am を使う最上級は正しいですか。dass の副文では活用した動詞が最後にありますか。答えは一例です。</span></p>
+    <p><strong>Abschlussaufgabe – Modell:</strong> Tokio ist größer und lebhafter als Kamakura. Kamakura ist kleiner und ruhiger als Tokio. Ich finde, dass Kamakura angenehmer ist. Tokio ist für mich interessanter. In Kamakura ist es morgens am ruhigsten. Ich glaube, dass beide Städte viele Vorteile haben.<br><span style="font-style:italic;">解答例　東京は鎌倉より大きく、にぎやかです。鎌倉は東京より小さく、静かです。鎌倉のほうが居心地がよいと思います。私には東京のほうがおもしろいです。鎌倉では朝が一番静かです。どちらの街にもよいところがたくさんあると思います。</span><br><strong>Selbstcheck:</strong> 6–8 Sätze? Mindestens 2 Komparative mit „als“? 1 Superlativ mit „am ...sten“? 2 dass-Sätze? Mindestens 5 verschiedene Adjektive? Verb im dass-Satz am Ende?<br><span style="font-style:italic;">□ 6～8文　□ als で比較する文を2文以上　□ am を使う最上級を1文　□ dass の文を2文　□ 形容詞を5種類以上　□ 副文の最後に動詞の活用形</span></p>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 22 · この調子で頑張りましょう！</span>
+    <span>Seite 6 / 6</span>
+  </div>
+</div>
+
+</body>
+</html>

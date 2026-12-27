@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deutsch A1 — Lektion 4</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 8mm 13mm 4mm 13mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+table.vocab tr:hover td { background: #eff6ff; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 6px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; white-space: nowrap; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 80px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+table.konj td.weiblich { text-align: left; }
+table.konj tr:nth-child(even) td:not(.pronomen) { background: #f8fafc; }
+table.konj td.irregular { color: #b45309; font-weight: 700; }
+table.konj td.beispiel { text-align: left; font-size: 10px; color: #374151; }
+table.konj td.beispiel span { color: #0f766e; font-size: 9.5px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 6px 10px; margin-bottom: 6px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 4px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 4px 8px; margin: 4px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.tip-box .tip-endungen { color: #92400e; font-weight: 700; margin-top: 2px; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 4px 8px; margin: 4px 0 10px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 2px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.rf-table th { background: #374151; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 7px; border: 0.5px solid #4b5563; }
+.rf-table td { padding: 3px 7px; border: 0.5px solid #e2e8f0; font-size: 10.5px; }
+.rf-table td.center { text-align: center; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 3px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 6px 8px; margin-bottom: 6px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 3px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 6px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 6px 10px; margin-top: 6px; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 8px; padding-top: 4px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.small { font-size: 10.5px; }
+.bold { font-weight: 700; }
+.green { color: #15803d; }
+.blue { color: #1d4ed8; }
+.red { color: #be185d; }
+.gray { color: #64748b; }
+.mt4 { margin-top: 4px; }
+.mt8 { margin-top: 8px; }
+.mb4 { margin-bottom: 4px; }
+.mb8 { margin-bottom: 8px; }
+
+/* ===== .compact: scoped tighter spacing for dense Grammatik+Übung pages ===== */
+.compact { line-height: 1.2; font-size: 11px; }
+.compact .doc-header { padding-bottom: 3px; margin-bottom: 5px; }
+.compact .section-title { margin: 5px 0 3px 0; }
+.compact table { margin-bottom: 3px; }
+.compact table.vocab th, .compact table.vocab td { padding: 2px 5px; }
+.compact table.konj { margin-bottom: 3px; }
+.compact table.konj th, .compact table.konj td { padding: 2px 4px; }
+.compact .gram-box { padding: 4px 8px; margin-bottom: 3px; }
+.compact .tip-box { padding: 3px 7px; margin: 2px 0; }
+.compact .warn-box { padding: 3px 7px; margin: 2px 0 6px 0; }
+.compact .ubung-header { padding: 2px 8px; }
+.compact .ubung-body { padding: 4px 8px; margin-bottom: 3px; }
+.compact .ubung-body .instr-vn { margin-bottom: 2px; }
+.compact .fill-line { margin-bottom: 1px; }
+.compact .footer { margin-top: 3px; padding-top: 2px; }
+.compact .phon-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .kultur-box { padding: 4px 9px; margin: 3px 0 6px 0; }
+.compact .dialog-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .lese-box { padding: 4px 9px; margin-bottom: 4px; }
+.compact .mc-block { margin-bottom: 3px; }
+.compact .mc-optionen { margin-bottom: 4px; }
+.compact .freie-frage { padding: 3px 8px; margin-top: 3px; }
+.compact .ha-box { padding: 4px 9px; margin-top: 4px; }
+.compact .antworten { padding: 4px 9px; margin-top: 4px; }
+.compact .wiederholung-box { padding: 4px 9px; margin-bottom: 5px; }
+.compact .karten-grid { margin-top: 4px; gap: 6px; }
+.compact .sprech-karte { padding: 5px 7px; }
+.compact .sprech-karte .karte-num { padding: 1px 7px; margin-bottom: 3px; }
+.compact .sprech-karte .wort-pill { font-size: 11.5px; padding: 2px 5px; margin-bottom: 3px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 3px; }
+.compact .sprech-karte .anweisung-de { margin-bottom: 0; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 3px; }
+.compact .sprech-karte .timer-badge { padding: 2px 8px; }
+.compact .formular-box { margin-bottom: 4px; }
+.compact .formular-body { padding: 6px 12px; }
+.compact .formular-profil { padding: 4px 8px; margin-bottom: 6px; }
+.compact .formular-fields { gap: 5px 14px; }
+
+/* ===== .phon-box: Mundstellung-Erklärung (kompakt, direkt bei Anwendung platziert) ===== */
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+/* ===== .wiederholung-box: Warm-up-Block VOR den Lernzielen ===== */
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+/* ===== .karten-grid / .sprech-karte: Spontansprech-Karten ===== */
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 8px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; flex-wrap: wrap; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.pronomen { background: #dcfce7; color: #14532d; }
+.sprech-karte .prompt-tag.verb { background: #fef3c7; color: #92400e; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+/* ===== .kultur-box: Kulturinfo-Block ===== */
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+/* ===== .mc-block: Multiple-Choice-Leseverständnisfragen ===== */
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .formular-box: Prüfungsformat "Formular ausfüllen" ===== */
+.formular-box { border: 1.5px solid #1e3a8a; border-radius: 8px; overflow: hidden; margin-bottom: 6px; }
+.formular-titlebar { background: linear-gradient(135deg,#1e3a8a,#2563eb); color: white; padding: 6px 12px; font-size: 11px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; }
+.formular-titlebar .fb-badge { background: rgba(255,255,255,0.22); font-size: 9px; font-weight: 700; padding: 2px 8px; border-radius: 12px; white-space: nowrap; }
+.formular-body { padding: 8px 14px; background: #f8fafc; }
+.formular-profil { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 5px 9px; margin-bottom: 8px; font-size: 10.5px; color: #713f12; }
+.formular-profil b { color: #92400e; }
+.formular-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 7px 16px; }
+.formular-field .ff-label { font-size: 9.5px; font-weight: 700; color: #1e3a8a; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 2px; }
+.formular-field .ff-vn { font-size: 8.5px; color: #64748b; font-style: italic; margin-bottom: 1px; }
+.formular-field .ff-line { border-bottom: 1.3px solid #94a3b8; min-height: 15px; }
+
+/* ===== .mathe-game: Mini-Mathespiel mit größeren Zahlen auf Seite 2 ===== */
+.mathe-game{
+  background:linear-gradient(135deg,#fff7ed 0%,#fefce8 100%);
+  border:1.5px dashed #f59e0b;
+  border-radius:8px;
+  padding:5px 8px;
+  margin:4px 0 6px;
+  break-inside:avoid;
+  page-break-inside:avoid;
+}
+.mathe-game-title{font-size:10.5px;font-weight:700;color:#b45309;margin-bottom:1px}
+.mathe-game-de{font-size:9.5px;color:#713f12;margin-bottom:1px}
+.mathe-game-vn{font-size:9px;color:#a16207;font-style:italic;margin-bottom:4px}
+.mathe-card-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+.mathe-card{
+  background:#fff;
+  border:1px solid #fbbf24;
+  border-radius:7px;
+  padding:6px 3px;
+  text-align:center;
+  box-shadow:0 1px 2px rgba(146,64,14,.08);
+}
+.mathe-card .rechnung{font-size:13px;line-height:1.15;font-weight:800;color:#92400e;white-space:nowrap}
+.compact .mathe-game{padding:4px 7px;margin:3px 0 5px}
+.compact .mathe-card{padding:5px 2px}
+.compact .mathe-card .rechnung{font-size:12.5px}
+
+
+/* Zusatzvokabeln: reine Verständnishilfe, bewusst kompakt */
+.passiv-vocab { width:100%; border-collapse:collapse; margin:2px 0 5px 0; table-layout:fixed; }
+.passiv-vocab th { background:#f8fafc; color:#64748b; font-size:9px; padding:2px 5px; border:0.5px solid #e2e8f0; text-align:left; }
+.passiv-vocab td { font-size:9.5px; padding:1.5px 5px; border:0.5px solid #e2e8f0; }
+.passiv-vocab td:last-child { color:#0f766e; }
+.page.ultra { padding-top:4mm; padding-bottom:2mm; line-height:1.08; font-size:10.5px; }
+.page.ultra .section-title { margin:2px 0 1px; }
+.page.ultra .dialog-box, .page.ultra .lese-box { padding:2px 7px; margin-bottom:1px; }
+.page.ultra .mc-optionen { margin-bottom:1px; }
+.page.ultra .gram-box, .page.ultra .warn-box, .page.ultra .ubung-body { margin-bottom:2px; padding-top:2px; padding-bottom:2px; }
+.passiv-label { font-size:9px; font-weight:700; color:#64748b; margin:2px 0 1px; }
+</style>
+<style>
+@media screen and (max-width: 800px) {
+  .page, .page.compact, .page.roomy {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 0 !important;
+    margin: 0 auto 12px !important;
+    padding: 14px 12px !important;
+  }
+  .doc-header { flex-wrap: wrap; gap: 4px 8px; }
+  .two-col, .three-col, .wiederholung-grid { grid-template-columns: minmax(0, 1fr); }
+  .karten-grid, .mathe-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fill-line { flex-wrap: wrap; }
+  .page .blank, .page .blank-long, .page .blank-xl {
+    min-width: 0;
+    width: min(100%, 12em);
+    max-width: 100%;
+  }
+  .page table { table-layout: fixed; max-width: 100%; }
+  .page table.konj col, .page table.konj th.pronomen-col { width: auto !important; }
+  .page table.konj th, .page table.konj td,
+  .page table.vocab th, .page table.vocab td {
+    padding: 4px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .page table .ipa, .hv-entry { white-space: normal; }
+  .hv-entry { max-width: 100%; overflow-wrap: anywhere; }
+  .travel-poster-img { max-width: 100%; height: auto; }
+}
+</style>
+<style>
+body { font-family: "Segoe UI", "Yu Gothic", Arial, sans-serif; }
+.ipa { color:#475569; font: 1.04em "Segoe UI", sans-serif; }
+.konj th .ipa { color:inherit; }
+.passiv-vocab td:nth-child(2), .hilfe table td:nth-child(2) { color:#475569; }
+.bp-ipa { display:block; }
+@media screen {
+  .page { max-width:100%; }
+  .page table th, .page table td { overflow-wrap:anywhere; }
+}
+@media screen and (max-width: 800px) {
+  .page .match-row, .page .familie-row, .page .tree-row, .page .baukasten-grid,
+  .page .postkarte-grid, .page .form-grid, .page .fehlersuche-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    flex-wrap:wrap;
+  }
+  .page table td, .page table th { white-space:normal !important; overflow-wrap:anywhere; }
+  .page .fs-antwort, .page .blank, .page .blank-xl, .page .blank-long { min-width:0 !important; max-width:100%; }
+  .page .spalten, .page .form-fields { grid-template-columns:minmax(0,1fr); }
+  .page .postkarte, .page .formular { min-width:0; }
+  .page .formular-titlebar { flex-wrap:wrap; gap:4px 8px; }
+  .page .formular-titlebar .fb-badge { white-space:normal; }
+}
+</style>
+<style>
+@media screen and (min-width:801px) {
+  .practice-page .section-title { margin-top: 14px; }
+  .practice-page .gram-box, .practice-page .dialog-box, .practice-page .lese-box { margin-bottom: 9px; padding-block: 8px; }
+  .practice-page .dialog-line { margin-bottom: 4px; }
+  .practice-page .mc-block { margin-bottom: 7px; }
+}
+@media screen and (max-width:800px) {
+  .formular-titlebar .fb-badge { max-width: 100%; overflow-wrap: anywhere; }
+}
+</style>
+<style>@media print{.print-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}.print-pair>div{min-width:0}.practice-page{zoom:.92}}</style></head>
+<body>
+
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Phonetik + Lernziele + Wortschatz Adresse) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 4</h1>
+      <h2>Kontaktdaten &amp; Wohnort</h2>
+      <h2>連絡先と住まい</h2>
+    </div>
+    <div class="badge">A1 · Lektion 4</div>
+  </div>
+
+  <!-- Wiederholung -->
+  <div class="section-title">⏱️ WIEDERHOLUNG LEKTION 3 / 第3課の復習</div>
+  <div class="wiederholung-box">
+    <div class="wh-title">Grammatik-Warm-up: sprechen, Alter &amp; gerne / 文法のウォーミングアップ　sprechen、年齢と gerne</div>
+    <div class="wiederholung-grid">
+      <div class="wh-item">
+        <div class="wh-laut">sprechen</div>
+        <div class="wh-mund">Konjugiere „sprechen“.</div>
+        <div class="wh-beispiel">声に出して言いましょう。 sprechen の人称ごとの活用。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">Alter: Singular &amp; Plural</div>
+        <div class="wh-mund">Anna ___ 18 Jahre alt.<br>Anna und Ken Sato <span lang="ja">（佐藤 健）</span> ___ 18 Jahre alt.</div>
+        <div class="wh-beispiel">動詞 sein の正しい形を入れましょう。</div>
+      </div>
+      <div class="wh-item">
+        <div class="wh-laut">gerne</div>
+        <div class="wh-mund">Nenne 3 Beispiele mit „gerne“.</div>
+        <div class="wh-beispiel"> gerne で例文を3つ言いましょう。</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lernziele -->
+  <div class="section-title">🎯 Lernziele / 学習目標</div>
+  <div class="lernziele">
+    <p class="de">Nach dieser Stunde kannst du: / <span style="font-weight:400; color:#3b82f6;">この課でできるようになること</span></p>
+    <p class="de">✔ Sagen und fragen, wo jemand wohnt <span class="vn">— 住んでいる場所を尋ねたり答えたりする。</span></p>
+    <p class="de">✔ Zahlen von 21 bis 100 korrekt bilden und benutzen <span class="vn">— 数字を正しく組み立てて使う（21～100）。</span></p>
+    <p class="de">✔ Adresse, Telefonnummer und E-Mail-Adresse nennen und erfragen <span class="vn">— 住所・電話番号・メールアドレスを尋ねたり答えたりする。</span></p>
+    <p class="de">✔ Einfache persönliche Informationen schreiben <span class="vn">— 簡単な個人情報を書く。</span></p>
+    <p class="de">✔ Ein einfaches Formular verstehen und ausfüllen <span class="vn">— 簡単な用紙を読んで記入する。</span></p>
+  </div>
+
+  <!-- Legende -->
+  <div class="section-title">🎨 Farbkodierung / 冠詞の色分け</div>
+  <div class="legend">
+    <div class="legend-item"><span class="der">der</span> maskulin / 男性</div>
+    <div class="legend-item"><span class="die">die</span> feminin / 女性</div>
+    <div class="legend-item"><span class="das">das</span> neutral / 中性</div>
+    <div class="legend-item"><span class="warn">⚠️</span> unregelmäßig / 不規則</div>
+  </div>
+
+  <!-- Phonetik -->
+  <div class="section-title">🔊 Aussprache-Minute / 発音練習</div>
+  <div class="phon-box">
+    <div class="phon-title">w in wohnen [v] / 文字 w の発音</div>
+    <div class="phon-de">In deutschen Wörtern wie wohnen und wie steht w für [v]. Die oberen Schneidezähne berühren leicht die Unterlippe, und die Stimme schwingt mit.</div>
+    <div class="phon-vn">wohnen と wie の語頭の w の音は [v]。上の前歯を下唇に軽く当て、息を出しながら声帯を震わせます。</div>
+    <div class="phon-beispiele">Beispiele: wohnen <span class="ipa" lang="de">[ˈvoːnən]</span> · wie <span class="ipa" lang="de">[viː]</span> · wo <span class="ipa" lang="de">[voː]</span> · Wohnort <span class="ipa" lang="de">[ˈvoːnˌʔɔʁt]</span></div>
+  </div>
+  <div class="phon-box">
+    <div class="phon-title">„st-" am Wortanfang / 語頭の st の発音</div>
+    <div class="phon-de">In Straße, Stadt und studieren steht st am Wortanfang für [ʃt]. Sprich zuerst [ʃ] und gehe unmittelbar zu [t] über.</div>
+    <div class="phon-vn">Straße、Stadt と studieren の語頭の st の音は [ʃt]。まず [ʃ]、続いて [t]。</div>
+    <div class="phon-beispiele">Beispiele: Straße <span class="ipa" lang="de">[ˈʃtʁaːsə]</span> · Stadt <span class="ipa" lang="de">[ʃtat]</span> · studieren <span class="ipa" lang="de">[ʃtuˈdiːʁən]</span></div>
+  </div>
+
+  <!-- Wortschatz -->
+  <div class="section-title">📚 Wortschatz-Tabelle 1: Kontaktdaten / 語彙表1　連絡先</div>
+  <div class="two-col">
+    <table class="vocab">
+      <colgroup><col style="width:44%"><col style="width:28%"><col style="width:28%"></colgroup>
+      <thead><tr><th>Adresse</th><th>IPA</th><th>日本語の意味</th></tr></thead>
+      <tbody>
+        <tr><td><span class="die">die</span>Adresse</td><td class="phonetik"><span class="ipa" lang="de">[diː aˈdʁɛsə]</span></td><td class="vn-word">住所</td></tr>
+        <tr><td><span class="die">die</span>Straße</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈʃtʁaːsə]</span></td><td class="vn-word">通り</td></tr>
+        <tr><td><span class="die">die</span>Hausnummer</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈhaʊ̯sˌnʊmɐ]</span></td><td class="vn-word">番地</td></tr>
+        <tr><td><span class="die">die</span>Postleitzahl (PLZ)</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈpɔstlaɪ̯tˌtsaːl]；PLZ [peː ɛl tsɛt]</span></td><td class="vn-word">郵便番号</td></tr>
+        <tr><td><span class="die">die</span>Stad<strong>t</strong></td><td class="phonetik"><span class="ipa" lang="de">[diː ʃtat]</span></td><td class="vn-word">町、市（住所欄では市区町村）</td></tr>
+        <tr><td><span class="das">das</span>Land</td><td class="phonetik"><span class="ipa" lang="de">[das lant]</span></td><td class="vn-word">国</td></tr>
+      </tbody>
+    </table>
+    <table class="vocab">
+      <colgroup><col style="width:44%"><col style="width:28%"><col style="width:28%"></colgroup>
+      <thead><tr><th>Persönliche Daten</th><th>IPA</th><th>日本語の意味</th></tr></thead>
+      <tbody>
+        <tr><td><span class="der">der</span>Vorname</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈfoːɐ̯ˌnaːmə]</span></td><td class="vn-word">下の名前</td></tr>
+        <tr><td><span class="der">der</span>Nachname</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈnaːxˌnaːmə]</span></td><td class="vn-word">名字</td></tr>
+        <tr><td><span class="das">das</span>Geburtsdatum</td><td class="phonetik"><span class="ipa" lang="de">[das ɡəˈbuːɐ̯tsˌdaːtʊm]</span></td><td class="vn-word">生年月日</td></tr>
+        <tr><td><span class="die">die</span>Telefonnummer</td><td class="phonetik"><span class="ipa" lang="de">[diː teleˈfoːnˌnʊmɐ]</span></td><td class="vn-word">電話番号</td></tr>
+        <tr><td><span class="die">die</span>E-Mail-Adresse</td><td class="phonetik"><span class="ipa" lang="de">[diː ˈiːmeɪ̯lʔaˌdʁɛsə]</span></td><td class="vn-word">メールアドレス</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="section-title">🔣 Zeichen für E-Mail-Adressen / メールアドレスの記号</div>
+  <table class="vocab">
+    <colgroup><col style="width:12%"><col style="width:22%"><col style="width:33%"><col style="width:33%"></colgroup>
+    <thead><tr><th>Zeichen</th><th>Deutsch</th><th>IPA</th><th>日本語の意味</th></tr></thead>
+    <tbody>
+      <tr><td style="text-align:center;font-weight:700;">@</td><td>at</td><td class="phonetik"><span class="ipa" lang="de">[ɛt]</span></td><td class="vn-word">アットマーク（ドイツ語では at）</td></tr>
+      <tr><td style="text-align:center;font-weight:700;">.</td><td>Punk<strong>t</strong></td><td class="phonetik"><span class="ipa" lang="de">[pʊŋkt]</span></td><td class="vn-word">ドット</td></tr>
+      <tr><td style="text-align:center;font-weight:700;">-</td><td>Minus / Bindestri<strong>ch</strong></td><td class="phonetik"><span class="ipa" lang="de">[ˈmiːnʊs] / [ˈbɪndəˌʃtʁɪç]</span></td><td class="vn-word">ハイフン（口頭ではよく Minus）</td></tr>
+      <tr><td style="text-align:center;font-weight:700;">_</td><td>Unterstri<strong>ch</strong></td><td class="phonetik"><span class="ipa" lang="de">[ˈʊntɐˌʃtʁɪç]</span></td><td class="vn-word">アンダースコア</td></tr>
+    </tbody>
+  </table>
+  <div class="gram-box"><div class="rule-de"><strong>Beispiel / 例:</strong> yui-tanaka@example.com → „yui minus tanaka at example punkt com“</div></div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 4</span>
+    <span>Seite 1 / 4</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 2 (Zahlen 21-100 + Übung 1 + Kulturinfo 1) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 4</h1>
+      <h2>Die Zahlen-Hürde: 21–100 / 21～100の数字</h2>
+    </div>
+    <div class="badge">A1 · Lektion 4</div>
+  </div>
+
+  <!-- Grammatik 1: Zahlen 21-100 -->
+  <div class="section-title">📖 Grammatik 1 — Zahlen 21–100: Das „Umdreh-Prinzip" / 文法1　2桁の数の読み方</div>
+  <div class="tip-box" style="margin-bottom:4px">
+    <div class="tip-de">Bei Zahlen von 21 bis 99 mit einer Einerstelle ungleich null sagt man zuerst die Einer, dann „und“ und dann die Zehner. Aus eins wird ein, zum Beispiel einundzwanzig.</div>
+    <div class="tip-vn">日本語の「二十一」は十の位が先です。ドイツ語では、21～99のうち、一の位が0でない数は「一の位＋und＋十の位」の順に読みます。一の位が1のときは eins ではなく ein を使います。</div>
+  </div>
+  <div class="two-col">
+    <table class="vocab">
+      <colgroup><col style="width:20%"><col style="width:40%"><col style="width:40%"></colgroup>
+      <thead><tr><th>数字</th><th>10の倍数</th><th>IPA</th></tr></thead>
+      <tbody>
+        <tr><td>20</td><td>zwanzig</td><td class="phonetik"><span class="ipa" lang="de">[ˈtsvantsɪç]</span></td></tr>
+        <tr><td>30</td><td>dreißig</td><td class="phonetik"><span class="ipa" lang="de">[ˈdʁaɪ̯sɪç]</span></td></tr>
+        <tr><td>40</td><td>vierzig</td><td class="phonetik"><span class="ipa" lang="de">[ˈfɪʁtsɪç]</span></td></tr>
+        <tr><td>50</td><td>fünfzig</td><td class="phonetik"><span class="ipa" lang="de">[ˈfʏnftsɪç]</span></td></tr>
+        <tr><td>60</td><td>sech<u>zig</u> <span class="warn">⚠️</span></td><td class="phonetik"><span class="ipa" lang="de">[ˈzɛçtsɪç]</span></td></tr>
+        <tr><td>70</td><td>sieb<u>zig</u> <span class="warn">⚠️</span></td><td class="phonetik"><span class="ipa" lang="de">[ˈziːptsɪç]</span></td></tr>
+        <tr><td>80</td><td>achtzig</td><td class="phonetik"><span class="ipa" lang="de">[ˈaxtsɪç]</span></td></tr>
+        <tr><td>90</td><td>neunzig</td><td class="phonetik"><span class="ipa" lang="de">[ˈnɔʏ̯ntsɪç]</span></td></tr>
+        <tr><td>100</td><td>hundert</td><td class="phonetik"><span class="ipa" lang="de">[ˈhʊndɐt]</span></td></tr>
+      </tbody>
+    </table>
+    <table class="vocab">
+      <colgroup><col style="width:20%"><col style="width:40%"><col style="width:40%"></colgroup>
+      <thead><tr><th>数字</th><th>例</th><th>IPA</th></tr></thead>
+      <tbody>
+        <tr><td>21</td><td>einundzwanzig</td><td class="phonetik"><span class="ipa" lang="de">[ˌaɪ̯nʊntˈtsvantsɪç]</span></td></tr>
+        <tr><td>32</td><td>zweiunddreißig</td><td class="phonetik"><span class="ipa" lang="de">[ˌtsvaɪ̯ʊntˈdʁaɪ̯sɪç]</span></td></tr>
+        <tr><td>43</td><td>dreiundvierzig</td><td class="phonetik"><span class="ipa" lang="de">[ˌdʁaɪ̯ʊntˈfɪʁtsɪç]</span></td></tr>
+        <tr><td>54</td><td>vierundfünfzig</td><td class="phonetik"><span class="ipa" lang="de">[ˌfiːɐ̯ʊntˈfʏnftsɪç]</span></td></tr>
+        <tr><td>65</td><td>fünfundsechzig</td><td class="phonetik"><span class="ipa" lang="de">[ˌfʏnfʊntˈzɛçtsɪç]</span></td></tr>
+        <tr><td>76</td><td>sechsundsiebzig</td><td class="phonetik"><span class="ipa" lang="de">[ˌzɛksʊntˈziːptsɪç]</span></td></tr>
+        <tr><td>87</td><td>siebenundachtzig</td><td class="phonetik"><span class="ipa" lang="de">[ˌziːbn̩ʊntˈaxtsɪç]</span></td></tr>
+        <tr><td>98</td><td>achtundneunzig</td><td class="phonetik"><span class="ipa" lang="de">[ˌaxtʊntˈnɔʏ̯ntsɪç]</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="warn-box" style="margin-bottom:3px;">
+    <div class="wb-title">💡 Callback: sechzig &amp; siebzig — wie in Lektion 3!</div>
+    <div class="wb-de">Bei sechzig und siebzig kürzt man sechs und sieben. Als Einer bleiben beide vollständig.</div>
+    <div class="wb-vn">60 は sechs の最後の s を取って sechzig、70 は sieben の最後の en を取って siebzig と書きます。一の位が6や7のときは、sechs、sieben をそのまま使います。例：76＝sechs＋und＋siebzig、87＝sieben＋und＋achtzig。</div>
+  </div>
+
+  <!-- Häufige Fehler -->
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de">Im Online-Unterricht hörst du „dreiundvierzig" und tippst schnell — aber falsch — <span class="wb-err">❌ „34"</span> statt <span class="wb-ok">✅ „43"</span>! Das passiert, weil du die Zahlen in der <strong>gehörten</strong> Reihenfolge tippst (3 dann 4), statt im Kopf umzudrehen (Zehner zuerst schreiben: 4, dann 3).</div>
+    <div class="wb-vn">例えば dreiundvierzig では、まず一の位の drei、次に十の位の vierzigが聞こえます。数字では十の位を先に書くので、答えは43。</div>
+  </div>
+
+  <!-- Mini-Mathespiel: größere Zahlen 21–100 -->
+  <div class="section-title">🧮 Mini-Mathe-Spiel / 計算ゲーム</div>
+  <div class="mathe-game">
+    <div class="mathe-game-title">⚡ Rechnen mit größeren Zahlen — Ergebnis auf Deutsch sagen!</div>
+    <div class="mathe-game-de">Rechne im Kopf und sage das Ergebnis laut auf Deutsch.</div>
+    <div class="mathe-game-vn">暗算して答えをドイツ語で言いましょう。</div>
+    <div class="mathe-card-grid">
+      <div class="mathe-card"><div class="rechnung">24 + 18 = ?</div></div>
+      <div class="mathe-card"><div class="rechnung">67 − 25 = ?</div></div>
+      <div class="mathe-card"><div class="rechnung">36 + 29 = ?</div></div>
+      <div class="mathe-card"><div class="rechnung">91 − 34 = ?</div></div>
+      <div class="mathe-card"><div class="rechnung">48 + 27 = ?</div></div>
+      <div class="mathe-card"><div class="rechnung">83 − 19 = ?</div></div>
+    </div>
+  </div>
+
+  <!-- Übung 1 -->
+  <div class="ubung-header">練習1 · Übung 1 — Zahlwort → Ziffer / 数詞を数字に直そう</div>
+  <div class="ubung-body">
+    <div class="instr-de">Schreibe für jede Zahl die richtige Ziffer — genau wie im Online-Chat!</div>
+    <div class="instr-vn">ドイツ語の数詞を算用数字で書きましょう。</div>
+    <div class="two-col">
+      <div>
+        <div class="fill-line"><span class="num">1.</span> einundzwanzig → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">2.</span> vierunddreißig → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">3.</span> siebenundfünfzig → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">4.</span> neunundsechzig → <span class="blank"></span></div>
+      </div>
+      <div>
+        <div class="fill-line"><span class="num">5.</span> zweiundachtzig → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">6.</span> sechsundneunzig → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">7.</span> dreiundvierzig → <span class="blank"></span></div>
+        <div class="fill-line"><span class="num">8.</span> hundert → <span class="blank"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kulturinfo 1 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 EXTRA — KULTURINFO #1: Datenschutz / 文化メモ1　個人情報の保護</div>
+    <div class="kb-de">Viele Menschen in Deutschland achten stark auf <b>Datenschutz</b> und geben private Kontaktdaten nicht sofort an unbekannte Personen weiter.</div>
+    <div class="kb-vn">ドイツでは、知り合ったばかりの人に個人の連絡先をすぐに教える必要はありません。</div>
+  </div>
+
+  <!-- Kulturinfo 2 -->
+  <div class="kultur-box">
+    <div class="kb-title">🌍 EXTRA — KULTURINFO #2: Die Anmeldepflicht / 文化メモ2　住民登録</div>
+    <div class="kb-de">Wer in Deutschland eine Wohnung bezieht, muss sich grundsätzlich bei der zuständigen Meldebehörde anmelden. Diese Anmeldung erledigt man vielerorts beim Bürgeramt.</div>
+    <div class="kb-vn">ドイツで新居に引っ越したら、通常は地域の窓口で住民登録（Anmeldung）をします。多くの地域では Bürgeramt（市民サービス窓口）で手続きができます。</div>
+  </div>
+
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 4</span>
+    <span>Seite 2 / 4</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 3 (Grammatik: wohnen/schreiben/senden/antworten + Übung 2 + Kulturinfo 2) ═══════════════════════════════ -->
+<div class="page practice-page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 4</h1>
+      <h2>Die Kommunikations-Verben / 文法　日常会話の動詞</h2>
+    </div>
+    <div class="badge">A1 · Lektion 4</div>
+  </div>
+
+  <!-- Grammatik 2 -->
+  <div class="section-title">📖 Grammatik 2 — wohnen &amp; schreiben / 文法2：wohnen と schreiben</div>
+<div class="print-pair"><div>  <table class="konj">
+    <colgroup><col style="width:90px"><col style="width:*"><col style="width:*"></colgroup>
+    <thead>
+      <tr><th class="pronomen-col">Pronomen</th><th>wohnen <span class="ipa" lang="de">[ˈvoːnən]</span><br><span lang="ja">住む</span></th><th>schreiben <span class="ipa" lang="de">[ˈʃʁaɪ̯bn̩]</span><br><span lang="ja">書く</span></th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="pronomen">ich</td><td>wohne <span class="ipa" lang="de">[ˈvoːnə]</span></td><td>schreibe <span class="ipa" lang="de">[ˈʃʁaɪ̯bə]</span></td></tr>
+      <tr><td class="pronomen">du</td><td>wohn<strong>st</strong> <span class="ipa" lang="de">[voːnst]</span></td><td>schreib<strong>st</strong> <span class="ipa" lang="de">[ʃʁaɪ̯pst]</span></td></tr>
+      <tr><td class="pronomen">er/sie/es</td><td>wohn<strong>t</strong> <span class="ipa" lang="de">[voːnt]</span></td><td>schreib<strong>t</strong> <span class="ipa" lang="de">[ʃʁaɪ̯pt]</span></td></tr>
+      <tr><td class="pronomen">wir</td><td>wohnen <span class="ipa" lang="de">[ˈvoːnən]</span></td><td>schreiben <span class="ipa" lang="de">[ˈʃʁaɪ̯bn̩]</span></td></tr>
+      <tr><td class="pronomen">ihr</td><td>wohn<strong>t</strong> <span class="ipa" lang="de">[voːnt]</span></td><td>schreib<strong>t</strong> <span class="ipa" lang="de">[ʃʁaɪ̯pt]</span></td></tr>
+      <tr><td class="pronomen">sie/Sie</td><td>wohnen <span class="ipa" lang="de">[ˈvoːnən]</span></td><td>schreiben <span class="ipa" lang="de">[ˈʃʁaɪ̯bn̩]</span></td></tr>
+    </tbody>
+  </table>
+
+  <div class="gram-box">
+    <h4>💡 Aktiv benutzen / 話してみよう</h4>
+    <div class="rule-de"><strong>Wo wohnst du?</strong> — Ich wohne in Peking. &nbsp; · &nbsp; <strong>Wo wohnen Sie?</strong> — Ich wohne in Berlin.</div>
+    <div class="rule-de"><strong>Was schreibst du?</strong> — Ich schreibe meine Adresse. &nbsp; · &nbsp; Ich schreibe eine E-Mail.</div>
+    <div class="rule-vn">この課で練習するのは wohnen（住む）と schreiben（書く）。今後もよく使う動詞は schreiben。</div>
+  </div>
+
+  <div class="warn-box">
+    <div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+    <div class="wb-de"><span class="wb-err">❌ Ich wohnen in Berlin.</span> → <span class="wb-ok">✅ Ich wohne in Berlin.</span></div>
+    <div class="wb-de"><span class="wb-err">❌ Du schreibt eine E-Mail.</span> → <span class="wb-ok">✅ Du schreibst eine E-Mail.</span></div>
+  </div>
+
+</div><div>  <div class="gram-box">
+    <h4>➕ Nützliche Verben: senden &amp; antworten / 便利な動詞</h4>
+    <div class="rule-de"><strong>senden</strong> <span class="ipa" lang="de">[ˈzɛndn̩]</span> <span class="rule-vn" lang="ja">送る</span> · Ich sende eine E-Mail. &nbsp; · &nbsp; <strong>antworten</strong> <span class="ipa" lang="de">[ˈantvɔʁtn̩]</span> <span class="rule-vn" lang="ja">答える、返信する</span> · Ich antworte auf die E-Mail.</div>
+    <div class="rule-vn">まず意味を確認し、簡単な文を作りましょう。活用表は補助教材の図解にあります。</div>
+    <div class="rule-de" style="margin-top:3px;">Bei Verbstämmen auf <strong>-d/-t</strong> steht in einigen Formen ein zusätzliches <strong>e</strong>: du <strong>sendest</strong> <span class="ipa" lang="de">[ˈzɛndəst]</span>, er <strong>sendet</strong> <span class="ipa" lang="de">[ˈzɛndət]</span> · du <strong>antwortest</strong> <span class="ipa" lang="de">[ˈantvɔʁtəst]</span>, er <strong>antwortet</strong> <span class="ipa" lang="de">[ˈantvɔʁtət]</span>.</div>
+    <div class="rule-vn" lang="ja">antworten と senden では、主語が du、er/sie/es、ihr のときに語幹と語尾の間に e が入ります。例：du antwortest、er antwortet、ihr antwortet。</div>
+  </div>
+
+  <!-- Übung 2 -->
+  <div class="ubung-header">Übung 2 — wohnen &amp; schreiben / 練習2　 wohnen と schreiben の穴埋め</div>
+  <div class="ubung-body">
+    <div class="instr-de">Ergänze die Verbformen. 1–3: wohnen. 4–6: schreiben. 7–8: Verwende das Verb in Klammern.</div>
+    <div class="instr-vn">動詞を正しい形で入れましょう。問1–3で使うのは wohnen、問4–6で使うのは schreiben、問7–8では括弧内の動詞を使います。</div>
+    <div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> in Berlin.</div>
+    <div class="fill-line"><span class="num">2.</span> Wo <span class="blank"></span> du?</div>
+    <div class="fill-line"><span class="num">3.</span> Wir <span class="blank"></span> in Hamburg.</div>
+    <div class="fill-line"><span class="num">4.</span> Ich <span class="blank"></span> meine Adresse.</div>
+    <div class="fill-line"><span class="num">5.</span> Was <span class="blank"></span> du?</div>
+    <div class="fill-line"><span class="num">6.</span> Er <span class="blank"></span> eine E-Mail.</div>
+    <div class="fill-line"><span class="num">7.</span> <strong>PLUS:</strong> Er <span class="blank"></span> eine E-Mail. <span class="gray">(senden)</span></div>
+    <div class="fill-line"><span class="num">8.</span> <strong>PLUS:</strong> Sie（彼女） <span class="blank"></span> sofort. <span class="gray">(antworten)</span></div>
+  </div></div></div>
+
+  <!-- Dialog -->
+  <div class="section-title">💬 Beispieldialog: Beim Bürgeramt / 会話例　市民サービス窓口で</div>
+<div class="print-pair"><div>  <div class="dialog-box">
+    <div class="dialog-line"><span class="speaker">Herr Klein:</span>Guten Tag! Wie ist Ihr Name, bitte?</div>
+    <div class="dialog-line"><span class="speaker">Lena:</span>Ich heiße Lena Fischer.</div>
+    <div class="dialog-line"><span class="speaker">Herr Klein:</span>Und wo wohnen Sie jetzt?</div>
+    <div class="dialog-line"><span class="speaker">Lena:</span>Ich wohne in der Mönckebergstraße 12 in Hamburg.</div>
+    <div class="dialog-line"><span class="speaker">Herr Klein:</span>Wie ist Ihre Postleitzahl?</div>
+    <div class="dialog-line"><span class="speaker">Lena:</span>Die Postleitzahl ist 20095.</div>
+    <div class="dialog-line"><span class="speaker">Herr Klein:</span>Und Ihre Telefonnummer und E-Mail-Adresse?</div>
+    <div class="dialog-line"><span class="speaker">Lena:</span>Meine Telefonnummer ist 040 66969 123, und meine E-Mail-Adresse ist lena.fischer@example.com.</div>
+    <div class="dialog-line"><span class="speaker">Herr Klein:</span>Vielen Dank! Ihre Anmeldung ist jetzt fertig. <span lang="ja">これで登録手続きは完了です。</span></div>
+  </div>
+</div><div>  <div class="gram-box">
+    <h4>Telefonnummern sprechen / 電話番号の読み方</h4>
+    <div class="rule-de">Du kannst Telefonnummern Ziffer für Ziffer sprechen. <strong>040 → null – vier – null</strong>.</div>
+    <div class="rule-vn" lang="ja">電話番号は1桁ずつ読めます。例は 040 、読み方は null – vier – null。<strong>null</strong> <span class="ipa" lang="de">[nʊl]</span> = ゼロ。</div>
+    <div class="rule-de"><strong>Übung:</strong> Sprich die ersten sechs Ziffern der Beispielnummer: <strong>040 669</strong>.</div>
+    <div class="rule-vn" lang="ja">練習　例の番号の最初の6桁を1桁ずつ読みましょう。040 669。</div>
+  </div>
+  <div class="passiv-label">Verständnishilfe / 会話のための語彙</div>
+  <table class="passiv-vocab"><tbody>
+    <tr><td>das Bürgeramt</td><td><span class="ipa" lang="de">[das ˈbʏʁɡɐˌʔamt]</span></td><td lang="ja">市民サービス窓口</td></tr>
+    <tr><td>fertig</td><td><span class="ipa" lang="de">[ˈfɛʁtɪç]</span></td><td lang="ja">完了した</td></tr>
+  </tbody></table></div></div>
+
+  <!-- Lesetext -->
+  <div class="section-title">📄 Lesetext / 読解</div><div lang="ja" style="font-size:10.5px;line-height:1.4;color:#334155">まず質問を読み、本文から答えの手がかりを探しましょう。すべての単語が分からなくても大丈夫です。</div>
+<div class="print-pair"><div>  <div class="lese-box">
+    Max möchte einen Deutschkurs in Berlin besuchen. Er füllt ein Online-Formular aus: Er schreibt seinen Namen, seine Adresse und seine Telefonnummer in die Felder. Seine Straße heißt Invalidenstraße, und seine Hausnummer ist 45. Die Postleitzahl seiner Adresse ist 10115. Max schreibt auch seine E-Mail-Adresse: max.wagner@example.com. Nach ein paar Minuten sendet die Sprachschule eine Bestätigungs-E-Mail. Max antwortet sofort: „Vielen Dank! Ich freue mich auf den Kurs!" Jetzt ist Max angemeldet.
+  </div>
+</div><div>  <div class="passiv-label">Verständnishilfe / 読解のための語彙</div>
+  <table class="passiv-vocab"><tbody>
+    <tr><td>besuchen</td><td><span class="ipa" lang="de">[bəˈzuːxn̩]</span></td><td lang="ja">受講する</td></tr>
+    <tr><td>ausfüllen</td><td><span class="ipa" lang="de">[ˈaʊ̯sˌfʏlən]</span></td><td lang="ja">用紙に記入する</td></tr>
+    <tr><td>das Feld</td><td><span class="ipa" lang="de">[das fɛlt]</span></td><td lang="ja">記入欄</td></tr>
+    <tr><td>die Sprachschule</td><td><span class="ipa" lang="de">[diː ˈʃpʁaːxˌʃuːlə]</span></td><td lang="ja">語学学校</td></tr>
+    <tr><td>die Bestätigung</td><td><span class="ipa" lang="de">[diː bəˈʃtɛːtɪɡʊŋ]</span></td><td lang="ja">確認</td></tr>
+    <tr><td colspan="2" lang="de">angemeldet sein</td><td lang="ja">申し込みが済んでいる</td></tr><tr><td colspan="3">die Bestätigungs-E-Mail ＝ 確認メール　·　Jetzt ist Max angemeldet. ＝ これでマックスの申し込みは完了です。</td></tr>
+  </tbody></table></div></div>
+  <div class="mc-block">
+    <div class="mc-frage">1. Was möchte Max machen?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) einen Deutschkurs besuchen</span>
+      <span><span class="mc-kreis"></span> b) eine Wohnung mieten</span>
+      <span><span class="mc-kreis"></span> c) einen Job finden</span>
+    </div>
+    <div class="mc-frage">2. Wie heißt Max' Straße?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) Bahnhofstraße</span>
+      <span><span class="mc-kreis"></span> b) Invalidenstraße</span>
+      <span><span class="mc-kreis"></span> c) Hauptstraße</span>
+    </div>
+    <div class="mc-frage">3. Wie lautet die Hausnummer?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) 12</span>
+      <span><span class="mc-kreis"></span> b) 45</span>
+      <span><span class="mc-kreis"></span> c) 100</span>
+    </div>
+    <div class="mc-frage">4. Wie ist die Postleitzahl seiner Adresse?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) 20095</span>
+      <span><span class="mc-kreis"></span> b) 10115</span>
+      <span><span class="mc-kreis"></span> c) 80331</span>
+    </div>
+    <div class="mc-frage">5. Was sendet die Sprachschule?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) eine Rechnung</span>
+      <span><span class="mc-kreis"></span> b) eine Bestätigungs-E-Mail</span>
+      <span><span class="mc-kreis"></span> c) ein Formular per Post</span>
+    </div>
+    <div class="mc-frage">6. Wie reagiert Max auf die E-Mail?</div>
+    <div class="mc-optionen">
+      <span><span class="mc-kreis"></span> a) Er antwortet sofort.</span>
+      <span><span class="mc-kreis"></span> b) Er ruft an.</span>
+      <span><span class="mc-kreis"></span> c) Er ignoriert die E-Mail.</span>
+    </div>
+  </div>
+  <div class="freie-frage">
+    <div class="ff-de">✏️ Freie Zusatzfrage: Erfinde eine Adresse und eine E-Mail-Adresse. Wie lauten sie?</div>
+    <div class="ff-vn">架空の住所とメールアドレスを考え、ドイツ語で言いましょう。</div>
+  </div>
+
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 4</span>
+    <span>Seite 3 / 4</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SEITE 4 (Prüfungsformat + Freies Sprechen + HA + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+
+  <div class="doc-header">
+    <div>
+      <h1>🇩🇪 Deutsch A1 — Lektion 4</h1>
+      <h2>Prüfungsformat &amp; Finale / 試験対策とまとめ</h2>
+    </div>
+    <div class="badge">A1 · Lektion 4</div>
+  </div>
+
+  <!-- Prüfungsformat: Formular ausfüllen -->
+  <div class="section-title">🗂️ Formular ausfüllen / 用紙への記入練習</div>
+  <div class="formular-box">
+    <div class="formular-titlebar">
+      <span>📋 Anmeldeformular — Sprachschule Berlin</span>
+      <span class="fb-badge">Vorübung zu Goethe A1 – Schreiben Teil 1 / ゲーテ A1 作文パート1の準備練習</span>
+    </div>
+    <div class="formular-body">
+      <div class="formular-profil"><div lang="ja">プロフィールを読んで、該当する情報を記入しましょう。生年月日は本文のとおりに書き写せば大丈夫です。März は3月です。</div>
+        <b>Profil-Text — lies zuerst genau:</b> „Ich heiße Sophie Neumann. Ich komme aus Frankreich, aber ich wohne jetzt in Köln, in der Domstraße 12. Meine Postleitzahl ist 50668. Meine Telefonnummer ist 0221 4710 123, und meine E-Mail-Adresse ist sophie.neumann@example.com. Ich bin am 14. März 1999 geboren."
+        <div style="margin-top:3px; font-size:9px; color:#94a3b8; font-style:italic;">💡 Frankreich [ˈfʁaŋkʁaɪ̯ç]　フランス（第2課参照）。</div>
+      </div>
+      <div class="formular-fields">
+        <div class="formular-field">
+          <div class="ff-label">Vorname</div>
+          <div class="ff-vn">下の名前</div>
+          <div class="ff-line"></div>
+        </div>
+        <div class="formular-field">
+          <div class="ff-label">Nachname</div>
+          <div class="ff-vn">名字</div>
+          <div class="ff-line"></div>
+        </div>
+        <div class="formular-field">
+          <div class="ff-label">Straße / Hausnummer</div>
+          <div class="ff-vn">通り／番地</div>
+          <div class="ff-line"></div>
+        </div>
+        <div class="formular-field">
+          <div class="ff-label">PLZ / Stadt</div>
+          <div class="ff-vn">郵便番号／市区町村</div>
+          <div class="ff-line"></div>
+        </div>
+        <div class="formular-field">
+          <div class="ff-label">Herkunftsland</div>
+          <div class="ff-vn">出身国</div>
+          <div class="ff-line"></div>
+        </div>
+        <div class="formular-field">
+          <div class="ff-label">Telefonnummer</div>
+          <div class="ff-vn">電話番号</div>
+          <div class="ff-line"></div>
+        </div>
+        <div class="formular-field">
+          <div class="ff-label">E-Mail-Adresse</div>
+          <div class="ff-vn">メールアドレス</div>
+          <div class="ff-line"></div>
+        </div>
+        <div class="formular-field">
+          <div class="ff-label">Geburtsdatum</div>
+          <div class="ff-vn">生年月日</div>
+          <div class="ff-line"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Freies Sprechen -->
+  <div class="section-title">🃏 Freies Sprechen: Live-Diktieren im Online-Kurs / 自由に話そう　オンライン授業を想定して</div>
+  <div class="tip-box">
+    <div class="tip-de"><strong>So übst du:</strong> 1. Lies die Karte. 2. Antworte innerhalb von 30 Sekunden laut. 3. Kontrolliere danach das Modell. 4. Sprich noch einmal ohne Hilfe.</div>
+    <div class="tip-vn">1. カードを見ます。2. 30秒以内に声に出して答えます。3. 例を確認します。4. 何も見ずにもう一度言います。 <span lang="ja">電話番号やメールアドレスは架空のものを使いましょう。</span></div>
+  </div>
+  <div class="karten-grid">
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 1</div>
+      <div class="wort-pill">E-Mail</div>
+      <div class="prompt-row">
+        <span class="prompt-tag frage">Frage</span>
+      </div>
+      <div class="anweisung-de">Wie ist deine E-Mail-Adresse?</div>
+      <div class="anweisung-vn">メールアドレスは何ですか。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 2</div>
+      <div class="wort-pill">Wohnort</div>
+      <div class="prompt-row">
+        <span class="prompt-tag frage">Frage</span>
+      </div>
+      <div class="anweisung-de">Wo wohnst du?</div>
+      <div class="anweisung-vn">どこに住んでいますか。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 3</div>
+      <div class="wort-pill">Telefon</div>
+      <div class="prompt-row">
+        <span class="prompt-tag frage">Frage</span>
+      </div>
+      <div class="anweisung-de">Wie ist deine Telefonnummer?</div>
+      <div class="anweisung-vn">電話番号は何番ですか。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+    <div class="sprech-karte">
+      <div class="karte-num">Karte 4</div>
+      <div class="wort-pill">Kontaktdaten</div>
+      <div class="prompt-row">
+        <span class="prompt-tag frage">Sprechen</span>
+      </div>
+      <div class="anweisung-de">Stell dich kurz vor: Name + Wohnort + erfundene E-Mail-Adresse.</div>
+      <div class="anweisung-vn">名前、住んでいる町、架空のメールアドレスを使って自己紹介しましょう。</div>
+      <div class="timer-badge">⏱️ 30 Sek.</div>
+    </div>
+  </div>
+
+  <!-- Selbstcheck -->
+  <div class="section-title">✅ SELBSTCHECK / 自己チェック</div>
+  <div class="lernziele">
+    <p class="de">□ Ich kann sagen und fragen, wo jemand wohnt. <span class="vn">— 住んでいる場所を尋ねたり答えたりできる。</span></p>
+    <p class="de">□ Ich kann Zahlen von 21 bis 100 bilden und sagen. <span class="vn">— 数を組み立てて言える（21～100）。</span></p>
+    <p class="de">□ Ich kann eine Adresse und Telefonnummer nennen. <span class="vn">— 住所と電話番号を言える。</span></p>
+    <p class="de">□ Ich kann nach einer E-Mail-Adresse fragen und sie nennen. <span class="vn">— メールアドレスを尋ねたり答えたりできる。</span></p>
+    <p class="de">□ Ich kann einfache Kontaktdaten schreiben. <span class="vn">— 簡単な連絡先を書ける。</span></p>
+    <p class="de">□ Ich kann ein einfaches Formular ausfüllen. <span class="vn">— 簡単な用紙に記入できる。</span></p>
+  </div>
+
+  <!-- Antworten -->
+  <div class="antworten">
+    <h4>✅ Antworten / 解答</h4>
+    <p><strong>Wiederholung (Lektion 3):</strong> 1. spreche · sprichst · spricht · sprechen · sprecht · sprechen &nbsp; 2. ist · sind &nbsp; 3. z. B. Ich lese gerne. · Ich höre gerne Musik. · Ich spiele gerne Fußball.</p>
+    <p><strong>Mini-Mathe-Spiel:</strong> 42 · 42 · 65 · 57 · 75 · 64</p>
+    <p><strong>Telefonnummer / 電話番号:</strong> 040 669 → null – vier – null – sechs – sechs – neun.</p>
+    <p><strong>Übung 1 (Zahlwort → Ziffer):</strong> 1. 21 &nbsp; 2. 34 &nbsp; 3. 57 &nbsp; 4. 69 &nbsp; 5. 82 &nbsp; 6. 96 &nbsp; 7. 43 &nbsp; 8. 100</p>
+    <p><strong>Übung 2 (wohnen/schreiben/senden/antworten):</strong> 1. wohne &nbsp; 2. wohnst &nbsp; 3. wohnen &nbsp; 4. schreibe &nbsp; 5. schreibst &nbsp; 6. schreibt &nbsp; 7. sendet &nbsp; 8. antwortet</p>
+    <p><strong>Leseverständnis:</strong> 1. a) einen Deutschkurs besuchen &nbsp; 2. b) Invalidenstraße &nbsp; 3. b) 45 &nbsp; 4. b) 10115 &nbsp; 5. b) eine Bestätigungs-E-Mail &nbsp; 6. a) Er antwortet sofort.</p>
+    <p><strong>Formular ausfüllen (Sophie Neumann):</strong> Vorname: Sophie &nbsp; Nachname: Neumann &nbsp; Straße/Hausnummer: Domstraße 12 &nbsp; PLZ/Stadt: 50668 Köln &nbsp; Herkunftsland: Frankreich &nbsp; Telefonnummer: 0221 4710 123 &nbsp; E-Mail-Adresse: sophie.neumann@example.com &nbsp; Geburtsdatum: 14. März 1999</p>
+    <p><strong>Freies Sprechen (Beispiele):</strong> <span lang="ja">解答例（ほかの正しい答えも認められます）</span>  Karte 1: Meine E-Mail-Adresse ist … &nbsp; Karte 2: Ich wohne in … &nbsp; Karte 3: Meine Telefonnummer ist … &nbsp; Karte 4: Ich heiße Yui Tanaka <span class="vn-word" lang="ja">（田中 結衣）</span>. Ich wohne in Berlin. Meine E-Mail-Adresse ist yui.tanaka@example.com.</p>
+  </div>
+
+  <div class="footer">
+    <span>Deutsch A1 · Lektion 4 · Viel Erfolg! / お疲れさまでした！</span>
+    <span>Seite 4 / 4</span>
+  </div>
+</div>
+
+</body>
+</html>

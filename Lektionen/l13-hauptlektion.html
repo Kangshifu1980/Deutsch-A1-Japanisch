@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Deutsch A1 — Lektion 13</title>
+<style>
+@media print {
+  body { margin: 0; }
+  .page { page-break-after: always !important; padding: 12mm 14mm 8mm 14mm !important; margin: 0 !important; box-shadow: none !important; min-height: 0 !important; }
+  .page.compact { padding: 7mm 12mm 3mm 12mm !important; }
+  .page:last-child { page-break-after: avoid !important; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11.5px; line-height: 1.35; color: #1a1a1a; background: #f5f5f5; }
+.page { background: white; width: 210mm; min-height: 297mm; margin: 12px auto; padding: 12mm 14mm 8mm 14mm; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.doc-header { border-bottom: 2.5px solid #2563eb; padding-bottom: 5px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-end; }
+.doc-header h1 { font-size: 17px; font-weight: 700; color: #1e3a8a; letter-spacing: 0.3px; }
+.doc-header h2 { font-size: 11px; font-weight: 500; color: #475569; margin-top: 2px; }
+.doc-header .badge { font-size: 10px; font-weight: 600; background: #dbeafe; color: #1e40af; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+.section-title { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: #64748b; margin: 9px 0 4px 0; border-bottom: 0.5px solid #e2e8f0; padding-bottom: 2px; }
+.lernziele { background: #eff6ff; border-left: 3px solid #2563eb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-bottom: 3px; }
+.lernziele p { font-size: 10.5px; margin-bottom: 1px; }
+.lernziele .de { color: #1e3a8a; font-weight: 600; }
+.lernziele .vn { color: #3b82f6; font-size: 10px; }
+.der { display:inline-block; background:#dbeafe; color:#1e40af; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.die { display:inline-block; background:#fce7f3; color:#9d174d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.das { display:inline-block; background:#dcfce7; color:#14532d; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.plural { display:inline-block; background:#fef9c3; color:#854d0e; font-weight:700; font-size:10px; padding:1px 5px; border-radius:4px; margin-right:2px; }
+.warn { color: #b45309; font-size: 11px; font-weight: 700; }
+.legend { display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 5px; }
+table.vocab { table-layout: fixed; }
+table.vocab th { background: #f1f5f9; color: #374151; font-size: 9.5px; font-weight: 700; padding: 3px 6px; text-align: left; border: 0.5px solid #cbd5e1; white-space: nowrap; }
+table.vocab td { padding: 2.5px 6px; border: 0.5px solid #e2e8f0; font-size: 10.5px; vertical-align: top; word-break: break-word; }
+table.vocab tr:nth-child(even) td { background: #f8fafc; }
+.phonetik { color: #64748b; font-size: 9.5px; }
+.vn-word { color: #0f766e; font-size: 10px; }
+table.konj { table-layout: fixed; margin-bottom: 4px; }
+table.konj th { background: #1e3a8a; color: white; font-size: 10px; font-weight: 700; padding: 3px 5px; text-align: center; border: 0.5px solid #1e40af; }
+table.konj th.pronomen-col { background: #374151; text-align: left; width: 90px; }
+table.konj td { padding: 2.5px 5px; border: 0.5px solid #e2e8f0; font-size: 10.5px; text-align: center; }
+table.konj td.pronomen { background: #f1f5f9; font-weight: 700; color: #1e3a8a; text-align: left; font-size: 10px; }
+.gram-box { border: 0.5px solid #e2e8f0; border-radius: 6px; padding: 5px 9px; margin-bottom: 4px; background: #fafafa; }
+.gram-box h4 { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 3px; }
+.gram-box .rule-de { font-size: 10.5px; color: #1a1a1a; margin-bottom: 1px; }
+.gram-box .rule-vn { font-size: 10px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.tip-box { background: #fefce8; border-left: 3px solid #ca8a04; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0; font-size: 10px; }
+.tip-box .tip-de { color: #713f12; font-weight: 600; }
+.tip-box .tip-vn { color: #854d0e; }
+.warn-box { background: #fff7ed; border-left: 3px solid #ea580c; border-radius: 0 6px 6px 0; padding: 3px 7px; margin: 3px 0 6px 0; font-size: 10px; }
+.warn-box .wb-title { color: #9a3412; font-weight: 700; margin-bottom: 1px; }
+.warn-box .wb-de { color: #7c2d12; }
+.warn-box .wb-vn { color: #c2410c; font-style: italic; }
+.warn-box .wb-err { color: #b91c1c; }
+.warn-box .wb-ok { color: #15803d; }
+.dialog-box { border: 0.5px solid #c7d2fe; border-radius: 6px; background: #eef2ff; padding: 6px 10px; margin-bottom: 5px; }
+.dialog-line { font-size: 10.5px; margin-bottom: 2px; }
+.dialog-line .speaker { font-weight: 700; color: #3730a3; margin-right: 4px; }
+.lese-box { border: 0.5px solid #d1fae5; border-radius: 6px; background: #f0fdf4; padding: 6px 10px; margin-bottom: 5px; font-size: 10.5px; line-height: 1.45; }
+.ubung-header { background: #1e3a8a; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.ubung-body { border: 0.5px solid #cbd5e1; border-top: none; border-radius: 0 0 5px 5px; padding: 5px 8px; margin-bottom: 4px; }
+.ubung-body .instr-de { font-size: 10px; color: #374151; font-style: italic; }
+.ubung-body .instr-vn { font-size: 9.5px; color: #0f766e; font-style: italic; margin-bottom: 3px; }
+.fill-line { display: flex; align-items: center; gap: 5px; font-size: 10.5px; margin-bottom: 2px; flex-wrap: wrap; }
+.fill-line .num { color: #64748b; min-width: 16px; font-weight: 600; }
+.blank { border-bottom: 1px solid #94a3b8; min-width: 80px; display: inline-block; }
+.blank-long { border-bottom: 1px solid #94a3b8; min-width: 160px; display: inline-block; }
+.blank-xl { border-bottom: 1px solid #94a3b8; min-width: 220px; display: inline-block; }
+.antworten { background: #f0fdf4; border: 0.5px solid #86efac; border-radius: 6px; padding: 6px 10px; margin-top: 5px; }
+.antworten h4 { font-size: 10.5px; font-weight: 700; color: #14532d; margin-bottom: 2px; }
+.antworten p { font-size: 9.5px; color: #166534; margin-bottom: 1px; line-height: 1.3; }
+.ha-box { background: #fdf4ff; border: 0.5px solid #d8b4fe; border-radius: 6px; padding: 5px 9px; margin: 4px 0; }
+.ha-box h4 { font-size: 10.5px; font-weight: 700; color: #581c87; margin-bottom: 3px; }
+.ha-item { font-size: 10px; margin-bottom: 2px; color: #3b0764; }
+.ha-item .ha-vn { color: #7e22ce; font-size: 9.5px; }
+.footer { margin-top: 6px; padding-top: 3px; border-top: 0.5px solid #e2e8f0; font-size: 9px; color: #94a3b8; display: flex; justify-content: space-between; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.small { font-size: 10.5px; }
+
+.compact { line-height: 1.14; font-size: 10.7px; }
+.compact .doc-header { padding-bottom: 2px; margin-bottom: 4px; }
+.compact .section-title { margin: 4px 0 2px 0; }
+.compact table { margin-bottom: 2px; }
+.compact table.vocab th, .compact table.vocab td { padding: 1.5px 5px; }
+.compact .gram-box { padding: 3px 7px; margin-bottom: 2px; }
+.compact .tip-box { padding: 2px 6px; margin: 1px 0; }
+.compact .warn-box { padding: 2px 6px; margin: 1px 0 3px 0; }
+.compact .ubung-header { padding: 1px 7px; }
+.compact .ubung-body { padding: 3px 7px; margin-bottom: 2px; }
+.compact .fill-line { margin-bottom: 0px; }
+.compact .footer { margin-top: 2px; padding-top: 1px; }
+.compact .phon-box { padding: 2px 7px; margin-bottom: 2px; }
+.compact .kultur-box { padding: 3px 8px; margin: 2px 0 3px 0; }
+.compact .dialog-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .lese-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .mc-block { margin-bottom: 2px; }
+.compact .mc-optionen { margin-bottom: 3px; }
+.compact .ha-box { padding: 3px 8px; }
+.compact .antworten { padding: 3px 8px; }
+.compact .wiederholung-box { padding: 3px 8px; margin-bottom: 3px; }
+.compact .karten-grid { margin-top: 2px; gap: 5px; }
+.compact .sprech-karte { padding: 4px 6px; }
+.compact .sprech-karte .karte-num { padding: 1px 6px; margin-bottom: 2px; }
+.compact .sprech-karte .wort-pill { font-size: 11px; padding: 2px 4px; margin-bottom: 2px; }
+.compact .sprech-karte .prompt-row { margin-bottom: 2px; }
+.compact .sprech-karte .anweisung-vn { margin-bottom: 2px; }
+.compact .wortsalat-item { margin-bottom: 3px; }
+.compact .baukasten-box { padding: 4px 9px; margin-bottom: 3px; }
+.compact .brief-karte { padding: 5px 8px; }
+
+.phon-box { background: #f5f3ff; border: 0.5px solid #ddd6fe; border-radius: 6px; padding: 4px 8px; margin-bottom: 4px; }
+.phon-box .phon-title { font-size: 10.5px; font-weight: 700; color: #5b21b6; margin-bottom: 1px; }
+.phon-box .phon-de { font-size: 9.5px; color: #1a1a1a; margin-bottom: 1px; }
+.phon-box .phon-vn { font-size: 9px; color: #6d28d9; font-style: italic; margin-bottom: 1px; }
+.phon-box .phon-beispiele { font-size: 9.5px; color: #4c1d95; }
+
+.wiederholung-box { background: #ecfeff; border-left: 3px solid #0891b2; border-radius: 0 6px 6px 0; padding: 6px 10px; margin-bottom: 8px; }
+.wiederholung-box .wh-title { font-size: 10.5px; font-weight: 700; color: #164e63; margin-bottom: 4px; }
+.wiederholung-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.wh-item { background: white; border: 0.5px solid #a5f3fc; border-radius: 5px; padding: 4px 7px; }
+.wh-item .wh-laut { font-size: 11px; font-weight: 700; color: #0e7490; margin-bottom: 1px; }
+.wh-item .wh-mund { font-size: 9.5px; color: #374151; margin-bottom: 1px; }
+.wh-item .wh-beispiel { font-size: 9.5px; color: #0f766e; }
+
+.karten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sprech-karte { border: 1.5px solid #f9a8d4; border-radius: 10px; background: linear-gradient(180deg, #fdf2f8 0%, #ffffff 65%); padding: 9px 11px; text-align: center; }
+.sprech-karte .karte-num { display: inline-block; background: #9d174d; color: white; font-size: 9.5px; font-weight: 700; padding: 2px 9px; border-radius: 20px; margin-bottom: 6px; }
+.sprech-karte .wort-pill { display: block; font-size: 13.5px; font-weight: 800; color: #1e3a8a; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 4px 7px; margin-bottom: 6px; }
+.sprech-karte .prompt-row { display: flex; justify-content: center; gap: 5px; margin-bottom: 5px; }
+.sprech-karte .prompt-tag { font-size: 9.5px; font-weight: 700; padding: 2px 7px; border-radius: 5px; }
+.sprech-karte .prompt-tag.frage { background: #dbeafe; color: #1e40af; }
+.sprech-karte .anweisung-de { font-size: 9px; color: #374151; font-style: italic; margin-bottom: 1px; }
+.sprech-karte .anweisung-vn { font-size: 8.5px; color: #9d174d; font-style: italic; margin-bottom: 6px; }
+.sprech-karte .timer-badge { display: inline-block; background: #ea580c; color: white; font-size: 9.5px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+
+.kultur-box { background: #ecfeff; border: 0.5px solid #a5f3fc; border-radius: 8px; padding: 7px 12px; margin: 6px 0 10px 0; }
+.kultur-box .kb-title { font-size: 10.5px; font-weight: 700; color: #0e7490; margin-bottom: 3px; }
+.kultur-box .kb-de { font-size: 10.5px; color: #164e63; margin-bottom: 2px; }
+.kultur-box .kb-vn { font-size: 10px; color: #0891b2; font-style: italic; }
+
+.mc-block { margin-bottom: 4px; }
+.mc-frage { font-size: 10.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 2px; }
+.mc-optionen { display: flex; gap: 14px; flex-wrap: wrap; font-size: 10.5px; color: #1a1a1a; margin-bottom: 6px; }
+.mc-optionen span { display: inline-flex; align-items: center; gap: 3px; }
+.mc-kreis { display: inline-block; width: 9px; height: 9px; border: 1.3px solid #64748b; border-radius: 50%; }
+.freie-frage { background: #eff6ff; border: 0.5px dashed #93c5fd; border-radius: 6px; padding: 5px 9px; margin-top: 4px; font-size: 10.5px; }
+.freie-frage .ff-de { color: #1e3a8a; font-weight: 600; }
+.freie-frage .ff-vn { color: #3b82f6; font-size: 10px; }
+
+/* ===== .game-header: Spielelement ===== */
+.game-header { background: #ea580c; color: white; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 5px 5px 0 0; }
+.game-body { border: 0.5px solid #fdba74; border-top: none; border-radius: 0 0 5px 5px; padding: 6px 8px; margin-bottom: 4px; background: #fff7ed; }
+.game-body .instr-de { font-size: 10px; color: #7c2d12; font-style: italic; }
+.game-body .instr-vn { font-size: 9.5px; color: #c2410c; font-style: italic; margin-bottom: 4px; }
+
+/* ===== .wuerfel-box: Würfel-Legende (wiederverwendet aus L12) ===== */
+.wuerfel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 4px 0 6px 0; }
+.wuerfel-spalte { background: white; border: 1px solid #fdba74; border-radius: 8px; padding: 6px 8px; }
+.wuerfel-spalte .ws-title { font-size: 9.5px; font-weight: 700; color: #9a3412; text-align: center; margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.3px; }
+.wuerfel-zeile { display: flex; align-items: center; gap: 5px; font-size: 10px; margin-bottom: 2px; }
+.wuerfel-zahl { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; background: #ea580c; color: white; font-weight: 700; font-size: 9px; border-radius: 4px; flex-shrink: 0; }
+.wuerfel-kombi { display: flex; align-items: center; gap: 6px; font-size: 10.5px; margin-bottom: 3px; flex-wrap: wrap; }
+.wuerfel-kombi .wk-num { font-weight: 700; color: #64748b; min-width: 14px; }
+.wuerfel-kombi .wk-set { display: inline-flex; gap: 3px; }
+.wortsalat-arrow { color: #94a3b8; font-weight: 700; }
+
+/* ===== .baukasten-box & .brief-karte: Schreib-Format (wiederverwendet aus L6/L12) ===== */
+.baukasten-box { border: 1px solid #fde68a; border-radius: 8px; padding: 7px 12px; background: #fffbeb; margin-bottom: 6px; }
+.baukasten-title { font-size: 10.5px; font-weight: 700; color: #92400e; margin-bottom: 4px; }
+.baukasten-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px 10px; }
+.baukasten-kategorie-label { font-size: 9px; font-weight: 700; text-transform: uppercase; color: #b45309; margin-bottom: 3px; border-bottom: 1px solid #fde68a; padding-bottom: 2px; }
+.baukasten-phrase { font-size: 10px; color: #1a1a1a; margin-bottom: 4px; background: white; border: 1px solid #fde68a; border-radius: 5px; padding: 3px 6px; }
+.baukasten-phrase .bp-vn { display: block; color: #b45309; font-style: italic; font-size: 9px; margin-top: 1px; }
+.brief-karte { border: 1.5px dashed #94a3b8; border-radius: 8px; padding: 8px 12px; background: #fafafa; min-height: 145px; }
+.brief-karte .bk-header { font-size: 10px; font-weight: 700; color: #475569; margin-bottom: 6px; display: flex; justify-content: space-between; }
+.brief-lines { border-bottom: 1px solid #cbd5e1; height: 16px; margin-bottom: 6px; }
+</style>
+<style>
+body {font-family:"Segoe UI","Yu Gothic",sans-serif}
+.ipa,.phonetik {font-family:"Segoe UI","Yu Gothic",sans-serif;text-transform:none}
+.baukasten-phrase .ipa {display:block;color:#475569;font-weight:400}
+table.vocab th {white-space:normal}
+.pronomen {white-space:nowrap}
+.signs {list-style:none;padding:0;margin:.4em 0;display:grid;gap:4px}
+.signs li {display:grid;grid-template-columns:2ch 4em minmax(8em,1fr) minmax(4em,2fr);gap:6px;align-items:center;padding:4px 6px;border:1px solid #fdba74;border-radius:6px}
+.signs .sign {font-size:1.35em;text-align:center}
+.signs .answer {border-bottom:1px solid #94a3b8;height:1em}
+.signs .ipa {color:#475569}
+@media screen and (max-width:820px) {
+ .page,.page.compact {width:100%;max-width:100%;min-height:0;padding:18px 12px}
+ table {max-width:100%;overflow-wrap:anywhere}
+ table.vocab colgroup col {width:auto !important}
+ table.vocab td,table.vocab th {padding-inline:4px}
+ img,svg {max-width:100%}
+ .karten-grid,.two-col,.wiederholung-grid,.wuerfel-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fill-line {flex-wrap:wrap}
+ .blank,.blank-long,.blank-xl {max-width:100%}
+ .wuerfel-kombi,.wortsalat-answer-row {flex-wrap:wrap}
+ .wuerfel-kombi .blank-xl,.wortsalat-answer-row .blank-xl {min-width:0}
+ .pronomen {white-space:normal}
+}
+</style><style>@page{size:A4;margin:0}@media print{html,body{margin:0!important;padding:0!important}.page{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;break-after:page!important}.page:last-of-type{break-after:auto!important}}</style><style>@media print{}.vok-hilfe-item{grid-template-columns:minmax(0,48fr) minmax(0,52fr);overflow-wrap:anywhere}</style></head>
+<body>
+<!-- ═══════════════════════════════ SEITE 1 (Wiederholung + Phonetik + Lernziele + Wortschatz Freizeit + Sport) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 13</h1>
+<h2>Freizeit &amp; Fähigkeiten</h2>
+<h2>自由時間とできること</h2>
+</div>
+<div class="badge">A1 · Lektion 13</div>
+</div>
+<!-- Wiederholung -->
+<div class="section-title">⏱️ WIEDERHOLUNG LEKTION 12 / 第12課の復習</div>
+<div class="wiederholung-box">
+<div class="wh-title">Grammatik-Warm-up: Satzklammer mit müssen / 文法の復習　müssen の枠構造</div>
+<div class="wiederholung-grid">
+<div class="wh-item">
+<div class="wh-laut">Sandwich</div>
+<div class="wh-mund">Ergänze: Ich ___ am Montag früh ___. (aufstehen, müssen)</div>
+<div class="wh-beispiel">müssen と括弧の動詞を正しい形で入れましょう。</div>
+</div>
+<div class="wh-item">
+<div class="wh-laut">Position?</div>
+<div class="wh-mund">Wo steht das Vollverb im Modalverb-Sandwich?</div>
+<div class="wh-beispiel">本動詞は枠構造のどこに来ますか。</div>
+</div>
+<div class="wh-item">
+<div class="wh-laut">Richtig?</div>
+<div class="wh-mund">„Ich muss aufstehe um 6 Uhr." — ist das richtig?</div>
+<div class="wh-beispiel">この課の基本語順に合っていますか。間違いを直しましょう。</div>
+</div>
+</div>
+</div>
+<!-- Lernziele -->
+<div class="section-title">🎯 Lernziele / 学習目標</div>
+<div class="lernziele">
+<p class="de">Nach dieser Stunde kannst du: / <span style="font-weight:400; color:#3b82f6;">この課でできるようになること</span></p>
+<p class="de">✔ Über Freizeitaktivitäten und Sport sprechen <span class="vn">— 余暇の活動やスポーツについて話せる。</span></p>
+<p class="de">✔ Das Modalverb „können" konjugieren und im Modalverb-Sandwich verwenden, um Fähigkeiten auszudrücken <span class="vn">— können の活用と枠構造を使って、できることを表せる。</span></p>
+<p class="de">✔ Das Vollverb „mögen" korrekt verwenden, um Vorlieben auszudrücken — hier mit einem Akkusativobjekt. <span class="vn">— mögen と4格の目的語で好みを伝えられる。</span></p>
+<p class="de">✔ Deinen ersten eigenen Brief schreiben: eine informelle Party-Einladung! <span class="vn">— 友達にパーティーの招待状を書ける。</span></p>
+</div>
+<!-- Legende -->
+<div class="section-title">🎨 Farbkodierung / 色分けの見方</div>
+<div class="legend">
+<div class="legend-item"><span class="der">der</span> maskulin / 男性</div>
+<div class="legend-item"><span class="die">die</span> feminin / 女性</div>
+<div class="legend-item"><span class="das">das</span> neutral / 中性</div>
+<div class="legend-item"><span class="warn">⚠️</span> unregelmäßig / 不規則</div>
+</div>
+<!-- Phonetik -->
+<div class="section-title">🔊 Aussprache-Minute / 発音練習</div>
+<div class="phon-box">
+<div class="phon-title">Kurzes und langes ö: können und mögen / 短い ö と長い ö</div>
+<div class="phon-de">Das Modalverb „können" und das Vollverb „mögen" enthalten beide den Umlaut „ö" — aber in unterschiedlicher Länge! „können" hat ein kurzes, offenes ö [œ], „mögen“ ein langes, geschlossenes ö [øː]. Bei beiden Lauten sind die Lippen gerundet.</div>
+<div class="phon-vn">können の ö は短い [œ]、mögen の ö は長い [øː] です。どちらも唇を丸めます。長いほうが舌の位置は少し高くなります。<br/>[øː] はまず [eː] を出し、舌を動かさずに唇を丸めて練習しましょう。</div>
+<div class="phon-beispiele">Beispiele: k<strong>ö</strong>nnen [ˈkœnən]（短い音） · m<strong>ö</strong>gen [ˈmøːɡn̩]（長い音） · k<strong>ö</strong>nn<strong>t</strong> [kœnt] · m<strong>ö</strong>ch<strong>t</strong>e [ˈmœçtə]</div>
+</div>
+<!-- Wortschatz Freizeitaktivitäten -->
+<div class="section-title">📚 Wortschatz-Tabelle: Freizeitaktivitäten / 余暇の活動</div>
+<table class="vocab">
+<colgroup><col style="width:20%"/><col style="width:20%"/><col style="width:35%"/><col style="width:25%"/></colgroup>
+<thead><tr><th>Aktivität</th><th>IPA</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>🎵 Musik hören</td><td class="phonetik"><span class="ipa" lang="de">[muˈziːk ˈhøːʁən]</span></td><td>Ich höre gerne Musik. <span class="vn-word">音楽を聴くのが好きです。</span></td><td class="vn-word">音楽を聴く</td></tr>
+<tr><td>📖 lesen</td><td class="phonetik"><span class="ipa" lang="de">[ˈleːzn̩]</span></td><td>Er lies<strong>t</strong> gerne Bücher. <span class="vn-word">彼は本を読むのが好きです。</span></td><td class="vn-word">読む、読書をする</td></tr>
+<tr><td>🍳 kochen</td><td class="phonetik"><span class="ipa" lang="de">[ˈkɔxn̩]</span></td><td>Wir kochen gerne zusammen. <span class="vn-word">私たちは一緒に料理をするのが好きです。</span></td><td class="vn-word">料理をする</td></tr>
+<tr><td>🎨 malen</td><td class="phonetik"><span class="ipa" lang="de">[ˈmaːlən]</span></td><td>Sie mal<strong>t</strong> gerne Bilder. <span class="vn-word">彼女は絵を描くのが好きです。</span></td><td class="vn-word">絵を描く</td></tr>
+<tr><td>💃 tanzen</td><td class="phonetik"><span class="ipa" lang="de">[ˈtant͡sn̩]</span></td><td>Ich tanze sehr gerne. <span class="vn-word">踊るのが大好きです。</span></td><td class="vn-word">踊る</td></tr>
+<tr><td>📷 fotografieren</td><td class="phonetik"><span class="ipa" lang="de">[fotoɡʁaˈfiːʁən]</span></td><td>Er fotografiert gerne die Natur. <span class="vn-word">彼は自然の写真を撮るのが好きです。</span></td><td class="vn-word">写真を撮る</td></tr>
+<tr><td>🎬 ins Kino gehen</td><td class="phonetik"><span class="ipa" lang="de">[ɪns ˈkiːno ˈɡeːən]</span></td><td>Wir gehen gerne ins Kino. <span class="vn-word">私たちは映画を見に行くのが好きです。</span></td><td class="vn-word">映画館に行く</td></tr>
+</tbody>
+</table>
+<!-- Wortschatz Sport -->
+<div class="section-title">📚 Wortschatz-Tabelle: Sport / スポーツ</div>
+<table class="vocab">
+<colgroup><col style="width:20%"/><col style="width:20%"/><col style="width:35%"/><col style="width:25%"/></colgroup>
+<thead><tr><th>Sportart</th><th>IPA</th><th>Beispielsatz</th><th>日本語の意味</th></tr></thead>
+<tbody>
+<tr><td>⚽ <span class="der">der</span>Fußball</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈfuːsˌbal]</span></td><td>Er spiel<strong>t</strong> gerne Fußball. <span class="vn-word">彼はサッカーをするのが好きです。</span></td><td class="vn-word">サッカー</td></tr>
+<tr><td>🎾 <span class="das">das</span>Tenni<strong>s</strong></td><td class="phonetik"><span class="ipa" lang="de">[das ˈtɛnɪs]</span></td><td>Sie spiel<strong>t</strong> gerne Tennis. <span class="vn-word">彼女はテニスをするのが好きです。</span></td><td class="vn-word">テニス</td></tr>
+<tr><td>🏊 <span class="das">das</span>Schwimmen</td><td class="phonetik"><span class="ipa" lang="de">[das ˈʃvɪmən]</span></td><td>Ich gehe gerne schwimmen. <span class="vn-word">泳ぎに行くのが好きです。</span></td><td class="vn-word">泳ぐ、水泳</td></tr>
+<tr><td>🧘 <span class="das">das</span>Yoga</td><td class="phonetik"><span class="ipa" lang="de">[das ˈjoːɡa]</span></td><td>Sie mach<strong>t</strong> jeden Tag Yoga. <span class="vn-word">彼女は毎日ヨガをします。</span></td><td class="vn-word">ヨガ</td></tr>
+<tr><td>🏃 joggen</td><td class="phonetik"><span class="ipa" lang="de">[ˈd͡ʒɔɡn̩]</span></td><td>Wir joggen gerne im Park. <span class="vn-word">私たちは公園で走るのが好きです。</span></td><td class="vn-word">ジョギングをする</td></tr>
+<tr><td>🏀 <span class="der">der</span>Basketball</td><td class="phonetik"><span class="ipa" lang="de">[deːɐ̯ ˈbaskətˌbal]</span></td><td>Er spiel<strong>t</strong> gerne Basketball. <span class="vn-word">彼はバスケットボールをするのが好きです。</span></td><td class="vn-word">バスケットボール</td></tr>
+<tr><td>🚴 Fahrrad fahren</td><td class="phonetik"><span class="ipa" lang="de">[ˈfaːɐ̯ˌʁaːt ˈfaːʁən]</span></td><td>Ich fahre sehr gerne Fahrrad. <span class="vn-word">自転車に乗るのが大好きです。</span></td><td class="vn-word">自転車に乗る</td></tr>
+</tbody>
+</table>
+<div class="footer">
+<span>Deutsch A1 · Lektion 13</span>
+<span>Seite 1 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 2 (Verben-Tabelle können + Grammatik 1 + Häufige Fehler + Übung 1) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 13</h1>
+<h2>Das Modalverb können / 話法の助動詞 können で能力を表そう</h2>
+</div>
+<div class="badge">A1 · Lektion 13</div>
+</div>
+<!-- Verben-Tabelle -->
+<div class="section-title">🔧 Verben-Tabelle: können <span class="ipa">[ˈkœnən]</span> · ～できる ⚠️</div>
+<table class="konj">
+<colgroup><col style="width:90px"/><col style="width:*"/><col style="width:*"/></colgroup>
+<thead><tr><th class="pronomen-col">Pronomen</th><th>können</th><th>Beispiel / 例文</th></tr></thead>
+<tbody>
+<tr><td class="pronomen">ich</td><td><strong>kann <span class="ipa">[kan]</span></strong></td><td class="beispiel" style="text-align:left;">Ich kann gut kochen. <span class="vn-word">料理が得意です。</span></td></tr>
+<tr><td class="pronomen">du</td><td><strong>kannst <span class="ipa">[kanst]</span></strong></td><td class="beispiel" style="text-align:left;">Du kannst gut tanzen. <span class="vn-word">ダンスがとても上手ですね。</span></td></tr>
+<tr><td class="pronomen">er/sie/es</td><td><strong>kann <span class="ipa">[kan]</span></strong></td><td class="beispiel" style="text-align:left;">Er kann Tennis spielen. <span class="vn-word">彼はテニスができます。</span></td></tr>
+<tr><td class="pronomen">wir</td><td><strong>können <span class="ipa" lang="de">[ˈkœnən]</span></strong></td><td class="beispiel" style="text-align:left;">Wir können zusammen joggen. <span class="vn-word">一緒にジョギングができます。</span></td></tr>
+<tr><td class="pronomen">ihr</td><td><strong>könnt <span class="ipa">[kœnt]</span></strong></td><td class="beispiel" style="text-align:left;">Ihr könnt gut tanzen. <span class="vn-word">みんな、ダンスが上手ですね。</span></td></tr>
+<tr><td class="pronomen">sie/Sie</td><td><strong>können <span class="ipa" lang="de">[ˈkœnən]</span></strong></td><td class="beispiel" style="text-align:left;">Sie können gut schwimmen. <span class="vn-word">（三人称複数）彼らは泳ぐのが上手です。／（敬称）泳ぐのがお上手ですね。</span></td></tr>
+</tbody>
+</table>
+<!-- Grammatik 1 -->
+<div class="section-title">📖 Grammatik 1 — können im Aussagesatz / 平叙文での können の位置</div>
+<div class="tip-box">
+<div class="tip-de">💡 „können" drückt eine <strong>Fähigkeit</strong> aus (= etwas tun können). Genau wie „müssen" aus Lektion 12 funktioniert es im <strong>Modalverb-Sandwich</strong>: „können" konjugiert auf <strong>Position 2</strong>, das Vollverb im <strong>Infinitiv</strong> ganz am <strong>Satzende</strong>. Beispiel: „<strong style="color:#1e40af;">Ich kann</strong> [ 🥬 sehr gut 🥬 ] <strong style="color:#b45309;">Tennis spielen</strong>."</div>
+<div class="tip-vn">💡 können は「～できる」という <strong>能力</strong> を表せます。第12課の müssen と同じく、この課の平叙文では <strong>話法の助動詞の枠構造</strong>を作ります。活用した können は <strong>2番目</strong>、本動詞は <strong>不定形</strong> にして <strong>文末</strong>に置きます。 <br>können は能力を表すほかに、相手を誘うときにも使えます。Ihr könnt gerne kommen.（よかったら、みんなで来てね。）</div>
+</div>
+<div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="wb-de"><span class="wb-err">❌ „Ich könne gut kochen."</span> → <span class="wb-ok">✅ „Ich kann gut kochen."</span> — „können" ist unregelmäßig: ich kann, nicht „könne"!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Ich könne gut kochen."</span> → <span class="wb-ok">✅ „Ich kann gut kochen."</span> — この課で使う直説法現在の形は ich kann です。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich kann tanze gut."</span> → <span class="wb-ok">✅ „Ich kann gut tanzen."</span> — das Vollverb bleibt im Infinitiv und steht ganz am Satzende!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Ich kann tanze gut."</span> → <span class="wb-ok">✅ „Ich kann gut tanzen."</span> — 本動詞は不定形で文末に置きます。</div>
+<div class="wb-de" style="margin-top:2px;"><span class="wb-err">❌ „Ich kann fahre gut Rad."</span> → <span class="wb-ok">✅ „Ich kann gut Fahrrad fahren."</span> — das Vollverb bleibt im Infinitiv und steht ganz am Satzende!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Ich kann fahre gut Rad."</span> → <span class="wb-ok">✅ „Ich kann gut Fahrrad fahren."</span> — 本動詞は不定形で文末に置きます。</div>
+</div>
+<!-- Übung 1 -->
+<div class="ubung-header">Übung 1 — Satzklammer: Richtig oder falsch? / 練習1　正しい文を見分け、間違いを直そう</div>
+<div class="ubung-body">
+<div class="instr-de">Prüfe jeden Satz: Ist das Modalverb-Sandwich korrekt gebaut? Wenn nicht, korrigiere den Satz komplett.</div>
+<div class="instr-vn">この課の文型に合うか確認しましょう。間違いがあれば文全体を書き直しましょう。</div>
+<div class="fill-line"><span class="num">1.</span> „Ich kann gut schwimmen." <span class="vn-word">（泳ぐのが得意です。）</span> → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">2.</span> „Du kannst spielst Tennis." <span class="vn-word">（テニスができるんですね。）</span> → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">3.</span> „Er können gut kochen." <span class="vn-word">（彼は料理が得意です。）</span> → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">4.</span> „Wir könnt zusammen joggen." <span class="vn-word">（私たちは一緒にジョギングができます。）</span> → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">5.</span> „Ihr könnt tanze gerne." <span class="vn-word">（みんな、よかったら踊ってください。）</span> → <span class="blank-xl"></span></div>
+<div class="fill-line"><span class="num">6.</span> „Er kann fährt gut Rad." <span class="vn-word">（彼は自転車に乗るのが上手です。）</span> → <span class="blank-xl"></span></div>
+<div class="tip-box">
+<div class="tip-de">💡 Tipp: Nur EIN Satz ist schon ein perfekt gebautes Sandwich — die anderen fünf brauchen deine Korrektur!</div>
+<div class="tip-vn">💡 正しい文は1つです。残りの5文を直しましょう。</div>
+</div>
+</div>
+<div class="ubung-header">Übung 1b — können ergänzen / 練習1b　können の活用</div>
+<div class="ubung-body">
+<div class="instr-de">Ergänze die richtige Form von „können“. Das Vollverb bleibt im Infinitiv am Satzende.</div>
+<div class="instr-vn">主語に合わせて können を正しい形で入れましょう。本動詞の不定形は文末です。</div>
+<div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> gut kochen.</div>
+<div class="fill-line"><span class="num">2.</span> Du <span class="blank"></span> sehr gut tanzen.</div>
+<div class="fill-line"><span class="num">3.</span> Er <span class="blank"></span> Tennis spielen.</div>
+<div class="fill-line"><span class="num">4.</span> Wir <span class="blank"></span> zusammen schwimmen.</div>
+<div class="fill-line"><span class="num">5.</span> Ihr <span class="blank"></span> gut Fahrrad fahren.</div>
+<div class="fill-line"><span class="num">6.</span> Sie <span class="blank"></span> zusammen joggen.</div>
+</div>
+<!-- GAME -->
+<div class="game-header">🎯 GAME — Kannst du das? / 何ができますか。</div>
+<div class="game-body">
+<div class="instr-de">Interview zu zweit: Frage deinen Partner / deine Partnerin. Antwortet ehrlich und wechselt nach jeder Frage die Rollen. <strong>Wenn du allein lernst:</strong> Bilde zu jedem Stichwort eine Frage mit „Kannst du …?“ und beantworte sie laut in einem vollständigen Satz.</div>
+<div class="instr-vn">ペアで練習するときは相手に質問し、聞かれた人は自分のことを答えましょう。1問ごとに役割を交代します。 <strong>一人で練習するときは、</strong> それぞれのヒントで Kannst du …? という質問を作り、文で声に出して答えましょう。</div>
+<div class="tip-box" style="margin-top:4px; margin-bottom:5px;">
+<div class="tip-de">💡 Beispiel: <strong>A: Kannst du gut malen?</strong><br><strong>B: Ja, ich kann gut malen.</strong> <span style="font-weight:400;">oder</span> <strong>Nein, ich kann nicht gut malen.</strong></div>
+<div class="tip-vn">💡 会話例 <strong>A：絵を描くのは得意？</strong><br><strong>B：うん、得意だよ。</strong> <span style="font-weight:400;">または</span> <strong>あまり得意じゃないんだ。</strong></div>
+</div>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:5px 12px;">
+<div>
+<div class="wuerfel-kombi"><span class="wk-num">1.</span><span class="wk-set" style="font-size:10px;">schwimmen</span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+<div class="wuerfel-kombi"><span class="wk-num">2.</span><span class="wk-set" style="font-size:10px;">Fahrrad fahren</span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+<div class="wuerfel-kombi"><span class="wk-num">3.</span><span class="wk-set" style="font-size:10px;">tanzen</span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+</div>
+<div>
+<div class="wuerfel-kombi"><span class="wk-num">4.</span><span class="wk-set" style="font-size:10px;">Tennis spielen</span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+<div class="wuerfel-kombi"><span class="wk-num">5.</span><span class="wk-set" style="font-size:10px;">kochen</span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+<div class="wuerfel-kombi"><span class="wk-num">6.</span><span class="wk-set" style="font-size:10px;">fotografieren</span><span class="wortsalat-arrow">→</span><span class="blank-long"></span></div>
+</div>
+</div>
+<div class="instr-de" style="margin-top:5px;">➕ Freie Runde: Frage nach einer anderen Fähigkeit. <span class="vn-word" style="font-style:normal;">できることについて、もう1つ質問しましょう。</span></div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 13</span>
+<span>Seite 2 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 3 (mögen + Übung 2 + Kulturinfos) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 13</h1>
+<h2>Das Vollverb mögen / 本動詞 mögen で好みを表そう</h2>
+</div>
+<div class="badge">A1 · Lektion 13</div>
+</div>
+<!-- Verben-Tabelle -->
+<div class="section-title">🔧 Verben-Tabelle: mögen <span class="ipa">[ˈmøːɡn̩]</span> · ～が好きだ ⚠️</div>
+<table class="konj">
+<colgroup><col style="width:90px"/><col style="width:*"/><col style="width:*"/></colgroup>
+<thead><tr><th class="pronomen-col">Pronomen</th><th>mögen</th><th>Beispiel / 例文</th></tr></thead>
+<tbody>
+<tr><td class="pronomen">ich</td><td><strong>mag <span class="ipa">[maːk]</span></strong></td><td class="beispiel" style="text-align:left;">Ich mag Musik. <span class="vn-word">音楽が好きです。</span></td></tr>
+<tr><td class="pronomen">du</td><td><strong>magst <span class="ipa">[maːkst]</span></strong></td><td class="beispiel" style="text-align:left;">Du magst Sport. <span class="vn-word">スポーツが好きなんですね。</span></td></tr>
+<tr><td class="pronomen">er/sie/es</td><td><strong>mag <span class="ipa">[maːk]</span></strong></td><td class="beispiel" style="text-align:left;">Er mag Fußball. <span class="vn-word">彼はサッカーが好きです。</span></td></tr>
+<tr><td class="pronomen">wir</td><td><strong>mögen <span class="ipa" lang="de">[ˈmøːɡn̩]</span></strong></td><td class="beispiel" style="text-align:left;">Wir mögen Filme. <span class="vn-word">私たちは映画が好きです。</span></td></tr>
+<tr><td class="pronomen">ihr</td><td><strong>mögt <span class="ipa">[møːkt]</span></strong></td><td class="beispiel" style="text-align:left;">Ihr mögt Pizza. <span class="vn-word">みんなはピザが好きです。</span></td></tr>
+<tr><td class="pronomen">sie/Sie</td><td><strong>mögen <span class="ipa" lang="de">[ˈmøːɡn̩]</span></strong></td><td class="beispiel" style="text-align:left;">Sie mögen Yoga. <span class="vn-word">（三人称複数）彼らはヨガが好きです。／（敬称）ヨガがお好きなんですね。</span></td></tr>
+</tbody>
+</table>
+<!-- Grammatik 2 -->
+<div class="section-title">📖 Grammatik 2 — mögen + Akkusativ / mögen＋4格（Akkusativ）の目的語</div>
+<div class="tip-box">
+<div class="tip-de">⚠️ Wichtiger Unterschied zu „können"! In dieser Lektion lernst du „mögen" als <strong>Vollverb</strong>. Es steht mit einem <strong>Nomen bzw. Akkusativ-Objekt</strong> in den Beispielen dieser Lektion: „Ich mag Musik." · „Ich mag den Spieler." · „Ich mag deinen Bruder." Möchtest du eine Aktivität ausdrücken, benutze stattdessen „gerne" + Verb: „Ich höre gerne Musik."</div>
+<div class="tip-vn">⚠️ この課の mögen は <strong>本動詞</strong>です。日本語では「～が好き」と言いますが、ドイツ語で好きな対象は <strong>4格の目的語</strong>です。例：Ich mag Musik. ／ Ich mag den Spieler. ／ Ich mag deinen Bruder.（Bruder は男性単数なので4格は deinen Bruder です。）動作が好きなときは動詞と gerne を使えます。例：Ich höre gerne Musik.</div>
+</div>
+<div class="gram-box">
+<h4>💡 Allgemein oder speziell? / 一般的な好みと特定の対象</h4>
+<div class="rule-de"><strong>Meistens ist „mögen“ allgemein.</strong> Dann steht das Nomen oft <strong>ohne Artikel</strong>: „Ich mag Musik.“ · „Er mag Fußball.“ · „Wir mögen Kaffee.“<br/><strong>Wenn du etwas Bestimmtes meinst</strong>, kannst du einen bestimmten Artikel benutzen: „Ich mag <strong>die Musik in diesem Café</strong>.“ · „Ich mag <strong>den Spieler</strong>.“ · „Ich mag <strong>deinen Bruder</strong>.“</div>
+<div class="rule-vn"><strong>mögen で好みを伝えられます。</strong> 音楽などを一般的に指すときは、ふつう <strong>無冠詞です</strong>: „Ich mag Musik.“ · „Er mag Fußball.“ · „Wir mögen Kaffee.“<br/><strong>特定の人や物を指すときは</strong>定冠詞や所有冠詞を使えます。例：„Ich mag <strong>die Musik in diesem Café</strong>.“ · „Ich mag <strong>den Spieler</strong>.“ · „Ich mag <strong>deinen Bruder</strong>.“</div>
+</div>
+<div class="gram-box">
+<h4>🔁 Rückblick: mögen und möchten / 第9課の復習　「好き」と「欲しい」</h4>
+<div class="rule-de">„mögen" = Vorliebe: „Ich mag Kaffee."  |  „möchten" = konkreter, höflicher Wunsch (Konjunktiv von mögen!): „Ich möchte einen Kaffee."</div>
+<div class="rule-vn">mögen は好みを表します。Ich mag Kaffee.（コーヒーが好きです。）möchten は具体的な希望を丁寧に伝えます。Ich möchte einen Kaffee.（コーヒーを1杯お願いします。）</div>
+</div>
+<div class="warn-box">
+<div class="wb-title">⚠️ Häufige Fehler / よくある間違い</div>
+<div class="wb-de"><span class="wb-err">❌ „Ich möge Musik."</span> → <span class="wb-ok">✅ „Ich mag Musik."</span> — „mögen" ist unregelmäßig: ich mag, nicht „möge"!</div>
+<div class="wb-vn"><span class="wb-err">❌ „Ich möge Musik."</span> → <span class="wb-ok">✅ „Ich mag Musik."</span> — この課で使う直説法現在の形は ich mag です。</div>
+<div class="wb-title" style="margin-top:4px;">Umformung / 書き換え</div>
+<div class="wb-de"><span>„Ich mag Musik hören.“</span> → <span class="wb-ok">✅ „Ich höre gerne Musik."</span> — Formuliere die Vorliebe im geübten Muster mit Verb + „gerne“.</div>
+<div class="wb-vn"><span>„Ich mag Musik hören.“</span> → <span class="wb-ok">✅ „Ich höre gerne Musik."</span> — ～するのが好きだと言うときは動詞と gerne を使えます。</div>
+</div>
+<!-- Kulturinfo 1 -->
+<div class="kultur-box">
+<div class="kb-title">🌍 KULTURINFO #1 — Ehrenamt / ボランティア活動</div>
+<div class="kb-de">Viele Deutsche engagieren sich in ihrer Freizeit <b>ehrenamtlich</b> — z. B. bei der Feuerwehr, im Sportverein oder bei Tierheimen. Man bekommt kein Geld dafür, aber es ist gesellschaftlich sehr angesehen.</div>
+<div class="kb-vn">ドイツでは余暇を利用して <b>ボランティア活動</b> をする人もいます。例えば消防団やスポーツクラブ、動物保護施設での活動です。通常は無給で、長期間にわたって定期的に参加する人もいます。</div>
+</div>
+<!-- Übung 2 -->
+<div class="ubung-header">Übung 2 — mögen richtig konjugieren / 練習2　mögen の活用</div>
+<div class="ubung-body"><div class="instr-de">Ergänze die richtige Form von „mögen“. Achte besonders auf ich / er / sie / es und auf die Pluralformen.</div>
+<div class="instr-vn">主語の人称と数に合わせて mögen を正しい形で入れましょう。</div>
+<div class="fill-line"><span class="num">1.</span> Ich <span class="blank"></span> Fußball. <span class="vn-word">（私はサッカーが好きです。）</span></div>
+<div class="fill-line"><span class="num">2.</span> Du <span class="blank"></span> Musik. <span class="vn-word">（音楽が好きなんですね。）</span></div>
+<div class="fill-line"><span class="num">3.</span> Er <span class="blank"></span> Filme. <span class="vn-word">（彼は映画が好きです。）</span></div>
+<div class="fill-line"><span class="num">4.</span> Wir <span class="blank"></span> Sport. <span class="vn-word">（私たちはスポーツが好きです。）</span></div>
+<div class="fill-line"><span class="num">5.</span> Ihr <span class="blank"></span> Pizza. <span class="vn-word">（みんなはピザが好きです。）</span></div>
+<div class="fill-line"><span class="num">6.</span> Sie <span class="blank"></span> Yoga. <span class="vn-word">（彼らはヨガが好きです。／ヨガがお好きなんですね。）</span></div>
+<div class="tip-box"><div class="tip-de">💡 Denk daran: „mögen“ + Nomen. Für Aktivitäten benutzt du normalerweise „gerne“ + Verb: „Ich höre gerne Musik.“</div><div class="tip-vn">💡 この課では物や人が好きなら mögen＋名詞、何かをするのが好きなら動詞＋gerne を使います。</div></div></div>
+<!-- Kulturinfo 2 -->
+<div class="kultur-box">
+<div class="kb-title">🌍 KULTURINFO #2 — Fahrradfahren in Deutschland / ドイツの自転車事情</div>
+<div class="kb-de">In Deutschland fahren viele Menschen mit dem Fahrrad zur Arbeit, zur Schule oder in der Freizeit. Viele Städte haben <b>Fahrradwege</b> und fördern das Radfahren.</div>
+<div class="kb-vn">ドイツでは通勤・通学や余暇に自転車を利用する人が多く、各地に自転車道が整備されています。</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 13</span>
+<span>Seite 3 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 4 (Dialog + Lesetext + MC) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 13</h1>
+<h2>Übung, Kultur, Dialog &amp; Lesetext / 練習・文化・会話・読解</h2>
+</div>
+<div class="badge">A1 · Lektion 13</div>
+</div>
+<!-- Dialog -->
+<div class="section-title">💬 Beispieldialog / 会話例</div>
+<div class="dialog-box">
+<div class="dialog-line"><span class="speaker">Lena:</span>Hast du am Samstag Zeit? Ich mache eine kleine Party!</div>
+<div class="dialog-line"><span class="speaker">Tom:</span>Cool! Was können wir denn machen?</div>
+<div class="dialog-line"><span class="speaker">Lena:</span>Wir können Musik hören und zusammen kochen. Mags<strong>t</strong> du eigentlich Pizza?</div>
+<div class="dialog-line"><span class="speaker">Tom:</span>Ich mag Pizza sehr! Und ich kann auch gut kochen, ich helfe gerne.</div>
+<div class="dialog-line"><span class="speaker">Lena:</span>Perfekt! Kannst du auch deine Gitarre mitbringen? Du kannst doch so gut spielen.</div>
+<div class="dialog-line"><span class="speaker">Tom:</span>Klar, kein Problem! Können wir auch draußen tanzen?</div>
+<div class="dialog-line"><span class="speaker">Lena:</span>Ja, natürlich! Ich schreibe dir noch eine Einladung mit allen Details.</div>
+<div class="dialog-line"><span class="speaker">Tom:</span>Super, ich freue mich schon!</div>
+</div><div class="gram-box"><h4>🔎 Verständnishilfe / 語彙のヒント</h4><div class="rule-de"><strong>die Gitarre [diː ɡiˈtaʁə] · die Gitarren [diː ɡiˈtaʁən]</strong> ＝ギター · <strong>mitbringen [ˈmɪtˌbʁɪŋən]</strong> ＝持ってくる · <strong>draußen [ˈdʁaʊ̯sn̩]</strong> ＝屋外で · <strong>die Einladung [diː ˈaɪ̯nˌlaːdʊŋ] · die Einladungen [diː ˈaɪ̯nˌlaːdʊŋən]</strong> ＝招待、招待状 · <strong>einladen</strong> ＝招待する · <strong>das Detail [das deˈtaɪ̯] · die Details [diː deˈtaɪ̯s]</strong> ＝詳細 · <strong>Ich freue mich. [ɪç ˈfʁɔʏ̯ə mɪç]</strong> ＝うれしいです、楽しみです。</div></div>
+<!-- Lesetext -->
+<div class="section-title">📄 Lesetext / 読解</div>
+<div class="lese-box">Sophie ist 24 Jahre alt und hat viele Hobbys. Sie mag Sport sehr, besonders Yoga und Schwimmen. Jeden Morgen macht sie eine halbe Stunde Yoga. Am Wochenende kann sie oft schwimmen gehen. Sophie kann auch sehr gut kochen und sie mag Pasta und Pizza. In ihrer Freizeit hört sie gerne Musik und trifft Freunde. Sie fotografiert auch gerne und kann schöne Bilder machen. Am Sonntag hilft sie in einem Tierheim, denn sie mag Tiere sehr. Nächsten Monat macht ihre beste Freundin eine Geburtstagsparty. Sophie kann bei der Party helfen und freut sich schon darauf.</div><div class="gram-box"><h4>🔎 Verständnishilfe / 語彙のヒント</h4><div class="rule-de"><strong>besonders [bəˈzɔndɐs]</strong> ＝特に · <strong>eine halbe Stunde [ˈaɪ̯nə ˈhalbə ˈʃtʊndə]</strong> ＝30分 · <strong>das Tierheim [das ˈtiːɐ̯ˌhaɪ̯m] · die Tierheime [diː ˈtiːɐ̯ˌhaɪ̯mə]</strong> ＝動物保護施設 · <strong>helfen [ˈhɛlfn̩]</strong> ＝手伝う · <strong>sich freuen [zɪç ˈfʁɔʏ̯ən]</strong> ＝喜ぶ、楽しみにする</div></div>
+<div class="mc-block">
+<div class="mc-frage">1. Was mag Sophie besonders im Sport?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) Fußball und Basketball</span>
+<span><span class="mc-kreis"></span> b) Yoga und Schwimmen</span>
+<span><span class="mc-kreis"></span> c) Tennis und Joggen</span>
+</div>
+<div class="mc-frage">2. Was macht Sophie jeden Morgen?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) sie kocht</span>
+<span><span class="mc-kreis"></span> b) sie fotografiert</span>
+<span><span class="mc-kreis"></span> c) sie macht Yoga</span>
+</div>
+<div class="mc-frage">3. Was mag Sophie?</div>
+<div class="mc-optionen">
+<span><span class="mc-kreis"></span> a) Pasta und Pizza</span>
+<span><span class="mc-kreis"></span> b) Fußball und Basketball</span>
+<span><span class="mc-kreis"></span> c) Kaffee und Kuchen</span>
+</div>
+<div class="mc-frage">4. Was kann Sophie gut machen?</div>
+<div class="mc-optionen"><span><span class="mc-kreis"></span> a) Fußball spielen</span><span><span class="mc-kreis"></span> b) schöne Bilder machen</span><span><span class="mc-kreis"></span> c) Tennis spielen</span></div>
+<div class="mc-frage">5. Wo hilft Sophie am Sonntag?</div>
+<div class="mc-optionen"><span><span class="mc-kreis"></span> a) in einem Tierheim</span><span><span class="mc-kreis"></span> b) im Kino</span><span><span class="mc-kreis"></span> c) im Supermarkt</span></div>
+<div class="mc-frage">6. Was ist nächsten Monat?</div>
+<div class="mc-optionen"><span><span class="mc-kreis"></span> a) ein Deutschkurs</span><span><span class="mc-kreis"></span> b) ein Sportkurs</span><span><span class="mc-kreis"></span> c) eine Geburtstagsparty</span></div>
+<div class="freie-frage">
+<div class="ff-de">➕ Freie Zusatzfrage: Was kannst du gut? Was magst du? Und was machst du gerne in deiner Freizeit?</div>
+<div class="ff-vn">➕ 自由回答　何が得意ですか。何が好きですか。暇なときは何をするのが好きですか。</div>
+</div>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 13</span>
+<span>Seite 4 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 5 (SCHREIB-FORMAT: Informeller Brief – Party-Einladung) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 13</h1>
+<h2>Schreib-Meilenstein: Dein erster Brief! / 作文　初めての手紙</h2>
+</div>
+<div class="badge">A1 · Lektion 13</div>
+</div>
+<div class="section-title">✍️ Informeller Brief: Party-Einladung / 友達への手紙　パーティーの招待状</div>
+<div class="tip-box">
+<div class="tip-de">🔥 Nimm deinen Brief-Spickzettel aus Lektion 12 zur Hand. Setze ein Komma nach der Anrede und beachte danach die normale Groß- und Kleinschreibung. Schreibe kurze Sätze zu allen drei Punkten. Nach der Grußformel steht kein Satzzeichen.</div>
+<div class="tip-vn">第12課の早見表を見ましょう。呼びかけの後にコンマを付け、続きは通常の大文字・小文字の規則に従います。3つの要点を短い文で書き、結びのあいさつには句読点を付けません。</div>
+</div>
+<div class="gram-box">
+<h4>📋 Die Aufgabe / 作文課題</h4>
+<div class="rule-de">Du machst eine Party und lädst eine Freundin / einen Freund ein. Schreibe einen informellen Brief und beantworte genau diese 3 Punkte:</div>
+<div class="rule-vn">パーティーを開いて友達を1人招待します。次の3点を入れて、親しい相手への手紙を書きましょう。</div>
+<div class="rule-de" style="margin-top:3px;">1. Wann und wo ist die Party?   2. Was könnt ihr auf der Party machen? (mit „können")   3. Frage: Kann dein Freund/deine Freundin kommen?</div>
+<div class="rule-vn">1. いつ、どこで開きますか。 2. 何ができますか。（können を使いましょう。） 3. 来られるかどうか尋ねましょう。</div>
+</div>
+<!-- Baukasten -->
+<div class="baukasten-box">
+<div class="baukasten-title">🧱 Der Phrasen-Baukasten / よく使う表現</div>
+<div class="baukasten-grid">
+<div>
+<div class="baukasten-kategorie-label">Anrede &amp; Einleitung / 呼びかけと書き出し</div>
+<div class="baukasten-phrase">Liebe Yui, / Lieber Tom,<span class="bp-vn">結衣へ／トムへ</span></div>
+<div class="baukasten-phrase">ich mache am Samstag eine Party bei mir zu Hause.<span class="ipa" lang="de">[ɪç ˈmaxə am ˈzamstaːk ˈaɪ̯nə ˈpaʁti baɪ̯ miːɐ̯ t͡suː ˈhaʊ̯zə]</span><span class="bp-vn">土曜日にうちでパーティーを開くよ。</span></div>
+</div>
+<div>
+<div class="baukasten-kategorie-label">Aktivitäten (können) / できること（können）</div>
+<div class="baukasten-phrase">Wir können zusammen kochen und Musik hören.<span class="ipa" lang="de">[viːɐ̯ ˈkœnən t͡suˈzamən ˈkɔxn̩ ʊnt muˈziːk ˈhøːʁən]</span><span class="bp-vn">一緒に料理をしたり、音楽を聴いたりできるよ。</span></div>
+<div class="baukasten-phrase">Wir können tanzen und draußen sitzen.<span class="ipa" lang="de">[viːɐ̯ ˈkœnən ˈtant͡sn̩ ʊnt ˈdʁaʊ̯sn̩ ˈzɪt͡sn̩]</span><span class="bp-vn">踊ったり、外で座って過ごしたりもできるよ。</span></div>
+</div>
+<div>
+<div class="baukasten-kategorie-label">Frage &amp; Schluss / 質問と結び</div>
+<div class="baukasten-phrase">Kannst du kommen?<span class="ipa" lang="de">[kanst duː ˈkɔmən]</span><span class="bp-vn">来られる？</span></div>
+<div class="baukasten-phrase">Schreib mir bald!<span class="ipa" lang="de">[ʃʁaɪ̯p miːɐ̯ balt]</span>Viele Grüße<span class="ipa" lang="de">[ˈfiːlə ˈɡʁyːsə]</span>[Name]<span class="bp-vn">早めに返事をくれるとうれしいな。じゃあ、またね！</span></div>
+</div>
+</div>
+</div>
+<div class="ha-box">
+<h4>✏️ Abschlussaufgabe / 総合作文練習</h4>
+<div class="ha-item"><strong>Schreibe zuerst selbst</strong> deinen eigenen Brief in die Karte unten. Benutze mindestens 2-mal „können" im Modalverb-Sandwich. Vergleiche erst danach mit dem Modell auf Seite 6.
+      <div class="ha-vn"><strong>まず自分で</strong> 手紙を書きましょう。できることや可能性を表すのに können を2回以上使いましょう。書き終えたら6ページの解答例と比べましょう。</div>
+</div>
+</div>
+<div class="brief-karte">
+<div class="bk-header"><span>📝 Deine Party-Einladung</span><span>Abschlussaufgabe</span></div>
+<div class="brief-lines"></div>
+<div class="brief-lines"></div>
+<div class="brief-lines"></div>
+<div class="brief-lines"></div>
+<div class="brief-lines"></div>
+<div class="brief-lines" style="min-width:50%;"></div>
+</div>
+<!-- Freies Sprechen -->
+<div class="section-title" style="margin-top:16px;">🃏 Freies Sprechen / 自由に話そう</div>
+<div class="tip-box">
+<div class="tip-de">Beantworte die Frage sofort und vollständig — du hast nur 30 Sekunden!</div>
+<div class="tip-vn">30秒以内に文を最後まで声に出して答えましょう。</div>
+</div>
+<div class="karten-grid">
+<div class="sprech-karte">
+<div class="karte-num">Karte 1</div>
+<div class="wort-pill">können</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Was kannst du besonders gut?</div>
+<div class="anweisung-vn">特に得意なことは何ですか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 2</div>
+<div class="wort-pill">gerne</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Was machst du gerne in deiner Freizeit?</div>
+<div class="anweisung-vn">暇なときは何をするのが好きですか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 3</div>
+<div class="wort-pill">Sport</div>
+<div class="prompt-row"><span class="prompt-tag frage">Frage</span></div>
+<div class="anweisung-de">Treibst du Sport? Welchen?</div>
+<div class="anweisung-vn">スポーツをしますか。どんなスポーツですか。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+<div class="sprech-karte">
+<div class="karte-num">Karte 4</div>
+<div class="wort-pill">können + mögen</div>
+<div class="prompt-row"><span class="prompt-tag frage">Satz</span></div>
+<div class="anweisung-de">Bilde je einen Satz mit „können" und „mögen".</div>
+<div class="anweisung-vn">können と mögen を使って1文ずつ言いましょう。</div>
+<div class="timer-badge">⏱️ 30 Sek.</div>
+</div>
+</div>
+<div class="tip-box" style="margin-top:5px;"><div class="tip-de">✅ Nach dem Sprechen: Vergleiche mit den Beispielantworten auf Seite 6. Deine Antwort darf anders sein, wenn Satzbau und Bedeutung stimmen.</div><div class="tip-vn">✅ 話し終わったら6ページの例と比べましょう。文の形は正しいですか。言いたいことが伝わりましたか。</div></div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 13</span>
+<span>Seite 5 / 6</span>
+</div>
+</div>
+<!-- ═══════════════════════════════ SEITE 6 (Modelle + Selbstcheck + Antworten) ═══════════════════════════════ -->
+<div class="page compact">
+<div class="doc-header">
+<div>
+<h1>🇩🇪 Deutsch A1 — Lektion 13</h1>
+<h2>Modelle, Selbstcheck &amp; Antworten / 解答例・自己チェック・解答</h2>
+</div>
+<div class="badge">A1 · Lektion 13</div>
+</div>
+<!-- Selbstlern-Modelle -->
+<div class="section-title">📝 Party-Einladung — Modell &amp; Selbstcheck / パーティーの招待状　解答例と自己チェック</div>
+<div class="gram-box">
+<h4>Modell / 解答例</h4>
+<div class="rule-de">Liebe Yui,<br/>ich mache am Samstag um 18 Uhr eine Party bei mir zu Hause. Wir können zusammen kochen und Musik hören. Wir können auch tanzen. Kannst du kommen?<br/>Schreib mir bald!<br/>Viele Grüße<br/>Aoi</div>
+<div class="rule-vn">結衣へ<br/>土曜日の夕方6時にうちでパーティーを開くよ。一緒に料理をしたり、音楽を聴いたり、踊ったりできるよ。来られる？<br/>早めに返事をくれるとうれしいな。<br/>じゃあ、またね！<br/>葵</div>
+</div>
+<div class="tip-box">
+<div class="tip-de">✅ <strong>Selbstcheck Brief:</strong> □ Anrede + Komma? □ alle 3 Punkte beantwortet? □ mindestens 2× „können“? □ Infinitiv am Satzende? □ Grußformel ohne Satzzeichen?</div>
+<div class="tip-vn">✅ <strong>手紙の自己チェック</strong> □ 呼びかけの後にコンマを付けた　□ 3点すべてを書いた　□ können を2回以上使った　□ 平叙文で不定形を文末に置いた　□ 結びのあいさつの後に句読点を付けなかった</div>
+</div>
+<div class="section-title">💬 Modelle für freie Antworten / 自由回答の例</div>
+<div class="gram-box">
+<div class="rule-de"><strong>Freie Zusatzfrage — Beispiel:</strong> Ich kann gut kochen. Ich mag Musik und Pizza. In meiner Freizeit höre ich gerne Musik und fahre gerne Fahrrad.</div>
+<div class="rule-vn"><strong>解答例　</strong> 料理が得意です。音楽とピザが好きです。暇なときは音楽を聴いたり、自転車に乗ったりするのが好きです。</div>
+</div>
+<div class="tip-box"><div class="tip-de">✅ <strong>Selbstcheck Sprechen:</strong> vollständiger Satz · „können“ + Infinitiv am Ende · „mögen“ + Nomen/Akkusativ · Aktivität mit „gerne“ + Verb.</div><div class="tip-vn">✅ <strong>会話の自己チェック</strong> □ 文を最後まで言えた　□ können と文末の不定形を組み合わせた　□ mögen に4格の目的語を続けた　□ 動詞＋gerne で好きな活動を表した</div></div>
+<!-- Antworten -->
+<div class="antworten">
+<h4>✅ Antworten / 解答</h4>
+<p><strong>Wiederholung (Lektion 12):</strong> 1. muss ... aufstehen 2. Am Satzende / 文末　3. Im geübten Satzmuster: „Ich muss um 6 Uhr aufstehen.“</p>
+<p><strong>Übung 1 (Sandwich-Check, können):</strong> 1. ✅ richtig   2. falsch → „Du kannst Tennis spielen.“   3. falsch → „Er kann gut kochen.“   4. falsch → „Wir können zusammen joggen.“   5. falsch → „Ihr könnt gerne tanzen.“   6. falsch → „Er kann gut Rad fahren.“ Auch richtig: „Er kann gut Fahrrad fahren.“</p>
+<p><strong>Übung 1b (können):</strong> 1. kann &nbsp; 2. kannst &nbsp; 3. kann &nbsp; 4. können &nbsp; 5. könnt &nbsp; 6. können</p>
+<p><strong>Game (Kannst du das?):</strong> Individuelle Antworten. Fragemuster: „Kannst du (gut) …?“ Antwort: „Ja, ich kann (gut) ….“ / „Nein, ich kann nicht (gut) ….“</p>
+<p><strong>Übung 2 (mögen):</strong> 1. mag   2. magst   3. mag   4. mögen   5. mögt   6. mögen</p>
+<p><strong>Leseverständnis:</strong> 1. b) Yoga und Schwimmen   2. c) sie macht Yoga   3. a) Pasta und Pizza   4. b) schöne Bilder machen   5. a) in einem Tierheim   6. c) eine Geburtstagsparty</p>
+<p><strong>Freie Zusatzfrage:</strong> Individuelle Antwort. Vergleiche mit dem Modell oben und prüfe: „können“ + Infinitiv am Satzende; „mögen“ + Nomen/Akkusativ; Aktivität mit „gerne“ + Verb.</p>
+<p><strong>Freies Sprechen / 解答例（ほかの答えも可能です）</strong> Karte 1: Ich kann gut kochen.   Karte 2: Ich höre gerne Musik.   Karte 3: Ja, ich spiele Tennis.   Karte 4: Ich kann schwimmen. Ich mag Sport.</p>
+</div>
+<div class="footer">
+<span>Deutsch A1 · Lektion 13 · お疲れさまでした！</span>
+<span>Seite 6 / 6</span>
+</div>
+</div>
+</body>
+</html>
